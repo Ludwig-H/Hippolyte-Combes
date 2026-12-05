@@ -219,3 +219,28 @@ collation_2026_11:
   avant: côté
   apres: coté
   justification: aucun circonflexe sur « coté »
+collation_2026_12:
+- ligne: 2
+  avant: \sl{Avril 1917} —
+  apres: Avril \sl{1917} —
+  justification: 'Confirmé aux zooms natif et contrasté ×2 : l''espace sous « Avri » est entièrement vierge ; le trait de soulignement commence strictement sous le pied du « l » final et court sous les quatre chiffres « 1917 » jusqu''au pied du « 7 » (identique aux cl. 175 l. 1 et 181 l. 1). collation_2026_11 a indûment englobé « Avril » dans \sl{}.'
+- ligne: 11
+  avant: 78^{f} 75 c
+  apres: 78^{f} 75^{c}
+  justification: 'Confirmé au zoom natif ×2 : le « c » après « 75 » est très nettement suscrit, sa base flottant au-dessus du milieu du « 5 » et plus haut encore par rapport à la ligne de base que le « ^{te} » de « B^{te} » juste au-dessous, par contraste direct avec le « c » posé à plat sur la ligne de base dans « 2 75 c » à la l. 14. collation_2026_11 a eu tort d''abaisser cette suscription.'
+- ligne: 19
+  avant: \add{(très interessant)}
+  apres: \add{(très interessant}
+  justification: 'Confirmé aux zooms natif et contrasté ×2 : la parenthèse ouvrante « ( » devant « très » est nette, mais aucune parenthèse fermante « ) » n''est tracée après « interessant » (seule la longue barre horizontale du « t » final se prolonge à droite, le trait descendant au bord droit appartenant à la fin de « Pierreg\inc{ot} » de la ligne principale). Conformément au GUIDE_PALEOGRAPHIQUE.md § 7 (« Parenthèses souvent non refermées : ne pas les fermer »), la parenthèse fermante ajoutée par collation_2026_11 doit être retirée.'
+- ligne: 21
+  avant: d'\inc{Hessart}
+  apres: d'\inc{Essart}
+  justification: 'Confirmé aux zooms natif et contrasté ×2 : l''initiale est un « E » majuscule calligraphique en « Ɛ » indubitable (crochet supérieur, dos cintré, boucle médiane interne, identique à « Enfin » l. 16 et « Encore » l. 4, et radicalement différent du « H » à deux hastes parallèles de « Hérissart » cl. 183 l. 24 ou « Hénencourt » cl. 181/186), suivi de deux « s » montants bouclés (« ss »), « a », « r » et « t » barré : « Essart ». Le maintien de \inc{Essart} reste prudent vu l''anomalie toponymique (lapsus probable pour Hérissart), avec synchronisation nécessaire de l''apparat l. 21.'
+- ligne: 22
+  avant: bleuatres,
+  apres: bleuâtres,
+  justification: 'Confirmé au zoom natif ×2 : deux traits horizontaux distincts encadrent la hampe du « t » — un court tiret épais horizontal strictement à gauche de la hampe du « t » au-dessus du « a » (circonflexe aplati sur « â ») et une barre recourbée séparée à droite du « t » au-dessus de « res » (barre du « t » déportée), identique au « bleuâtre. » du cl. 183 l. 17. collation_2026_11 a eu tort de supprimer ce circonflexe.'
+- ligne: 26
+  avant: coté
+  apres: côté
+  justification: 'Confirmé au zoom natif ×2 : un accent circonflexe triangulaire en petit toit (« ▲ » / « ^ ») très net surplombe directement le « o », strictement à gauche de la hampe du « t » (interligne propre au-dessus, aucun jambage de la l. 25), entièrement distinct du trait recourbé à droite du « t » au-dessus du « e ». collation_2026_11 a eu tort de le supprimer.'

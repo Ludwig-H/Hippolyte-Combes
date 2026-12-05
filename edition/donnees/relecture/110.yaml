@@ -188,3 +188,8 @@ collation_2026_11:
   avant: Temperature, pas froide. Pu ecrire ds ma
   apres: Température, pas froide. Pu ecrire ds ma
   justification: Au zoom ×4 (/tmp/hc_bands/z_rem03_110_b.jpg), un accent aigu oblique net et appuyé surmonte directement le « e » entre « p » et « r » dans « Température » (dans le blanc situé avant le retrait de « Tt » l. 17, bien à gauche du jambage du « j » de « jour » qui descend sur « a-t »). Accent réel supprimé à tort lors de la relecture (« ecrire » est en revanche bien sans accent).
+collation_2026_12:
+- ligne: 2
+  avant: Mieux, très sensible. Nuit, levé 2 fois. mais
+  apres: \ind Mieux, très sensible. Nuit, levé 2 fois. mais
+  justification: 'Vérifié sur zoom marge gauche et bande HD : « Mieux » débute en retrait franc (x ≈ 0,078, aligné sous le « M » de « Mardi » et au-dessus du « s » de « constipation »), alors que les six lignes suivantes du bloc (« constipation », « Au », « de », « & », « Matinée », « Me ») s''alignent toutes sur la marge gauche (x ≈ 0,03–0,045). Retrait d''ouverture d''entrée strictement homologue aux \ind des clichés 109 (l. 2, 7, 10) et 111 (l. 2, 5).'

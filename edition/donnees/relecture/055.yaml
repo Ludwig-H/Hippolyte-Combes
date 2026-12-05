@@ -201,3 +201,24 @@ collation_2026_11:
   avant: —
   apres: –
   justification: tiret court « – »
+collation_2026_12:
+- ligne: 7
+  avant: un très joli bouquet fleurs delicates \trait
+  apres: un très joli bouquet fleurs delicates
+  justification: 'Zooms natif et contrasté : « d-e-l-i-c-a-t-e-s » s''achève par un simple délié court du « s » final suivi d''un large blanc vierge jusqu''au bord droit. L''unique trait horizontal, flottant haut au-dessus de « e-s », est la barre du « t » de « delicates » (qui n''a aucune autre barre), sans aucun \trait sur la ligne de base (à la différence du vrai \trait appuyé prolongeant « charmante » l. 9 juste dessous).'
+- ligne: 10
+  avant: \ind Après déjeun, promenade en cie Mme \inc{C^{h}} et
+  apres: \ind Après dejeun, promenade en cie Mme \inc{C^{h}} et
+  justification: 'Zooms natif et contrasté : le papier au-dessus de « d-e » est vierge (la marque verticale plus haut est la virgule après « simple, » l. 9) ; l''unique petit trait oblique au-dessus de « e-u » (~0,8 lettre à droite du « j ») est le point du « j » (identique aux points d''« i » de « simple » l. 9 et « midi » l. 19). Aucun accent sur le premier « e ».'
+- ligne: 18
+  avant: barrière St-Agne \trait
+  apres: barrière St-Agne
+  justification: 'Zooms natif et contrasté : après « A-g-n », le court trait horizontal sans levée de plume qui touche la tranche droite du feuillet est le délié final naturel du « e » de « Agne » (identique à « Agne » l. 13 et même plus court que le délié final de « prendre » l. 18), non un trait de remplissage \trait.'
+- ligne: 18
+  avant: \ind Allé prendre
+  apres: \ind allé prendre
+  justification: 'Zooms natif et contrasté : initiale en « a » ovale au module minuscule (~55 % de la hauteur des « ll », même hauteur que « r-e-n » de « prendre »), alors que tous les « A » majuscules de la page (« Apporté » l. 6, « Après » l. 10, « St-Agne » l. 12, 13 et 18) sont hauts, pointus et barrés. Tracé jumeau de « allé » cl. 056 l. 15. (Sous-chaîne bornée à « \ind Allé prendre » pour ne pas chevaucher batch_10_06 sur la fin de la même ligne.)'
+- ligne: 22
+  avant: 'Fruits (raisins & grenades) : 1 f — Varia : 10 c.'
+  apres: 'Fruits (raisins & grenades) : 1 f – Varia : 10 c.'
+  justification: 'Zooms natif et contrasté : le tiret entre « 1 f » et « Varia » est un tiret court fin « – », de même longueur que celui de la l. 21 (« 40 c. – ») et environ trois fois plus court que le tiret long appuyé « — » de la l. 23 (« 3^{f} — ») ; conforme aussi au guide § 7 (tiret court entre postes de comptes).'

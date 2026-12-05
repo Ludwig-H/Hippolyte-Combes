@@ -171,3 +171,8 @@ collation_2026_11:
   avant: Au Cap. Pant payé ma part depenses
   apres: Au Cap. Pant payé ma part dépenses
   justification: Accent aigu en crochet « ◟ » coiffant le sommet de la hampe du « p » de « dépenses » (décalé à droite de l'« e » ; comparer le « p » nu de « part » juste à gauche).
+collation_2026_12:
+- ligne: 12
+  avant: salon — vieille gd-mère, ext^{t} sympathique
+  apres: salon — vieille gd. mère, ext^{t} sympathique
+  justification: 'Zooms natif et contrasté comparés à « Cap. » l. 15 sur le même feuillet : le signe au pied du « d » de « gd » est posé sur la ligne de base (et non à mi-hauteur) sous la forme d''un court point-trait oblique montant (~45°), strictement identique de forme, d''inclinaison et de hauteur au point abréviatif de « Cap. » (l. 15) et bien distinct du tiret horizontal à mi-hauteur de « salon — » sur la même ligne.'

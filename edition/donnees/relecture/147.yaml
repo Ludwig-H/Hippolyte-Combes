@@ -197,3 +197,8 @@ collation_2026_11:
   avant: l'auto, qui arrivée vers \sur{\ill}{4}^{h} \fr{1}{2}
   apres: l'auto, qui arrivée vers \sur{\ill}{4}^{H} \fr{1}{2}
   justification: 'La lettre suscrite après « 4 » est formée de deux hastes verticales parallèles reliées par une traverse : « H » majuscule (« ^{H} »), identique aux « 5^{H} », « 8^{H} », « 6^{H} », « 9^{H} » des pages voisines.'
+collation_2026_12:
+- ligne: 12
+  avant: Quitte village d'Acheux et surtout maison
+  apres: Quitté village d'Acheux et surtout maison
+  justification: Zooms natif/contrasté et micro-zoom ×4, comparés à « quitté » l. 4 et aux « v » initiaux de « vers » l. 11, « vue » l. 19 et « ville » cl. 142 l. 14. Un net accent aigu appuyé en croissant « ╰— » flotte à droite du « e » final de « Quitté » (identique à ceux de « quitté » l. 4 et « arrivée » l. 11) et s'arrête devant le « v » initial de « village », qui est une haste droite simple sans crochet d'attaque comme tous les « v » initiaux de Combes.

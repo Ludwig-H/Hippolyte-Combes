@@ -172,3 +172,12 @@ collation_2026_11:
   avant: St Jans-Capel
   apres: St Jans-Cappel
   justification: À l'ultra-zoom [0.38 0.84 0.72 0.96], on distingue sans ambiguïté deux hampes descendantes parallèles et deux ponts successifs pour « pp » entre « Ca » et « el » (« St Jans-Cappel »).
+collation_2026_12:
+- ligne: 11
+  avant: Route poussiéreuse
+  apres: Route poussiereuse
+  justification: 'Zooms 4x-6x natif et contrasté comparés aux « é » de la même page (« préparatifs », « terminés » l. 3, « journée » l. 18, « éclaire » l. 19) (zoom HD, dd_02_18_c012_pouss_6x, dd_02_18_c012_other_e, dd_02_18_c012_eclaire) : les 12 lettres de « p-o-u-s-s-i-e-r-e-u-s-e » se suivent sans aucun signe diacritique dans l''interligne vierge au-dessus du mot ; la petite pointe recourbée au sommet entre « e » et « r » est directement attachée au tracé comme tête anguleuse du « r » cursif, nullement un accent aigu détaché (toujours nettement séparé et incliné en « \ » sur cette page).'
+- ligne: 20
+  avant: \ind A fermière de St Jans-Cappel (pour oeufs, )
+  apres: \ind A fermière de St Jans-Cappel (pour oeufs,
+  justification: 'Zooms 4x-5x natif et contrasté (zoom HD) : après « oeufs » (le crochet montant collé au flanc droit du « f » épais formant le « s » final), un seul signe fin oblique descendant sous la ligne est tracé près du bord droit : c''est la virgule « , ». Aucune parenthèse fermante « ) » n''existe (ce qui serait en outre absurde avant la suite « lait & bière » l. 21 ; comme pour « (bière » l. 22, la parenthèse n''est pas refermée).'

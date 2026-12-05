@@ -245,3 +245,32 @@ collation_2026_11:
   avant: 8^{f}50 couronne
   apres: 8^{f}50 & couronne
   justification: esperluette « & » tracée entre « 8^{f}50 » et « couronne »
+collation_2026_12:
+- ligne: 1
+  avant: mardi – \sl{26} \hfill \sl{Sept 16}
+  apres: mardi – \sl{26} \hfill \sl{Sept /16}
+  justification: 'Zoom ×2 natif et contrasté comparé aux en-têtes des clichés 50, 51 (Sept /16) et 52 (Sept^{r} 16) : après la barre ondulée du t de Sept, deux hastes obliques parallèles et distinctes précèdent le 6 — d''abord une longue barre oblique haute « / » (dépassant le 1 et le 6), puis le chiffre « 1 » complet muni de son trait d''attaque et de son crochet de pied — exactement comme aux clichés 50 et 51 et à la différence du cliché 52 (une seule haste avant le 6).'
+- ligne: 10
+  avant: Depart train vers 8 H s
+  apres: Depart train vers 8^{H} s
+  justification: 'Zoom ×2 natif et contrasté : le H est de module très réduit (moins de la moitié de la hauteur du 8) et nettement surélevé, ses deux pieds flottant au-dessus de la mi-hauteur du 8 et alignés sur le haut de vers, bien au-dessus de la ligne de base commune à vers, 8 et s (large espace blanc sous le H).'
+- ligne: 12
+  avant: 2 f, 2 f (Ste \inc{Therese})
+  apres: 2 f, 2 f (\inc{Therese})
+  justification: 'Zooms ×3 et ×5 natif et contrasté comparés à St-Germain (l. 2), St-Jacques (l. 6) et Tramway (l. 11) : il n''existe aucun « Ste » (ni S bouclé, ni t barré, ni e) entre le second 2 f et le nom entre parenthèses. Après 2 f se trouvent uniquement la parenthèse ouvrante courbe puis directement l''attaque gauche fine, la forte barre de tête et la haste du T majuscule suivies immédiatement du h bouclé et des lettres serrées jusqu''à la parenthèse fermante au bord droit. Ajout erroné de « Ste » par collation_2026_11.'
+- ligne: 12
+  avant: 'Metro : 1 f   \inc{Envois}'
+  apres: 'Metro : 1 f.   \inc{Envois}'
+  justification: 'Zoom ×2 natif et contrasté + grille horizontale sur toute la l. 12 : immédiatement à droite de 1 f, un point rond d''encre violette recto très net repose exactement sur la ligne de base de la l. 12 (aligné sur le pied de Envois : 10 c, 1 f, 2 f), bien au-dessus de la ligne de base de Billet 2e cl. (l. 13, 4 unités de grille plus bas, dont le seul i — dans Billet — porte déjà son point et dont cl. a son point bien plus bas à droite). Sous-chaîne restreinte au début de ligne (fin de ligne traitée en batch_09_27).'
+- ligne: 13
+  avant: 'Billet 2e cl. Toulouse \fr{1}{4} place : 15^{f} \add{Coupe (chvx} 1 f'
+  apres: 'Billet 2e cl. Toulouse \fr{1}{4} place : 15^{f} \add{(Coupe chvx} 1 f'
+  justification: 'Zoom ×2 et ×4 natif et contrasté sur l''ajout interlinéaire : une parenthèse ouvrante courbe « ( » très nette précède directement le C de Coupe (au-dessus du e de place), tandis que le trait courbe ouvert devant h est la lettre initiale c de chvx (sans laquelle il n''y aurait aucun c entre cet arc et le h, l''intervalle étant vierge). Parenthèse non refermée conforme aux usages de la main (cf. Kepi (au Bon Marché l. 19 et (hôtel. c52 l. 12).'
+- ligne: 15
+  avant: 'Zyromski : L''orgueil humain : 4^{f}. net : 3^{f}20'
+  apres: 'Zyromski : Lorgueil humain : 4^{f}. net : 3^{f}20'
+  justification: 'Zoom ×3 natif et contrasté englobant la l. 14 : le L de Lorgueil se lie sans interruption au o, et le trait oblique descendant visible à la jonction entre L et o est de façon continue et indubitable l''extrémité inférieure de la longue haste du 5 en ℓ de « 12^{f} 50 » à la ligne 14 au-dessus (piège 20 du guide). Aucune apostrophe ; erreur manifeste de collation_2026_11.'
+- ligne: 20
+  avant: 'Carte de Verdun : \inc{10 c} – \inc{Entretien} souliers : 30 c'
+  apres: 'Carte de Verdun : 50 c – \inc{Entretien} souliers : 30 c'
+  justification: 'Zoom ×3 natif et contrasté comparé à tous les 5 et 1 de la page (12^{f} 50 l. 14, 3^{f} 50 l. 16, 8^{f} 50 l. 18, 8^{f} 75 l. 19 vs 10 c l. 12, 15 c l. 21) : le premier chiffre est sans aucune ambiguïté un 5 bouclé en ℓ (grande boucle supérieure ovale fermée, distincte du M de Marché l. 19 qui effleure seulement son sommet, et longue haste droite plongeante), totalement opposé aux 1 courts et non bouclés du feuillet. Lecture certaine « 50 c ».'

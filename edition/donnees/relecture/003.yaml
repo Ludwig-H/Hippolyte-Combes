@@ -243,3 +243,8 @@ collation_2026_11:
   avant: 9^{h}
   apres: 9^{H}
   justification: H majuscule suscrit
+collation_2026_12:
+- ligne: 14
+  avant: solitude funebre \trait
+  apres: solitude funèbre \trait
+  justification: 'Zooms large (l. 12-15) et serré natif/contrasté (zoom HD) : la boucle inférieure du « g » de « à g. » (l. 12) se referme nettement dans le « l » de « Ciel » (l. 13) sans atteindre la l. 14, et la transparence du verso est nettement ocre-gris. Au-dessus du « e » de « funèbre », déporté d''une demi-lettre à droite jusqu''au flanc gauche de la hampe du « b » (sans la traverser), un accent grave incurvé à attaque bien posée, de même encre violette foncée que le mot, est indubitable et nettement détaché de « Ciel » (l. 13).'

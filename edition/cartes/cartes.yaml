@@ -42,7 +42,7 @@ cartes:
   - {id: '15187', rang: 3, ha: right}
   - {id: '43040', rang: 3}
   - {id: '63113', rang: 3, ha: right}
-  - {id: 03118, rang: 3, ha: right, va: center, dx: -0.9, dy: 0.0}
+  - {id: '03118', rang: 3, ha: right, va: center, dx: -0.9, dy: 0.0}
   - {id: '45155', rang: 3, ha: right}
   - {id: '45208', rang: 3, ha: center, va: bottom, dx: 0.0, dy: 0.2}
   textes:
@@ -363,7 +363,7 @@ cartes:
   - {id: '15187', rang: 3, ha: right, va: center, dx: -0.9, dy: 0.0}
   - {id: '43040', rang: 3, ha: right, va: center, dx: -1.3, dy: 0.0}
   - {id: '63113', rang: 3, ha: left, va: center, dx: 1.3, dy: 0.0}
-  - {id: 03118, rang: 3, ha: right, va: center, dx: -0.9, dy: 0.0}
+  - {id: '03118', rang: 3, ha: right, va: center, dx: -0.9, dy: 0.0}
   - {id: '45155', rang: 3, ha: right, va: top, dx: -0.77, dy: -0.2}
   - {id: '45208', rang: 3, ha: left, va: top, dx: 1.1, dy: -0.2}
   - {id: '91174', rang: 3, ha: left, va: bottom, dx: 1.1, dy: 0.2}

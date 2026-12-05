@@ -13,7 +13,7 @@ transcription: |
   \ind Après-midi, liberté entière. Ecrit ds ma
   chambre et lu jx au bureau
   \blanc{1}
-  [Hair cut : 90 c . . . . — Carnets de timbres : \inc{10^{f}} —
+  [Hair cut : 90 c . . . — Carnets de timbres : 4^{f} —
   \filet
   5 \sl{Jeudi-Saint} — Enfin, belle journée. ciel bleu,
   \ind[2] tout ensoleillé
@@ -31,10 +31,6 @@ apparat:
   lemme: jx
   type: abreviation
   note: journaux
-- ligne: 8
-  lemme: \inc{10^{f}}
-  type: lecture
-  note: 'lecture incertaine ; autre lecture : 4^{f}'
 - ligne: 19
   lemme: merv^{se}
   type: abreviation

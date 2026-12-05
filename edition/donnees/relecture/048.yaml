@@ -182,3 +182,16 @@ collation_2026_11:
   avant: verte cme litière — Couché bonne nuit
   apres: verte cme toiture – Passé bonne nuit
   justification: 'lecture certaine : « verte cme toiture – Passé bonne nuit » (une bâche verte sert de toiture à la tente)'
+collation_2026_12:
+- ligne: 6
+  avant: Quitté village heure indiquée
+  apres: Quitte village heure indiquée
+  justification: Sur les zooms brut et rehaussé, après « Q-u-i » (point du « i » visible devant le premier « t »), les deux hastes de « tt » ne portent aucune barre à gauche ; l'unique trait horizontal part directement du second « t » vers la droite au-dessus du « e » final empâté (barre de « tt » déportée à droite, identique à « quitte » 045 l. 8). L'espace au-dessus et à droite du « e » final est entièrement vierge (en contraste net avec l'accent aigu bien visible de « fixé » juste au-dessus à la l. 5).
+- ligne: 11
+  avant: \inc{coté} refilling point
+  apres: \inc{cote} refilling point
+  justification: Sur les zooms brut et rehaussé, aucun accent aigu (ni circonflexe) n'est tracé au-dessus ni à droite du premier mot de la l. 11 ; tout l'espace jusqu'à « refilling » est entièrement vierge.
+- ligne: 13
+  avant: Cap West vers 2^{H} \fr{1}{2}, m a rejoint et aussitot
+  apres: Cap West, vers 2^{H} \fr{1}{2}, m a rejoint et aussitot
+  justification: Sur les zooms brut et rehaussé, une virgule courbe, isolée et bien encrée en violet figure sur la ligne de base entre « West » et « vers » (ouvrant l'incise fermée par « \fr{1}{2}, »). Elle est entièrement distincte de « filé » (l. 14) au-dessous, dont tous les éléments sont complets et séparés par un blanc net (sommet du « f » arrêté plus bas, point rond propre du « i » nettement visible entre « f » et « l », boucle du « l », accent aigu après « e »).

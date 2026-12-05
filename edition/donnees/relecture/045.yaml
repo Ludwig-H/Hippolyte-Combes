@@ -163,3 +163,12 @@ collation_2026_11:
   avant: 'Tip à Connelly mon groom : 2^{f} —'
   apres: 'Tip à Connelly, mon groom : 2^{f} —'
   justification: Virgule épaisse et plongeante très nette sur la ligne de base entre « Connelly » et « mon », franchement détachée de la boucle inférieure du « y » à gauche comme du premier jambage du « m » à droite (vérifié dans /tmp/hc_bands/z_rem01_c045.jpg).
+collation_2026_12:
+- ligne: 1
+  avant: \sl{18 Lundi} \hfill \sl{Septbr 1916}
+  apres: \sl{18 Lundi} \hfill \sl{Sept^{bre} 1916}
+  justification: Sur les zooms brut et rehaussé, après « S-e-p-t » sur la ligne de base, la finale « bre » (haute haste du « b », « r » et longue ondulation finale figurant « -e » vers « 1916 ») s'attache nettement à mi-hauteur du « t », bien au-dessus de la ligne de base, tracé superposable au « Sept^{bre} » du cl. 044 l. 1 ; le soulignement couvre bien toute l'expression de droite.
+- ligne: 8
+  avant: et pas quitté Acheux — Le HQ^{rs} divi reste \inc{m}
+  apres: et pas quitte Acheux — Le HQ^{rs} divi reste \inc{m}
+  justification: 'Contre-vérification de collation_2026_11 sur les zooms brut et rehaussé : après « q-u-i » (point rond du « i » devant le premier « t »), les deux hastes parallèles de « tt » ne portent aucune barre à gauche ni en travers ; l''unique trait horizontal part au contact du flanc droit du second « t » et s''effile horizontalement au-dessus du « e » final (barre de « tt » déportée à droite, identique à « Quitte » en 048 l. 6). Le petit trait oblique plus haut au-dessus du « A » d''« Acheux » est la virgule de « Hédauville, » (l. 7). Aucun accent aigu n''est tracé sur « quitte ». Erreur avérée de collation_2026_11.'

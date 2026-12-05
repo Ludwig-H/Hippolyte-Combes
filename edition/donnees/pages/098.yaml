@@ -28,7 +28,7 @@ transcription: |
   ciel nuageux – pluie menacé tt le jour.
   A Doullens, grande foire
   \ind A Frévent, promené passim — Petite
-  ville assz coquette belle église, \inc{catéchumènes} & un \inc{camion} —
+  ville assz coquette belle église, \inc{catéchismes} & un \inc{camion} —
   — Boutons simili cuir : 4^{f} 75 (10 \add{0.40} \inc{gd}, 3 \add{0.25} petit\lac
   \crochet{2}Cartes ple : 40c. 1^{f} 50 et 10c
   Déjeuner à l'hôtel d'Amiens, ma part : 7 fr
@@ -64,15 +64,15 @@ apparat:
 - ligne: 16
   lemme: \del{\inc{autos}}
   type: lecture
-  note: lecture conjecturale sous une biffure très chargée
+  note: lecture conjecturale sous une rature très chargée
 - ligne: 16
   lemme: cars
   type: emprunt
   note: voitures automobiles (anglais cars)
 - ligne: 22
-  lemme: \inc{catéchumènes}
+  lemme: \inc{catéchismes}
   type: lecture
-  note: 'lecture incertaine ; autre lecture : catéchismes'
+  note: 'lecture incertaine ; autre lecture : catéchumènes'
 - ligne: 22
   lemme: \inc{camion}
   type: lecture

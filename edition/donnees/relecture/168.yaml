@@ -187,3 +187,24 @@ collation_2026_11:
   avant: de ferme en ferme, à propos de paille.
   apres: de ferme en ferme, à propos de paille
   justification: 'Aucun point final ne suit « paille » : le « e » final s''étire en un délié horizontal jusqu''au bord droit du feuillet sans la moindre ponctuation.'
+collation_2026_12:
+- ligne: 1
+  avant: \sl{Mardi 13 –} \hfill \sl{Mars 1917 –}
+  apres: \sl{Mardi 13 –} \hfill – \sl{Mars 1917} –
+  justification: Au zoom HD natif et contrasté (0.45-0.99, 0.00-0.12), le soulignement de l'en-tête droit s'arrête nettement sous « 17 » de « 1917 » et ne couvre pas le tiret final « – ». À gauche de « Mars » (au-dessus de « le » de « Tout le » l. 2), un tiret court horizontal à l'encre violette présente le même aspect évidé au centre (bec de plume sec/fendu) que le trait de soulignement de « Mars 1917 » et occupe exactement la même position que le tiret gauche d'encadrement au cl. 165 l. 1 et au cl. 169 l. 1.
+- ligne: 3
+  avant: jour, ciel nuageux. Soleil brille
+  apres: jour, ciel nuageux. Soleil brillé
+  justification: Au zoom HD natif et contrasté (0.42-0.70, 0.04-0.15), un accent aigu courbe à l'encre violette est nettement tracé en haut à droite du « e » final de « brillé », bien distinct du point du « i » au-dessus du premier « l » ; l'interligne supérieur sous « Tout le » est vierge et rien ne remonte de la l. 4.
+- ligne: 19
+  avant: \ind Fin jour, soleil brille un peu et dissipe
+  apres: \ind Fin jour, soleil brillé un peu et dissipé
+  justification: 'Aux zooms HD natifs et contrastés sur chacun des deux verbes (0.38-0.68 et 0.70-1.00, 0.62-0.75), les deux participes portent un accent aigu indubitable déporté à droite du « e » final : crochet courbe violet net entre « brillé » et « un » (distinct du point du « i » au-dessus des « ll » et sans interférence de la l. 18), et fort trait oblique violet à droite de « dissipé » (bien distinct des deux points horizontaux des « i » au-dessus de « -ss- » et « -ip- », l''interligne sous « paille » l. 18 étant vierge).'
+- ligne: 22
+  avant: \fr{1}{2} jour, soleil brille 1 peu, mais vent glacial.
+  apres: \fr{1}{2} jour, soleil brillé 1 peu, mais vent glacial.
+  justification: Au zoom HD natif et contrasté (0.22-0.54, 0.75-0.88), un accent aigu courbe net à l'encre violette est tracé entre le « e » final de « brillé » et « 1 », bien séparé des jambages descendants du « p » et du « q » de « piquant » (l. 21) situés plus à gauche, et identique aux accents de « brillé » aux l. 3 et 19.
+- ligne: 24
+  avant: '& \inc{Bertrancourt} etc. etc. A acheux Wood,'
+  apres: '& Beaucourt etc. etc. A acheux Wood,'
+  justification: 'Au zoom HD natif et contrasté (0.00-0.42, 0.82-0.98), le toponyme se lit sans aucune ambiguïté « B-e-a-u-c-o-u-r-t », identique trait pour trait au « Beaucourt » du cl. 167 l. 11 : entre « Be » et « court » ne figurent que « a-u », sans aucune hampe médiane de « t » ni place pour « -r-t-r-a-n- ». Le trait précédemment pris pour un « r »/« z » est la hampe montante du « t » de « pataugé » (l. 25) traversant le « a », et le trait descendant au-dessus du « o » est la queue de l''esperluette « & » de la l. 23. Lecture certaine, balise \inc{} à lever.'

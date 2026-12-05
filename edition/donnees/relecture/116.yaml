@@ -193,3 +193,36 @@ collation_2026_11:
   avant: fenetres
   apres: fenêtres
   justification: accent circonflexe tracé sur « fenêtres »
+collation_2026_12:
+- ligne: 4
+  avant: d'Hébuterne \trait
+  apres: d'Hebuterne
+  justification: 'Confirmé sur zoom natif/contrasté (0.00–0.55, 0.07–0.20) et sur la bande 116_top : le filament très pâle et très fin qui prolonge le « e » final d''« Hebuterne » sans levée de plume s''éteint vers x ≈ 0,44 (à peine ~6–7 % de la largeur, plus fin et plus pâle que les finales non balisées de « nuit » l. 2, « bientot » l. 5 et « boueuses » l. 6 sur la même page). Il s''agit d''un délié final naturel, nullement d''un trait de remplissage tiré jusqu''au bout de la ligne (\trait). Combiné avec batch_20_03, la ligne 4 devient « du côté d''Hebuterne ».'
+- ligne: 7
+  avant: à Léalvillers,
+  apres: à Lealvillers,
+  justification: 'Confirmé sur zoom natif et contrasté (0.50–1.00, 0.19–0.35) : l''espace entre la boucle haute du « L » et la boucle du premier « l » au-dessus de « e-a » dans « Lealvillers, » est entièrement blanc ; le trait final de « boueuses » (l. 6) s''arrête nettement à gauche du sommet du « L ». Aucun accent aigu n''est tracé (sur-correction de collation_2026_11).'
+- ligne: 8
+  avant: Promenade, hygienique
+  apres: Promenade, hygiénique
+  justification: 'Confirmé sur zoom natif et contrasté (0.50–1.00, 0.19–0.35) : trois signes diacritiques parfaitement distincts surmontent « hygiénique », déportés d''environ 0,5 à 1 lettre à droite selon le ductus constant de Combes : 1° un tiret horizontal au-dessus de « i/é » (point du 1er « i ») ; 2° un accent aigu oblique foncé et épais (« \ », même tracé que sur « matinée » l. 3, « côté » l. 4 et « dégelé » l. 5) au-dessus du « n », nettement séparé par du blanc du pied du « L » de « Lealvillers » l. 7 ; 3° un point rond noir au-dessus du début du « q » (point du 2e « i »). La suppression par collation_2026_11 est erronée.'
+- ligne: 10
+  avant: Y.M.C.A-hut. 13th
+  apres: Y.M.C.A-hut. 13^{th}
+  justification: 'Confirmé sur zoom natif 2×/contrasté (0.76–1.00, 0.31–0.43) et bande 116_top : « hut . 13 » suit une ligne de base horizontale régulière, tandis que « th » est de module réduit et brusquement surélevé en exposant (pied aligné sur la mi-hauteur du « 3 », avec un large blanc en dessous), exactement comme les autres suscriptions de la page (« fort^{t} », « rapid^{t} », « 6^{H} », « 3^{H} »).'
+- ligne: 14
+  avant: 'à Imbert, opticien :'
+  apres: à Imbert, opticien
+  justification: 'Confirmé sur zoom natif 2×/contrasté (0.65–1.00, 0.44–0.60) et bande 116_mid : le mot « opticien » plonge en biais au bord droit au-dessus de « Paris » ; les deux points visibles en haut à droite ne sont nullement superposés verticalement (contrairement aux vrais deux-points de « liberté : », « Polish : » et « Y.M.C.A : » sur la même bande), mais alignés en oblique (~25–30° parallèlement au mot) au-dessus de « c » et de « e-n », c''est-à-dire exactement 0,5 à 1 lettre à droite des deux « i » d''« opticien » (même décalage que le point du « i » de « Paris » juste au-dessous). Aucun deux-points après « opticien ».'
+- ligne: 14
+  avant: — Boite recommandée
+  apres: — Boîte recommandée
+  justification: 'Confirmé sur zoom natif 2× et contrasté (0.12–0.45, 0.46–0.58) : un accent circonflexe « ^ » net et appuyé à deux pans coiffe « i-t » dans « Boîte », distinct de la barre horizontale droite du « t » tracée immédiatement au-dessous et nettement séparé par du blanc de « Brown » (l. 13).'
+- ligne: 15
+  avant: '\hfill 30c : \hfill Paris'
+  apres: \hfill 30c. \hfill Paris
+  justification: 'Confirmé sur zoom natif 2×/contrasté (0.65–1.00, 0.44–0.60) et bande 116_mid : « 30c » est suivi d''un seul gros point rond noir à mi-hauteur, rigoureusement identique au point abréviatif de « 20c. » deux lignes au-dessus ; le grain minuscule et pâle visible au-dessus (comme un autre grain sous le point) est une impureté/éclaboussure 6 à 8 fois plus petite, sans rapport avec les deux points jumeaux de « Polish : » et « Y.M.C.A : ».'
+- ligne: 23
+  avant: \ind Tempérre printanière On pt travailler
+  apres: \ind Tempérre printanière. On pt travailler
+  justification: 'Confirmé sur zoom natif 2×/contrasté (0.38–0.72, 0.88–0.99) et bande 116_bot : un point appuyé d''encre noire foncée est posé exactement sur la ligne de base dans l''espace entre « printanière » et la majuscule « On », entièrement détaché du jambage du « p » de « après-midi » (l. 22, bien plus haut) et sans lien avec « et » (l. 24, déjà pourvu de sa barre de « t » et dépourvu de « i » ou d''accent).'

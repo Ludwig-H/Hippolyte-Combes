@@ -223,3 +223,20 @@ collation_2026_11:
   avant: etoilé,
   apres: étoilé,
   justification: accent aigu tracé sur l'initiale de « étoilé »
+collation_2026_12:
+- ligne: 9
+  avant: \ind Fini journée ds notre office. Hérissart. à lire
+  apres: \ind Fini journée ds notre office. Herissart. à lire
+  justification: 'Sur le zoom HD brut et contrasté (cl. 162 l. 9), « Herissart. » ne porte aucun accent aigu sur le « e » : la marque visible au-dessus de « e-r » est le point final rond posé sur la ligne de base de la l. 8 après « froid. » (entre « froid » et « Brouillard »), le trait arqué descendant est l''arche habituelle du « r » de Combes (identique dans « Herissart » aux cl. 157 l. 25, 158 l. 15 et 160 l. 15), et le seul diacritique du mot est le point du « i » décalé au-dessus du premier « s ». Fausse correction de collation_2026_11.'
+- ligne: 13
+  avant: 4 \sl{Dim.} Nuit, gelé un peu.
+  apres: 4 \sl{Dim.} Nuit, gelé un peu
+  justification: 'Sur le zoom HD brut et contrasté (cl. 162 l. 13–14), le point isolé ne se trouve ni contre « peu » ni sur la ligne de base de la l. 13, mais très loin à droite et bien plus haut (à hauteur de la tête du « p »), exactement au-dessus de l''espace entre « vif. » et « Mais » (l. 14) et à la même élévation au-dessus de la l. 14 que le point du « i » de « Mais », alors que « vif. » n''a aucun autre point sur son « i » (et possède son propre point final sur la ligne). Cas d''école du piège n° 20 de GUIDE_PALEOGRAPHIQUE.md : fausse correction de collation_2026_11.'
+- ligne: 24
+  avant: retour, fait 500 m. à pied sur plateau —
+  apres: retour, fait \inc{1500} m. à pied sur plateau —
+  justification: 'Sur le zoom natif 4× brut (cl. 162 l. 24), confronté directement au « 5 » de « 43^{f} 75 » (cl. 162 l. 11), au « 500 » en trois chiffres du cl. 085 (« 400 ou 500 mètres ») et au « 1 » à longue attaque de « 100ne » (cl. 159 l. 8), on distingue sans aucun doute quatre caractères complets et séparés entre « fait » et « m. » : (1) une haste oblique pleine hauteur à attaque/empattement basal horizontal vers la gauche, nettement isolée par un blanc vertical continu (~12–15 px) ; (2) une haute boucle fermée en « ℓ » rigoureusement identique au « 5 » forme (b) de « 75 » à la l. 11 de la même page ; (3) un « 0 » fermé ; (4) un « 0 » ouvert en haut. La lecture « 500 » laisse le premier chiffre inemployé ; « \inc{1500} » rend compte des quatre tracés tout en signalant prudemment la forme atypique du « 1 » initial (avec note d''apparat obligatoire).'
+- ligne: 27
+  avant: \ind nuit, merv^{t} ciel étoilé, pleine lune — superbe!
+  apres: \ind nuit, merv^{t} ciel etoilé, pleine lune — superbe!
+  justification: Sur le zoom HD brut et contrasté (cl. 162 l. 27), l'espace blanc au-dessus du « e » initial de « etoilé, » (entre le jambage descendant du « p » de « remplacer. » l. 26 à gauche et la hampe du « t » à droite) est intégralement vierge d'accent aigu ; seuls figurent la barre horizontale du « t », le point du « i » sur « i-l » et l'accent aigu courbe déporté à droite du « é » final. Fausse correction de collation_2026_11.

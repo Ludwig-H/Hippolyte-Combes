@@ -140,3 +140,12 @@ collation_2026_11:
   avant: eglise
   apres: église
   justification: accent aigu tracé sur l'initiale de « église »
+collation_2026_12:
+- ligne: 11
+  avant: regardé longuement église & hotel de ville \ill
+  apres: regardé longuement eglise & hotel de ville \ill
+  justification: 'Zooms 5x et 8x natif/contrasté comparés à tous les « é » de la page et à « égl. » 009 l. 7 (zoom HD, dd_02_05_c008_eglise_8x, dd_02_05_c008_top_es, dd_02_05_c009_egl) : aucun accent détaché n''apparaît dans l''interligne vierge entre « rues » (l. 10) et « eglise » (l. 11). À 8x, la courte pointe oblique montante « / » au sommet du « e » prolonge de façon strictement colinéaire et sans levée de plume le trait d''attaque diagonal entrant en bas à gauche (7 h -> 1 h) avant le bouclage antihoraire du « e » ; à l''inverse, tous les accents aigus de Combes sur cette page (« tempér », « Eté », « Liberté », « Resté », « menagé », « regardé ») et sur « égl. » (009 l. 7) sont détachés et inclinés vers le bas-droit (« \ »). L''ajout de collation_2026_11 reposait sur une méprise sur ce trait d''attaque.'
+- ligne: 13
+  avant: 'Payé à fermière : lait et bière . hier : 20c'
+  apres: 'Payé à fermière : lait et bière : hier : 20c'
+  justification: 'Zooms large et serré natif/contrasté (zoom HD) : entre « bière » et « hier », deux points noirs bien encrés et superposés verticalement sont parfaitement visibles — le point supérieur, juste sous le filet mais nettement séparé de lui par un filet de papier blanc, forme avec le point inférieur un deux-points « : » identique en écartement et en calibre aux deux-points après « fermière : » et « hier : ».'

@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-05",
+  "workflows": {
+    "WF1_repo_audit": {
+      "domains": 5,
+      "total_findings": 96
+    },
+    "WF2_scans_collation": {
+      "scans": 186,
+      "batches": 31,
+      "total_proposals": 789,
+      "clean_pages": 10
+    },
+    "WF3_editorial_audit": {
+      "sections": 9,
+      "total_findings": 245
+    },
+    "WF3B_referee_annexes_fiche": {
+      "scans": 17,
+      "total_proposals": 39,
+      "CONFIRME": 23,
+      "PARTIELLEMENT_CONFIRME": 15,
+      "REJETE": 1
+    },
+    "WF4_referee_186_scans": {
+      "chunks": 28,
+      "total_proposals": 789,
+      "verdicts": {
+        "CONFIRME": 688,
+        "INCERTAIN": 20,
+        "REJETE": 64,
+        "PARTIELLEMENT_CONFIRME": 17
+      },
+      "transcription_applied": 599,
+      "substantive_applied": 136,
+      "pages_modified_transcription": 174,
+      "pages_modified_stage2_apparat_commentaire": 136
+    },
+    "WF5_visual_pdf_inspection": {
+      "pages_inspected": 47,
+      "critique_defects": 0,
+      "majeur_defects": 0,
+      "mineur_defects_fixed_and_rebuilt": 2
+    }
+  },
+  "edition_metrics": {
+    "pages_actives": 185,
+    "lignes_texte": 3713,
+    "notes_apparat": 1187,
+    "apparat_types": {
+      "lecture": 409,
+      "abreviation": 520,
+      "compte": 14,
+      "emprunt": 166,
+      "graphie": 32,
+      "rature": 4,
+      "surcharge": 5,
+      "ajout": 20,
+      "signe": 4,
+      "autre": 9,
+      "disposition": 3,
+      "syntaxe": 1
+    },
+    "balises": {
+      "inc": 350,
+      "ill": 24,
+      "del": 19,
+      "add": 56,
+      "addm": 7,
+      "sur": 8
+    },
+    "index_personnes": {
+      "total": 173,
+      "entrees": 140,
+      "renvois": 33
+    },
+    "index_lieux": {
+      "total": 286,
+      "entrees": 258,
+      "renvois": 28
+    },
+    "pdf_pages": 498,
+    "pdf_size_mb": 60.9,
+    "livret_faces_a4": 256,
+    "livret_cahiers": 32,
+    "xelatex_missing_chars": 0,
+    "xelatex_undefined": 0,
+    "xelatex_warnings": 0,
+    "xelatex_overfull_hbox_ge_5pt": 0,
+    "verifier_errors": 0
+  },
+  "deliverables_sha256": {
+    "edition/livre_journal.pdf": "2301b4cb2387319b9fe47b24422fcbd5cd19a1dbe7d98f138b1c5757cf4d1bfb",
+    "edition/livret_A4.pdf": "bd704912d612bb28f7dde774d43143cb236b2206030e2242f5512a3200dd6dfc",
+    "transcriptions/livre_journal_transcription.md": "9677ed28bf1583ef7887be4c244e7ff6dea59909a886a18a76a568cb250959e3",
+    "transcriptions/livre_journal_donnees.json": "b74c26db9903e18f3fd2c38db20f3178a391ae48a6088535df8fbf0590796fbf",
+    "edition/donnees/index.yaml": "a8c241d12f78ea967602a49c3e9f08bc7043d8b1ec7d27bd0e0e6e9a1a3e3917",
+    "edition/donnees/codicologie.yaml": "5e1ed6f08181fc11a896529f6e3384595593d54a485a18586f706b481b5dc810",
+    "edition/donnees/planche.yaml": "dda66e9fbcdaeae8bb59d24345516ebf2dd06a3833ab836e802a097368a5f02f"
+  }
+}

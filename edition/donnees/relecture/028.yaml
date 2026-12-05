@@ -200,3 +200,24 @@ collation_2026_11:
   avant: par offrs
   apres: par off^{rs}
   justification: finale « rs » suscrite
+collation_2026_12:
+- ligne: 6
+  avant: Reflexions amères. L'Etat \inc{et} bien mobilisé nos
+  apres: Reflexions amères. L'Etat pt bien mobiliser nos
+  justification: 'CONFIRME aux zooms 2× et 3× brut et contrasté : après « L''Etat », on lit indubitablement « pt » (« peut », attesté dans ABREVIATIONS.md et en 116 l. 23) : très longue haste droite de « p » descendant jusqu''à « notre » (l. 7) + haste de « t » traversée d''une longue barre horizontale filant vers « bien ». Suit l''infinitif « mobiliser » : les deux diacritiques au-dessus de « l » (tiret) et de « e » (point rond) sont les points déportés des deux « i », et la finale montre un « r » cursif net en pointe et plateau avant « nos » (aucun accent aigu). Cohérence syntaxique parfaite avec « il n''aura j. » (l. 7).'
+- ligne: 7
+  avant: corps, il a encore \inc{p.} notre intellige, notre
+  apres: corps, il n'aura j. notre intellige, notre
+  justification: 'CONFIRME au zoom 3× brut et contrasté : lecture lettre à lettre indubitable : « il », « n » à deux jambages anguleux (identique au « n » de « notre » à droite, nullement un « a »), grande apostrophe courbée descendant sur « a », « a-u-r-a » (panse fermée + u + r pointu + a fermé à long délié horizontal, excluant « encore »), puis « j. » (longue descente à boucle inférieure fermée vers la gauche propre au « j », gros point en tête, point abréviatif rond très net = « jamais »). Restitue pleinement la phrase : « L''Etat peut bien mobiliser nos corps, il n''aura jamais notre intelligence, notre cœur — ».'
+- ligne: 10
+  avant: orage menaçant. 1 légère brise souffle
+  apres: orage menaçant. 1 legère brise souffle
+  justification: 'CONFIRME au zoom 3× brut et contrasté : l''interligne au-dessus de « l-e-g » est entièrement vierge (aucun accent aigu sur le premier « e »), tandis qu''un tiret horizontal appuyé est nettement posé au-dessus du « r » (= accent grave déporté à droite du second « e »).'
+- ligne: 18
+  avant: chambrette exiguë où coucherai lit à cote de
+  apres: chambrette exiguë où coucherai lit à côte de
+  justification: 'CONFIRME au zoom 3× brut et contrasté : le sommet gauche de la haste du « t » de « côte » porte un crochet courbe descendant vers la droite (« \ ») formant une fourche en Y, strictement identique à l''accent de « à » juste devant ainsi qu''à « arrêt » (027 l. 8), « être » (027 l. 18) et « détrempées » (030 l. 5), alors que la barre du « t » est tracée séparément plus bas et que les 10 autres « t » vérifiés aux lignes 14–18 de la même page (« trempé », « petit » ×2, « haut », « plateau », « Artois », « trouver », « chambrette » ×2, « lit ») ont tous une tête simple pointue. Aucun accent aigu sur le « e » final.'
+- ligne: 22
+  avant: 'Food : Bailleul : 75c. – St-Pol : 1^{f} \trait'
+  apres: 'Food : Bailleul : 75c. – St-Pol : 1 fc'
+  justification: 'CONFIRME au zoom 3× brut et contrasté : après « St-Pol : 1 », on lit un grand « f » bouclé à la ligne (sa haste descend sous la base du « 1 », nullement suscrit) suivi d''un croissant « c » courbe ouvert à droite terminé par un court délié final horizontal (identique au « c » de « 50 c » en 026 l. 16 et s''arrêtant bien avant le bord droit, non un \trait). Rigoureusement identique aux deux occurrences de « 1 fc » en 026 l. 14 (= 1 franc).'

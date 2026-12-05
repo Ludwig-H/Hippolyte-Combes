@@ -108,3 +108,8 @@ collation_2026_11:
   avant: pâture derriere ferme
   apres: pâture derrière ferme
   justification: Un trait horizontal net d'accent grave surplombe ie de « derrière » (même tracé qu'en 031 l. 5). Le contrôle précédent (relecture/038.yaml) l'avait supprimé à tort en l'attribuant « au t de petit (l. 9) », alors que les deux t de « petit » sont plus à droite avec leur propre barre commune en haut et que le jambage descendant qui frôle cet accent est celui du p initial de « petit ».
+collation_2026_12:
+- ligne: 2
+  avant: \ind Tout l'après-midi,
+  apres: \ind Tout l'apres-midi,
+  justification: 'Zoom natif couleur et contrasté comparé à « après diner » (l. 5) : l''interligne au-dessus de p-r-e-s dans « l''apres-midi » est vierge de tout accent détaché (l''arc montant à droite fait continûment partie du corps du s final et la petite tache brunâtre plus haut est une rousseur du papier), par contraste net avec le fort accent grave horizontal détaché qui surplombe le s d''« après » à la l. 5.'

@@ -8,6 +8,7 @@
 """
 from __future__ import annotations
 
+import html
 import json
 import re
 from pathlib import Path
@@ -50,6 +51,10 @@ def md_ligne(s: str) -> str:
         c = s[i]
         if c == "\\":
             m = re.match(r"\\([a-zA-Z]+)", s[i:])
+            if not m:
+                out.append(html.escape(c, quote=False))
+                i += 1
+                continue
             nom = m.group(1)
             i += len(m.group(0))
             if nom in ("sl", "sll", "del", "add", "addm", "inc"):
@@ -64,7 +69,7 @@ def md_ligne(s: str) -> str:
             elif nom == "fr":
                 a, i = groupe(s, i)
                 b, i = groupe(s, i)
-                out.append("%s/%s" % (a, b))
+                out.append("%s/%s" % (md_ligne(a), md_ligne(b)))
             elif nom == "ill":
                 m2 = re.match(r"\[(\d+)\]", s[i:])
                 if m2:
@@ -85,7 +90,7 @@ def md_ligne(s: str) -> str:
             j = i
             while j < len(s) and s[j] not in "\\^":
                 j += 1
-            out.append(s[i:j])
+            out.append(html.escape(s[i:j], quote=False))
             i = j
     return "".join(out)
 

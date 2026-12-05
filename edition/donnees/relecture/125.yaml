@@ -144,3 +144,20 @@ collation_2026_11:
   avant: pénetrant. Il gele dejà
   apres: pénétrant. Il gèle déjà
   justification: accents tracés sur « pénétrant », « gèle » et « déjà »
+collation_2026_12:
+- ligne: 4
+  avant: Matin, course en auto à Belle-Église,
+  apres: Matin, course en auto à Belle-église,
+  justification: 'Zooms HD brut et contrasté [0.52, 0.06, 0.94, 0.19] + comparaison avec « Belle-Eglise » (122 l. 4, [0.50, 0.11, 0.95, 0.21]) : après « Belle- », le é est une petite boucle ovale minuscule (hauteur d''œil identique à g-i-s-e, moitié moindre que B et ll) surmontée d''un accent aigu courbé détaché, et non le grand E majuscule à double courbe de 122 l. 4. La majuscule É introduite par collation_2026_11 est erronée.'
+- ligne: 6
+  avant: se \inc{confondent} à l'horizon rapproché avec ciel
+  apres: se confondent à l'horizon rapproché avec ciel
+  justification: 'Zooms HD brut et contrasté [0.00, 0.14, 0.42, 0.28] et [0.12, 0.19, 0.46, 0.32] : lecture certaine lettre à lettre c-o-n-f-o-n-d suivi exactement d''une petite boucle (e), de deux jambages (n) et d''un t barré, sans aucun point de i ni place pour « -aient ». La balise \inc{} peut être levée avec certitude.'
+- ligne: 7
+  avant: mat. Legère buée —
+  apres: mat. Légère buée —
+  justification: 'Zooms HD brut et contrasté [0.12, 0.19, 0.46, 0.32] : les deux accents de « Légère » sont indubitablement tracés à l''encre violette — un accent aigu courbé « ( » juste au-dessus du sommet du g (déporté d''une demi-lettre à droite du premier é, identique à « église » l. 4, aucun jambage ne descendant de la l. 6 à cet endroit) ET un fort trait horizontal « — » au-dessus de r-e pour le è.'
+- ligne: 16
+  avant: Froid pénétrant. Il gèle déjà très fort
+  apres: Froid pénetrant. Il gèle dejà très fort
+  justification: 'Zooms HD brut et contrasté [0.08, 0.62, 0.48, 0.75] et [0.42, 0.62, 0.90, 0.75] : l''accent grave de « gèle » est bien tracé (trait oblique recoupant la boucle du l), mais (1) dans « pénetrant » seul le 1er é porte un accent (au-dessus du n), la barre diagonale traversant la haste du 1er t étant identique à celle du t final et l''interligne au-dessus du 2e e et de t-r étant vierge ; (2) dans « dejà » l''interligne au-dessus de d-e-j est totalement vierge, seul l''accent grave sur « à » étant tracé. Sur-normalisations de collation_2026_11 réfutées.'

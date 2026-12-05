@@ -157,3 +157,28 @@ collation_2026_11:
   avant: à 9 \fr{1}{2}.
   apres: à 9^{H} \fr{1}{2}.
   justification: H majuscule suscrit après « 9 »
+collation_2026_12:
+- ligne: 1
+  avant: \sl{Dim. 28.} (suite) \hfill \sl{Janv. /17 =}
+  apres: \sl{Dim. 28.} (suite) \hfill — \sl{Janv. /17 =}
+  justification: 'Zoom 3× brut et contrasté [0.50, 0.00, 0.74, 0.11] et bande 133_top.jpg : un grand tiret horizontal épais « — » à l''encre violette du recto est indubitablement tracé à mi-hauteur devant le « J » de « Janv. », bien au-dessus de l''apostrophe de « m''attendait » (aucun « t » à cet aplomb) et distinct du soulignement de « Janv. /17 = » qui ne commence qu''au « J » (usage parallèle à « — Janvier 1917 — », cl. 134 l. 1).'
+- ligne: 2
+  avant: m'attendait. Accueil
+  apres: m'attendait Accueil
+  justification: 'Zoom 3× brut et contrasté [0.55, 0.04, 0.94, 0.14] : entre « m''attendait » et « Accueil », la barre oblique du « t » final rejoint directement le sommet de la haute boucle du « h » de « charmante » (l. 3) qui remonte dans l''intervalle ; aucun point ni virgule n''est tracé ni à gauche ni à droite de cette boucle. Ajout fautif de collation_2026_11.'
+- ligne: 5
+  avant: journée entière à
+  apres: journée entiere à
+  justification: 'Zoom 3× brut et contrasté [0.32, 0.13, 0.56, 0.21] : au-dessus de « e-n-t-i-e-r-e » ne figure qu''un unique trait fin rectiligne légèrement ascendant vers la droite partant directement de la haste du « t » (barre de « t » typique de Combes, à la différence des accents graves courbes descendants visibles sur « à » l. 5, 6, 8, 9). L''interligne au-dessus de « ere » et à droite du mot est totalement vierge : aucun accent grave.'
+- ligne: 6
+  avant: tête-à-tête
+  apres: tête à-tête
+  justification: 'Zoom 4× brut et contrasté [0.36, 0.175, 0.65, 0.24] : 1° entre le premier mot et « à », le papier est 100 % vierge — l''absence du premier trait d''union est indubitable (contraste net avec le fort trait d''union entre « à » et le second « tête ») ; 2° en revanche, le retrait du circonflexe sur le premier « tête » n''est PAS prouvé : juste au-dessus du premier « e », venant buter contre le flanc gauche du second « t » SANS traverser celui-ci vers la droite, se voit un court trait épais courbe descendant vers la droite, morphologiquement proche des circonflexes déportés de Combes (cf. « Côte » cl. 134 l. 19, « Goûté » cl. 134 l. 4, « extrême » cl. 135 l. 7) et distinct de ses barres de « t » filant vers la droite. Par prudence (règle des accents déportés), on supprime uniquement le premier trait d''union et on maintient le circonflexe (« tête à-tête »).'
+- ligne: 9
+  avant: à 9^{H} \fr{1}{2}.
+  apres: à 9 \fr{1}{2}.
+  justification: 'Zoom 3× brut et contrasté [0.35, 0.23, 0.90, 0.36] et [0.58, 0.25, 0.86, 0.35] comparés directement à « 6^{H}\fr{1}{2} » (l. 8 juste au-dessus) et « 7^{H} \fr{1}{2} » (cl. 134 l. 2) : aux l. 8 et cl. 134 l. 2, un « H » suscrit à deux hastes barrées sépare nettement le chiffre d''heure de la fraction « 1/2 » ; ici après « 9 », il n''y a que deux éléments détachés — la fine haste oblique du « 1 » (sans traverse, entièrement séparée par un blanc net) suivie du « 2 » à tête horizontale/crochet et pied en z — sans aucun « H ». Ajout fautif de collation_2026_11.'
+- ligne: 10
+  avant: de simplicité &
+  apres: de simplicite &
+  justification: 'Zoom 3× brut et contrasté [0.58, 0.30, 0.92, 0.39] : les trois signes diacritiques propres à la l. 10 (point sur « m », tiret sur « c », point juste à gauche du « t ») correspondent exactement aux trois « i » de « s-i-m-p-l-i-c-i-t-e » décalés à droite ; le point rond visible haut au-dessus du « e » final est le point final sur la ligne de base de « à 9 \fr{1}{2}. » (l. 9), et la finale « e » se lie d''un seul trait continu à la boucle d''attaque haute de « & ». Aucun accent aigu n''est tracé au-dessus de « te » ni au-delà.'

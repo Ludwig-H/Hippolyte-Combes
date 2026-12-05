@@ -155,3 +155,24 @@ collation_2026_11:
   avant: livre bonbons
   apres: libre bonbons
   justification: lapsus autographe « libre » (haste bouclée de « b ») pour « livre »
+collation_2026_12:
+- ligne: 3
+  avant: fin journée – dès 6^{H} \inc{\fr{1}{2}}, cme 1 legère
+  apres: fin journée – dès 6^{H} \inc{\fr{1}{2}}, cme 1 legere
+  justification: 'CONFIRME au zoom 3× brut et contrasté : l-e-g-e-r-e ne porte aucun accent ni sur le premier « e » ni sur le second ; l''interligne au-dessus de g-e-r-e (y compris jusqu''à 1,5 lettre à droite du second « e ») est entièrement vierge. Le seul petit trait horizontal visible plus haut à droite traverse la haste finale du « t » de « surtout » (l. 2). collation_2026_11 avait omis de retirer l''accent grave.'
+- ligne: 8
+  avant: Très belle église (chœur, stalles ogivales
+  apres: Très belle eglise (chœur, stalles ogivales
+  justification: 'CONFIRME au zoom 3× brut et contrasté et par comparaison avec les autres mots de la page : l''initiale « e » d''« eglise » est un tracé continu à grand dos courbe ouvert (même ductus que l''initiale d''« Estaires » l. 6 et d''« ecusson » l. 10), sans aucun accent aigu au-dessus de e ni de g (contrairement aux accents aigus appuyés de « répandue » l. 4, « arrivé » et « Visité » l. 6, « animée » l. 7, « Remarqué » l. 10). Seul le point rond du « i » est présent au-dessus du « s ».'
+- ligne: 10
+  avant: Remarqué hotel de ville – écusson \add{armoiries}
+  apres: Remarqué hotel de ville – ecusson \add{armoiries}
+  justification: 'CONFIRME au zoom 3× brut et contrasté : l''interligne au-dessus de e-c dans « ecusson » est entièrement vierge ; le long arc fin qui descend jusqu''au sommet du « u » est manifestement la parenthèse ouvrante de « (S. Ambroise etc.) » à la l. 9. Aucun accent aigu tracé.'
+- ligne: 19
+  avant: Sensation d'équilibre & \inc{santé} parfaite
+  apres: Sensation d'equilibre & \inc{santé} parfaite
+  justification: 'CONFIRME au zoom 3× brut et contrasté : après le « d » et l''apostrophe verticale appuyée, aucun accent aigu n''apparaît au-dessus du « e », au-dessus de la panse du « q » (vierge à gauche du jambage vertical plongeant du « n » de « bien » l. 18, qui ne porte aucune traverse oblique ou horizontale), ni au-dessus du « u » (blanc pur). Même habitude sans accent initial que « eglise » (l. 8) et « ecusson » (l. 10) sur la même page.'
+- ligne: 20
+  avant: '\crochet{2}\ind[2] C^{tes} ples à Estaires : 35c'
+  apres: '\crochet{2}\ind[2] C^{tes} ples, à Estaires : 35c'
+  justification: 'CONFIRME au zoom 3× brut et contrasté : entre « ples » et « à », un trait vertical court et appuyé de même encre brun-noir est nettement tracé sur la ligne de base (identique à la virgule de « ville, » l. 7), parfaitement distinct de l''accent grave oblique posé au-dessus et à droite du « a » de « à ». Ni l''esperluette de la l. 19 (séparée par du blanc au-dessus) ni la l. 21 (« bonbons chocolat », sans « i ») ne peuvent expliquer ce signe.'

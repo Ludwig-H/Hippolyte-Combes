@@ -34,8 +34,8 @@ def harmoniser(im: Image.Image) -> Image.Image:
 
 
 def _legende(texte: str) -> str:
-    """Légende d'une vignette, sans tiret final : le renvoi au feuillet suit entre parenthèses."""
-    return texte.rstrip().rstrip("—–-").rstrip()
+    """Légende d'une vignette (préserve les tirets autographes significatifs en fin d'exemple)."""
+    return texte.rstrip()
 
 
 def _titre(texte: str) -> str:
@@ -50,13 +50,15 @@ def _folio(c: dict) -> str:
 
 
 def main():
-    spec = yaml.safe_load(open(EDITION / "donnees" / "planche.yaml", encoding="utf-8"))
-    codico = {c["cliche"]: c for c in yaml.safe_load(open(EDITION / "donnees" / "codicologie.yaml", encoding="utf-8"))["cliches"]}
-    fichiers = sorted(f for f in os.listdir(SRC) if f.endswith(".jpg"))
+    with open(EDITION / "donnees" / "planche.yaml", encoding="utf-8") as f:
+        spec = yaml.safe_load(f)
+    with open(EDITION / "donnees" / "codicologie.yaml", encoding="utf-8") as f:
+        codico = {c["cliche"]: c for c in yaml.safe_load(f)["cliches"]}
     DST.mkdir(parents=True, exist_ok=True)
     cases = []
     for i, e in enumerate(spec["extraits"], 1):
-        im = Image.open(SRC / fichiers[e["cliche"] - 1]).convert("RGB")
+        with Image.open(SRC / codico[e["cliche"]]["fichier"]) as raw:
+            im = raw.convert("RGB")
         W, H = im.size
         x0, y0, x1, y1 = e["rect"]
         c = harmoniser(im.crop((int(x0 * W), int(y0 * H), int(x1 * W), int(y1 * H))))
@@ -65,7 +67,7 @@ def main():
         fol = _folio(codico[e["cliche"]])
         cases.append((nom, _legende(e["legende"]), fol, c.size))
     colonnes = spec.get("colonnes", 3)
-    larg = r"\dimexpr(\textwidth-%d\tabcolsep)/%d\relax" % (2 * colonnes, colonnes)
+    larg = r"\dimexpr(\textwidth-%d\tabcolsep)/%d\relax" % (2 * (colonnes - 1), colonnes)
     lignes = []
     for k in range(0, len(cases), colonnes):
         rangee = cases[k:k + colonnes]

@@ -6,31 +6,31 @@ lieux: Acheux-en-Amiénois et Hérissart (Somme)
 titre: Pluie, boue ; obus sur Acheux ; thé avec le lieutenant Walsh et son interprète
 transcription: |
   \sl{Sam. 25} \hfill \sl{Nov /16 –}
-  \ind Auj'hui, + encore qu'hier, pluie averse
+  \ind Auj'hui, + encore que hier, pluie averse
   Terrains detrempés, vrais bourbiers. Routes &
   rues, ornières profondes où l'on enfonce j-à
-  \fr{1}{2} jambe. C'est désespérant.
+  \fr{1}{2} jambe. C'est desesperant
   \ind Durant de longues heures, langui bureau
   assis caisse bidons de pétrole ou au pied du
   lit du clerk. Lis ou rumine. Triste vie
   \ind Matinée, + de 28 obus, tombés s/ Acheux,
-  du coté sucrerie et F^{me} Royer\add{et sa fille}. Plusrs tués et blessés.
-  \ind Séjour ds ma chambre, impossible, à
+  du coté sucrerie et F^{me} Royer \add{\inc{fille}}. Plusrs tués et blessés.
+  \ind Sejour ds ma chambre, impossible, à
   cause froid et surtout bruits enervants de la rue
   \blanc{1}
   \sl{Dim. 26}
-  \ind[2] \inc{Durant} la nuit et matinée entière,
+  \ind[2] \inc{Durant} la nuit et matinée entiere,
   pluie abondante. Habits ruissellent d'eau
-  Rues & routes lavées ; \fr{1}{2} des chaussées
+  Rues & routes lavées, \fr{1}{2} des chaussees
   Cotés \inc{\fr{1}{2}}, profondes couches de boue
   \blanc{1}
   \ind Après-midi, pluie cesse peu à peu \trait
-  et fin journée, sans ondée \trait
-  \ind Lt Walsh & son interpr^{te} M. \inc{Deloney}, venus
-  à Ach thé ds notre cabane. Les ai
-  raccompagnés à Hérissart. Ainsi pu causer
-  longt en fr\inc{ç} \trait \hfill Nuit très belle,
-  \droite (magnif^{t} étoilée
+  et fin journée, sans ondee \trait
+  \ind Lt Walsh & son interpte, M. \inc{Deloney}, venus
+  a Ach thé ds notre cabane. Les ai
+  raccompagnés a Herissart. Ainsi pu causer
+  longt en fr\inc{ç} \trait \hfill Nuit très belle
+  \droite (magnif^{t} etoilée
 apparat:
 - ligne: 2
   lemme: Auj'hui
@@ -49,6 +49,10 @@ apparat:
   type: abreviation
   note: ferme
 - ligne: 10
+  lemme: \inc{fille}
+  type: lecture
+  note: 'écrit sous la ligne ; autres lectures : gille, ville, -ille'
+- ligne: 10
   lemme: Plusrs
   type: abreviation
   note: plusieurs
@@ -61,7 +65,7 @@ apparat:
   type: lecture
   note: demi ? ; peut-être signe de renvoi
 - ligne: 20
-  lemme: interpr^{te}
+  lemme: interpte
   type: abreviation
   note: interprète
 - ligne: 20
@@ -87,7 +91,7 @@ apparat:
 critique: |
   Le vendredi 24~novembre n'a pas d'entrée.
 historique: |
-  La sucrerie nommée le 25 est l'usine Normand et Cie, à la sortie du bourg vers Forceville (Mérimée IA00076408) ; la ferme Royer n'est pas identifiée. Ce second bombardement d'Acheux, après celui du 11~novembre (voir f.~48~v\textsuperscript{o}), n'apparaît pas dans les sources consultées. Acheux, tête de ligne, abrite jusqu'au 29~novembre le QG du V Corps (OH~\mbox{1916-I}, p.~274 ; LLT). Le 21~novembre, Haig décrivait le terrain comme un « marécage presque sans fond » (OH~\mbox{1916-II}, p.~536--537). Les caisses servant de siège sont celles où arrivait l'essence, en bidons de 2 ou 4~gallons (\textit{Statistics} 1922, p.~846). Le lieutenant Walsh, chez qui Hippolyte Combes a déjeuné à Hérissart le 16, et son interprète (voir f.~49~v\textsuperscript{o}) ne sont pas identifiés ; la lecture « Deloney » reste incertaine.
+  La sucrerie nommée le 25 est l'usine Normand et Cie, à la sortie du bourg vers Forceville (Mérimée IA00076408) ; la ferme Royer n'est pas identifiée. Ce second bombardement d'Acheux, après celui du 11~novembre (voir f.~48~v\textsuperscript{o}), n'apparaît pas dans les sources consultées. Acheux, tête de ligne, abrite jusqu'au 29~novembre le QG du V~Corps (OH~\mbox{1916-I}, p.~274 ; LLT). Le 21~novembre, Haig décrivait le terrain comme un « marécage presque sans fond » (OH~\mbox{1916-II}, p.~536--537). Les caisses servant de siège sont celles où arrivait l'essence, en bidons de 2 ou 4~gallons (\textit{Statistics} 1922, p.~846). Le lieutenant Walsh, chez qui Hippolyte Combes a déjeuné à Hérissart le 16, et son interprète (voir f.~49~v\textsuperscript{o}) ne sont pas identifiés ; la lecture « Deloney » reste incertaine.
 sources:
 - Ministère de la Culture, base Mérimée, notice IA00076408, « Sucrerie dite Cie sucrière du Canton d'Acheux, puis Normand et Cie », Acheux-en-Amiénois (pop.culture.gouv.fr).
 - Edmonds, J. E., Military Operations, France and Belgium, 1916, vol. I, Londres, Macmillan, 1932, p. 274.

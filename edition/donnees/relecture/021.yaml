@@ -175,3 +175,8 @@ collation_2026_11:
   avant: sur \inc{1} bon pony.
   apres: sur mon pony.
   justification: 'lecture certaine : « sur mon pony. » (trois jambages de « m », « o », « n », sans « bon »)'
+collation_2026_12:
+- ligne: 3
+  avant: cme en mars – Averses prolongées, puis éclaircies
+  apres: cme en mars – Averses prolongées, puis eclaircies
+  justification: Sur les zooms brut et contrasté, l'interligne au-dessus de « e-c-l » dans « eclaircies » est totalement vierge de tout accent aigu (le petit crochet du c est son attaque habituelle ; les traits visibles plus à droite au-dessus de « a-i » sont le point du i et la virgule après « giboulées, » l. 2), par opposition au net croissant d'accent aigu sur « giboulées » juste au-dessus.

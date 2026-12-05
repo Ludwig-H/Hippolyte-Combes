@@ -209,3 +209,12 @@ collation_2026_11:
   avant: Arqueves,
   apres: Arquèves,
   justification: accent grave tracé sur « Arquèves »
+collation_2026_12:
+- ligne: 3
+  avant: Matin, à Raincheval & Arquèves, vu
+  apres: Matin, à Raincheval & Arqueves, vu
+  justification: 'Confirmé sur zoom natif 2× et contrasté (0.44–0.78, 0.045–0.165) : on lit nettement « A-r-q-u-e-v-e-s » suivi d''une virgule verticale ; tout l''interligne au-dessus de « u-e-v-e-s » jusqu''à « brouillard » (l. 2, dont seule la sortie du « d » file à droite au niveau de la l. 2) est entièrement vierge de tout accent grave, même en tenant compte d''un décalage à droite. L''ajout par collation_2026_11 est sans appui sur le scan.'
+- ligne: 11
+  avant: Matinée, course à Beauquesne. Puis
+  apres: Matinée, course à Beauquesne Puis
+  justification: 'Confirmé sur zoom natif 2× et ultra-serré (0.55–0.86, 0.48–0.545) : le « e » final de « Beauquesne » se prolonge sans levée de plume en un long délié horizontal pâle achevé par un infime crochet de relevé de plume, suivi de papier vierge avant « Puis ». Aucun point rond détaché n''est tracé (contraste net avec le gros point rond après « journée. » juste au-dessus à la l. 10, et le point du « i » de « mais » au-dessous à la l. 12).'

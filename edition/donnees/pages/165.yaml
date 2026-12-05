@@ -11,19 +11,19 @@ transcription: |
   Etrange sensation de melancolie, au moment de
   quitter ce village et de changer d'affectation.
   Malgré moi, souvenirs affluent de ce \inc{6} derniers
-  mois. Incertitude lendemain. & situation precaire
+  mois. Incertitude lendemain. & situation \inc{precaire}
   \ind Cap. \inc{Morris}, William, partis definit^{t} vers
   10^{H} matin. Dès lors, suis sans fonctions, entier^{t}
   libre
   \ind Voulu rester encore 1 jour village et ferme
   où belle chambre – Fraternisé avec English connus
   depuis lgt
-  \ind ciel nuageux – Temps très doux —
+  \ind ciel nuagex – Temps très doux —
   \ind[2] Fin journée, très calme
   Reposé, ecrit, lu, dans l'office
   Temps mauvais, bruine & boue
-  matinée, tt pénetré melancolie
-  mais ce soir, pris \add{mon} parti – et resigné
+  matinée, tt pénétré melancolie
+  mais ce soir, pris \add{mon} parti – et résigné
   à mon nouveau sort
   \blanc{8}
 apparat:
@@ -31,10 +31,14 @@ apparat:
   lemme: \inc{6}
   type: lecture
   note: lecture incertaine
+- ligne: 7
+  lemme: \inc{precaire}
+  type: lecture
+  note: lecture incertaine
 - ligne: 8
   lemme: \inc{Morris}
   type: lecture
-  note: lecture incertaine ; peut-être l'officier Morris (voir f.~60~v\textsuperscript{o})
+  note: lecture incertaine ; peut-être l'officier Morris (voir ff.~60~r\textsuperscript{o}--61~r\textsuperscript{o})
 - ligne: 8
   lemme: William
   type: graphie
@@ -48,7 +52,7 @@ apparat:
   type: emprunt
   note: Anglais (les militaires britanniques)
 historique: |
-  Le capitaine Williams, arrivé à Acheux le 2~décembre 1916 (voir f.~52~v\textsuperscript{o}), avait vingt ans et était \textit{office boy} avant la guerre (voir f.~53~v\textsuperscript{o}). Parmi les 49~officiers de l'A.S.C. de ce nom (TNA, WO 339), aucun ne s'impose ; sa nouvelle affectation est inconnue ; « Morris [?] » est peut-être l'officier retrouvé en janvier (f.~60~v\textsuperscript{o}). Les « 6 derniers mois », si la lecture est bonne, sont ceux du séjour dans la Somme, commencé le 11~septembre 1916 à Raincheval (voir f.~21~r\textsuperscript{o}). Ce 10~mars, à 26~km à l'est-nord-est, la 53\textsuperscript{rd} Brigade de la 18\textsuperscript{th} Division, dont Combes a servi le train jusqu'en novembre, prend Irles ; le 10\textsuperscript{th} Essex attaque en tenue blanche (\textit{snow mantles}) (Nichols 1922, p.~157--159 ; Becke 1938, p.~85).
+  Le capitaine Williams, arrivé à Acheux le 2~décembre 1916 (voir f.~52~v\textsuperscript{o}), avait vingt ans et était \textit{office boy} avant la guerre (voir f.~53~v\textsuperscript{o}). Parmi les 49~officiers de l'A.S.C. de ce nom (TNA, WO 339), aucun ne s'impose ; sa nouvelle affectation est inconnue ; « Morris [?] » est peut-être l'officier retrouvé en janvier (ff.~60~r\textsuperscript{o}--61~r\textsuperscript{o}). Les « 6 derniers mois », si la lecture est bonne, sont ceux du séjour dans la Somme, commencé le 11~septembre 1916 à Raincheval (voir f.~21~r\textsuperscript{o}). Ce 10~mars, à 26~km à l'est-nord-est, la 53\textsuperscript{rd} Brigade de la 18\textsuperscript{th} Division, dont Combes a servi le train jusqu'en novembre, prend Irles ; le 10\textsuperscript{th} Essex attaque en tenue blanche (\textit{snow mantles}) (Nichols 1922, p.~157--159 ; Becke 1938, p.~85).
 sources:
 - 'The National Archives (Kew), WO 339 : dossiers d''officiers, requête « Williams » « Army Service Corps » (catalogue en ligne).'
 - Nichols, G. H. F., The 18th Division in the Great War, Édimbourg et Londres, W. Blackwood & Sons, 1922, p. 157-159.

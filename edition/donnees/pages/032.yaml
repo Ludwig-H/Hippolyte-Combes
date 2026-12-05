@@ -14,9 +14,9 @@ transcription: |
   suivi g^{d}-route – Arras. St-Pol.
   \ind Au fond vallon s'étend cette petite
   sous-pref^{re} de de – 5000 hab^{ts}
-  Rues en pente aboutissant à gd-place
+  Rues en pente aboutissant à gde-place
   Eglise briques rouges, style hollandais,
-  (1697 – Remarqué intérieur plaque
+  1697 – Remarqué intérieur plaque
   marbre s/1 pilier : rappelant que —
   \ind mars 1767 le bienh^{x} Benoît Labre \inc{y} passa
   la nuit en prière \inc{ds} cette = eglise \trait
@@ -25,7 +25,7 @@ transcription: |
   Course m'a fait bp de bien
   \blanc{1}
   \filet
-  A Saint-Pol : 12 ctes ples : 50c — \hfill Varia : \inc{10}c
+  A Saint-Pol : 12 c^{tes} ples : 50c — \hfill Varia : \inc{10}c
   Carte du départt : 70c. — \hfill Div. cartes ples : 0\sur{5}{8}0
   Cartes ples militaires : 40c. — \hfill \addm{080}
 apparat:
@@ -86,9 +86,9 @@ apparat:
   type: abreviation
   note: diverses
 - ligne: 19
-  lemme: 0\sur{5}{8}0
+  lemme: '8'
   type: surcharge
-  note: écrit sur 5 (lecture incertaine) ; lire 0,80~F
+  note: dans 080, écrit sur 5 (lecture incertaine) ; lire 0,80~F
 - ligne: 20
   lemme: \addm{080}
   type: ajout

@@ -127,3 +127,20 @@ collation_2026_11:
   avant: qq étoiles, ca et là Campagne curieuse
   apres: qq étoiles, cà et là Campagne curieuse
   justification: Au zoom ×4, juste au-dessus du bord droit de « ca » (dans le blanc interlinéaire sous « mervt » dépourvu de jambages descendants, et entièrement détaché de l'« e » de « et » au-dessous), accent grave recourbé à petit crochet d'attaque gauche identique de ductus à l'accent grave de « là » deux mots plus loin (« çà et là » écrit sans cédille « cà et là », cf. « dejà » cl. 66 l. 6).
+collation_2026_12:
+- ligne: 6
+  avant: de feuilles \inc{rouillés}.
+  apres: de feuilles \inc{roussies}.
+  justification: 'Confirmé sur zoom HD ×4 natif et contrasté [0.83 0.19 0.995 0.25] : « r-o-u » (deux seules minimes pour « u », sans aucune minime d''« i » préalable contrairement à « feuilles » juste à gauche) enchaîne sur deux hautes hastes parallèles non bouclées, identiques au « ss » de « bruissement » (l. 11) et distinctes du « ll » à boucles ouvertes de « feuilles ». Suivent une courte minime (« i »), une boucle ovale pleine (« e »), un « s » droit et un point net, avec au-dessus de l''« e » un unique point-tiret épais incliné (point d''« i » décalé, même ductus que dans « épais » l. 7). Toutes les lettres et l''accord féminin pluriel avec « feuilles » sont ainsi rendus ; le maintien de \inc{} reste justifié par le resserrement de « -ie- ».'
+- ligne: 6
+  avant: et jonché de
+  apres: et jonchés de
+  justification: 'Confirmé sur zoom HD natif et contrasté [0.35 0.15 0.72 0.30] / [0.45 0.18 0.66 0.27] : après la haute hampe du « h » de « jonchés », trois tracés distincts et complets se succèdent avant le blanc précédant « de » : (1) l''arche du « h », (2) un « e » étroit, et (3) un « s » final plus court recourbé en crochet basal vers la droite, rigoureusement identique au « s » final de « chargés » (cl. 068 l. 14). L''accent aigu décalé à droite est visible contre la pointe inférieure du « p » de « parallel^{t} » (l. 5). Accord pluriel cohérent avec « Sentiers encore boueux ».'
+- ligne: 7
+  avant: Feuillages epais & verts. Ds les taillis, enchevêtrt
+  apres: Feuillages épais & verts. Ds les taillis, enchevêtrt
+  justification: 'Confirmé sur zoom HD natif et contrasté [0.18 0.22 0.38 0.30] (sur-correction de collation_2026_11) : le sommet gauche de la hampe du « p » est coiffé d''un net croissant concave vers le haut « ◟ » déporté de 0,5 à 1 lettre à droite de l''« e ». Le test de contrôle sur les « p » non précédés d''un « é » (y compris après « e » muet/fermé : « repas » 081 l. 9, « repos » 068 l. 2, « plomb » / « pénétré » / « parallel^{t} » / « plusis » / « par » / « plais » sur 070) montre systématiquement une tête de « p » droite sans croissant, tandis que tous les « ép- » / « dép- » (« dépenses » 068 l. 15, « épaisse » 078 l. 12 et 081 l. 3, « départ » 080 l. 8) portent exactement ce même accent aigu en croissant sur le « p ». Le point-tiret au-dessus du « s » est bien le point de l''« i » décalé.'
+- ligne: 13
+  avant: feuillues \trait
+  apres: feuillues
+  justification: 'Confirmé sur zoom HD pleine largeur [0.00 0.44 0.95 0.57] et serré [0.00 0.45 0.45 0.55] : le tracé prolongeant le « s » final de « feuillues » est un délié final arqué vers le bas, sans levée de plume, d''environ 0,07 de la largeur de page (s''arrêtant à x ≈ 0,32 et laissant les deux tiers droits vierges), strictement comparable par son gabarit et sa courbure au délié final de « formidable » (081 l. 5, non balisé) et très différent des vrais traits de remplissage rectilignes ou détachés (071 l. 18, 081 l. 20 « extrême \trait »). La balise \trait (rendue en filet jusqu''à la marge) ne correspond pas au manuscrit.'

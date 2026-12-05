@@ -142,3 +142,8 @@ collation_2026_11:
   avant: Soleil \inc{sur} mes fenetres
   apres: Soleil \inc{sur} mes fenêtres
   justification: 'Deux traits entièrement distincts surplombent « fenêtres » : 1° à gauche de la haste du « t », haut au-dessus du second « e », un accent circonflexe arqué/ondulé « ^ » (identique à ceux de « même » cl. 138 l. 2 et « pâle » cl. 146 l. 13) ; 2° plus bas et à droite de la haste du « t », au-dessus de « -res », la longue barre horizontale rectiligne du « t » (comparer a contrario « fenetre » au cl. 147 l. 19, qui ne porte que la seule barre du « t »).'
+collation_2026_12:
+- ligne: 4
+  avant: après diner, retourné chambre vers 9^{H}
+  apres: après diner, retourné chambre vers 9^{H} \inc{s}
+  justification: 'Zooms HD natif et contrasté. L''hypothèse de relecture/148.yaml (seconde haste du « H » descendant jusqu''à la ligne de base) est formellement réfutée : le « H » suscrit s''arrête net en haut, séparé par une bande de papier blanc d''un caractère complet et autonome à l''encre violette posé sur la ligne de base du « 9 » au ras du bord droit. Sa partie principale (trait oblique montant « / » + haste verticale « | » à petit pied) reproduit le « s » (soir) en « 1 »/« ʌ » usuel de Combes (comparé à « 9^{H} s. » cl. 149 l. 14, « 6^{H} 30 s » cl. 145 l. 9), logé sous « ^{H} » faute de place ; le petit crochet courbe « ╰ » en tête du signe justifie la balise \inc{s}, qui impose l''ajout d''une note d''apparat à la l. 4.'

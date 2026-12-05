@@ -116,3 +116,12 @@ collation_2026_11:
   avant: pelouse chateau
   apres: pelouse château,
   justification: accent circonflexe sur « château » suivi d'une virgule
+collation_2026_12:
+- ligne: 9
+  avant: mission fr, hutte s/ la pelouse château,
+  apres: mission fr, hutte s/ la pelouse château
+  justification: 'Contre-vérification de collation_2026_11 sur les zooms brut et rehaussé : aucune virgule n''est tracée après « château » ; la finale « u » se termine par un simple délié horizontal atteignant le bord droit, sous lequel apparaissent uniquement les boucles des deux « l » de « mouillé » (l. 10). Erreur avérée de collation_2026_11 pour la virgule (l''accent circonflexe est évalué séparément dans batch_08_13).'
+- ligne: 12
+  avant: '\ind A Acheux : solde : 78.75 c'
+  apres: '\ind A Acheux : solde : 78^{f}. 75 c'
+  justification: 'Sur les zooms bruts ×2 et très serré, un « f » monétaire suscrit à l''encre violette est nettement visible entre « 8 » et « 7 », exactement à l''aplomb du point « . » : sa boucle supérieure arrondie dépasse franchement au-dessus du filet horizontal (parfaitement droit partout ailleurs) et sa haste incurvée descend sous le filet en un crochet arrondi vers la gauche juste au-dessus du point — forme et chevauchement avec le filet identiques au « 2^{f} » du cl. 045 l. 22, en contraste complet avec l''espace vierge au-dessus du point de « 0.25 c. » à la l. 13. La solde est de même notée « 78^{f} 75c » en 035 l. 26 et « 78^{f} 75 c. » en 177 l. 24.'

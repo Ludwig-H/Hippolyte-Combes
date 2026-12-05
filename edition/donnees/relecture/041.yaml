@@ -142,3 +142,16 @@ collation_2026_11:
   avant: au mes off \trait
   apres: au mes offs \trait
   justification: -s final tracé à « offs »
+collation_2026_12:
+- ligne: 5
+  avant: seulement, arrivé à Raincheval
+  apres: seulement, arrivés à Raincheval
+  justification: 'Zoom 2x natif et contrasté comparé à « arrivés » (040 l. 9), « boisés » (041 l. 10) et « cantonnées » (041 l. 15) : on compte nettement sept lettres — a, r, r, i (pointé au-dessus du v), v (à petite boucle terminale), e (boucle basse), puis un grand s final en trait vertical appuyé (aspect 1) surmonté de l''accent aigu décalé à droite, rigoureusement identique aux finales « -és » de 040 l. 9 et 041 l. 10/15, et opposé au e final bas de « matinée » au-dessus.'
+- ligne: 9
+  avant: 'Traversé régions pittoresques : coteaux'
+  apres: 'Traversé regions pittoresques : coteaux'
+  justification: 'Zoom 2x natif et contrasté : l''interligne au-dessus de r-e-g dans « regions » est totalement vierge d''accent aigu ; le seul signe supérieur présent est le point rond du i décalé d''une demi-lettre à droite au-dessus de i-o.'
+- ligne: 19
+  avant: '\crochet{3}— Tip au groom Connelly : 1^{f} —'
+  apres: '\crochet{3}— Tip au groom Connelly : 1^{f}. —'
+  justification: 'Zoom 2x natif couleur et contrasté : un point abréviatif rond et net de la même encre noir-charbon que « 1^{f} » et « — » est posé sur la ligne de base directement sous le f suscrit, juste avant le tiret long « — » (comme « 50c. — » l. 20). Il est entièrement distinct du point du i de « Raincheval » (l. 20), bien visible plus bas dans l''encre brun clair de la l. 20 directement au-dessus de i-n.'

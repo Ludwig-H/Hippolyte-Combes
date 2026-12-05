@@ -211,3 +211,8 @@ collation_2026_11:
   avant: de lumière —
   apres: de lumière –
   justification: Le trait horizontal après « de lumière » est un très court tiret « – » (~2,5 mm), de même calibre court qu'aux l. 4, 6 et 15.
+collation_2026_12:
+- ligne: 5
+  avant: clair de lune (entière) et
+  apres: clair de lune (entiêre) et
+  justification: 'Confirmé sur zoom natif 2× et contrasté (0.58–0.92, 0.09–0.22) : un grand accent circonflexe symétrique à deux pans très appuyé (« ^ », montée gauche franche, sommet net, descente droite avec queue) surmonte « ê-r » dans « (entiêre) », entièrement dégagé des lignes 4 et 6, même graphie à circonflexe que « complête » au cl. 119 l. 12.'

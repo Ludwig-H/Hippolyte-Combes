@@ -174,3 +174,12 @@ collation_2026_11:
   avant: A g. du chateau, foret magnifique
   apres: A g. du chateau, forêt magnifique
   justification: 'Au zoom ×4 (/tmp/hc_bands/z_rem01_final_checks.jpg), deux traits supérieurs entièrement distincts figurent sur « forêt » : 1° un accent circonflexe incurvé à crochet au-dessus du « r » (détaché de la boucle de tête du « f » à gauche comme de la hampe du « t » à droite), 2° la barre horizontale propre du « t » qui coupe sa hampe vers la droite.'
+collation_2026_12:
+- ligne: 6
+  avant: devant son insistance dû accepter \trait
+  apres: devant son insistance, dû accepter \trait
+  justification: Sur les zooms bruts et rehaussés 2×, une virgule oblique effilée de haut-droite vers bas-gauche est nettement tracée sur la ligne de base entre « insistance » et « dû », strictement identique en inclinaison (~20°), longueur, finesse et position aux virgules après « West, » (l. 4) et « et, » (l. 5) et fermant l'incise ouverte par « et, ». De plus, sur le zoom brut, son encre gris-brun clair correspond à celle de la l. 6 (« insistance », « dû ») et tranche nettement avec l'encre noire fraîchement rechargée et empâtée de « du » à la l. 7 immédiatement à droite ; elle est également indépendante du « p » de « permanente » (l. 5), qui descend plus à droite au-dessus du « d » de « dû ».
+- ligne: 20
+  avant: angle droit – Echappées de ciel à l'extré
+  apres: angle droit – Echappées de ciel à l'ext^{té}
+  justification: Sur les zooms bruts et rehaussés, après « l' » + « e » ovale + « x », on observe une première grande haste de « t » (dont le pied descend légèrement sous la ligne de base, exactement comme dans « ext^{t} » 043 l. 12 et « l'extr^{te} » 039 l. 14) traversée par une barre transversale rejoignant une seconde très haute haste droite de « t » (plus haute que le « l », totalement incompatible avec le « r » minuscule à hauteur d'œil de Combes). La base de ce second « t » et du « e » qui le suit remonte nettement au-dessus de la ligne de base de « l'ex », et un trait d'accent aigu horizontal à petit crochet initial (identique à celui de « à » immédiatement à gauche) est nettement détaché à droite du sommet du « e » final (contrairement aux contractions non accentuées « exc^{te} » 042 l. 2 et « extr^{te} » 039 l. 14). Lecture « l'ext^{té} » indubitable.

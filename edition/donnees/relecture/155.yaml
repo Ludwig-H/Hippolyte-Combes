@@ -155,3 +155,16 @@ collation_2026_11:
   avant: entière
   apres: entiere
   justification: aucun accent grave sur « entiere »
+collation_2026_12:
+- ligne: 1
+  avant: \sl{Jeudi 15} – \hfill \sl{Février 1917} –
+  apres: \sl{Jeudi 15} – \hfill Février \sl{1917} –
+  justification: Sur les zooms HD natif et contrasté, le trait de soulignement ne débute que sous la fin du « r » final de « Février » et ne couvre que « 1917 » (tout « Févrie- » est sans soulignement, exactement comme aux cl. 153 l. 1 et 154 l. 1).
+- ligne: 10
+  avant: merv^{t} étoilée.
+  apres: mervt étoilée.
+  justification: 'Seule la correction « merv^{t} » → « mervt » est confirmée : sur le zoom HD natif, le pied de la hampe du « t » repose strictement sur la ligne de base de « m-e-r-v » (même légèrement plus bas que le « v »), sans aucune surélévation (contrairement au cl. 154 l. 22 et conformément à « mervt » aux cl. 60 et 70). En revanche, la réduction « ext^{t} » → « ext » est RÉFUTÉE sur le zoom ultra-serré natif : le mot comporte indiscutablement DEUX hampes de « t » après « e-x » — une première hampe oblique montante nettement séparée par un blanc du jambage descendant du « p » de « Population » (l. 9), suivie d''une courbe de liaison en U remontant vers une seconde hampe de « t » barrée, tracé identique à « extt » au cl. 148 ; de plus « ext » à un seul « t » n''est attesté nulle part dans les 185 pages du carnet. On conserve « ext^{t} » et ne corrige que « merv^{t} » en « mervt ».'
+- ligne: 13
+  avant: \sl{Vendredi 16} – Au réveil, trouvé encore
+  apres: \sl{Vendredi 16} – Au reveil, trouvé encore
+  justification: Sur les zooms HD natif et contrasté, aucun accent aigu n'est tracé au-dessus du premier « e » ni de « v-e » de « reveil » (interligne entièrement vierge) ; seul le point rond du « i » apparaît juste à gauche de la boucle du « l » (comme au cl. 154 l. 12). Sur-correction de collation_2026_11 confirmée.

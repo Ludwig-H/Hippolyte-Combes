@@ -142,3 +142,8 @@ collation_2026_11:
   avant: Emballage
   apres: \inc{Touchage}
   justification: l'initiale est un T majuscule suivi de « ouchage » (ou « Timbrage »), non « Emballage »
+collation_2026_12:
+- ligne: 15
+  avant: 'compris (40c). – \inc{Touchage} au départ : 50c —'
+  apres: 'compris (40c). – Factage au départ : 50c —'
+  justification: 'CONFIRME aux zooms 2× et 3× brut et contrasté : 1) l''initiale est le « F » majuscule à crochet supérieur concave en « ∪ » terminé en pointe haute à droite, fût oblique et petite barre médiane, rigoureusement superposable au « F » de « Fait » trois lignes plus haut (l. 12) ; 2) suivent « a » ouvert en haut et « c » identiques à « factage » juste au-dessus (l. 14) ; 3) la quatrième lettre est un « t » à haste droite non bouclée (excluant « h ») surmontée d''une longue barre horizontale très nette au-dessus de « a-g », identique à « -tage » de « factage » (l. 14) ; 4) parallélisme sémantique exact avec « factage à l''arrivée compris (40c) ». La lecture « \inc{Touchage} » de collation_2026_11 est fautive.'

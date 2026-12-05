@@ -71,7 +71,9 @@ def _lire_groupe(s: str, i: int) -> tuple[str, int]:
 
 def _lire_option(s: str, i: int) -> tuple[str | None, int]:
     if i < len(s) and s[i] == "[":
-        j = s.index("]", i)
+        j = s.find("]", i)
+        if j < 0:
+            raise ErreurBalisage(f"crochet fermant manquant : {s!r}")
         return s[i + 1:j], j + 1
     return None, i
 
@@ -131,23 +133,62 @@ def rendre(s: str, notes: list | None = None) -> str:
     return "".join(out)
 
 
+def _aplatir(s: str, garder_sup: bool) -> str:
+    """Parcours syntaxique du balisage en ligne : retire les commandes tout en préservant
+    éventuellement les lettres suscrites (`^{...}`), sans corrompre `\\fr{a}{b}`, `\\lac`, `\\trait` ni `\\ill[N]`."""
+    out: list[str] = []
+    i = 0
+    while i < len(s):
+        c = s[i]
+        if c == "\\":
+            m = re.match(r"\\([a-zA-Z]+)", s[i:])
+            if not m:
+                out.append(c)
+                i += 1
+                continue
+            nom = m.group(1)
+            i += len(m.group(0))
+            if nom in ("sl", "sll", "del", "add", "addm", "inc") and i < len(s) and s[i] == "{":
+                a, i = _lire_groupe(s, i)
+                out.append(_aplatir(a, garder_sup))
+            elif nom == "sur" and i < len(s) and s[i] == "{":
+                _, i = _lire_groupe(s, i)
+                b, i = _lire_groupe(s, i)
+                out.append(_aplatir(b, garder_sup))
+            elif nom == "fr" and i < len(s) and s[i] == "{":
+                a, i = _lire_groupe(s, i)
+                b, i = _lire_groupe(s, i)
+                a_p, b_p = _aplatir(a, False).strip(), _aplatir(b, False).strip()
+                out.append(FRACTIONS.get((a_p, b_p), f"{a_p}/{b_p}"))
+            elif nom == "ill":
+                opt, i = _lire_option(s, i)
+                out.append(f"[{opt} mots illis.]" if opt else "[illis.]")
+            elif nom == "lac":
+                out.append("[lacune]")
+            elif nom == "hfill":
+                out.append(" ")
+            elif nom == "trait":
+                out.append(" ")
+            else:
+                out.append(m.group(0))
+        elif c == "^" and i + 1 < len(s) and s[i + 1] == "{":
+            a, i = _lire_groupe(s, i + 1)
+            contenu = _aplatir(a, False)
+            out.append(f"^{{{contenu}}}" if garder_sup else contenu)
+        else:
+            out.append(c)
+            i += 1
+    return re.sub(r"\s+", " ", "".join(out)).strip()
+
+
 def _lemme(s: str) -> str:
     """Lemme automatique : sans les balises de rature, d'ajout, etc., mais avec les lettres suscrites."""
-    s = re.sub(r"\^\{([^{}]*)\}", lambda m: "\x01" + m.group(1) + "\x02", s)
-    s = re.sub(r"\\sur\{(?:[^{}]|\{[^{}]*\})*\}\{", "", s)  # avant les autres balises : \sur{\inc{a}}{b}
-    s = re.sub(r"\\(sl|sll|del|add|addm|inc)\{", "", s)
-    s = s.replace("\\hfill", " ").replace("\\ill", "[illis.]").replace("}", "")
-    s = s.replace("\x01", "^{").replace("\x02", "}")
-    return re.sub(r"\s+", " ", s).strip()
+    return _aplatir(s, garder_sup=True)
 
 
 def _brut(s: str) -> str:
-    """Forme lisible (sans balises) pour les lemmes automatiques."""
-    s = re.sub(r"\\sur\{(?:[^{}]|\{[^{}]*\})*\}\{", "", s)  # avant les autres balises : \sur{\inc{a}}{b}
-    s = re.sub(r"\\(sl|sll|del|add|addm|inc)\{", "", s)
-    s = re.sub(r"\^\{([^{}]*)\}", r"\1", s)
-    s = s.replace("\\hfill", " ").replace("\\ill", "[illis.]").replace("}", "")
-    return re.sub(r"\s+", " ", s).strip()
+    """Forme lisible (sans balises) pour les lemmes automatiques, l'indexation et la recherche."""
+    return _aplatir(s, garder_sup=False)
 
 
 def _rendre_commande(nom: str, args: list[str], notes: list | None) -> str:
@@ -175,7 +216,7 @@ def _rendre_commande(nom: str, args: list[str], notes: list | None) -> str:
         return r"\LJinc{%s}" % rendre(args[0], notes)
     if nom == "fr":
         f = FRACTIONS.get((args[0].strip(), args[1].strip()))
-        return f if f else r"\LJfrac{%s}{%s}" % (rendre(args[0]), rendre(args[1]))
+        return f if f else r"\LJfrac{%s}{%s}" % (rendre(args[0], notes), rendre(args[1], notes))
     raise ErreurBalisage(nom)
 
 

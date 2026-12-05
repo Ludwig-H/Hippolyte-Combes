@@ -111,3 +111,16 @@ collation_2026_11:
   avant: arrêté
   apres: arreté
   justification: aucun accent circonflexe sur « arreté »
+collation_2026_12:
+- ligne: 5
+  avant: 'Après lunch, promené ville : resté lgs arreté'
+  apres: 'Après lunch, promené ville : resté lgs arrête'
+  justification: 'Zoom 4× natif et zoom 2× contrasté sur « arrete » (f. 42 r°, l. 5) : la modification collation_2026_11 (« arrêté » -> « arreté ») a inversé les deux accents. L''interligne au-dessus et à droite du « e » final, collé au bord droit du feuillet, est entièrement vierge (aucun accent aigu). En revanche, immédiatement à gauche du sommet de la hampe du « t » (non barrée, comme dans « resté » juste à gauche), un crochet diacritique courbe « ╰ » en encre violette soutenue est parfaitement net, exactement à la hauteur et à la position des accents devant « t » dans « interprètes » (l. 10 et 11 du même cliché) et « à côté » (cl. 089 l. 9) — trop haut (au sommet de la hampe) et trop fortement incurvé vers le bas sans traverser le « t » pour être une barre de t. Graphie diplomatique confirmée : « arrête ».'
+- ligne: 12
+  avant: seront renvoyés regiments frs. . .
+  apres: seront renvoyés régiments frs. . .
+  justification: 'Zoom 4× natif et zoom 2× contrasté sur « régiments » (l. 12), confrontés à « église » (l. 6 du même cliché), « aménages » (cl. 084 l. 10), « épinglé » et « décorations » (cl. 089 l. 13) : un grand accent aigu en croissant « ( » très net coiffe le sommet de la panse du « g » (décalage habituel de 0,5 à 1 lettre à droite du « e »), rigoureusement identique au croissant d''accent aigu qui surmonte le « g » dans « église » (083 l. 6) et totalement absent des « g » non précédés de « é » (« rouges », « lgs »). Lecture « régiments » indubitable.'
+- ligne: 18
+  avant: \ind Ce soir, exceptt, calme absolu
+  apres: \ind Ce soir, except^{t}, calme absolu
+  justification: 'Zooms 2× natif et contrasté avec grille de mesure sur la l. 18 : après « e-x-c-e-p-t » posés sur la ligne de base (y≈215–230, pied du premier « t » à y=250, œil≈60 px), le trait de liaison remonte obliquement vers un second « t » barré haut dont le pied s''arrête à y=198 (~0,45 œil au-dessus de la ligne de base de « except » et « calme », +52 px au-dessus du pied du premier « t ») et dont la tête dépasse nettement le premier « t » (y=90 vs 107, +17 px). Surélévation identique au critère déjà validé par l''audit sur « absol^{t} » (cl. 086 l. 4 : pied à ~0,49 œil, tête plus haute) ainsi qu''à « ent^{t} » (cl. 086 l. 20) et « ext^{t} » (cl. 087 l. 12). Suscription confirmée.'

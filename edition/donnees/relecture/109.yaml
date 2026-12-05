@@ -185,3 +185,8 @@ collation_2026_11:
   avant: \ind Très fatigué et tout mouillé. Mangé de
   apres: \ind Très fatigué et tout mouillé. Mange de
   justification: 'Au zoom ×4 (/tmp/hc_bands/z_rem03_109_d.jpg), le papier est entièrement vierge au-dessus de « g-e » dans « Mange » (sous la longue crosse de « affreux \trait » l. 9 et à gauche de la hampe recourbée du « d » de « de ») : aucun accent aigu n''est tracé.'
+collation_2026_12:
+- ligne: 1
+  avant: 9 \sl{Samedi} \hfill Decb \sl{1916}
+  apres: 9 \sl{Samedi} \hfill Dec^{b} \sl{1916}
+  justification: 'Vérifié sur zooms natif et rehaussé et contrôle géométrique à grille horizontale : la ligne de base de « D-e-c » et de « 1916 » passe aux lignes de grille 12–13,5, tandis que le pied de la haste du « b » (tracé en « h ») repose à la ligne 9,5 (et sa chute droite à 10,5), soit ~30 px natifs au-dessus de la ligne de base, avec un blanc net dessous. La surélévation est rigoureusement identique (voire légèrement plus haute) aux « Dec^{b} » des clichés 110 (l. 1) et 114 (l. 1) comparés côte à côte.'

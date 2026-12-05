@@ -142,3 +142,8 @@ collation_2026_11:
   avant: Voyage – toute la nuit – n'ai pu
   apres: Voyagé toute la nuit – n'ai pu
   justification: 'Le trait court après « Voyage » est placé haut au-dessus de l''œil du « e » à hauteur d''accent (au niveau de l''apostrophe de « n''ai » et bien plus haut que le vrai tiret médian après « nuit – ») : c''est l''accent aigu décalé du participe passé « Voyagé » (parallèle à « démarré » l. 3).'
+collation_2026_12:
+- ligne: 3
+  avant: Train, démarré vers 8^{H} s \trait
+  apres: Train, démarré vers 8^{H} s —
+  justification: 'Zoom contrasté comparé à zoom HD (cl. 065 l. 3–4) : le court trait horizontal raide (~8 % de la largeur, s''arrêtant à x≈0,87) prolongeant le « s » en pointe oblique est le clone graphique exact de « a Amiens , à 6^{H} s — » (cl. 065 l. 3) et « Depart à 6^{H}30 s — » (cl. 065 l. 4) sur le feuillet suivant. Le remplacer par « — » corrige un \trait excessif (tiré jusqu''à la marge en LaTeX) et assure l''exacte cohérence des deux feuillets consécutifs.'

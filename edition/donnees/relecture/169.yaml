@@ -218,3 +218,16 @@ collation_2026_11:
   avant: apres-midi, promenade à pied à Puchevillers
   apres: après-midi, promenade à pied à Puchevillers
   justification: Un accent grave oblique net est tracé juste au-dessus du sommet du « s » de « après-midi » (décalage habituel d'une demi-lettre à droite sur ce mot composé), parfaitement distinct et à gauche de la virgule verticale descendante de « Matinée, » (l. 15) qui tombe au-dessus du « m » de « midi ».
+collation_2026_12:
+- ligne: 2
+  avant: \ind[2] Nuit trè froide. Gelé
+  apres: \ind[2] Nuit très froide. Gelé
+  justification: 'Au zoom HD natif et contrasté (0.18-0.48, 0.02-0.13), le mot présente le ductus cursif complet et constant d''Hippolyte Combes pour « très » : haste haute non barrée du « t » formant arche avec « r », suivie de « e » et de la cuvette/crochet final relevé du « s » sous l''accent grave horizontal déporté à droite, strictement identique aux « très » transcrits normalement sur les feuillets voisins (vérifié au zoom sur cl. 167 l. 7, cl. 170 l. 26, cl. 171 l. 8, cl. 172 l. 2 et 14).'
+- ligne: 11
+  avant: où laissé connaissances trè sympathiques
+  apres: où laissé connaissances très sympathiques
+  justification: Au zoom HD natif et contrasté (0.45-0.72, 0.35-0.47), même ductus cursif complet de « très » (haste du « t » + arche « r » + boucle « e » + cuvette relevée du « s » final sous l'accent grave horizontal déporté à droite), rigoureusement identique aux « très » des cl. 167 l. 7, 170 l. 26, 171 l. 8 et 172 l. 2/14.
+- ligne: 14
+  avant: \ind Trè belle journée. Soleil printanier.
+  apres: \ind Très belle journée. Soleil printanier.
+  justification: Au zoom HD natif et contrasté (0.00-0.26, 0.55-0.68), même ductus cursif complet de « Très » (« T » majuscule à barre de tête en crochet + « r » + « e » + cuvette finale relevée du « s » sous l'accent grave horizontal), identique trait pour trait au « Très » du cl. 171 l. 20 et au « très » du cl. 172 l. 5.

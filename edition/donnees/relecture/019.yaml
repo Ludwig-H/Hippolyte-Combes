@@ -154,3 +154,12 @@ collation_2026_11:
   avant: ecouter la pluie crepiter
   apres: ecouter la pluie crépiter
   justification: À l'ultra-zoom [0.56 0.65 0.88 0.77], un accent aigu arqué très net est tracé juste au-dessus de la jonction « e-p » de « crépiter », à gauche et bien distinct du sommet de la hampe montante du « p » (laquelle est suivie à droite par le point du « i »), sous le « o » sans hampe descendante de « obliques » (l. 14). Accent réel supprimé à tort lors de la relecture.
+collation_2026_12:
+- ligne: 14
+  avant: zebrer l air de raies obliques à
+  apres: zebrer l air de raies obliques, à
+  justification: Sur les zooms brut, contrasté et serré, entre le délié final d'« obliques » et « à », sur la ligne de base de la l. 14, un fin trait oblique rectiligne, identique aux virgules de la page, se distingue par sa finesse, son axe et un net décrochement latéral de la barre oblique épaisse de « s/ » (l. 15), qui s'arrête plus bas en crochet arrondi à hauteur du « s ».
+- ligne: 15
+  avant: ecouter la pluie crépiter s/ vitre
+  apres: ecouter la pluie crépiter s/ vitres
+  justification: 'Sur le zoom serré 4×, après la haste barrée du « t » (précédée de v-i pointé), trois éléments nettement distincts se succèdent sur la ligne : un premier pic étroit et haut (« r »), une boucle/panse sombre plus large (« e »), puis un troisième pic suivi d''une cuvette remontante contre le bord droit du feuillet (« s »), conforme au -s final d''« Armentières » et distinct de « -re » dans « fenetre » (l. 16).'

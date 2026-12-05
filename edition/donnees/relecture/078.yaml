@@ -122,3 +122,20 @@ collation_2026_11:
   avant: abandonnees.
   apres: abandonnées.
   justification: accent aigu tracé sur « abandonnées »
+collation_2026_12:
+- ligne: 3
+  avant: les 2 cooks. — Allongé sur 1 fauteuil de jardin !,
+  apres: les 2 cooks. — Allongé sur 1 fauteuil de jardin !
+  justification: 'Confirmé sur zoom HD natif et contrasté [0.70 0.08 0.98 0.22] / [0.82 0.10 0.96 0.20] : après « jardin » figure un unique point d''exclamation « ! » (haste oblique surmontant un point légèrement virgulé), suivi de papier totalement blanc ; aucune virgule après « ! ». Coquille éditoriale manifeste dans 078.yaml.'
+- ligne: 5
+  avant: après breakfast. eu a lift s/ 1 lorry chargé
+  apres: après breakfast, eu a lift s/ 1 lorry chargé
+  justification: 'Confirmé sur zoom HD natif et contrasté [0.08 0.20 0.42 0.32] / [0.22 0.23 0.35 0.31] comparé aux ponctuations de la même page [0.10 0.68 0.75 0.85] : le signe après « breakfast » est un net petit trait vertical incurvé (hauteur ≈ 2,5× la largeur, amorce en crochet en haut à droite), strictement conforme aux virgules de la page (« jour, » l. 12) et très distinct des petits points ronds (« Albert. » l. 6, « passim. » l. 7, « couvert. » l. 12). Suivi de la minuscule « eu ».'
+- ligne: 6
+  avant: d'obus et venu à Albert. Mission frsé.
+  apres: d'obus et venu à Albert. Mission fr^{sé}.
+  justification: 'Confirmé sur zoom HD natif et contrasté [0.56 0.26 0.94 0.40] / [0.70 0.28 0.89 0.38] : par rapport à la ligne de base horizontale de « Mission » et de « f-r », la finale « sé » est très nettement hissée en exposant à hauteur de la ligne de tête de « r » (sa base est au niveau du sommet de « r »), tandis que le point final retombe sur la ligne de base. Le croissant d''accent aigu sur « é » est bien distinct et isolé des mots de la l. 5 au-dessus.'
+- ligne: 7
+  avant: Puis erré passim. arrêté lgs devant basilique
+  apres: Puis erré passim. arreté lgs devant basilique
+  justification: 'Confirmé sur zoom HD natif et contrasté [0.32 0.33 0.58 0.47] / [0.36 0.35 0.52 0.45] (sur-correction de collation_2026_11) : aucun accent circonflexe en chevron « ^ » (comparer « pâle » 076 l. 8 et « Dû » 077 l. 3). Le tracé concave vers le haut (« ∪ ») accolé au haut gauche de la haste du « t » est la barre incurvée du « t » (sinon non barré), rigoureusement identique au ductus du « t » de « couvert » à la l. 12 de la même page (où aucun accent n''existe) ; le second croissant à droite du « t » est l''accent aigu de « é ». De plus, toutes les autres occurrences d''« arret(s)/arreté » dans le carnet (033, 039, 063, 074, 083, 100, 104, 123, 152, 154) sont sans circonflexe.'

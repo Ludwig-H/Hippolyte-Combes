@@ -9,7 +9,7 @@ transcription: |
   promené sur pâtures ferme où je loge \trait
   Ciel nuageux. Vent bruissement à travers
   feuillages g^{ds} arbres & me plaisais à l'écouter
-  Impression solitude & d'abandon. Ns sommes
+  Impression solitude & d'abandon. Ns \inc{trouvons}
   loin, de la ville – N'etait le vert intense
   & l'épaisseur des frondaisons, on se
   croirait dejà en automne \trait
@@ -23,6 +23,10 @@ apparat:
   lemme: g^{ds}
   type: abreviation
   note: grands
+- ligne: 5
+  lemme: \inc{trouvons}
+  type: lecture
+  note: lecture incertaine (ou forme abrégée trouvs, pour « nous [nous] trouvons »)
 - ligne: 12
   lemme: \inc{gémit}
   type: lecture

@@ -166,3 +166,20 @@ collation_2026_11:
   avant: gelees d'automnes.
   apres: gelées d'automne.
   justification: accent aigu sur « gelées » et singulier « automne. »
+collation_2026_12:
+- ligne: 1
+  avant: \sl{Sam. 4} \hfill \sl{Nov^{b} /16}
+  apres: \sl{Sam. 4.} \hfill \sl{Nov^{b} /16}
+  justification: 'Zoom natif ×3 et contrasté : un point rond net et détaché suit immédiatement le « 4 » sur la ligne de base, au-dessus du soulignement, de même module et densité que le point abréviatif de « Sam. ».'
+- ligne: 8
+  avant: de pétrole. Venu aux Div^{n} Headquarters,
+  apres: de pétrole Venu aux Div^{n} Headquarters,
+  justification: 'Zoom natif ×3 et contrasté : l''accent aigu en « ╰ » sur « pétrole » (au-dessus de la barre du « t ») est bien attesté, mais aucun point ne suit le mot : le long délié final courbe du « e » se termine en léger crochet continu devant un espace entièrement blanc jusqu''au « V » de « Venu ».'
+- ligne: 14
+  avant: retourné à Albert, à 152 Coy, puis au
+  apres: retourné à Albert à 152 Coy, puis au
+  justification: 'Zoom natif ×3 et contrasté : aucune virgule entre « Albert » et « à » ; l''intervalle sur la ligne de base est entièrement vierge (la virgule plus haut appartient à « lunch, » l. 13 ; le crochet plus bas est la tête du « f » de « fr. » l. 15).'
+- ligne: 18
+  avant: gelées d'automne. Routes, affr^{t} boueuses
+  apres: gelées d'automnes. Routes, affr^{t} boueuses
+  justification: 'Zoom natif ×4 et contrasté : après « a-u-t-o-m-n » et la grande boucle ouverte du « e », un jambage final appuyé et distinct plonge sous la ligne avant le point détaché, identique au « -s » final plongeant de « gelées » en tête de même ligne (l''accent aigu de « gelées » étant bien visible au contact du jambage du « f » de « feuillages » l. 17). La normalisation au singulier de collation_2026_11 était erronée.'

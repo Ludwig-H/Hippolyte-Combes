@@ -239,3 +239,16 @@ collation_2026_11:
   avant: 'arqueves : on a commencé à battre paille'
   apres: 'arquèves : on a commencé à battre paille'
   justification: Au zoom ×5 (/tmp/hc_bands/z_rem03_108_d.jpg), un accent grave oblique très net est tracé juste au-dessus de « e-v » dans « arquèves » (sous « sous » de la l. 25, dépourvu de jambage descendant, et à gauche de « Après » de la l. 26), contrairement à l'occurrence sans accent de la l. 3.
+collation_2026_12:
+- ligne: 9
+  avant: 'à peu près désert : plus d''habitants. Rien'
+  apres: à peu près désert. Plus d'habitants. Rien
+  justification: 'Au super-zoom 4× couleur et contrasté (s108_l9_desert_4x) et zoom contexte (c108_l9_desert_plus) : 1° la majuscule « Plus » est indubitablement CONFIRMÉE (« P » majuscule à grande boucle supérieure posé nettement sur la ligne de base, sans aucun jambage inférieur, à la différence des « p » minuscules longuement plongeants de « peu » et « près » sur la même ligne) ; 2° le point d''exclamation « ! » proposé est en revanche RÉFUTÉ : le long trait oblique pris pour le fût d''un « ! » est en réalité le jambage bouclé descendant du « p » de « près » à la l. 8 juste au-dessus (pointe finale mince et claire, sans surcharge ni second point d''un deux-points), sous lequel figure uniquement un point rond net « . » sur la ligne de base après « désert ». La lecture prouvée par l''image est donc « désert. Plus d''habitants. Rien ».'
+- ligne: 12
+  avant: Town Major et \inc{la} Daily Mail. a peu de
+  apres: Town Major et lu Daily Mail. a peu de
+  justification: 'Aux zooms serrés couleur et contrasté (c108_l12_lu_tight, c108_l12_lu_context), le tracé montre exactement un « l » bouclé suivi d''un « u » ouvert à deux pointes nettes (identique au « u » d''« auto » juste au-dessus en l. 11, sans aucune panse fermée de « a » ni boucle de « e »). Même si Combes ouvre parfois le « a » dans « la » (l. 6, l. 25), le ductus lettre à lettre confirme pleinement « lu », qui s''impose par la syntaxe télégraphique constante du carnet en coordination avec « Attendu » (l. 11 : « Attendu lgs en auto, devant ferme où le Town Major et lu Daily Mail. ») et lève l''impasse sémantique et grammaticale de « la Daily Mail ».'
+- ligne: 25
+  avant: sous la pluie
+  apres: sous la pluie.
+  justification: Au super-zoom 4× couleur et contrasté (s108_l25_pluie_4x) comparé à « temps. » l. 21 et « brouillard. » l. 22 (c108_l21_cmp_temps), un petit point d'encre noir-gris bien net (légèrement ovale vertical, même encre de surface que « pluie », sans halo de transparence et nettement séparé des fibres du papier ainsi que de « course » l. 24 et « midi » l. 26) suit immédiatement le « e » final à mi-hauteur dans un espace totalement vierge, identique en taille, hauteur et facture aux points finaux de « temps. » et « brouillard. ». Confirmé.

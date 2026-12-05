@@ -163,3 +163,16 @@ collation_2026_11:
   avant: L\sl{undi} 12 — Levé 7^{h} m. — très bonne nuit.
   apres: L\sl{undi} 12 – Levé 7^{H} m. – très bonne nuit.
   justification: 'Deux rectifications : 1° la lettre suscrite après « 7 » présente deux montants parallèles reliés par une traverse médiane (« 7^{H} » majuscule, comme « 6^{H} » et « 9^{H} » au cl. 166 l. 2 et 7, et non « h » minuscule bouclé comme dans « Achevé » l. 8) ; 2° les deux tirets encadrant « Levé 7^{H} m. » sont deux tirets courts « – » (de la largeur d''un chiffre, identiques à « – \sl{Jeudi 15}. – » cl. 168 l. 21), et non de longs tirets cadratins « — ».'
+collation_2026_12:
+- ligne: 4
+  avant: \ind Matinée, vrai printemps. Soleil très chaud.
+  apres: \ind matin, vrai printemps. Soleil très chaud.
+  justification: 'Zoom natif et contrasté serré (0.02-0.38, 0.10-0.24 et 0.07-0.30, 0.125-0.195) : le mot ne compte indubitablement que cinq lettres (« m-a-t-i-n ») suivies directement de la virgule, sans aucune finale « -ée » ni accent (à comparer avec « Matinée. » complet l. 11) ; de plus l''initiale « m » est de petit module minuscule (haste initiale courte, nettement inférieure au « t » et aux grands « M » majuscules de « Matin » cl. 163 l. 19 ou « Mais » cl. 166 l. 12).'
+- ligne: 11
+  avant: courses, à \add{Toutencourt,}
+  apres: courses à \add{Toutencourt,}
+  justification: 'Zoom natif et contrasté serré (0.20-0.55, 0.44-0.58 et 0.23-0.47, 0.475-0.545) : après « c-o-u-r-s-e » figure un seul trait vertical détaché posé sur la ligne de base à la même hauteur que le « s » médian (et identique au « s » final de « Bois. » juste au-dessous l. 12). Ce seul trait constitue le « s » final de « courses » et a été indûment dédoublé en « s » + virgule ; aucune virgule ne sépare « courses » de « à ».'
+- ligne: 11
+  avant: Contay, \inc{Beaucourt} &
+  apres: Contay, Beaucourt &
+  justification: 'Zoom natif et contrasté serré (0.55-0.94, 0.43-0.58 et 0.61-0.88, 0.465-0.545) : les neuf lettres « B-e-a-u-c-o-u-r-t » sont toutes parfaitement nettes, isolées de tout chevauchement et sans ambiguïté (finale « -c-o-u-r-t » rigoureusement identique à « Toutencourt » cl. 164 l. 11 et cl. 166 l. 17, excluant absolument « Beaumont »), en pleine cohérence avec l''itinéraire Contay – Beaucourt-sur-l''Hallue – Molliens-au-Bois. Levée de \inc{} pleinement justifiée.'

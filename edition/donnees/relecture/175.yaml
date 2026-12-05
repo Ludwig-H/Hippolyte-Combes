@@ -214,3 +214,24 @@ collation_2026_11:
   avant: cote de Herissart
   apres: côte de Hérissart
   justification: circonflexe sur « côte » et aigu sur « Hérissart »
+collation_2026_12:
+- ligne: 7
+  avant: g^{de} fatigue nerveuse \trait
+  apres: gde fatigue nerveuse \trait
+  justification: Aux zooms natif et contrasté (zoom HD), le « d » en ∂ et le « e » final de « gde » reposent exactement sur la ligne de base, au même niveau que le bas de la panse du « g » et la base de « fatigue », sans aucune surélévation en exposant — contrairement aux vraies suscriptions flottant haut au-dessus de la ligne comme « g^{des} » (cl. 178 l. 13, zoom HD). Erreur avérée de collation_2026_11.
+- ligne: 11
+  avant: Tout le jour, liberté complète. \trait Resté matin
+  apres: Tout le jour, liberté complète \trait Resté matin
+  justification: Aux zooms natif et contrasté (zoom HD), la boucle du « e » final de « complète » se prolonge directement et sans levée de plume en un trait horizontal droit (« \trait »), sans aucun point ni avant ni après ce trait. L'ajout du point par collation_2026_11 était fautif et contradictoire avec « \trait ».
+- ligne: 13
+  avant: apres-midi, durant plus de 2 heures,
+  apres: après-midi, durant plus de 2 heures,
+  justification: Aux zooms natif et contrasté (zoom HD), un accent grave oblique appuyé descendant vers la droite (« \ ») couronne nettement le sommet du « s » final de « après » — déporté à droite du « e » selon le ductus constant de Combes, identique en forme et épaisseur à l'accent grave de « à » juste dessous (l. 14) et à celui de « après-midi » l. 23, alors que les « s » finaux non accentués (ex. « gros » l. 14) s'achèvent en simple tige droite sans ce trait oblique appuyé.
+- ligne: 21
+  avant: Surtout matin, en descendant côte de Hérissart
+  apres: Surtout matin, en descendant côte de Herissart
+  justification: Aux zooms natif et contrasté (zoom HD), tout l'espace au-dessus de « H-e-r » est entièrement vierge d'accent aigu ; la courbe qui descend plus à droite au-dessus de « i-s » est indiscutablement le pied de la parenthèse fermante « ) » de « notaire) » (l. 19), accompagné du seul point rond du « i » déporté sur « ss » (graphie cohérente avec « Herissart » aux cl. 176 l. 15 et 177 l. 9). Erreur avérée de collation_2026_11.
+- ligne: 23
+  avant: \ind apres-midi, degel rapide. Routes
+  apres: \ind après-midi, degel rapide. Routes
+  justification: Aux zooms natif et contrasté (zoom HD), un épais accent grave oblique descendant vers la droite (« \ ») couronne nettement le sommet du « s » final de « après » (identique à la l. 13), en contraste direct avec les « s » finaux en simple tige droite de « champs » juste au-dessus (l. 22) et de « changées » juste au-dessous (l. 24).

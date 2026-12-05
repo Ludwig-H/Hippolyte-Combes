@@ -156,7 +156,7 @@ noms:
     identite: Toutencourt (Somme)
   - forme: Village où ns sommes exilé
     ligne: 15
-    identite: probablement Hérissart (Somme), cantonnement depuis le f. 47 v°
+    identite: probablement Hérissart (Somme), cantonnement depuis le f. 73 v°
   - forme: Senlis
     ligne: 18
     identite: Senlis-le-Sec (Somme)
@@ -190,3 +190,16 @@ collation_2026_11:
   avant: \ind De nouveau, après dîner. Nuit étoilée, et
   apres: \ind De nouveau, après diner. Nuit étoilée, et
   justification: Au-dessus de « -in- » dans « diner » ne figure qu'un simple trait horizontal plat — forme habituelle du point d'« i » chez Combes (identique à « Mirvaux » l. 7, « Silence » l. 8, « pleine » l. 25), et non un accent circonflexe « ^ » (« diner » sans circonflexe est attesté 15 fois dans l'édition contre cet unique reliquat « dîner. »).
+collation_2026_12:
+- ligne: 10
+  avant: bleu. 1ère \inc{sensations}
+  apres: bleu. 1^{ère} \inc{sensations}
+  justification: 'Sur le zoom HD brut et contrasté (cl. 159 l. 10), le groupe « ère » (surmonté de son accent) est en module réduit et franchement surélevé : sa ligne de base se situe au-dessus de la mi-hauteur du chiffre « 1 » (à la ligne de tête de « bleu. » et « sensations »), au-dessus d''un large blanc interlinéaire. Suscription indubitable.'
+- ligne: 21
+  avant: Écrit bp et lu English novel
+  apres: Ecrit bp et lu English novel
+  justification: 'Sur les zooms HD brut et contrasté comparant directement « Ecrit » et « English » sur la même l. 21 (cl. 159), les deux initiales sont strictement identiques : un « E » majuscule cursif (ℰ) formé d''un petit bec supérieur arqué en 7 séparé de la panse inférieure par une rupture d''encre d''environ 2 px (sans ce bec supérieur, la panse seule serait au module minuscule). collation_2026_11 a confondu le bec supérieur du « E » majuscule avec un accent aigu ; l''espace blanc au-dessus de ce bec (sous « Temps » l. 20) est vierge de tout accent.'
+- ligne: 23
+  avant: environs du village \trait
+  apres: environs du village —
+  justification: Sur le zoom pleine largeur et le zoom brut (cl. 159 l. 23), le trait horizontal appuyé après « village » s'étend seulement de x ≈ 0,39 à x ≈ 0,45 (~6 % de la largeur), s'arrêtant avant le milieu de la page et laissant toute la moitié droite vide. Sa longueur est identique aux tirets longs « — » des l. 17 (« \sl{26 L} — ») et l. 19 (« 6^{H} \inc{s} — »), et ne correspond pas à un trait de remplissage tiré jusqu'au bout de la ligne (\trait, BALISAGE.md § 2).

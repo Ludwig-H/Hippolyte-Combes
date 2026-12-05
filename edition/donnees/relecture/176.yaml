@@ -150,3 +150,12 @@ collation_2026_11:
   avant: proximité d'Hérissart. Beau sunset, derrière
   apres: proximité d'Herissart. Beau sunset, derriere
   justification: 'Deux absences d''accent certaines vérifiées aux zooms ×5 (/tmp/hc_bands/z_rem08_176_z5_herissart_bas.jpg et /tmp/hc_bands/z_rem08_170_176_verif.jpg) : 1° dans « d''Herissart. », l''espace au-dessus de « e-r » entre la traverse du « H » et le point rond de l''« i » est entièrement vierge (la virgule de « terminé, » l. 14 reste haut au-dessus du « H » et la haste du « p » de « promenade » descend sur le premier « s » ; même graphie « Herissart » aux cl. 157 l. 25 et cl. 177 l. 9) ; 2° dans « derriere », tout l''espace supérieur au-dessus de « d-e-r-r-i-e-r-e » (sous « à — » l. 14) est entièrement blanc, sans point d''« i » ni accent grave.'
+collation_2026_12:
+- ligne: 8
+  avant: 'Carnets de timbres : \inc{10^{f}} —'
+  apres: 'Carnets de timbres : 4^{f} —'
+  justification: 'Aux zooms natif et contrasté (zoom HD et zoom HD), le chiffre est trait pour trait identique au « 4 » ouvert de « 4 Merc. » tracé six lignes plus haut sur la même page (zoom HD : trait gauche descendant arrondi en cuvette, haute haste oblique droite et court jambage au pied droit ; incompatible avec « 10 », dont le « 0 » sur la même ligne dans « 90 c » est un ovale fermé). Le signe suscrit (petite boucle basse remontant vers un nœud prolongé d''une barre ondulée à droite) est identique au « ^{f} » monétaire de « 27^{f}50 » (cl. 175 l. 8) et de « 78^{f} » (cl. 177 l. 16, zoom HD). Lecture « 4^{f} » certaine ; sous-chaîne commutativement compatible avec batch_30_07.'
+- ligne: 8
+  avant: '[Hair cut : 90 c . . . . —'
+  apres: '[Hair cut : 90 c . . . —'
+  justification: Aux zooms natif et contrasté (zoom HD), entre « 90 c » et « Carnets » figurent exactement trois points (le premier légèrement ovale, les deux suivants ronds) suivis d'un tiret court épais (« . . . — »), soit quatre signes en tout et non cinq, le papier entre eux étant vierge de toute encre violette. Sous-chaîne commutativement compatible avec batch_30_06.

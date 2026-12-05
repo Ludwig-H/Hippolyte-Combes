@@ -138,3 +138,12 @@ collation_2026_11:
   avant: declare
   apres: déclare
   justification: accent aigu tracé sur le premier « e » de « déclare »
+collation_2026_12:
+- ligne: 5
+  avant: detrempées, cloaques de boue. Impossible
+  apres: détrempées, cloaques de boue. Impossible
+  justification: 'CONFIRME au zoom 3× brut et contrasté : le sommet gauche de la haste du « t » porte un crochet courbe descendant vers la droite (« \ ») en fourche Y, strictement identique au crochet d''accent aigu posé sur « pées » à droite du même mot (et à « l''été » 027 l. 19, « être » 027 l. 18, « côte » 028 l. 18, « délicieus^{t} » 028 l. 11), tandis que la barre horizontale du « t » traverse le fût à mi-hauteur et que les trois « t » de « Surtout matinée » juste au-dessus (l. 4) ont tous une tête simple pointue.'
+- ligne: 24
+  avant: comme \inc{soeur} neo-\inc{latine} \trait
+  apres: \inc{comme soeur neo latine} \trait
+  justification: 'CONFIRME aux zooms 2× et 3× brut et contrasté : toute la ligne 24, coincée au ras du bord inférieur tronqué et chevauchée par les jambages de la l. 23, est très conjecturale : le premier mot (« comme » ? empâté et traversé d''une haste) et le troisième (« neo » ? tronqué sous « nouvelle ») ne sont pas certains et doivent être englobés dans \inc{} ; de plus, aucun trait d''union détaché n''apparaît entre « neo » (suivi du seul court délié du « o », puis d''un espace blanc et de la grande parenthèse ouvrante de « (Roumanie » l. 23) et le dernier mot. Penser à resynchroniser le lemme d''apparat ligne 24.'

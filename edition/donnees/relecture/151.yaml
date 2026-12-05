@@ -156,3 +156,40 @@ collation_2026_11:
   avant: temperature.
   apres: température.
   justification: accent aigu tracé sur « température »
+collation_2026_12:
+- ligne: 2
+  avant: d'Aveluy, mon ancienne
+  apres: d'Aveluy mon ancienne
+  justification: Sur les zooms HD natif et contrasté, l'espace sur la ligne de base entre le « y » de « d'Aveluy » et le « m » de « mon » est totalement vierge ; la minuscule tache brunâtre à gauche du jambage du « y » est une inclusion du papier et le minuscule point violet près du haut du « d » de « des » (l. 3) n'a ni la position ni le ductus oblique des virgules de Combes.
+- ligne: 3
+  avant: champ dévasté, sous des tentes.
+  apres: champ devasté sous des tentes.
+  justification: 'Double sur-correction de collation_2026_11 indubitablement réfutée sur le zoom HD natif : (1) papier entièrement vierge au-dessus de « d-e-v-a » (aucun accent aigu sur le premier « e » ; seul le crochet d''accent aigu final sur « -é » est tracé) ; (2) le trait montant entre « devasté » et « sous » prolonge en tracé continu le sommet de la boucle supérieure du « L » majuscule de « L^{t} » (l. 4), sans aucune virgule détachée.'
+- ligne: 8
+  avant: desséchés.
+  apres: dessechés.
+  justification: Sur le zoom HD natif, l'interligne au-dessus de « d-e-s-s-e-c » est totalement vierge ; le trait oblique incliné vers la gauche au-dessus du sommet du « h » a exactement le ductus et l'alignement sur la ligne de base des virgules de la page (« boches, », « retour, », « jour, ») et constitue la virgule déjà transcrite après « marine, » (l. 7). Seul l'accent aigu final en crochet sur « -és » est tracé.
+- ligne: 10
+  avant: arrêté au refilling point,
+  apres: arreté au refilling point,
+  justification: Sur le zoom HD natif, aucun accent circonflexe en chevron n'est tracé au-dessus de « e ». L'unique trait concave vers le haut traversant la hampe du « t » est la barre horizontale du « t » avec son crochet d'attaque gauche habituel chez Combes (identique au second « t » de « temperature » l. 20, à « arret » cl. 152 l. 4 et cl. 154 l. 19, et à « Toutencourt » cl. 154 l. 19) ; le trait oblique à gauche est la virgule après « boches, » l. 9.
+- ligne: 12
+  avant: A la miss. fr.
+  apres: A la miss^{ion} fr.
+  justification: Sur les zooms HD natif et contrasté, aucun point n'est tracé sur la ligne de base après « miss » (contrairement au point rond très net après « fr. »). Au sommet du second « s » se détache un tracé ondulé nettement suscrit surmonté d'un second point rond d'« i » (le premier point d'« i » surplombant le premier « s »), ductus identique aux finales abrégées suscrites « div^{on} » et « sit^{on} » (cl. 164) ; la présence explicite du second point confirme la suscription « miss^{ion} ».
+- ligne: 14
+  avant: Passé par Acheux \trait
+  apres: Passé par Acheux
+  justification: Sur la vue pleine largeur, le court trait à droite d'« Acheux » prolonge sans levée de plume la seconde branche du « x » et s'arrête avant la moitié de la page (x ≈ 0,44), laissant plus de 55 % de la ligne vierges (comparable au délié final non balisé de « lune » l. 16). Il s'agit d'un délié final naturel, non d'un \trait de remplissage jusqu'au bout de la ligne.
+- ligne: 16
+  avant: Nuit étoilée et sans lune
+  apres: nuit étoilée et sans lune
+  justification: Sur le zoom comparatif natif, le « n » initial de « nuit » l. 16 (attaque légèrement relevée suivie d'un petit jambage à hauteur d'œil) est nettement inférieur au « t » final et au grand « N » majuscule de « Nuit » immédiatement au-dessous (l. 17) comme aux cl. 152 l. 15 et 154 l. 22 ; il est en revanche identique aux « nuit » minuscules en début de ligne aux cl. 150 l. 14 et 155 l. 10.
+- ligne: 20
+  avant: sensiblement température. Bientôt ce sera
+  apres: sensiblement temperature. Bientôt ce sera
+  justification: 'Sur le zoom HD natif, aucun accent aigu n''est tracé au-dessus du deuxième « e » de « temperature » : la pointe qui affleure juste au-dessus de « p-e » est en tracé continu le sommet de la boucle supérieure du « f » de « fin » (l. 21), et le trait oblique plus haut dans l''interligne est la virgule après « jour, » (l. 19). Sur-correction de collation_2026_11 confirmée.'
+- ligne: 21
+  avant: le dégel, et fin de l'hiver \trait
+  apres: le dégel, et fin de l'hiver
+  justification: Sur la vue pleine largeur, le court prolongement ondulé à droite du « r » de « l'hiver » est un délié final naturel sans levée de plume qui s'achève vers x ≈ 0,73, laissant plus du quart droit de la ligne vierge (plus court que les déliés finaux non balisés de « lune » l. 16 et « Lefevre » cl. 154 l. 21). Ce n'est pas un \trait de remplissage.

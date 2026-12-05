@@ -5,7 +5,7 @@ mois: Février 1917
 lieux: Toulouse (Haute-Garonne)
 titre: Grand froid ; Nazareth ; montre en or chez Pfister ; adieu à Toulouse
 transcription: |
-  1^{er} \sl{Jeudi} \hfill \sl{Février 1917} –
+  1^{er} \sl{Jeudi} \hfill \sl{Fevrier} 1917 –
   Temps très froid. Gelé dur. Dans la journée, soleil
   brillant
   matin, longue visite à Mme de \add{2} Labarthe
@@ -14,8 +14,8 @@ transcription: |
   sœur. Remontés ensemble tram S^{te}-marie.
   après déjeuner, descendu ville et. av Henriette
   vers 4^{H} \fr{1}{2}, à \add{gare, à propos panier fleurs} Nazareth, revu \inc{tte} ma famille
-  Choisi montre or ch Pfister.
-  Chapelle archeveché : conférence, pas eu lieu –
+  Choisi montre or chz Pfister.
+  Chapelle archeveché : conference, pas eu lieu –
   Rentré dîner à S^{te} Marie —
   vers 9^{H} \fr{1}{2}, à pied j-à rue de Languedoc
   \ind Ville silencieuse. Maisons \inc{bouclees}. Je me
@@ -27,6 +27,14 @@ transcription: |
   Remboursé à mes voisines : 3^{f} \inc{75}
   (12 œufs, \fr{1}{2} beurre, 1 \inc{boulangeon})
 apparat:
+- ligne: 4
+  lemme: '2'
+  type: ajout
+  note: chiffre d'ordre souligné d'un arc sous la ligne, rétablissant l'ordre des deux visites avec « 1 » l.~5
+- ligne: 5
+  lemme: '1'
+  type: ajout
+  note: chiffre d'ordre souligné d'un arc sous la ligne ; voir l.~4
 - ligne: 8
   lemme: et.
   type: lecture
@@ -35,10 +43,6 @@ apparat:
   lemme: \inc{tte}
   type: lecture
   note: 'lecture incertaine ; autre lecture : ts'
-- ligne: 10
-  lemme: ch
-  type: abreviation
-  note: chez
 - ligne: 14
   lemme: \inc{bouclees}
   type: lecture

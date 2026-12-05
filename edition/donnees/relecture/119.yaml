@@ -199,3 +199,12 @@ collation_2026_11:
   avant: '5 gravures ocre cathedrale : 2^{f} 50 –'
   apres: '5 gravures ocre cathedrale : 2^{f} 50. –'
   justification: Au zoom ×5 (/tmp/hc_bands/z_rem03_119_c.jpg), un point rond net « . » figure immédiatement après « 50 » avant le tiret « – », exactement sur le modèle de « 40c. — » aux l. 20 et 21 juste au-dessus.
+collation_2026_12:
+- ligne: 14
+  avant: agricoles etc –
+  apres: agricoles etc.
+  justification: 'Confirmé sur zoom natif 2×/contrasté (0.62–0.90, 0.42–0.55) et bande 119_mid : le signe isolé qui suit « etc » sur la ligne de base est un petit point abréviatif trapu (« . »), identique en calibre aux points de « heure . . . » (l. 16), « vus . – » (l. 17) et « 40c. » (l. 20), et 2 à 3 fois plus court que les tirets courts « – » de « rue – » (l. 11) et « vus . – » (l. 17).'
+- ligne: 20
+  avant: '12 C^{te} ple : 40c. — +10 C^{te} ple'
+  apres: '12 Ctes ples : 40c. — +10 C^{tes} ples'
+  justification: 'Confirmé sur zooms natifs 2× ultra-serrés (cl. 119 l. 20 : 0.36–0.57 et 0.65–0.95, 0.73–0.81) et comparaison directe avec le ductus pluriel attesté de Combes sur les clichés 13 (« C^{tes} ples »), 32 (« 12 ctes ples » et « Cartes ples » opposés au singulier « Carte ») et 115 l. 16 (« Cartes ples »), ainsi qu''avec les singuliers en « -e » du même cliché 119 l. 22–23 (« ocre », « cathedrale », « police ») : dans les deux « Ctes » / « C^{tes} », le « e » bouclé est suivi d''un pic net puis d''une coupe/crochet relevé identique trait pour trait au « -s » de « C^{tes} » (cl. 13) et « Cartes » (cl. 32) ; dans les deux « ples », le « e » bouclé est suivi de l''arche basse prolongée horizontalement identique au « -s » de « ples » (cl. 13, 32 et 115). Englobe batch_20_15.'

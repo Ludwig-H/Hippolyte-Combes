@@ -167,3 +167,16 @@ collation_2026_11:
   avant: 'Cartes ples : 45'
   apres: 'c^{tes} p^{les} : 45 c'
   justification: abréviation « c^{tes} p^{les} » avec finales suscrites et « c » (centimes) après « 45 »
+collation_2026_12:
+- ligne: 9
+  avant: Vu M. \inc{Romert}. M'a offert café et excellent
+  apres: Vu M. \inc{Romert}. Ma offert café et excellent
+  justification: Sur le zoom HD natif, l'espace entre le troisième jambage du « M » et le « a » est totalement vierge, sans aucune apostrophe (le trait supérieur appartient à « s., » de la l. 8). Sur-correction de collation_2026_11 confirmée.
+- ligne: 19
+  avant: 'c^{tes} p^{les} : 45 c'
+  apres: 'Cartes p^{les} : 45'
+  justification: 'Double erreur de collation_2026_11 évidente sur les zooms HD : (1) le premier mot est écrit en toutes lettres sur la ligne de base (« C-a-r-t-e-s »), sans abréviation ni suscription « c^{tes} » ; (2) « p^{les} » présente bien « les » nettement surélevé au-dessus de la ligne ; (3) le papier à droite de « 45 » est totalement vierge, sans aucun « c ».'
+- ligne: 20
+  avant: 'Chocolat : 60c — Biscuits Petit Beurre : 50c'
+  apres: 'Chocolat : 60c. — Biscuits Petit Beurre : 50c'
+  justification: Sur le zoom HD natif, un point abréviatif net à l'encre violette est nettement visible entre « 60c » et le tiret « — ».

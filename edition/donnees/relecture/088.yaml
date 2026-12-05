@@ -68,3 +68,8 @@ collation_2026_11:
   avant: bombardee.
   apres: bombardée.
   justification: accent aigu tracé sur « bombardée »
+collation_2026_12:
+- ligne: 4
+  avant: reparu. Belle fin de journée.
+  apres: reparu. Belle fin de journee.
+  justification: 'Zooms 2× natif et contrasté sur « journee. » : sur-correction avérée de collation_2026_11. L''interligne au-dessus de « u-r-n-e-e » et à droite jusqu''au point est totalement vierge (le point sous « midi » est le point du « j » ; la virgule en haut à droite appartient à « midi , enfin » l. 3). Les deux « e » finals sont des boucles simples sur la ligne, sans aucun accent aigu (en net contraste avec « étoilée » à la l. 5). Graphie diplomatique confirmée : « journee. ».'

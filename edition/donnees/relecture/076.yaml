@@ -119,3 +119,16 @@ collation_2026_11:
   avant: sorte
   apres: sortes
   justification: pluriel « sortes »
+collation_2026_12:
+- ligne: 1
+  avant: 16 \sl{Lundi} \hfill \sl{Oct /16}
+  apres: 16 \sl{Lundi} \hfill \sl{oct /16}
+  justification: 'Confirmé sur zoom HD natif et contrasté [0.66 0.00 0.95 0.14] comparé aux clichés 075, 077 et 078 : l''initiale « o » est un petit ovale strictement de même hauteur que le « c » contigu (environ la moitié de la hauteur du « t » et de la barre « / »), dépourvu de tout module majuscule (à comparer aux grands « O » de 072, 080, 081), et strictement identique aux graphies « oct » retenues sur 075, 077 et 078.'
+- ligne: 10
+  avant: Régiments d'inf^{rie}, partis d'abord –
+  apres: Régiments d'inf^{rie}, partis d'abord
+  justification: 'Confirmé sur zoom HD natif en couleur [0.62 0.66 0.78 0.75] : après le délié final courbe à l''encre violette franche du « d » de « d''abord », la petite marque oblique descendante à 45° à droite est indubitablement une inclusion brun-gris de la pâte du papier (sans aucun pigment violet), à l''opposé des vrais tirets horizontaux à l''encre violette de « 10^{H} m – » (l. 11) sur la même page.'
+- ligne: 12
+  avant: Routes tjs encombrées et sillonnées convoi de ttes
+  apres: Routes tjs encombrées et sillonnées convoi de tte
+  justification: 'Confirmé sur zoom HD natif et contrasté [0.78 0.76 1.00 0.91] / [0.88 0.78 1.00 0.88] (sur-correction analogique de collation_2026_11) : le mot ne compte que deux hastes de « t » sous une barre commune suivies d''un seul « e » terminé par un simple délié courbe horizontal (tracé identique à « de » juste à gauche et à « Tte » en 077 l. 7), sans aucune trace du quatrième tracé descendant de « -s » bien visible dans « ttes » (079 l. 2) comme dans « Routes » (076 l. 12) et « sortes » (076 l. 13). Cohérent de surcroît avec « convoi » au singulier sur la même ligne.'

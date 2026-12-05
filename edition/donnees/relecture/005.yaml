@@ -228,3 +228,12 @@ collation_2026_11:
   avant: perce
   apres: percé
   justification: accent aigu nettement tracé à droite du « e » final de « percé »
+collation_2026_12:
+- ligne: 7
+  avant: Partis à 8^{H} 1/2 fait route
+  apres: Partis à 8^{H} 1/2 Fait route
+  justification: 'Zooms natif et contrasté comparés à « fond » (l. 6), « Food » (005 l. 22), « Fin » (004 l. 14) et « fait » (006 l. 10) (zoom HD, extra_c004_Fin_F, extra_c005_Food_F) : l''initiale présente une barre de tête ondulée à crochet, une haste inclinée arrêtée à la ligne de base (sans plonger dessous) et une traverse horizontale médiane très nette — forme canonique du « F » majuscule de Combes, totalement distincte du « f » minuscule bouclé et plongeant de « fond » et de « fait » (006 l. 10).'
+- ligne: 11
+  avant: blé. aux épis très beaux
+  apres: blé. aux epis très beaux
+  justification: 'Zoom natif et contrasté (zoom HD) : l''interligne au-dessus de « e-p » est entièrement vierge jusqu''à la pointe inférieure du « q » de « chaque » (l. 10), qui s''arrête nettement au-dessus du « p » sans aucun trait d''accent ; l''unique signe diacritique du mot est le point rond du « i », par contraste avec les accents très nets de « coté » (l. 10), « très » (l. 11) et « Contourné » (l. 12).'

@@ -164,3 +164,16 @@ collation_2026_11:
   avant: Y couché dès ce soir
   apres: Y couché dès ce soir.
   justification: Au zoom [0.45 0.36 1.00 0.63], un point net (court trait vertical d'encre) est posé à droite de « soir » sur la ligne de base, bien distinct du point sur le « i » de « Maurin » visible plus bas à la l. 15.
+collation_2026_12:
+- ligne: 5
+  avant: \addm{\ill} Libre, avant midi – mais alors harasse
+  apres: \addm{\ill} Libre avant midi – mais alors harasse
+  justification: Sur les zooms brut et contrasté, le trait oblique montant à droite du e final de « Libre » se suit sans interruption vers le bas comme la haute haste montante du « f » de « fatigue » (l. 6). Aucune virgule propre n'est tracée après « Libre ».
+- ligne: 11
+  avant: \ind Dû aussi changer de Quartier. Je
+  apres: \ind Dû aussi changer de Quartier Je
+  justification: 'Sur les zooms brut et contrasté, comparé au point final d''« etage. Y » nettement posé sur la ligne de base, le petit point noir entre « Quartier » et « Je » flotte un plein œil plus haut, au niveau de la barre du t de « Quartier » et à mi-hauteur de la haste supérieure du J (au-dessus du sommet du r et du e). Il s''agit du point du i de « Quartier » déporté à droite (le i ne porte aucun autre point) ou du point sur le J, et non d''un point final : la modification de collation_2026_11 était erronée.'
+- ligne: 14
+  avant: au 1^{er} etage. Y couché dès ce soir.
+  apres: au 1^{er} etage. Y couché des ce soir.
+  justification: 'Sur les zooms brut et contrasté, « d-e-s » ne porte aucun accent grave : l''interligne au-dessus de d, e, s jusqu''à « ce » est totalement vierge (le trait oblique penché / plus haut au-dessus du s est la virgule de la l. 13 après « Maur, »).'

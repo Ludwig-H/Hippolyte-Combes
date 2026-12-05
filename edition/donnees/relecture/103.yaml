@@ -243,3 +243,56 @@ collation_2026_11:
   avant: interpte
   apres: interpr^{te}
   justification: « r » présent et « te » suscrit
+collation_2026_12:
+- ligne: 2
+  avant: \ind Auj'hui, + encore qu'hier, pluie averse
+  apres: \ind Auj'hui, + encore que hier, pluie averse
+  justification: 'Zooms HD natif et contrasté (zoom HD) : on lit indubitablement trois lettres sur la ligne de base « q-u-e » (le « e » final est relié en continu au pied du « u », identique au « e » de « encore »), suivies d''un blanc franc avant le « h » de « hier, », sans aucune apostrophe en hauteur (à la différence de l''apostrophe haute détachée de « l''on » l. 4). Normalisation erronée de collation_2026_11 confirmée.'
+- ligne: 5
+  avant: \fr{1}{2} jambe. C'est désespérant.
+  apres: \fr{1}{2} jambe. C'est desesperant
+  justification: 'Zooms HD natif couleur et contrasté (zoom HD, zoom HD) : l''interligne au-dessus de « d-e-s-e-s-p-e-r-a-n-t » est totalement vierge de tout accent détaché (les deux pointes légèrement saillantes appartiennent en continu au « s » médian montant et à l''épaule du « r »). En fin de mot, aucun point à l''encre ne suit la barre horizontale du « t » : la petite tache brun-roux verticale en bas à droite est une rousseur du papier, bien distincte de l''encre gris-noir du texte et des points réels (« jambe. », « bourbiers. »). Sur-correction de collation_2026_11 confirmée.'
+- ligne: 10
+  avant: du coté sucrerie et F^{me} Royer\add{et sa fille}. Plusrs tués et blessés.
+  apres: du coté sucrerie et F^{me} Royer \add{\inc{fille}}. Plusrs tués et blessés.
+  justification: 'Zooms HD natif et contrasté (zoom HD, zoom HD) : il n''y a rigoureusement aucun tracé pour « et sa » nulle part sous « F^{me} Royer ». Seul figure un unique mot bref de 5 lettres serré sous « Royer » (panse initiale à long jambage oblique rectiligne traversant « chambre » l. 11 — compatible avec f, g, q ou un recoupement du jambage du y — suivie de i, de deux hautes boucles obliques l-l et d''un e final). La lecture « et sa fille » de collation_2026_11 est entièrement infondée ; « coté » sans circonflexe est confirmé (zoom HD). Le retour à \add{\inc{fille}} s''impose.'
+- ligne: 11
+  avant: \ind Séjour ds ma chambre,
+  apres: \ind Sejour ds ma chambre,
+  justification: 'Zooms HD natif et contrasté (zoom HD) : le papier au-dessus de « S-e-j » est entièrement vierge ; l''unique point rond et épais au-dessus du « o » (déporté à droite du j) est le point du « j », de même forme que le point du « i » de « froid » juste en dessous (l. 12) et très différent du long accent aigu courbe de « coté » juste au-dessus (l. 10). Aucun accent aigu sur « Sejour ». (Modification restreinte à « Sejour », la virgule après « impossible, » étant maintenue : voir batch_18_06.)'
+- ligne: 14
+  avant: \ind[2] \inc{Durant} la nuit et matinée entière,
+  apres: \ind[2] \inc{Durant} la nuit et matinée entiere,
+  justification: 'Zooms HD natif couleur et contrasté (zoom HD) : l''interligne au-dessus de « e-n-t-i-e-r-e » jusqu''à la virgule est entièrement vierge de tout trait diacritique à l''encre (seule une fine fibre végétale orangée incluse dans le papier se distingue plus haut à gauche au-dessus de « e-n »). Aucun accent grave.'
+- ligne: 16
+  avant: routes lavées ; \fr{1}{2}
+  apres: routes lavées, \fr{1}{2}
+  justification: 'Zoom HD natif couleur (zoom HD) : seule une virgule franche à l''encre gris-noir figure après « lavées » ; la tache ovale brun-orangé au-dessus est une rousseur du papier, de couleur totalement étrangère à l''encre noire. (Sous-chaîne ciblée sur la ponctuation ; voir batch_18_09 pour « chaussees ».)'
+- ligne: 16
+  avant: \fr{1}{2} des chaussées
+  apres: \fr{1}{2} des chaussees
+  justification: 'Zooms HD natif et contrasté (zoom HD) : l''interligne au-dessus de « c-h-a-u-s-s-e-e-s » jusqu''au bord droit de la page est entièrement vierge de tout accent aigu (en contraste net avec l''accent appuyé de « lavées » sur la même ligne).'
+- ligne: 19
+  avant: et fin journée, sans ondée \trait
+  apres: et fin journée, sans ondee \trait
+  justification: 'Zooms HD natif et contrasté (zoom HD) : aucun accent aigu ne surmonte « o-n-d-e-e » (contrairement à « journée » juste à gauche sur la même ligne, nettement accentué) ; l''arc recourbé suivi d''un long trait horizontal immédiatement après le second « e » constitue le \trait de remplissage.'
+- ligne: 20
+  avant: \ind Lt Walsh & son interpr^{te} M. \inc{Deloney}, venus
+  apres: \ind Lt Walsh & son interpte, M. \inc{Deloney}, venus
+  justification: 'Zooms HD natif et contrasté (zoom HD, zoom HD) : les trois points sont indubitables : (1) lecture lettre à lettre « i-n-t-e-r-p-t-e », avec un blanc net entre la panse du « p » et le « t », sans aucun second « r » ; (2) « t-e » repose exactement sur la même ligne de base que « i-n-t-e-r-p » et « M. » (non suscrit) ; (3) une nette virgule oblique « / » détachée (séparée par un filet blanc du pied gauche de « M. » et identique en calibre et inclinaison à la virgule après « Deloney, » sur la même ligne) sépare « interpte » de « M. ». Double erreur de collation_2026_11 confirmée.'
+- ligne: 21
+  avant: à Ach thé ds notre cabane. Les ai
+  apres: a Ach thé ds notre cabane. Les ai
+  justification: 'Zooms HD natif et contrasté (zoom HD) : le papier au-dessus et à droite du « a » initial est entièrement vierge ; le trait courbé plus haut à droite appartient en continu au pied du « L » de « Lt Walsh » (l. 20). Aucun accent grave.'
+- ligne: 22
+  avant: raccompagnés à Hérissart. Ainsi pu causer
+  apres: raccompagnés a Herissart. Ainsi pu causer
+  justification: 'Zooms HD natif et contrasté (zoom HD, zoom HD) : (1) le papier au-dessus et à droite du « a » est totalement vierge (l''accent plus haut appartient clairement à « thé » l. 21 ; cf. par contraste le trait d''accent appuyé de « à Herissart » sur 104 l. 23) ; (2) dans « Herissart », aucun accent aigu ne surmonte « H-e-r » : le grand arc courbe montant depuis la ligne de base après « e » est le « r » arqué caractéristique de Combes dans ce toponyme, attesté à l''identique sur le cliché 104 l. 23 (zoom HD, déjà transcrit « Herissart »), et le seul signe diacritique au-dessus du mot est le point du « i ».'
+- ligne: 23
+  avant: longt en fr\inc{ç} \trait \hfill Nuit très belle,
+  apres: longt en fr\inc{ç} \trait \hfill Nuit très belle
+  justification: 'Zooms HD natif et contrasté (zoom HD, zoom HD) et contrôle recto-verso par miroir du cliché 102 : « belle » s''achève nettement vers x = 0,85, suivi sur la ligne 23 d''environ 2,5 largeurs de lettre totalement vierges (seule la transparence gris pâle de la barre horizontale de \equerre{1} du f. 51 r° traverse l''arrière-plan). Le petit trait noir « ( » au bord droit (x ≈ 0,94) se situe plus bas, au niveau de la l. 24 à droite d''« etoilée », et ne saurait être une virgule de la l. 23.'
+- ligne: 24
+  avant: \droite (magnif^{t} étoilée
+  apres: \droite (magnif^{t} etoilée
+  justification: 'Zooms HD natif et contrasté (zoom HD, zoom HD) et comparaison recto-verso : (1) le premier « e » est indubitablement sans accent (espace vierge au-dessus de « e-t-o », seul le point du « i » apparaît au-dessus de « i ») → suppression du premier accent confirmée ; (2) en revanche, le petit trait d''encre noire « ( » au bord droit (x ≈ 0,94, bien au verso et non en transparence) est court (demi-hauteur de ligne), haut perché au-dessus de la ligne de base d''« etoilée », et présente une courbure CONVEXE À GAUCHE / CONCAVE À DROITE (« ( »), exactement inverse de toutes les parenthèses fermantes « ) » hautes et convexes à droite de Combes (cf. « derrière) » 102 l. 12, « (vent) » 104 l. 19 zoom HD, « (Boches) » 107 l. 5 zoom HD ; en outre Combes laisse des parenthèses non refermées sur 33 pages). Situé à ~1,5 lettre en haut à droite du « é » final, ce petit arc « ( » correspond de très près aux accents aigus finaux courbes déportés à droite de Combes (cf. « Gelé » 106 l. 2, « brillé » 106 l. 21, « Dévalé » 150 l. 17). La suppression du second accent et l''ajout de « ) » ne sont donc pas prouvés ; seule la forme « etoilée » est certaine.'

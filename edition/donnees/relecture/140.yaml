@@ -133,3 +133,12 @@ collation_2026_11:
   avant: '– Supplément pour m''être declassé en 2^{e} : 1^{f} —'
   apres: '– Supplément pour m''etre declassé en 2^{e} : 1^{f} –'
   justification: '1° Dans « m''etre », aucun accent circonflexe ne figure au-dessus du premier « e » : seule la barre horizontale rectiligne du « t » traverse la haste du « t » (comme au cl. 146 l. 22). 2° Au bord droit de la page, le petit trait final resserré sous/après « 1^{f} » est un tiret court « – » et non un tiret long « — ».'
+collation_2026_12:
+- ligne: 1
+  avant: \sl{Sam. 3} – \hfill \sl{Fév. '17}
+  apres: \sl{Sam. 3} – \hfill \sl{Fev. '17}
+  justification: 'Zooms natif et contrasté (zoom HD) comparés à « Saint-Flour » (cl. 143 l. 16, zoom HD) : le trait épais au-dessus du « e » appartient en continuité directe à la boucle fermée en goutte qui termine la barre supérieure du « F » majuscule (ductus superposable à celui de « Flour », sans aucun « é »), et le crochet à droite est l''attaque courbe continue du « v ». Aucun accent aigu détaché ; erreur de collation_2026_11.'
+- ligne: 8
+  avant: '– Supplément pour m''etre declassé en 2^{e} : 1^{f} –'
+  apres: '– Supplément pour m''etre déclassé en 2^{e} : 1^{f} –'
+  justification: 'Zooms natif et contrasté (zoom HD, zoom HD) : un accent aigu en croissant vertical « ( » déporté d''environ 0,8 lettre à droite du premier « e » recoupe nettement le sommet du « c » (avec superposition d''encre violette bien visible sur le natif), sous un interligne vierge sous le tiret de la l. 7. Sa forme et sa taille sont jumelles de celles de l''accent aigu final du même mot « déclassé » ainsi que de « Délicieuse » (cl. 139 l. 15).'

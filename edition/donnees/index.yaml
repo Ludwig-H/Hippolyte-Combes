@@ -51,7 +51,7 @@ personnes:
   renvoi: Bonne-Maman (?)
 - id: backer
   nom: Backer (M\textsuperscript{me})
-  court: M\textsuperscript{me} Backer
+  court: M\textsuperscript{me}~Backer
   notice: a fourni repas et œufs ; lecture incertaine
   formes: []
   attestations:
@@ -60,7 +60,7 @@ personnes:
 - id: barbry
   nom: Barbry
   court: Barbry
-  notice: « propre » (propriétaire) chez qui Hippolyte Combes prend café et rhum le 20 août 1916, sans doute pas son logeur ; blanchisserie Barbry, sans doute à Sailly-sur-la-Lys
+  notice: «~propre~» (propriétaire) chez qui Hippolyte Combes prend café et rhum le 20~août 1916, sans doute pas son logeur ; blanchisserie Barbry, sans doute à Sailly-sur-la-Lys
   formes: []
   attestations:
   - - 17
@@ -79,7 +79,7 @@ personnes:
     - 8
 - id: bienaime
   nom: Bienaimé, Jules
-  court: M\textsuperscript{e} Bienaimé
+  court: M\textsuperscript{e}~Bienaimé
   notice: notaire à Toutencourt (1906--1933)
   formes: []
   attestations:
@@ -106,7 +106,7 @@ personnes:
 - id: bonne_maman
   nom: Bonne-Maman (?)
   court: B. Mm
-  notice: «~B. Mm~», peut-être M\textsuperscript{me} Calmels, mère de Marguerite ; lecture incertaine
+  notice: «~B. Mm~», peut-être M\textsuperscript{me}~Calmels, mère de Marguerite ; lecture incertaine
   formes: []
   attestations:
   - - 60
@@ -145,7 +145,7 @@ personnes:
     - 8
 - id: calmels_mlle
   nom: Calmels (M\textsuperscript{lle})
-  court: M\textsuperscript{lle} Calmels
+  court: M\textsuperscript{lle}~Calmels
   notice: défunte de la famille Calmels (messe anniversaire) ; peut-être Anne Calmels, sœur du D\textsuperscript{r} Gabriel Calmels
   formes: []
   attestations:
@@ -279,7 +279,7 @@ personnes:
     - 10
 - id: calmels_mme
   nom: Calmels, Valentine, née Cartairade
-  court: M\textsuperscript{me} Calmels
+  court: M\textsuperscript{me}~Calmels
   notice: mère de Marguerite ; «~Mme C\textsuperscript{h}~» (f.~28~r\textsuperscript{o}) et «~Mme Cl~» (f.~30~v\textsuperscript{o}), lecture et identification incertaines
   formes: []
   attestations:
@@ -318,13 +318,13 @@ personnes:
   - - 151
     - 13
 - id: xr_mme_ch_cl
-  nom: C\textsuperscript{h}, C\textsuperscript{l} (M\textsuperscript{me})
+  nom: C\textsuperscript{h}, Cl (M\textsuperscript{me})
   formes: []
   attestations: []
-  renvoi: Calmels, Valentine
+  renvoi: Calmels, Valentine, née Cartairade
 - id: cliquennois
   nom: Cliquennois (M\textsuperscript{me})
-  court: M\textsuperscript{me} Cliquennois
+  court: M\textsuperscript{me}~Cliquennois
   notice: sans doute la logeuse d'Hippolyte Combes à La Croix-du-Bac (Steenwerck), août 1916
   formes: []
   attestations:
@@ -410,7 +410,7 @@ personnes:
     - 2
 - id: copin
   nom: Copin (M\textsuperscript{me})
-  court: M\textsuperscript{me} Copin
+  court: M\textsuperscript{me}~Copin
   notice: habitante de Beauquesne ; lecture incertaine (Capin ?)
   formes: []
   attestations:
@@ -447,9 +447,9 @@ personnes:
   - - 64
     - 13
 - id: crouzet_tante
-  nom: Crouzet (M\textsuperscript{me} Émile), née Calmels
+  nom: Crouzet (M\textsuperscript{me}~Émile), née Calmels
   court: tante
-  notice: «~tante~», sans doute Élisabeth Calmels, M\textsuperscript{me} Émile Crouzet, tante paternelle de Marguerite
+  notice: «~tante~», sans doute Élisabeth Calmels, M\textsuperscript{me}~Émile Crouzet, tante paternelle de Marguerite
   formes: []
   attestations:
   - - 133
@@ -488,7 +488,7 @@ personnes:
     - 9
 - id: cuisinier
   nom: Cuisinier (M\textsuperscript{me})
-  court: M\textsuperscript{me} Cuisinier
+  court: M\textsuperscript{me}~Cuisinier
   notice: fermière à Louvencourt
   formes: []
   attestations:
@@ -554,7 +554,7 @@ personnes:
     - 13
 - id: delille
   nom: Delille (M\textsuperscript{me})
-  court: M\textsuperscript{me} Delille
+  court: M\textsuperscript{me}~Delille
   notice: employée au guichet (de la poste ?) à Acheux
   formes: []
   attestations:
@@ -606,7 +606,7 @@ personnes:
   renvoi: Denis (famille)
 - id: donse
   nom: Donse (M\textsuperscript{me})
-  court: M\textsuperscript{me} Donse
+  court: M\textsuperscript{me}~Donse
   notice: logeuse d'Hippolyte Combes à Lynde ; lecture incertaine (Donze, Douse ?)
   formes: []
   attestations:
@@ -630,7 +630,7 @@ personnes:
     - 7
 - id: duchateau
   nom: Duchâteau (M.)
-  court: M. Duchâteau
+  court: M.~Duchâteau
   notice: habitant d'Albert, père de Victor
   formes: []
   attestations:
@@ -639,7 +639,7 @@ personnes:
 - id: duchateau_victor
   nom: Duchâteau, Victor
   court: Victor Duchâteau
-  notice: fils aîné de M. Duchâteau, maréchal des logis dans l'artillerie belge
+  notice: fils aîné de M.~Duchâteau, maréchal des logis dans l'artillerie belge
   formes: []
   attestations:
   - - 87
@@ -658,7 +658,7 @@ personnes:
   nom: Émile (oncle)
   formes: []
   attestations: []
-  renvoi: Crouzet, Émile
+  renvoi: Crouzet, Émile (oncle)
 - id: evar
   nom: Evar
   court: Evar
@@ -671,7 +671,7 @@ personnes:
     - 8
 - id: faure_mme
   nom: Faure (M\textsuperscript{me})
-  court: M\textsuperscript{me} Faure
+  court: M\textsuperscript{me}~Faure
   notice: à Neuilly-sur-Seine, rue d'Armenonville ; sans doute Marguerite Barnerot (1874--1954), veuve de Camille Faure
   formes: []
   attestations:
@@ -680,7 +680,7 @@ personnes:
 - id: faure_andre
   nom: Faure, André
   court: André Faure
-  notice: fils de M\textsuperscript{me} Faure, préparant Polytechnique
+  notice: fils de M\textsuperscript{me}~Faure, préparant Polytechnique
   formes: []
   attestations:
   - - 131
@@ -688,7 +688,7 @@ personnes:
 - id: faure_germaine
   nom: Faure, Germaine
   court: Germaine Faure
-  notice: fille de M\textsuperscript{me} Faure (?)
+  notice: fille de M\textsuperscript{me}~Faure (?)
   formes: []
   attestations:
   - - 131
@@ -696,7 +696,7 @@ personnes:
 - id: faure_henri
   nom: Faure, Henri
   court: Henri Faure
-  notice: fils de M\textsuperscript{me} Faure, aspirant
+  notice: fils de M\textsuperscript{me}~Faure, aspirant
   formes: []
   attestations:
   - - 131
@@ -704,7 +704,7 @@ personnes:
 - id: faure_marcel
   nom: Faure, Marcel
   court: Marcel Faure
-  notice: fils de M\textsuperscript{me} Faure ; sans doute Marcel Faure (1906--1999), futur compagnon de la Libération
+  notice: fils de M\textsuperscript{me}~Faure ; sans doute Marcel Faure (1906--1999), futur compagnon de la Libération
   formes: []
   attestations:
   - - 131
@@ -735,7 +735,7 @@ personnes:
 - id: flutre_fils
   nom: Flutre, Louis-Fernand ?
   court: le fils Flutre
-  notice: «~le fils~» de M. et M\textsuperscript{me} Flutre, élève de l'École normale supérieure (1892--1978)
+  notice: «~le fils~» de M. et M\textsuperscript{me}~Flutre, élève de l'École normale supérieure (1892--1978)
   formes: []
   attestations:
   - - 168
@@ -752,7 +752,7 @@ personnes:
   nom: Gaby
   formes: []
   attestations: []
-  renvoi: Vincens, Gabriel
+  renvoi: Vincens, Gabriel, dit Gaby (docteur)
 - id: xr_germaine
   nom: Germaine
   formes: []
@@ -784,11 +784,11 @@ personnes:
   nom: Grand ami (notre)
   formes: []
   attestations: []
-  renvoi: Adhémar de Cransac, Alfred d'
-- id: granger
-  nom: Granger (maréchal des logis)
-  court: Granger
-  notice: de la Mission militaire française à Toutencourt ; lecture incertaine (Grauger ?)
+  renvoi: Adhémar de Cransac, Alfred d' (le Père)
+- id: spanger
+  nom: Spanger (maréchal des logis)
+  court: Spanger
+  notice: de la Mission militaire française à Toutencourt ; lecture incertaine (Spauger, Spranger ?)
   formes: []
   attestations:
   - - 163
@@ -818,7 +818,7 @@ personnes:
     - 11
 - id: guerle
   nom: Guerle (M\textsuperscript{me})
-  court: M\textsuperscript{me} Guerle
+  court: M\textsuperscript{me}~Guerle
   notice: propriétaire d'une grange où Hippolyte Combes passe la matinée du 4~décembre 1916
   formes: []
   attestations:
@@ -826,7 +826,7 @@ personnes:
     - 20
 - id: guetin
   nom: Guetin (M.)
-  court: M. Guetin
+  court: M.~Guetin
   notice: commerçant à Bailleul ; lecture incertaine
   formes: []
   attestations:
@@ -834,7 +834,7 @@ personnes:
     - 16
 - id: guibet
   nom: Guibet (M.)
-  court: M. Guibet
+  court: M.~Guibet
   notice: habitant de Raincheval
   formes: []
   attestations:
@@ -844,7 +844,7 @@ personnes:
     - 16
 - id: guilhem
   nom: Guilhem (M\textsuperscript{lle})
-  court: M\textsuperscript{lle} Guilhem
+  court: M\textsuperscript{lle}~Guilhem
   notice: propriétaire de l'appartement d'Hippolyte Combes à Toulouse
   formes: []
   attestations:
@@ -899,7 +899,7 @@ personnes:
 - id: houtteman
   nom: Houtteman (M. et M\textsuperscript{me})
   court: Houtteman
-  notice: fermiers belges de la ferme de Belle-Église, à Arquèves ; lecture incertaine
+  notice: fermiers belges de la ferme de Belle-Église, à Arquèves (lecture assurée au f.~85~v\textsuperscript{o})
   formes: []
   attestations:
   - - 108
@@ -954,7 +954,7 @@ personnes:
   nom: Jean
   formes: []
   attestations: []
-  renvoi: Crouzet, Jean
+  renvoi: Crouzet, Jean (abbé) ?
 - id: jessie
   nom: Jessie
   court: Jessie
@@ -968,14 +968,6 @@ personnes:
   formes: []
   attestations: []
   renvoi: Combes, Joséphine
-- id: kouine
-  nom: Kouine (?)
-  court: Kouine
-  notice: surnom dans une lettre écrite aux Andelys ; lecture incertaine
-  formes: []
-  attestations: []
-  refs_extra:
-  - annexe, p.~\pageref{annexe:doc5-kouine}
 - id: labarthe
   nom: Labarthe (M\textsuperscript{me} de)
   court: M\textsuperscript{me} de Labarthe
@@ -1014,7 +1006,7 @@ personnes:
     - 12
 - id: laudet
   nom: Laudet (M\textsuperscript{me})
-  court: M\textsuperscript{me} Laudet
+  court: M\textsuperscript{me}~Laudet
   notice: Toulousaine ; lecture incertaine (Lamolet ?)
   formes: []
   attestations:
@@ -1038,7 +1030,7 @@ personnes:
     - 6
 - id: lefevre
   nom: Lefèvre (M.)
-  court: M. Lefèvre
+  court: M.~Lefèvre
   notice: rencontré à Toutencourt
   formes: []
   attestations:
@@ -1116,7 +1108,7 @@ personnes:
 - id: louise
   nom: Louise
   court: Louise
-  notice: de Pierregot, proche de M\textsuperscript{me} Miquel
+  notice: de Pierregot, proche de M\textsuperscript{me}~Miquel
   formes: []
   attestations:
   - - 183
@@ -1133,12 +1125,12 @@ personnes:
   nom: Lupin (adjudant)
   formes: []
   attestations: []
-  renvoi: Lépin ou Lupin
+  renvoi: Lépin ou Lupin (adjudant)
 - id: xr_madeleine
   nom: Madeleine
   formes: []
   attestations: []
-  renvoi: Vincens, Madeleine
+  renvoi: Vincens, Madeleine, née Calmels ?
 - id: maeterlinck
   nom: Maeterlinck, Maurice
   court: Maeterlinck
@@ -1235,7 +1227,7 @@ personnes:
   nom: Mère
   formes: []
   attestations: []
-  renvoi: Calmels, Valentine ; Combes (mère d'Hippolyte)
+  renvoi: Calmels, Valentine, née Cartairade
 - id: michel
   nom: Michel (lieutenant)
   court: Michel
@@ -1248,10 +1240,10 @@ personnes:
   nom: Mimi
   formes: []
   attestations: []
-  renvoi: Calmels, Anne-Marie
+  renvoi: Calmels, Anne-Marie, dite Mimi
 - id: miquel
   nom: Miquel (M\textsuperscript{me})
-  court: M\textsuperscript{me} Miquel
+  court: M\textsuperscript{me}~Miquel
   notice: habitante de Pierregot ; lecture incertaine (Mignot ?)
   formes: []
   attestations:
@@ -1301,7 +1293,7 @@ personnes:
   nom: Oncle
   formes: []
   attestations: []
-  renvoi: Crouzet, Émile ; Layral, Charles
+  renvoi: Crouzet, Émile (oncle) ; Layral, Charles (oncle)
 - id: panton
   nom: Pant (capitaine)
   court: Pant
@@ -1325,7 +1317,7 @@ personnes:
   nom: Parents (de Marguerite)
   formes: []
   attestations: []
-  renvoi: Calmels, Gabriel ; Calmels, Valentine
+  renvoi: Calmels, Gabriel (docteur) ; Calmels, Valentine, née Cartairade
 - id: perlounette
   nom: Perlounette
   court: Perlounette
@@ -1383,7 +1375,7 @@ personnes:
   renvoi: Pizzi (lieutenant)
 - id: renard
   nom: Renard (M.)
-  court: M. Renard
+  court: M.~Renard
   notice: habitant d'Auxi-le-Château, collectionneur d'objets d'art
   formes: []
   attestations:
@@ -1401,7 +1393,7 @@ personnes:
     - 10
 - id: romert
   nom: Romert (M.)
-  court: M. Romert
+  court: M.~Romert
   notice: habitant d'Auxi-le-Château ; lecture incertaine (Romart, Rouart ?)
   formes: []
   attestations:
@@ -1435,7 +1427,7 @@ personnes:
     - 15
 - id: spagnol
   nom: Spagnol (M\textsuperscript{me})
-  court: M\textsuperscript{me} Spagnol
+  court: M\textsuperscript{me}~Spagnol
   notice: de Nice, sans doute expéditrice de fleurs
   formes: []
   attestations:
@@ -1447,7 +1439,7 @@ personnes:
   nom: Sœurs
   formes: []
   attestations: []
-  renvoi: Combes (sœurs d'Hippolyte) ; Vincens, Madeleine
+  renvoi: Combes (sœurs d'Hippolyte) ; Vincens, Madeleine, née Calmels ?
 - id: tait
   nom: Tait (\textit{quartermaster-serjeant})
   court: Tait
@@ -1460,7 +1452,7 @@ personnes:
   nom: Tante
   formes: []
   attestations: []
-  renvoi: Crouzet (M\textsuperscript{me} Émile) ; Layral, Thérèse
+  renvoi: Crouzet (M\textsuperscript{me}~Émile), née Calmels ; Layral, Thérèse, née Cartairade (tante)
 - id: terrier
   nom: Terrier
   court: Terrier
@@ -1469,10 +1461,10 @@ personnes:
   attestations:
   - - 7
     - 21
-- id: testet
-  nom: Testet, Henri
-  court: Testet
-  notice: commerçant (pâtissier ?) à Toulouse ; lecture incertaine
+- id: testex
+  nom: Testex, Henry
+  court: Testex
+  notice: commerçant (pâtissier ?) à Toulouse ; lecture incertaine (Tester ? Henri ?)
   formes: []
   attestations:
   - - 136
@@ -1497,7 +1489,7 @@ personnes:
   nom: Thérèse (tante)
   formes: []
   attestations: []
-  renvoi: Layral, Thérèse
+  renvoi: Layral, Thérèse, née Cartairade (tante)
 - id: trefton
   nom: Trefton (capitaine)
   court: Trefton
@@ -1518,30 +1510,32 @@ personnes:
     - 9
   - - 166
     - 21
-- id: vali
-  nom: Vali (M. et M\textsuperscript{me})
-  court: Vali
-  notice: châtelains de Martinsart ; lecture incertaine (Vahi, Valin ?)
+- id: vasse
+  nom: Vasse [Vasset] (M. et M\textsuperscript{me})
+  court: Vasse [Vasset]
+  notice: châtelains de Martinsart ; lecture incertaine (Vali, Vahi ?), probablement la famille Chevy-Vasset (AD Somme, 10~R~853)
   formes: []
   attestations:
   - - 104
     - 5
 - id: vauchel
   nom: Vauchel (M\textsuperscript{me})
-  court: M\textsuperscript{me} Vauchel
+  court: M\textsuperscript{me}~Vauchel
   notice: propriétaire d'une ferme voisine du cantonnement
   formes: []
   attestations:
   - - 37
     - 7
 - id: veuve_barlette
-  nom: V\textsuperscript{e} — (M\textsuperscript{me})
-  court: M\textsuperscript{me} V\textsuperscript{e} —
+  nom: V\textsuperscript{ve} — (M\textsuperscript{me})
+  court: M\textsuperscript{me}~V\textsuperscript{ve} —
   notice: logeuse d'Hippolyte Combes près de Barlette, nom laissé en blanc
   formes: []
   attestations:
   - - 67
     - 10
+  - - 68
+    - 12
 - id: xr_victor
   nom: Victor
   formes: []
@@ -1674,6 +1668,8 @@ personnes:
     - 17
   - - 160
     - 3
+  - - 162
+    - 16
   - - 163
     - 6
   - - 164
@@ -1819,8 +1815,10 @@ lieux:
   attestations:
   - - 43
     - 5
-  - - 101
-    - 15
+  - - 46
+    - 9
+  - - 49
+    - 17
 - id: achiet_le_petit
   nom: Achiet-le-Petit (Pas-de-Calais)
   court: Achiet-le-Petit
@@ -1897,6 +1895,10 @@ lieux:
     - 7
   - - 83
     - 6
+  - - 86
+    - 19
+  - - 87
+    - 14
   - - 169
     - 7
 - id: albert_briqueteries
@@ -2278,6 +2280,8 @@ lieux:
     - 18
   - - 167
     - 11
+  - - 168
+    - 24
   - - 183
     - 16
 - id: beaudricourt
@@ -2428,8 +2432,6 @@ lieux:
     - 2
   - - 121
     - 5
-  - - 168
-    - 24
 - id: bethune
   nom: Béthune (Pas-de-Calais)
   court: Béthune
@@ -2767,6 +2769,14 @@ lieux:
     - 7
   - - 110
     - 11
+- id: englebelmer_chateau
+  nom: Englebelmer, château
+  court: château d'Englebelmer
+  sans_loci: true
+  formes: []
+  attestations:
+  - - 101
+    - 15
 - id: erquinghem
   nom: Erquinghem-Lys (Nord)
   court: Erquinghem-Lys
@@ -3253,7 +3263,7 @@ lieux:
 - id: louvencourt_cuisinier
   nom: Louvencourt, ferme Cuisinier
   court: ferme Cuisinier
-  notice: ferme de M\textsuperscript{me} Cuisinier
+  notice: ferme de M\textsuperscript{me}~Cuisinier
   formes: []
   attestations:
   - - 118
@@ -3335,6 +3345,8 @@ lieux:
   court: château de Martinsart
   formes: []
   attestations:
+  - - 104
+    - 5
   - - 150
     - 19
 - id: xr_matabiau
@@ -4043,6 +4055,8 @@ lieux:
     - 4
   - - 167
     - 16
+  - - 175
+    - 20
 - id: raincheval_chateau
   nom: Raincheval, château
   court: château de Raincheval
@@ -4052,8 +4066,6 @@ lieux:
     - 17
   - - 44
     - 10
-  - - 46
-    - 9
   - - 47
     - 9
 - id: rainneville

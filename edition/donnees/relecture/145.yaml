@@ -153,3 +153,16 @@ collation_2026_11:
   avant: 2\inc{e} cl., un \inc{tas de}
   apres: En 1^{e} cl., av bp de
   justification: 'lecture certaine : « En 1^{e} cl., av bp de » (en première classe, avec beaucoup de)'
+collation_2026_12:
+- ligne: 4
+  avant: Après-midi, soleil brillé un peu. Rayons de +
+  apres: Après-midi, soleil brille un peu. Rayons de +
+  justification: Zooms natif et contrasté. Seul le petit tiret horizontal du point du « i » (entre « i » et le premier « l ») surplombe « brille ». La marque courbe à droite du second « l » est sans ambiguïté le pied en crochet inférieur du long jambage descendant du « p » de « par » (l. 3), en continuité parfaite avec cette haste ; le blanc au-dessus et à droite du « e » final est entièrement vierge.
+- ligne: 9
+  avant: A Paris, vers 6^{H} 30 s. –
+  apres: A Paris, vers 6^{H} 30 s –
+  justification: Zooms natif et contrasté. Après « 6^{H} 30 » et le « s » en « ʌ », l'espace jusqu'au tiret court « – » est 100 % vierge de tout point abréviatif (en contraste direct avec le point rond bien appuyé visible après « 5^{H} 50 s. » à la l. 7 sur la même image).
+- ligne: 13
+  avant: soldats, fort curieux à observer & \inc{à}
+  apres: soldats, fort curieux à observer & à
+  justification: Zooms HD natif et contrasté. Le trait supérieur qui avait troublé la lecture est clairement le jambage descendant du « p » de « bp » (l. 12), séparé du mot inférieur par un filet de papier blanc. Dessous se lit nettement un « a » ouvert (identique au « a » de « à observer » sur la même ligne) dont le délié final remonte rejoindre un accent grave appuyé en crochet-tiret « ╰— » (même ductus que « à observer »). La lecture « à » est assurée par le tracé et la syntaxe (« à observer & à ecouter. »).

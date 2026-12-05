@@ -182,3 +182,16 @@ collation_2026_11:
   avant: arret
   apres: arrêt
   justification: accent circonflexe tracé sur « arrêt »
+collation_2026_12:
+- ligne: 7
+  avant: heures. Me retire ds ma
+  apres: heures. me retire ds ma
+  justification: 'Zooms 2× natif et contrasté sur la l. 7, confrontés à « Même » (l. 2) : l''initiale de « me » présente trois jambages bas strictement au module minuscule (même hauteur que le « e » qui suit, identiques à « mes » et « ma » sur la même ligne et « mon » l. 8), sans aucune parenté avec le grand M majuscule de « Même » (l. 2). Initiale minuscule « me » indubitable.'
+- ligne: 19
+  avant: obus. Long arrêt devant eglise.
+  apres: obus. Long arret devant eglise.
+  justification: 'Zooms 2× natif et contrasté sur « arret devant » : sur-correction avérée de collation_2026_11. L''interligne au-dessus de « a-r-r-e » est entièrement vierge ; un seul trait continu barre horizontalement la hampe du « t », attaqué à gauche par un petit crochet d''entrée « ╰─ » qui traverse la hampe et se prolonge à droite — tracé rigoureusement identique à la barre du « t » de « devant » immédiatement à droite (sans circonflexe) et de « habilement » (084 l. 10). Aucun accent circonflexe n''est tracé : « arret ».'
+- ligne: 20
+  avant: \ind Journée & nuit entt calmes. Aucune \trait
+  apres: \ind Journée & nuit ent^{t} calmes. Aucune \trait
+  justification: 'Zooms 2× natif et contrasté avec grille de mesure sur la l. 20, confrontés à « absol^{t} » (l. 4 du même feuillet) : après « e-n-t » posés sur la ligne de base avec « nuit » et « calmes » (y≈275–280, œil≈68 px), le trait de liaison remonte obliquement vers un second « t » barré haut dont le pied s''arrête à y=248 (~0,44 œil au-dessus de la ligne de base) et dont le sommet dépasse nettement le premier « t » (y=132 vs 152, +20 px). Parfaitement conforme au critère de suscription déjà validé par l''audit sur « absol^{t} » (l. 4 : pied à ~0,49 œil, tête plus haute). Suscription « ent^{t} » confirmée.'

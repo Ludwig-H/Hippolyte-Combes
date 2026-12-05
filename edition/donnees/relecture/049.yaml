@@ -142,3 +142,8 @@ collation_2026_11:
   avant: étoilée —
   apres: etoilée —
   justification: aucun accent aigu sur l'initiale de « etoilée »
+collation_2026_12:
+- ligne: 20
+  avant: Magnifique nuit etoilée —
+  apres: Magnifique nuit etoilee —
+  justification: Sur les zooms brut et rehaussé, le crochet en U en tête du « t » est la barre de « t » (même ductus que « nuit » à gauche et « devant » l. 16), confirmant l'absence d'accent initial ; quant à la finale « -lee », tout l'interligne au-dessus et à droite jusqu'au tiret « — » est rigoureusement vierge, sans aucune trace d'accent aigu sur le second « e » (« etoilee »).

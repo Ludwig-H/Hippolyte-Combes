@@ -110,3 +110,12 @@ collation_2026_11:
   avant: cooking semaine dernière et
   apres: cooking semaine derniere et
   justification: 'Au zoom pleine résolution [0.02 0.75 0.99 0.92], le papier au-dessus de « -niere » dans « derniere » (tant entre les deux hampes descendantes des « p » de « propri » l. 10 qu''à droite de la seconde) est entièrement vierge : aucun accent grave n''est tracé.'
+collation_2026_12:
+- ligne: 2
+  avant: Toute matinée et 1 peu
+  apres: Toute matinee et 1 peu
+  justification: 'Sur les zooms brut et contrasté, dans l''espace blanc entre « m-a-t-i-n-e-e » et le soulignement de « ma – Assomptn. » (l. 1), ne figure qu''un unique tout petit point rond au-dessus de la finale e-e, typique du point du i déporté à droite (cf. « envie » l. 4 et « matinee » en 014 l. 3 déjà corrigé pour la même raison ; aucun autre point pour le i). Par contraste, les accents aigus de la page (« ondées » juste dessous, « détrempées », « Resté ») sont de grands croissants ou barres bien marqués : aucun accent aigu n''est tracé ici.'
+- ligne: 10
+  avant: \ind — donné à ma propri pour
+  apres: \ind — donné à ma propri, pour
+  justification: Sur les zooms brut et contrasté, un trait oblique net et bien encré, conforme aux virgules de la page, est tracé sur la ligne de base entre le délié final de « propri » et « pour » ; son extrémité inférieure affleure seulement le haut de l'arche fermée du « 2 » bouclé de la l. 11 (avec un net décrochement, le « 2 » ne portant jamais de haste supérieure).

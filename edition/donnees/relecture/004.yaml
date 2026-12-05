@@ -152,3 +152,20 @@ collation_2026_11:
   avant: boite
   apres: boîte
   justification: accent circonflexe nettement tracé au-dessus de « boîte »
+collation_2026_12:
+- ligne: 1
+  avant: \sl{27 J}
+  apres: \sl{27 J.}
+  justification: 'Zoom natif et contrasté (zoom HD) : un gros point rond à l''encre violette est indubitablement posé juste à droite du « J », au-dessus du trait de soulignement ; il est entièrement distinct du point du « i » d''« Aussitot » (l. 2), lui aussi bien visible plus bas et plus à droite, sous le trait de soulignement.'
+- ligne: 2
+  avant: Aussitot après breakfast,
+  apres: \ind Aussitot après breakfast,
+  justification: 'Zoom marge gauche l. 1-9 (zoom HD) : la l. 2 (« Aussitot ») débute en retrait très franc sous l''extrémité droite du soulignement de « 27 J. » (vers x ≈ 0,145 contre x ≈ 0,02-0,03 pour les l. 3 à 9), alinéa d''ouverture pleinement comparable aux `\ind` balisés sur les feuillets voisins.'
+- ligne: 4
+  avant: saturé de mélancolie.
+  apres: saturé de melancolie.
+  justification: 'Zoom natif et contrasté (zoom HD) : tout l''interligne entre « Renescure » (l. 3) et « m-e-l-a-n-c-o-l » (l. 4) est rigoureusement vierge ; seul le point du « i » final (et le point final après le mot) est encré, par opposition nette aux accents très appuyés de « saturé » (même ligne) et de « très intéressant » (l. 5).'
+- ligne: 17
+  avant: désert funebre.
+  apres: désert funebre...
+  justification: 'Zoom natif et contrasté (zoom HD) : après « funebre », trois points ronds d''encre violette foncée, alignés parallèlement au filet et régulièrement espacés au-dessus de celui-ci, forment indubitablement des points de suspension « ... ». Aucun « i » ne se trouve en regard sur la l. 16 (« Temps de ») ni sur la l. 18 (« Renescure : boîte de », dont le « î » porte un circonflexe horizontal sous le filet).'

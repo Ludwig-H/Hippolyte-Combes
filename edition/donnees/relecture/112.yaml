@@ -243,3 +243,36 @@ collation_2026_11:
   avant: gdes apprehensions
   apres: g^{des} appréhensions
   justification: « des » suscrit et accent aigu sur « appréhensions »
+collation_2026_12:
+- ligne: 1
+  avant: \sl{22 Ven.} \hfill \sl{Dec 1916}
+  apres: \sl{22 Ven.} \hfill Dec \sl{1916}
+  justification: 'Vérifié sur zoom rehaussé et bande HD : le trait de soulignement commence à x ≈ 0,71 (nettement à droite de « Dec », qui s''arrête à x ≈ 0,70) et court jusqu''à x ≈ 0,86 exactement sous le millésime « 1916 » ; sous « Dec » le papier est entièrement vierge. Conforme aux clichés voisins 109, 110 et 111.'
+- ligne: 2
+  avant: Degel rapide. Routes, très
+  apres: \ind Degel rapide. Routes, très
+  justification: 'Vérifié sur zoom marge gauche et bande HD : « Degel » est très nettement en retrait (x ≈ 0,11, sous « Ven. » et au-dessus de « -ai- » de « mauvaises » l. 3), face à x ≈ 0,025–0,055 pour les autres lignes non alinéées de la moitié supérieure (« 22 Ven. », « mauvaises. », « Fait », « Lealvillers. », « Soir », « Lettre », « Regrets »). Alinéa d''ouverture d''entrée indiscutable.'
+- ligne: 5
+  avant: Fait reparer lorgnon par horloger à
+  apres: Fait réparer lorgnon par horloger à
+  justification: 'Vérifié sur zooms 2× et 4× natif/rehaussé et test témoin sur les 17 autres « p » non précédés de « é » de la page (« rapide », « Après-midi », « Rubempré », « par », « bp », « pour », « passe », « appréhensions », « temps », « propos », « reporter », « Depuis », « rupture ») : un accent aigu épais en croissant courbe (« \ ») coiffe nettement le sommet gauche de la haste du « p » (décalé de 0,5 lettre à droite du « e », la pointe droite du « p » dépassant au-delà), trait totalement absent des 17 « p » témoins (dont « Depuis » et « reporter » en « e-p » sans accent). Accent indubitable.'
+- ligne: 10
+  avant: Lettre de M^{te} m'a
+  apres: Lettre de M^{te}, m'a
+  justification: 'Vérifié sur zooms natif et rehaussé : une longue virgule quasi verticale nettement encrée s''insère entre « M^{te} » et « m''a », entièrement détachée par un espace blanc net à la fois de la ligne supérieure (« 20c. ») et de la hampe du « p » de « passé » (l. 11) qui lui est parallèle juste à droite ; tracé identique à la virgule après « matinée, » (l. 3). Virgule indubitable.'
+- ligne: 10
+  avant: déplu. Très affecté
+  apres: déplu. Très affecte
+  justification: 'Double contrôle sur zooms 2× et 4× natif/rehaussé : (1) RÉFUTATION sur « déplu » : un croissant courbe oblique (« \ ») identique point pour point à l''accent aigu de « réparer » (l. 5) et à celui d''« appréhensions » (l. 11, visible 1 cm plus bas dans le même cadre) se détache vers le haut-gauche au sommet de la haste du « p » (déporté de 0,5 lettre à droite du « e »), alors qu''aucun des 17 « p » non précédés de « é » de la page (« Depuis », « reporter », « rapide », « Rubempré », « par », « bp », « pour », « passé », etc.) ne possède un tel croissant — collation_2026_11 avait donc raison sur « déplu ». (2) CONFIRMATION sur « affecte » : le papier au-dessus de « a-f-f-e-c-t-e » et à droite jusqu''au bord est intégralement blanc. Seule la correction « Très affecté » -> « Très affecte » est retenue.'
+- ligne: 21
+  avant: Depuis 2 jours, déprimé et très triste, à
+  apres: \ind Depuis 2 jours, déprimé et très triste, à
+  justification: 'Vérifié sur zoom marge gauche et bande HD : « Depuis » ouvre un nouveau paragraphe en retrait franc (x ≈ 0,09, sous le « F » de « French » et au-dessus de « suite » l. 22), contre x ≈ 0,04–0,055 pour les lignes encadrantes (« Très » l. 19, « à » l. 20, « la » l. 22, « rupture » l. 23). Alinéa \ind confirmé (en maintenant « déprimé » avec accent conformément au rejet de batch_19_17).'
+- ligne: 22
+  avant: la suite lettre de M^{te} du 17 ct — — velleités de
+  apres: la suite lettre de Mte du 17 ct — — velleités de
+  justification: 'Vérifié sur zooms natif et rehaussé : dans « Mte », le « t » (haste de plein module à longue barre) et le « e » reposent rigoureusement sur la même ligne de base que « de », les trois jambages de « M » et « du », au module exact des minuscules voisines (par contraste immédiat avec le vrai exposant « M^{te} » de la l. 10 et « p^{les} » de la l. 24). Aucune suscription.'
+- ligne: 23
+  avant: rupture — g^{des} appréhensions pour l'avenir
+  apres: rupture — gdes appréhensions pour l'avenir
+  justification: 'Vérifié sur zooms natif et rehaussé et contrôle géométrique à grille horizontale sur toute la l. 23 : la ligne monte légèrement de gauche à droite (« rupture » sur grille 12, « gdes » sur 10,5, « appréhensions » de 11 à 9,5, « pour » sur 10, « l''avenir » sur 9). La base du « d » de « gdes » est exactement au même niveau (grille 10,5) que le bas de la panse ovale du « g », et « d-e-s » sont tracés en plein module de minuscules sur la ligne de base, sans aucune surélévation (contrairement à la vraie suscription « p^{les} » juste au-dessous l. 24). La mise en exposant ajoutée par collation_2026_11 est une illusion d''optique due au jambage descendant du « g » et à la pente de la ligne.'

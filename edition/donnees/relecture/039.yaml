@@ -172,3 +172,12 @@ collation_2026_11:
   avant: et le soir
   apres: et le soir.
   justification: Point rond noir très net à droite de « soir » (au-dessus de « sur » de la l. 21, où ne figure aucun i).
+collation_2026_12:
+- ligne: 4
+  avant: Très lente chevauchée , arrets frequents
+  apres: Très lente chevauchée , arrêts frequents
+  justification: 'Zooms 2x/3x natif et contrasté comparés à « s''arrêter » (033 l. 16), « pâture » (038 l. 10) et « Arrêt » (041 l. 11) : la haste du t porte deux traits nettement distincts — à mi-hauteur la barre horizontale droite du t (prolongée sur le s), et au sommet un épais crochet concave ◡ débordant à gauche au-dessus du e, rigoureusement identique au circonflexe autographe d''Hippolyte Combes dans les trois parallèles. Sur-correction avérée de collation_2026_11 ; « frequents » reste bien sans accent.'
+- ligne: 14
+  avant: Cantonnés ds g^{de} ferme , à l'\inc{extr^{te}} du
+  apres: Cantonnés ds g^{de} ferme , à l'\inc{ext^{te}} du
+  justification: 'Zooms 2x/3x natifs et contrastés comparés à « exc^{te} » (042 l. 2) et au doublet d''« extrémité » en 042 l. 20 : après l'', e (boucle serrée) et x, deux hautes hastes parallèles de t se succèdent immédiatement sans aucun r intercalaire entre elles (la barre du premier t traverse directement le mince espace jusqu''à la seconde haste surélevée ^{t} suivie de la boucle ronde de ^{e}, exactement comme ^{te} dans « exc^{te} » 042 l. 2 et le doublet de 042 l. 20). Le r ajouté par collation_2026_11 ne correspond à aucun tracé sur le scan ; le balisage \inc{} reste maintenu.'

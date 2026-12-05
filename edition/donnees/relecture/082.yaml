@@ -121,3 +121,12 @@ collation_2026_11:
   avant: la long rues
   apres: le long rues
   justification: « le » écrit avec petite boucle d'e, non « la »
+collation_2026_12:
+- ligne: 3
+  avant: Ds la journée, soleil rechauffé 1 peu température
+  apres: Ds la journée, soleil réchauffé 1 peu température
+  justification: 'Confirmé sur zoom HD ×3 natif [0.50 0.085 0.72 0.155] et contrasté [0.48 0.07 0.78 0.17] : au-dessus du « c » (décalé d''une lettre à droite du premier « e »), un net croissant vertical « ( » s''élève jusqu''à mi-hauteur de hampe, dans l''espace blanc entre « gelé » et « fortement » (l. 2, dont le jambage du « f » descend plus à droite dans le « h »). Il est absent de tous les « c/ch » non précédés d''un « é » sur la même page (« chambre » l. 7 et 14, « achevé » l. 7, « lunch » l. 9) et rigoureusement identique de ductus à l''accent aigu en croissant de « température » sur la même ligne.'
+- ligne: 14
+  avant: le thé. Lu ds ma chambre \inc{&} puis resté
+  apres: le thé. Lu ds ma chambre, puis resté
+  justification: 'Confirmé sur zoom HD natif et contrasté [0.40 0.56 0.98 0.72] / [0.62 0.58 0.85 0.69] : aucune esperluette « & ». La boucle pointue à crochet sommital droit prise antérieurement pour un « & » est intégralement la boucle supérieure du « b » de « bas » à la l. 15 (strictement identique au « b » de « chambre » à gauche). Sur la l. 14 ne figure qu''une simple virgule oblique descendante « , » (identique à celles après « cuisinière, » et « en bas, » sur le même zoom) qui vient effleurer l''épaule supérieure gauche du « b ». Lecture indubitable, incertitude levée.'

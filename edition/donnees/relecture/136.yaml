@@ -220,3 +220,28 @@ collation_2026_11:
   avant: Télegramme
   apres: Télégramme
   justification: second accent aigu également tracé sur « Télégramme »
+collation_2026_12:
+- ligne: 10
+  avant: Évité troubler qq grandes précieuses
+  apres: Evité troubler qq grandes precieuses
+  justification: 'Zooms natif et contrasté (zoom HD, zoom HD) : 1° le « E » initial d''« Evité » est strictement identique au « E » cursif bouclé sans accent de « Ensemble » (cl. 136 l. 5) et « Evoqué » (cl. 135 l. 5), sans aucun trait aigu détaché ; 2° dans « precieuses », l''interligne au-dessus de « p-r-e » est vierge, la pointe montante devant « i » redescend jusqu''à la ligne de base comme corps de la lettre « c » (à l''opposé des croissants aigus flottants « ╰ » tracés par Combes sur cette même page dans « Visité » l. 7, « allées » l. 19 et « Télégramme » l. 21), et le seul signe diacritique est le point du « i ». Double ajout fautif de collation_2026_11 confirmé.'
+- ligne: 14
+  avant: \crochet{8}\ind Halles Victor Hugo
+  apres: \crochet{8}— Halles Victor Hugo
+  justification: 'Zooms natif et contrasté (zoom HD, zoom HD) : un long tiret horizontal appuyé « — » est indiscutablement tracé sous le bras supérieur du grand crochet ouvrant, exactement sur la ligne de base de « Halles » et nettement séparé au-dessus de « Petits » (l. 15), conforme aux emplois analogues du carnet (ex. cl. 134 l. 22 « \crochet{4}— Trams »).'
+- ligne: 16
+  avant: \fr{1}{2} l. beurre
+  apres: \fr{1}{2} beurre
+  justification: 'Zoom contrasté (zoom HD) confronté directement à « \fr{1}{2} beurre » (cl. 137 l. 20, zoom HD) et surtout à « Billet \fr{1}{2} pl. » (cl. 140 l. 9, zoom HD, où un « l. » pour « livre » est exclu) : dans les trois occurrences, Combes trace exactement le même « 2 » bouclé terminé à droite par un petit crochet remontant, sans aucune lettre « l » autonome, et le blanc devant « beurre » au cl. 136 l. 16 est totalement vierge de tout point abréviatif « . ». Erreur manifeste de collation_2026_11.'
+- ligne: 19
+  avant: \inc{Henri} \inc{Testet}
+  apres: \inc{Henry} \inc{Testex}
+  justification: 'Ultra-zooms natif et contrasté (zoom HD) : 1° le prénom s''achève par une grande boucle inférieure fermée plongeant nettement sous la ligne (« y » caractéristique, en contraste total avec « Henri » au cl. 131 l. 6, zoom HD, terminé par un simple « i » sur la ligne) ; maintenir « \inc{Henry} » avec « Henri » en apparat (un petit point subsiste au-dessus du « r ») est plus fidèle au ductus ; 2° dans le patronyme « T-e-s-t-e-x », la barre du « t » médian est décalée au-dessus du second « e » et la lettre finale est une croix « x » indubitable (trait épais descendant à droite recoupé par une diagonale fine montant à droite, superposable aux « x » de « aux » et « noix » immédiatement au-dessus l. 18), sans aucune haste ni barre de « t » final.'
+- ligne: 19
+  avant: 1^{f} 90. —
+  apres: 1 \inc{90}. —
+  justification: 'Ultra-zoom natif (zoom HD) : il n''existe matériellement que trois signes entre « : » et « . » (« 1 », un glyphe composite unique à crochet gauche, boucle ovale à droite et longue haste plongeante sous la ligne, puis « 0 »). Il est paléographiquement impossible d''y lire quatre caractères (« 1 », « ^{f} », « 9 », « 0 »), d''autant que tous les « ^{f} » de la page (l. 14, 16, 17, 18, 21) sont petits et suscrits. Erreur manifeste de collation_2026_11 ; le retour à « 1 \inc{90}. — » s''impose avec note d''apparat obligatoire.'
+- ligne: 19
+  avant: — chz
+  apres: — chez
+  justification: 'Ultra-zoom natif (zoom HD) : entre l''arche du « h » et la tête du « z » plongeant figure une grande boucle d''« e » ouverte, large et parfaitement formée (« chez » en toutes lettres), en contraste net avec l''abréviation « chz » sans boucle d''« e » au cl. 137 l. 10 (zoom HD). (Sous-chaîne non chevauchante avec batch_23_20 et batch_23_22 sur la même ligne 19.)'

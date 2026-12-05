@@ -2,25 +2,25 @@ cliche: 124
 fichier: 20251126_105945.jpg
 date: Mardi 16 – mercredi 17 janvier 1917
 mois: Janvier 1917
-lieux: Acheux-en-Amiénois, Bouzincourt, Senlis-le-Sec, Rubempré et Doullens (Somme) ; Auxi-le-Château (Pas-de-Calais)
+lieux: Acheux-en-Amiénois, Bouzincourt, Senlis-le-Sec, Rubempré, Hérissart, Toutencourt et Doullens (Somme) ; Auxi-le-Château (Pas-de-Calais)
 titre: Paille cherchée à Rubempré ; chez M. Renard à Auxi-le-Château ; neige puis dégel
 transcription: |
-  16 Mardi \hfill \sl{Janvier 1917}
+  16 Mardi \hfill — \sl{Janvier 1917}
   \ind Nuit, gelé très fort.
   Durant journée, ciel nuageux. Temps froid, mais \inc{sec}
   après-midi, course en auto (Sunbeam) à
   Bouzincourt Senlis & Rubempré. Ds ce dernier village
   allé de ferme en ferme, pour trouver paille
-  au retour, dévalé en vitesse coteaux pente
+  au retour, dévalé en vitesse \del{coteaux} pente
   Herissart à Toutencourt. Coteaux et champs
-  encore couverts neige : g^{des} & mornes étendues
-  blanches \trait
+  encore couverts neige : gdes & mornes étendues
+  blanches
   \ind[2] — C^{tes} ples : 35 c.
   \blanc{1}
   \filet
   17 \sl{Merc} Nuit neigé abond^{t}. Au réveil
   trouvé toits, jardins rues, tout blancs
-  \ind Tout le jour, en course Venu j-à
+  \ind Tout le jour, en course Venu jà
   Auxi-le-Château, chz M. Renard. Jusq'à Doullens
   plaines mornes. Au delà, région pittoresque,
   vergers, petits coteaux boisés
@@ -30,7 +30,7 @@ transcription: |
   acheté en 1858 au bagne de Toulon
   Matinée entière, neige fine \sl{tourmente} \ill
   oblique, sous les rafales \trait
-  Soir, température s'est radoucie consid^{t}
+  Soir, température s'est radoucie considt
   et dégel commencé —
 apparat:
 - ligne: 3
@@ -46,7 +46,7 @@ apparat:
   type: abreviation
   note: abondamment
 - ligne: 14
-  lemme: j-à
+  lemme: jà
   type: abreviation
   note: jusqu'à
 - ligne: 15
@@ -66,11 +66,11 @@ apparat:
   type: lecture
   note: mot coupé au bord de la page ; « de » ou « & » ?
 - ligne: 24
-  lemme: consid^{t}
+  lemme: considt
   type: abreviation
   note: considérablement
 historique: |
-  Le 16, la 18\textsuperscript{th} Division revient sur l'Ancre (Nichols 1922, p.~139) : le 7\textsuperscript{th} Bedfordshire a cantonné le 14 dans la « Rubempré Area » (JMO~7/Bedf, janv. 1917) et le 10\textsuperscript{th} Essex fait étape à Hérissart (Banks et Chell 1924, p.~172). La paille cherchée à Rubempré leur est sans doute destinée. Senlis-le-Sec abrite alors le QG du IV~Corps, auquel le II~Corps succède le 21~janvier (LLT). La Sunbeam est celle du major Levy (voir f.~58~r\textsuperscript{o}). M. Renard n'est pas identifié. Au bagne de Toulon (1748--1873), les forçats vendaient aux visiteurs des objets de paille, d'os, de bois (Wikipedia, « Bagne of Toulon »). Hippolyte Combes avait fait ses classes d'artilleur à Toulon du 21~mars au 3~mai 1915 : il les appelle « Six Semaines (de bagne) à Toulon » dans ses \textit{Feuillets de Route} (en annexe).
+  Le 16, la 18\textsuperscript{th} Division revient sur l'Ancre (Nichols 1922, p.~139) : le 7\textsuperscript{th} Bedfordshire a cantonné le 14 dans la « Rubempré Area » (JMO~7/Bedf, janv. 1917) et le 10\textsuperscript{th} Essex fait étape à Hérissart (Banks et Chell 1924, p.~172). La paille cherchée à Rubempré leur est sans doute destinée. Senlis-le-Sec abrite alors le QG du IV~Corps, auquel le II~Corps succède le 21~janvier (LLT). La Sunbeam est celle du major Levy (voir f.~58~r\textsuperscript{o}). M. Renard n'est pas identifié. Au bagne de Toulon (1748--1873), les forçats vendaient aux visiteurs des objets de paille, d'os, de bois (Wikipédia, « Bagne of Toulon »). Hippolyte Combes avait fait ses classes d'artilleur à Toulon du 21~mars au 3~mai 1915 : il les appelle « Six Semaines (de bagne) à Toulon » dans ses \textit{Feuillets de Route} (en annexe, p.~\pageref{annexe:doc6-ii}).
 sources:
 - Nichols, G. H. F., The 18th Division in the Great War, Édimbourg, Blackwood, 1922, p. 139.
 - Bedfordshire Archives, X550/8/1/1701, War Diary, 7th Bn Bedfordshire Regiment, janvier 1917.

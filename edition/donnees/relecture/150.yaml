@@ -168,3 +168,12 @@ collation_2026_11:
   avant: Soleil se leve, de + en + chaud
   apres: Soleil se lève, de + en + chaud
   justification: Un net accent grave oblique « \ » à l'encre violette est tracé isolément dans le blanc interlinéaire juste au-dessus de « -ev- » (entièrement détaché de « 2 cotes » à la l. 17). Accent autographe réel supprimé à tort lors d'un contrôle antérieur.
+collation_2026_12:
+- ligne: 10
+  avant: \sl{Sam. 10}.
+  apres: \sl{Sam. 10.}
+  justification: 'Sur les zooms HD natif et contrasté, le point final après « 10 » est nettement tracé à l''encre violette et l''épais trait de soulignement se poursuit sans interruption bien au-delà de ce point (jusqu''au-dessous de l''initiale de « Sur » l. 11) : le point est pleinement couvert par le soulignement.'
+- ligne: 14
+  avant: nuit & matinée, froid vif, très penetrant
+  apres: nuit & matinee, froid vif, très penetrant
+  justification: 'Sur les zooms HD, un seul diacritique apparaît au-dessus de « m-a-t-i-n-e-e » : un petit point rond identique aux points du « i » de « nuit » à gauche et du « j » de « toujrs » immédiatement au-dessous (également déporté à droite). La barre du « t » et le jambage descendant du « f » de « of » (l. 13) occupant l''espace au-dessus de « i-n », le point du « i » est décalé au-dessus du premier « e », et aucun trait d''accent aigu (comparer les traits nets sur « gelé » et « très » juste au-dessous) n''est tracé.'

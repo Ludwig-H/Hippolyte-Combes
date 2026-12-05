@@ -142,3 +142,16 @@ noms:
     ligne: 21
     identite: église Saint-Vaast de Bailleul
 source: contrôle
+collation_2026_12:
+- ligne: 2
+  avant: Matinée entière libre. Passé près de 2 h. assis
+  apres: matinée entière libre. Passé près de 2 h. assis
+  justification: 'Zooms natif et contrasté comparant « Me » (l. 1), « matinée » (l. 2), « midi » (l. 4), « 2m. » (l. 12) et « Même » (l. 13) (zoom HD, zoom HD) : l''initiale de « matinée » est formée de trois petits arceaux strictement au module de l''œil des minuscules (identiques à « midi » et « 2m. »), en contraste absolu avec les grands « M » majuscules de « Me » et « Même ».'
+- ligne: 8
+  avant: Au retour, me suis longt arrêté devant dentellières
+  apres: Au retour, me suis long^{t} arrêté devant dentellières
+  justification: 'Zooms natif et contrasté (zoom HD) : le « t » final de « long^{t} » est nettement réduit, détaché et suspendu au-dessus de la ligne de tête de « long » et d''« arrêté », avec du papier blanc franc sous son pied jusqu''à la ligne de base (contraste total avec le « t » de « devant » directement au-dessous).'
+- ligne: 11
+  avant: '\ind[2] — A Bailleul : ctes ples : 20c. – Chemise : \inc{1^{f} 75c}'
+  apres: '\ind[2] — A Bailleul : ctes ples : 20c. – Chemise : \inc{1^{f} 25c}'
+  justification: 'Zooms 4x-5x natif et contrasté comparés à « 20c » (même ligne), « 35c » (l. 12) et « 75c » (007 l. 17) (zoom HD, zoom HD) : à droite du deux-points « : », les centimes se lisent indubitablement « 25c » et non « 75c » — un « 2 » à petite boucle bas-gauche et pied horizontal rigoureusement identique au « 2 » de « 20c » (sans la tête ni la traverse médiane du « 7 » visible en 007 l. 17), suivi d''un « 5 » à haute boucle montante droite et longue diagonale plongeante gauche identique au « 5 » de « 35c » juste au-dessous, puis d''un « c » ouvert. La partie supérieure tassée au-dessus du deux-points restant incertaine (1^{f} ou 2^{f} ?), le maintien de `\inc{}` autour de `1^{f} 25c` est pleinement justifié.'

@@ -102,3 +102,12 @@ collation_2026_11:
   avant: émergent
   apres: emergent
   justification: aucun accent aigu sur l'initiale de « emergent »
+collation_2026_12:
+- ligne: 10
+  avant: Route à découvert, entre champs de
+  apres: Route à decouvert, entre champs de
+  justification: 'CONFIRME au zoom 3× brut et contrasté : l''interligne au-dessus de « d-e-c-o-u » (entre « decouvert » et « de Marquay » l. 9) est entièrement vierge ; aucun accent aigu tracé.'
+- ligne: 11
+  avant: blé déjà moissonnés et champs d'avoine
+  apres: blé dejà moissonnés et champs d'avoine
+  justification: 'CONFIRME au zoom 3× brut et contrasté : « d-e-j-a » ne porte qu''un seul signe diacritique : un tiret horizontal appuyé posé au-dessus du « a » (= accent grave de « dejà », identique aux accents de « blé » à gauche et de « où » dessous), tandis que l''interligne entre la haste du « d » et celle du « j » est entièrement vierge (aucun accent aigu sur le « e »).'

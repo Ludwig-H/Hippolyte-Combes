@@ -159,3 +159,16 @@ collation_2026_11:
   avant: réparation
   apres: reparation
   justification: aucun accent aigu sur « reparation »
+collation_2026_12:
+- ligne: 10
+  avant: et les a portés sous la tente d l'office
+  apres: et les a portes sous la tente d l'office
+  justification: 'CONFIRME au zoom 3× brut et contrasté : « portes » ne comporte qu''un seul trait horizontal partant de la haste du « t » vers la droite au-dessus du « e » jusqu''au sommet du « s » : c''est la barre du « t » (la haste n''a aucune autre barre), et l''interligne supérieur entre « portes » et « Fisher venu » (l. 9) est entièrement vierge. Aucun accent aigu tracé.'
+- ligne: 14
+  avant: 'Steenwerck : ctes ples : 1 \inc{fr}. – \hfill Varia : 1 \inc{fr}'
+  apres: 'Steenwerck : c^{tes} ples : 1 \inc{fr}. – \hfill Varia : 1 \inc{fr}'
+  justification: 'CONFIRME aux zooms 2× et 3× brut et contrasté : la finale « tes » est réduite et franchement surélevée par rapport à la ligne de base : sa base se trouve au niveau du sommet du « c » initial et du point supérieur des deux-points « : » (exactement comme « C^{tes} » en 025 l. 20 et contrairement à « Cartes » sur la ligne en 024 l. 16), tandis que « les » de « ples » redescend sur la ligne de base. Surélévation indubitable conforme à la règle de COORDINATION_GEMINI_CODEX.md. (Si combiné avec batch_05_08 sur la même ligne, la ligne complète devient : Steenwerck : c^{tes} ples : 1 \inc{fc}. – \hfill Varia : 1 \inc{fc}.)'
+- ligne: 14
+  avant: '1 \inc{fr}. – \hfill Varia : 1 \inc{fr}'
+  apres: '1 \inc{fc}. – \hfill Varia : 1 \inc{fc}'
+  justification: 'CONFIRME aux zooms 2× et 3× brut et contrasté : dans les deux occurrences après « 1 » et le grand « f » bouclé à la ligne, la seconde lettre est un croissant « c » ouvert à droite (très grand et détaché après « Varia », et dans la première occurrence strictement identique au « c » de « c^{tes} » sur la même ligne), nettement distinct du « r » à jambe verticale de « 4 fr. » (l. 18), et rigoureusement identique au « 1 fc » attesté deux lignes plus loin le lendemain en 028 l. 22 (= 1 franc). Garder \inc{fc} est prudent, la note d''apparat mentionnant l''autre lecture « 1 fr. ».'

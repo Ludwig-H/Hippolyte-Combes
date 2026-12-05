@@ -144,3 +144,12 @@ collation_2026_11:
   avant: parfaite sante morale. — \hfill [A Toutencourt,
   apres: parfaite sante morale. – \hfill [A Toutencourt,
   justification: Après « morale. », petit tiret court « – » (même calibre court que « brouillard – » à la l. 8, trois fois plus court que les tirets longs « Toulouse — » l. 19 et « prône. — » l. 21 sur la même page).
+collation_2026_12:
+- ligne: 19
+  avant: d anglais, à Toulouse —
+  apres: d anglais, à Toulouse
+  justification: Sur le zoom HD brut et contrasté (cl. 156 l. 19), le trait qui suit « Toulouse » prolonge le « e » final en un seul tracé continu sans aucune levée de plume, strictement comparable en ductus et longueur au délié final de « feu » (l. 15). Il se distingue nettement des vrais tirets détachés après levée de plume de « prône. — » (l. 21) et « morale. – » (l. 24). Conformément à GUIDE_PALEOGRAPHIQUE.md § 4, un délié final continu n'est pas un tiret.
+- ligne: 25
+  avant: '\droite solde : 68 f 25 c.]'
+  apres: '\droite solde : 68^{f} 25 c.]'
+  justification: 'Sur le zoom HD brut et contrasté (cl. 156 l. 25), le « f » monétaire entre « 68 » et « 25 » est nettement réduit et surélevé : sa base se situe à mi-hauteur des chiffres « 8 » et « 2 » (à la ligne de tête de « solde » et du « c »), avec un franc espace blanc jusqu''à la ligne de base des chiffres. Critère de suscription pleinement vérifié (GUIDE_PALEOGRAPHIQUE.md § 7).'

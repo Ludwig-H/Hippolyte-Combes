@@ -240,3 +240,20 @@ collation_2026_11:
   avant: \ind Après-midi, liberté. Resté office et
   apres: \ind Après-midi liberté. Resté office et
   justification: 'Aucune virgule n''est tracée à la l. 26 entre « Après-midi » et « liberté. » : au zoom ×5, le papier après « -di » est entièrement blanc et seul le grand jambage bouclé descendant du « y » de « Montigny » (l. 25) traverse cet intervalle.'
+collation_2026_12:
+- ligne: 9
+  avant: Retour par Puchevillers, routes \inc{abomibles}
+  apres: Retour par Puchevillers routes \inc{abomibles}
+  justification: 'Sur le zoom HD brut et contrasté (cl. 158 l. 9), l''intervalle sur la ligne de base entre le « s » final de « Puchevillers » (au contact de la haste du « t » de « solitude » l. 10) et « routes » est entièrement blanc : seul y remonte le sommet du « d » en ∂ de « solitude » (l. 10), et le minuscule point sous « -rs » est le point du « i » de « solitude » (dépourvu d''autre point). Aucune virgule n''est tracée, à la différence de la virgule verticale nette après « Doullens, » juste au-dessus (l. 8).'
+- ligne: 15
+  avant: village à peu
+  apres: Village à peu
+  justification: Sur le zoom HD brut et contrasté (cl. 158 l. 15), l'initiale de « Village » est un grand « V » majuscule plein module à deux branches hautes atteignant la taille du « H » et du « t » de « Herissart », identique au « V » de « Vendredi » (l. 22) et deux fois plus haut que les « v » minuscules bas de « village » et « vallon » à la l. 24 de la même page. Sous-chaîne bornée à « village à peu » pour rester disjointe de batch_27_06 sur la même ligne.
+- ligne: 15
+  avant: à Hérissart
+  apres: à Herissart
+  justification: 'Sur le zoom HD brut et contrasté (cl. 158 l. 15), confronté directement aux occurrences de « Herissart » aux cl. 157 l. 25, 160 l. 15 et 162 l. 9, le trait vertical arqué vers la droite au-dessus du « e » n''est nullement un accent aigu oblique détaché (erreur manifeste de collation_2026_11) : il descend sans aucune interruption jusqu''à la ligne de base en formant l''arche initiale du « r » (tracé identique sur les quatre clichés). Le seul diacritique détaché au-dessus du mot est le point rond du « i » sur « r-i ». Sous-chaîne bornée à « à Hérissart » pour rester disjointe de batch_27_07 sur la même ligne.'
+- ligne: 22
+  avant: \sl{23 Vendredi}
+  apres: 23 \sl{Vendredi}
+  justification: Sur le zoom HD brut (cl. 158 l. 22), confronté à « 21 \sl{Merc.} » (l. 1) et « 22 \sl{Jeudi} » (l. 17) sur la même page, le soulignement démarre en pointe fine au bord droit du « 3 » (à l'aplomb oblique de l'attaque du « V ») et couvre uniquement « Vendredi », laissant « 2 » et le corps du « 3 » hors soulignement — alignement strictement identique aux deux autres quantièmes de la page.

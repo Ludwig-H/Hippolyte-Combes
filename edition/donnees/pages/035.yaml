@@ -17,14 +17,14 @@ transcription: |
   si mal.
   \blanc{3}
   \filet
-  \sl{5 Ma.} Matin, \inc{prairie}, appris par 1 \inc{orderly}
+  5 \sl{Ma.} Matin, prairie, appris par 1 \inc{orderly}
   N.C.O. que départ retardé. Sorti pr me renseig
   Eu confirmaton mauvaise nouvelle : encore 8
   jours à moisir ici, helas!
   \ind[2] Et toujours, même temps affr. –
   ciel couvert de nuages – Pluie \sl{intermittente}
   \ind[2] Après-midi, malgré averses
-  menacantes, venu à pied à Roellecourt.
+  menaçantes, venu à pied à Roellecourt.
   Au retour, sous pluie battante
   \ind Temps abominable jusq à fin jour –
   \ind — Mission Fr.^{se} : solde & indemnité :
@@ -34,10 +34,6 @@ apparat:
   lemme: wagon
   type: emprunt
   note: chariot, voiture de convoi, non wagon de chemin de fer
-- ligne: 11
-  lemme: \inc{prairie}
-  type: lecture
-  note: 'lecture incertaine, sens obscur ; autre lecture : « frairie »'
 - ligne: 11
   lemme: \inc{orderly}
   type: lecture

@@ -153,3 +153,16 @@ collation_2026_11:
   avant: Melancolie penetrante
   apres: Melancolie pénétrante
   justification: 'Trois traits distincts au-dessus de « pénétrante » dans le blanc interlinéaire : un premier accent aigu vertical sur pé, un second accent aigu vertical juste à gauche de la haste du premier t sur né, et la barre horizontale traversant ce t (« Melancolie » est bien sans accent).'
+collation_2026_12:
+- ligne: 15
+  avant: bas. Légère brise agitant ramures. \inc{Air} doux.
+  apres: bas. Legère brise agitant ramures. \inc{Air} doux.
+  justification: 'Zoom 2x natif et contrasté : l''interligne au-dessus de L-e-g est entièrement blanc et vierge d''encre jusqu''à « Melancolie » (l. 14) ; seul l''accent grave sur le second e est nettement tracé (barre horizontale épaisse décalée au-dessus du r).'
+- ligne: 16
+  avant: \inc{Bon} s'arreter & reflechir
+  apres: \inc{Bon} s'arrêter & reflechir
+  justification: 'Zoom 2x natif et contrasté comparé à « pâture » (038 l. 10), « arrêts » (039 l. 4) et « Arrêt » (041 l. 11) : au sommet de la haste du t de « s''arrêter », nettement au-dessus de la longue barre horizontale du t et entièrement distinct de la l. 15, un épais crochet concave ◡ débordant à gauche vers le e reproduit exactement le ductus caractéristique de l''accent circonflexe devant t chez Hippolyte Combes. « reflechir » reste bien sans accent.'
+- ligne: 20
+  avant: \ind Espoir départ prochain, lundi
+  apres: \ind Espoir depart prochain, lundi
+  justification: 'Zoom natif et contrasté : aucun accent aigu d''encre recto au-dessus de d-e-p-a-r-t (uniquement la transparence gris pâle du verso et la petite attaque normale du sommet du p, identique à celle d''« Espoir » et « prochain »).'

@@ -212,3 +212,32 @@ collation_2026_11:
   avant: Remboursé à mes \inc{nièces}
   apres: Remboursé à mes voisines
   justification: 'lecture certaine : « voisines » (les dames Delsol, voisines du 22, rue de Languedoc, cf. f. 68 v°)'
+collation_2026_12:
+- ligne: 2
+  avant: \ind Tout le jour, ciel nuageux.
+  apres: \ind Tout le jour, ciel nuagx.
+  justification: 'Zooms natif et contrasté : « n-u-a-g » est immédiatement prolongé en un petit « x » croisé suivi du point final, sans aucun jambage pour « -eu- » ; abréviation identique à « nuagx » au cl. 057 l. 26.'
+- ligne: 6
+  avant: Midi – déjeuné Restaurant du Chge – et retrouvé M^{te}
+  apres: Marché dejeun Restaurant du Chge – et retrouvé M^{te}
+  justification: 'Double correction indubitable aux zooms natif et contrasté : 1) « Marché » : « M » + 3 éléments (« a-r-c ») + haute hampe droite sans panse de « d » suivie d''une arche (« h », identique à « attachée » l. 5 et « marché » cl. 060) + « e » + accent aigu courbe haut à hauteur des hampes (comme « retrouvé » même ligne), excluant totalement « Midi – » introduit à tort par collation_2026_11 (aucun point d''« i », aucune panse de « d », trois lettres en trop, pas de tiret bas). 2) « dejeun » : « d-e-j-e-u-n » à jambage final plongeant caractéristique de l''abréviation (calque exact de « dejeun » cl. 055 l. 10), avec un unique point du « j » décalé au-dessus de « u-n », sans accent sur le premier « e » ni « -é » final.'
+- ligne: 14
+  avant: la chapelle du monastère.
+  apres: la chapelle du monastere.
+  justification: 'Zooms natif et contrasté : un seul trait existe au-dessus de « t-e-r-e » — un long trait horizontal légèrement bombé vers le haut (large de 2,5 lettres) partant juste à droite du sommet du « t » non barré ailleurs, conforme aux barres de « t » déportées à droite de Combes (« Continué » l. 13, « Matin » l. 4, « attachemt » cl. 057 l. 4) et distinct de ses accents graves courts concaves vers le haut (« à » l. 13, « d''où » l. 17). Aucun accent grave distinct.'
+- ligne: 18
+  avant: tram j-à \inc{rue} Alsace. —
+  apres: tram j-à rue Alsace. —
+  justification: 'Zooms natif et contrasté : le tracé « r » (pointe initiale) + « u » (2 minimes) + « e » (boucle et délié horizontal) est rigoureusement identique à « rue Alsace » au cl. 060 l. 5 ; aucune hampe ni jambage descendant (« pl. » exclu). L''incertitude \inc{} est légitimement levée.'
+- ligne: 19
+  avant: '— Trams : 20c, 40c, 60c, 40, 40c —'
+  apres: '— Trams : 20c, 40c, 60c, 40, 40c –'
+  justification: 'Zooms natif et contrasté : le tiret final après « 40c » est un tiret court « – », environ 3,5 fois plus court que le long tiret d''ouverture « — » au début de la même ligne 19 (et nettement plus court que le « — » après « or » l. 20).'
+- ligne: 20
+  avant: Chz Pfister, sautoir en or — ; 300^{f} net 295^{f}
+  apres: 'Chz Pfister, sautoir en or — : 300^{f} net 295^{f}'
+  justification: 'Zooms natif et contrasté : piège 20 avéré ; le long trait oblique descendant pris pour la virgule d''un point-virgule « ; » est indiscutablement la haute hampe montante du « f » de « (oeufs, » à la l. 21 qui vient toucher le point inférieur rond du deux-points « : ». Les deux points superposés sont nets et conformes à l''usage constant de Combes devant un montant.'
+- ligne: 22
+  avant: 'Fruits : 25c + 55c. — Fleurs : 25c'
+  apres: 'Fruits : 25c + 55c. – Fleurs : 25c'
+  justification: 'Zooms natif et contrasté : le tiret entre « 55c. » et « Fleurs » est un tiret court « – », strictement de même calibre que le tiret final de la l. 19 (« 40c – ») et ~3,5 fois plus court que le tiret long d''ouverture « — » de la l. 19 ; conforme au guide § 7 (tiret court entre postes).'

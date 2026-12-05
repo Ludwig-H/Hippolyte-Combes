@@ -161,3 +161,32 @@ collation_2026_11:
   avant: compartimt
   apres: compartim^{t}
   justification: t final suscrit
+collation_2026_12:
+- ligne: 1
+  avant: \sl{25 L.} \hfill \sl{Sept /16}
+  apres: \sl{25 L} \hfill \sl{Sept /16}
+  justification: 'Zoom ×2 natif et contrasté sur 25 L : le trait horizontal de base du L se termine sans interruption par un petit empâtement d''encre arrondi (arrêt/levée de plume), sans aucun point détaché à droite ; l''espace au-delà est entièrement vierge. Retour justifié sur collation_2026_11.'
+- ligne: 6
+  avant: Bientot, entiert pret à partir
+  apres: Bientot, entier^{t} pret à partir
+  justification: 'Zoom ×2/×3 natif et contrasté avec grille horizontale sur la ligne entière : même en corrigeant la légère pente ascendante de la l. 6 (ligne de base à y≈7,0 sous entier et y≈7,5 sous pret), le pied du t final détaché se situe à y≈9,0 (soit à la ligne de tête de entier, ~90 % de la hauteur d''œil) et son module est nettement réduit (~3,5 unités contre ~5,5 pour le t de pret voisin). Surélévation nette comparable à L^{t} (l. 8).'
+- ligne: 7
+  avant: Promené champs tt en haut plateau
+  apres: Promené champs tt en haut plateau.
+  justification: 'Zoom ×2 natif et contrasté et comparaison avec les f et points du cliché 50 : dans le prolongement exact de la ligne de base de plateau, juste au-delà du délié final, un point en coin d''encre violette recto très nette est tracé. Il ne peut appartenir ni à partir (l. 6, dont le point d''i est déjà présent plus haut à gauche), ni à for green (l. 8, sans i et sans point sur les f de la main : cf. firmament, Forceville, forage, forte). Fin de phrase avant la majuscule Dû (l. 8).'
+- ligne: 13
+  avant: Laissé mes colis
+  apres: Laisse mes colis
+  justification: 'Zoom ×2 natif et contrasté sur Laisse mes : le seul signe diacritique au-dessus du mot est le petit point rond du i (déporté au-dessus du second ſ long) ; tout l''espace au-dessus du e final et de mes est totalement vierge d''accent aigu (à la différence des traits appuyés sur monté l. 10 et Promené l. 7). Seule la suppression de l''accent sur Laisse est confirmée ; de l''R.T.O. sur la même ligne reste inchangé (voir batch_09_08 REJETE).'
+- ligne: 14
+  avant: village, dejeuner.
+  apres: village dejeuner.
+  justification: 'Zoom ×2 natif et contrasté : entre le délié horizontal final du e de village et le d de dejeuner, l''espace est totalement vierge de toute virgule. Le trait visible en contrebas sous l''intervalle est indubitablement le sommet du second t de attendu (l. 15). Retour justifié sur l''erreur de virgule de collation_2026_11 (tout en conservant sa bonne correction dejeuner.).'
+- ligne: 15
+  avant: ds mon compartim^{t} petit
+  apres: ds mon compartimt petit
+  justification: 'Zoom ×2 et ×3 natif et contrasté sur la ligne entière : le t final de compartimt est lié par le bas, de plein module (même hauteur que le premier t de compartimt, plus grand que les t de petit) et son pied repose pleinement sur la ligne de base (légèrement plus bas que le dernier jambage du m précédent et plus bas que petit à droite). Aucune surélévation ; la suscription introduite par collation_2026_11 est erronée.'
+- ligne: 15
+  avant: Puis attendu lgt.
+  apres: Puis attendu \inc{lgt.}
+  justification: 'Zoom ×3 natif et contrasté : le groupe lu « lgt. » comporte effectivement quatre tracés distincts et non trois, tous propres à la l. 15 (sans intrusion de la l. 16 départemental) : (1) petite haste barrée (+ ou t), (2) jambage plongeant (g/q), (3) haute courbe détachée à gauche, (4) haute haste bouclée à arche courbe vers la droite sans barre de t (aspect h) suivie d''un point net. L''ancienne analyse (relecture/050.yaml) plaçait à tort la barre de t à droite ; la lecture « lgt. » ne rendant pas compte de tous les traits, le balisage \inc{lgt.} (avec note d''apparat obligatoire) est pleinement fondé. Sous-chaîne restreinte à « Puis attendu lgt. » (compartimt traité en batch_09_11).'

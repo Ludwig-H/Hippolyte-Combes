@@ -7,7 +7,7 @@ titre: Grand gel ; visite à M\textsuperscript{me} Cuisinier à Louvencourt ; pr
 transcription: |
   20 \sl{Sam.} \hfill — \sl{Janvier 1917} –
   \ind[3] Repos tout le jour.
-  Chambre ou office : lu & toilette.
+  Chambre ou office : lu \inc{à} toilette.
   Neige ne fond pas. Champs & toits
   encore tout blancs
   \ind Froid sec. Gelé très fortement
@@ -20,16 +20,20 @@ transcription: |
   Champs tout blancs. Neige durcie ne
   fond pas.
   \ind[2] [— Canteen : Wren's Dubbin : 3 tins : 30c
-  après-midi, liberté. Commencé preparatifs
+  après-midi, liberté. Commencé préparatifs
   départ
   \filet
-  \sl{23 Mardi} [ Hier & auj'dhui, liberté entière
+  \sl{23 Mardi} [ Hier & aujdhui, liberté entière
   \ind[3] Hier, Cap^{ne} W, à Amiens — seul.
-  Tempér^{re} très basse, nuit & matinée : gelé très
+  Temper^{re} très basse, nuit & matinée : gelé très
   fort. Vitres, complèt^{t} mates de glace
   Neige ne fond pas. \fr{1}{2} jour, très beau
   soleil. Neige etincelle sous ses rayons
 apparat:
+- ligne: 3
+  lemme: \inc{à}
+  type: lecture
+  note: lecture incertaine ; tracé de « à » (cf. « à Amiens », l.~18), probablement lapsus pour « & » ou « et »
 - ligne: 10
   lemme: Cuis^{r}
   type: abreviation
@@ -47,7 +51,7 @@ apparat:
   type: emprunt
   note: trois boîtes
 - ligne: 17
-  lemme: auj'dhui
+  lemme: aujdhui
   type: abreviation
   note: aujourd'hui
 - ligne: 18

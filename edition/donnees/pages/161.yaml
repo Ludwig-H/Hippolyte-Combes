@@ -2,15 +2,15 @@ cliche: 161
 fichier: 20251126_111048.jpg
 date: Jeudi 1er – vendredi 2 mars 1917
 mois: Mars 1917
-lieux: Hérissart, Rubempré, Montigny-sur-l'Hallue, Fréchencourt et Contay (Somme)
+lieux: Hérissart, Rubempré, Montigny-sur-l'Hallue, Fréchencourt, Pont-Noyelles, Contay et Toutencourt (Somme)
 titre: Rubempré, Montigny et Fréchencourt ; clair de lune ; entretien avec le D\textsuperscript{r} Dubois
 transcription: |
   1^{er} \sl{Jeudi}. \hfill — \sl{Mars 1917} —
   \ind[2] Très belle journée.
-  Après-midi, course, en auto : Rubempré, au château
+  après-midi, course, en auto : Rubempré, au château
   puis Montigny & Frechencourt. Causé lgs av le fils
   du maire, ds ses champs ensoleillés, vers Pont Noyelles
-  \ind Après le thé, promenade sur route de Contay.
+  \ind après le thé, promenade sur route de Contay.
   Brume estompait horizons. Plateau, d'où belle
   vue panoramique. Moulins à vent. Aux
   carrefours, grands crucifix, cuivre et fer,
@@ -18,7 +18,7 @@ transcription: |
   Soir, diner pris, ressorti encore. Cheminé le
   long route de Toutencourt. Merv^{x} clair de
   lune — illuminait paysage. Ombre des arbres
-  projetées s/ le sol. Halo lunaire. Impression
+  projetées \inc{sur} le sol. Halo lunaire. Impression
   de calme reposant & silence absolu \trait
   \blanc{1}
   \sl{2 Vendredi}. Matinée, brouillard. Vers milieu
@@ -36,6 +36,10 @@ apparat:
   lemme: Merv^{x}
   type: abreviation
   note: merveilleux
+- ligne: 14
+  lemme: \inc{sur}
+  type: lecture
+  note: 'mot empâté ; lecture incertaine ; autre lecture : s/'
 - ligne: 20
   lemme: Dr.
   type: abreviation

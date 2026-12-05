@@ -151,3 +151,24 @@ collation_2026_11:
   avant: vehicules
   apres: véhicules
   justification: accent aigu tracé sur « véhicules »
+collation_2026_12:
+- ligne: 3
+  avant: Nuit très noire. — Couché assz tard
+  apres: nuit très noire. — Couché assz tard
+  justification: 'Zoom natif ×2 sur 091 et contrasté sur 093 : l''initiale de « nuit » est strictement un « n » minuscule à deux jambages au module d''œil, identique en tracé et en hauteur au « n » de « noire » sur la même ligne, sans attaque ni hauteur de majuscule.'
+- ligne: 8
+  avant: \ind[2] l'après-midi
+  apres: \ind[2] l'apres-midi
+  justification: 'Zoom natif ×3 sur 091 et contrasté sur 093 : l''interligne au-dessus de « l''apres-midi » jusqu''à « matin » (l. 7) est entièrement vierge ; le petit crochet au sommet du « s » fait partie intégrante du tracé continu de la lettre, sans aucun accent grave détaché (à la différence des deux occurrences d''« après » aux l. 1 et 14, surmontées d''un tiret horizontal appuyé).'
+- ligne: 9
+  avant: Partis en auto, avec L^{t} Curtis. Resté à Albert
+  apres: Partis en auto avec L^{t} Curtis. Resté à Albert
+  justification: 'Zoom natif ×3 sur 091 et contrasté sur 093 : aucune virgule après « auto » ; le tracé courbe montant entre « auto » et « avec » est en continuité directe avec la haute boucle du « l » final de « seul » à la l. 10.'
+- ligne: 14
+  avant: \ind après lunch, 2^{H} 30, Acheux
+  apres: \ind après lunch, 2^{H} 30, acheux
+  justification: 'Zoom natif ×2/×3 sur 091 et 093 contrasté : l''initiale de « acheux » est un « a » minuscule ouvert strictement au module d''œil (même forme et hauteur que le « a » d''« après » au début de la même ligne), sans la taille ni la pointe en « 4 » du « A » majuscule d''« Acheux » (l. 6) ou d''« Albert » (l. 9 et 16). Conforme à GUIDE_PALEOGRAPHIQUE.md § 5.'
+- ligne: 16
+  avant: '— Mission, Albert : 58^{f} 75 (30^{f} retenus pour'
+  apres: '— Mission, Albert : 48^{f} 75 (30^{f} retenus pour'
+  justification: 'Zoom natif ×3 et contrasté sur 091 et 093 : le premier chiffre est indubitablement un « 4 » ouvert (haste gauche, coude en base, grande diagonale montante puis descendante), strictement identique au « 4 » de « 47^{f} 70 » (l. 5 de la même page) et totalement différent de tous les « 5 » de la page (« 5^{f} » l. 4, « 15 c » l. 6, « 152 » l. 12, « 75 » l. 16). Confirmation arithmétique exacte : 48,75 F + 30 F retenus = 78,75 F (solde constante d''une quinzaine).'

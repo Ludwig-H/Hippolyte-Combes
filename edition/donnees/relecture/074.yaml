@@ -135,3 +135,8 @@ collation_2026_11:
   avant: eclairci soleil brille —
   apres: eclairci, soleil brille –
   justification: virgule après « eclairci » et tiret demi-cadratin final
+collation_2026_12:
+- ligne: 6
+  avant: Enfin, en route vers 11^{H} 15 m.
+  apres: Enfin, en route vers 11^{H} 15 m
+  justification: 'Confirmé sur zoom HD natif et contrasté [0.30 0.24 0.65 0.42] / [0.38 0.26 0.56 0.36] : la ligne de base à droite du délié final de « m » est entièrement blanche. Le seul point rond visible plus bas à droite est situé au-dessus du « o » de « région » (l. 7), exactement à la même hauteur que le point de l''« i » de « paisible » immédiatement à droite : c''est indubitablement le point de l''« i » de « région », non un point abréviatif après « 15 m ».'

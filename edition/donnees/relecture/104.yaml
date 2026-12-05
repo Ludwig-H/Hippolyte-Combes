@@ -194,3 +194,24 @@ collation_2026_11:
   avant: eclairs
   apres: éclairs
   justification: accent aigu tracé sur « éclairs »
+collation_2026_12:
+- ligne: 1
+  avant: \sl{28 Ma} \hfill \sl{Nov^{bre} 1916}
+  apres: 28 \sl{Ma} \hfill \sl{Nov^{bre} 1916}
+  justification: 'Zooms HD natif et contrasté (zoom HD) : le papier sous « 28 » est entièrement vierge ; le trait de soulignement commence strictement sous le pied gauche du « M » et se termine exactement sous le « a » de « Ma ».'
+- ligne: 5
+  avant: par M. & M \inc{Vali};
+  apres: par M. & M \inc{Vasse};
+  justification: 'Zooms HD natif et contrasté (zoom HD, zoom HD) : on distingue V majuscule, a ovale fermé, deux hastes épaisses obliques parallèles (la première légèrement plus haute que la seconde) — strictement identiques au double s médian « ss » de « Herissart » sur la même page (l. 23, zoom HD) — suivies d''un crochet bas en délié « e » avant le point-virgule, avec un espace supérieur entièrement vierge de tout point d''i (ce qui infirme « Vali / Vahi / Valin »). Lecture corroborée de manière indépendante par l''inventaire des AD Somme (somme.fr, cote 10 R 853, Mesnil-Martinsart : château de Martinsart, propriété de la famille Chevy-Vasset). Le maintien de \inc{Vasse} conserve la prudence requise sur la finale serrée en bord de page.'
+- ligne: 5
+  avant: Château, reçu aimablt
+  apres: Chateau, reçu aimablt
+  justification: 'Zooms HD natif et contrasté (zoom HD) : le papier au-dessus de « C-h-a-t-e-a-u » est entièrement vierge de tout accent circonflexe ; le seul trait transversal sur le « t » est sa barre médiane. Sur-correction de collation_2026_11 confirmée (cf. « chateau » sans circonflexe au f. 75 r° / cliché 150). (Sous-chaîne ciblée sur le début de la l. 5 ; voir batch_18_20 pour la fin de ligne.)'
+- ligne: 10
+  avant: au retour, nuit noire, éclairs bleuâtres
+  apres: au retour, nuit noire, eclairs bleuâtres
+  justification: 'Zooms HD natif et contrasté (zoom HD) : le papier au-dessus de « e-c-l » est totalement vierge de tout accent aigu ; le petit enroulement en tête du « c » fait corps avec la lettre (même attaque cursive que « seche » 102 l. 17) et le seul signe diacritique au-dessus du mot est le point du « i » déporté au-dessus du « r ». Sur-correction de collation_2026_11 confirmée (qui avait défait à tort l''audit d''octobre 2026).'
+- ligne: 14
+  avant: 'après-midi, longue course en auto : Raincheval'
+  apres: 'apres-midi, longue course en auto : Raincheval'
+  justification: 'Zooms HD natif et contrasté (zoom HD), directement comparés aux deux autres occurrences sur la même page — l. 4 « après-midi » (zoom HD) et l. 22 « Après-midi, » (zoom HD), portant chacune une barre d''accent grave très appuyée au-dessus de « s- » : l''interligne au-dessus de « a-p-r-e-s » à la l. 14 est entièrement vierge de tout accent grave (seule une poussière microscopique de 2 pixels apparaît au-dessus du trait d''union, sans rapport avec les barres d''accent appuyées de la page).'

@@ -205,3 +205,20 @@ collation_2026_11:
   avant: \ind Ville silencieuse. Maisons fermées. Je me
   apres: \ind Ville silencieuse. Maisons \inc{bouclees}. Je me
   justification: 'Au zoom ×6 (/tmp/hc_bands/z_rem04_137_word_only.jpg et /tmp/hc_bands/z_rem04_137_sombres_comp.jpg), la lecture « fermées » est paléographiquement exclue : 1° l''initiale est une haute boucle ascendante se refermant en panse ronde sur la ligne de base sans aucun jambage inférieur (« b » bouclé identique à ceux de « Labarthe » l. 4, « boulangeon » l. 18 et 20, « beurre » l. 20, alors que tous les « f » de la page — « froid », « fleurs », « famille », « Pfister », « conférence », « Food », « œufs » — plongent longuement sous la ligne) ; 2° suivent « o », « u », « c », puis une haute boucle ascendante de « l » (recoupée à droite par le jambage descendant ouvert du « g » de « Languedoc » l. 13), puis « -ees » sans aucun trait d''accent aigu dans le blanc supérieur. Nous proposons « \inc{bouclees} » (pour « bouclées », c.-à-d. maisons closes pour la nuit), avec entrée d''apparat signalant les lectures alternatives.'
+collation_2026_12:
+- ligne: 1
+  avant: Février
+  apres: Fevrier
+  justification: 'Zooms natif et contrasté (zoom HD) : l''espace au-dessus de « e-v » est intégralement vierge, seul le point rond du « i » apparaît au-dessus du mot (en contraste direct avec l''accent aigu franc au-dessus du « v » dans « Février » cl. 138 l. 2, zoom HD). (Sous-chaîne non chevauchante avec batch_23_24 ; combinées, les deux corrections donnent « 1^{er} \sl{Jeudi} \hfill \sl{Fevrier} 1917 – ».)'
+- ligne: 1
+  avant: ' 1917}'
+  apres: '} 1917'
+  justification: 'Zooms natif et contrasté (zoom HD) : le trait de soulignement (largeur ~35 % de la vignette, sensiblement égale à celle de « Fevrier », ~31 %, légèrement décalée à droite selon l''habitude de Combes) débute sous le « v » et s''arrête juste sous le « 1 » initial de « 1917 », laissant « 917 » entièrement sans soulignement, comme au cl. 135 l. 1 (« \sl{Janvier} 1917 ») et au cl. 138 l. 2 (« \sl{Février} 1917 »). (Combiné avec batch_23_23 : « \sl{Fevrier} 1917 – ».)'
+- ligne: 10
+  avant: ch Pfister.
+  apres: chz Pfister.
+  justification: 'Zooms natif et contrasté (zoom HD, zoom HD) : après « c-h », un « z » plongeant en « ʒ » parfaitement caractérisé descend sous la ligne de base au-dessus du « c » de « conference » (l. 11). C''est indubitablement l''abréviation usuelle « chz », non « ch ».'
+- ligne: 11
+  avant: conférence,
+  apres: conference,
+  justification: 'Ultra-zooms natif et contrasté (zoom HD) : l''examen précis des deux lignes montre que le mince trait vertical qui rejoint le sommet du « r » de « conference » prolonge vers le bas la queue du « s » long (« ſ ») de « Pfister » (l. 10), et ne ressemble en rien aux accents aigus obliques/en croissant de la page (cf. « archeveché » l. 11, « retrouvé » l. 6). Tout le reste de l''interligne au-dessus de « -erence » est vierge : aucun accent aigu n''est tracé.'

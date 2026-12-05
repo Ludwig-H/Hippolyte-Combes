@@ -45,21 +45,21 @@ def folio(feuillet: int | None, face: str | None) -> str:
 def mois_de(date: str) -> str:
     """« Mardi 25 juillet 1916 » -> « Juillet 1916 » (premier mois cité, année suivante ou précédente)."""
     d = (date or "").lower()
-    for i, m in enumerate(MOIS):
-        k = d.find(m)
-        if k >= 0:
-            an = re.search(r"(19\d\d)", d[k:]) or re.search(r"(19\d\d)", d)
-            return m.capitalize() + (" " + an.group(1) if an else "")
+    trouves = [(d.find(m), m) for m in MOIS if m in d]
+    if trouves:
+        k, m = min(trouves)
+        an = re.search(r"(19\d\d)", d[k:]) or re.search(r"(19\d\d)", d)
+        return m.capitalize() + (" " + an.group(1) if an else "")
     return ""
 
 
 def texte(nom: str) -> str:
-    """Contenu d'un texte rédigé (edition/textes/), avec résolution des \\input{textes/...}."""
+    """Contenu d'un texte rédigé (edition/textes/), avec résolution des \\input{textes/...} hors commentaires."""
     p = EDITION / "textes" / nom
     if not p.exists():
         return "%% texte manquant : %s\n" % nom
     s = p.read_text(encoding="utf-8")
-    return re.sub(r"\\input\{textes/([^}]+)\}", lambda m: texte(m.group(1)), s)
+    return re.sub(r"(?m)^([^%\n]*?)\\input\{textes/([^}]+)\}", lambda m: m.group(1) + texte(m.group(2)), s)
 
 
 def image_fac(cliche: int, dossier: str) -> str:

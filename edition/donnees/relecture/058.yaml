@@ -179,3 +179,12 @@ collation_2026_11:
   avant: charmante, simple & affectueuse —
   apres: charmante, simple & affectueuse \trait
   justification: 'Même tracé continu sans levée de plume qu''à la l. 5 : la finale de « affectueuse » s''étire directement en un trait de remplissage en massue, par opposition au tiret réellement détaché de « en tram. — » l. 13 (vérifié au zoom ×5 dans /tmp/hc_bands/z_rem01_check2.jpg).'
+collation_2026_12:
+- ligne: 8
+  avant: De l'église, continué à pied j-au pont du Touch
+  apres: De l'eglise, continué à pied j-au pont du Touch
+  justification: 'Zooms natif et contrasté : entre « l » et « e » ne figure que le trait fin de l''apostrophe ; le papier au-dessus de « e-g » est entièrement vierge. La diagonale à droite est le jambage descendant du « p » de « repas » (l. 7) et le court trait horizontal coupant la boucle du « l » est placé exactement à la verticale du « i » (point du « i », seul point au-dessus de « i-s-e »). Conforme à la graphie sans accent « eglise » habituelle chez Combes (cl. 066 l. 7).'
+- ligne: 13
+  avant: Redescendus
+  apres: Redescendu
+  justification: 'Zooms natif et contrasté : après le second « d », « u » s''achève par un simple court délié horizontal identique à « Entendu », sans aucune trace du grand « s » final vertical net que Combes trace dans « repas », « pris », « trams » et « venus » à la l. 7. La fiche proposait aussi la suppression du point de « tram. », qui relève de batch_10_31 (jugé INCERTAIN) ; seul « Redescendus » -> « Redescendu » est donc confirmé.'

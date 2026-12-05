@@ -2,12 +2,12 @@ cliche: 168
 fichier: 20251126_111309.jpg
 date: Mardi 13 – jeudi 15 mars 1917
 mois: Mars 1917
-lieux: Hérissart, Mesnil-Martinsart, Puchevillers, Acheux-en-Amiénois et Bertrancourt ? (Somme)
+lieux: Hérissart, Mesnil-Martinsart, Puchevillers, Acheux-en-Amiénois et Beaucourt (Somme)
 titre: Seul à Hérissart ; visite aux instituteurs Flutre ; office et mess au billet 216
 transcription: |
-  \sl{Mardi 13 –} \hfill \sl{Mars 1917 –}
+  \sl{Mardi 13 –} \hfill – \sl{Mars 1917} –
   \ind Température douce. Tout le
-  jour, ciel nuageux. Soleil brille
+  jour, ciel nuageux. Soleil brillé
   très peu. Routes, horriblement boueuses. On patauge
   en pleine fange \trait
   \ind Mon l^{t}, dû se rendre à Martinsart. Resté seul à
@@ -23,12 +23,12 @@ transcription: |
   mieux dans notre nouvelle installation.
   \ind Après-midi, course à Puchevillers ; allé
   de ferme en ferme, à propos de paille
-  \ind Fin jour, soleil brille un peu et dissipe
+  \ind Fin jour, soleil brillé un peu et dissipé
   nuages \trait
   – \sl{Jeudi 15}. – Froid piquant matin & fin journée
-  \fr{1}{2} jour, soleil brille 1 peu, mais vent glacial.
+  \fr{1}{2} jour, soleil brillé 1 peu, mais vent glacial.
   \ind Matin & après-midi, courses à Acheux,
-  & \inc{Bertrancourt} etc. etc. A acheux Wood,
+  & Beaucourt etc. etc. A acheux Wood,
   pataugé boue epaisse.
 apparat:
 - ligne: 9
@@ -39,10 +39,6 @@ apparat:
   lemme: Norm^{le} Sup^{re}
   type: abreviation
   note: (École) normale supérieure
-- ligne: 24
-  lemme: \inc{Bertrancourt}
-  type: lecture
-  note: 'lecture incertaine ; autre lecture : Beaucourt'
 - ligne: 24
   lemme: acheux Wood
   type: emprunt

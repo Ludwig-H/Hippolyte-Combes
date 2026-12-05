@@ -8,7 +8,7 @@ transcription: |
   \sl{merc– 7 (fin)} \hfill \sl{Février 1917}
   notre bureau & mess, au no 104, mauvaise
   installation
-  après diner, retourné chambre vers 9^{H}
+  après diner, retourné chambre vers 9^{H} \inc{s}
   Vitres recouvertes très épaisse gelée glacee
   Froid extt rigoureux \trait
   \blanc{1}
@@ -28,6 +28,10 @@ transcription: |
   breakfast
   Tout le jour, liberté entière –
 apparat:
+- ligne: 4
+  lemme: \inc{s}
+  type: lecture
+  note: lecture incertaine (soir) ; signe autonome en 1 ou chevron surmonté d'un crochet logé sous H au bord droit
 - ligne: 10
   lemme: \inc{Carlumont}
   type: lecture

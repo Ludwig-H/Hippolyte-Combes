@@ -202,3 +202,32 @@ collation_2026_11:
   avant: A la maison de Mte parents m'ont
   apres: A la maison de Mte, parents m'ont
   justification: Une longue virgule verticale est nettement tracée après « Mte » juste à gauche du « p » de « parents », clairement séparée par un blanc du sommet de la haste du « t » de « affectueux » (l. 21).
+collation_2026_12:
+- ligne: 1
+  avant: \sl{Sam. 3} \hfill \sl{Févr. '17}
+  apres: \sl{Sam. 3} \hfill \sl{Fevr. '17}
+  justification: 'Zooms natif et contrasté (zoom HD) confrontés à « Saint-Flour » (cl. 143 l. 16, zoom HD), « Flocons » (cl. 144 l. 16) et aux en-têtes des cl. 140–144 : aucun accent aigu détaché ne figure sur « Fevr. ». Le trait épais descendant au-dessus du « e » est le finial continu de la barre supérieure du « F » majuscule, et le crochet courbe au-dessus du « v » est l''attaque habituelle du « v » (identique en cl. 140, 141, 142, 143 et « Fevrier » cl. 144). Le point abréviatif après « Fevr » et l''apostrophe « ''17 » sont confirmés. Erreur de collation_2026_11.'
+- ligne: 9
+  avant: A Carcassonne, pu embrasser Jean
+  apres: A Carcassonne. pu embrasser Jean
+  justification: 'Zooms natif et contrasté (zoom HD, zoom HD) : le signe après « Carcassonne » est un point net et compact posé sur la ligne de base, identique aux points après « 30. » (l. 8) et « 4^{H} \fr{1}{2}. » (l. 10), et nettement distinct de la longue virgule verticale après « Béziers, » directement au-dessous (l. 10).'
+- ligne: 10
+  avant: A Beziers, à 4^{H} \fr{1}{2}. Montes à pied ville
+  apres: A Béziers, à 4^{H} \fr{1}{2}. Montes à pied ville
+  justification: 'Zooms natif et contrasté (zoom HD, zoom HD) confrontés directement à « Béziers » l. 13 (zoom HD) : deux marques diacritiques nettes et superposables trait pour trait à celles de la l. 13 surmontent le mot — un trait oblique épais d''accent aigu déporté au-dessus du « z », puis à sa droite le point rond du « i ». La suppression de l''accent par collation_2026_11 est manifestement erronée.'
+- ligne: 15
+  avant: Delicieuse intimité s/ l'epaule de Mte
+  apres: Délicieuse intimité s/ l'epaule de Mte
+  justification: 'Zooms natif et contrasté (zoom HD) : trois diacritiques distincts surmontent « Délicieuse » — 1° un accent aigu en croissant courbé « ╰ » décalé à droite du premier « e » et venant couper le flanc gauche de la boucle du « l » avec net chevauchement d''encre violette (strictement identique à « Télégramme » cl. 136 l. 21 et « déclassé » cl. 140 l. 8), sans aucun jambage descendant de « Vieux » (l. 14) ; 2° un court tiret au-dessus du premier « i » ; 3° un point rond au-dessus du second « i ».'
+- ligne: 18
+  avant: Impression silence profond en débarquant
+  apres: Impressions silence profond en débarquant
+  justification: 'Zooms natif et contrasté (zoom HD) confrontés directement à « Impressions » écrit le lendemain au cl. 141 l. 18 (zoom HD, même syntaxe télégraphique « Impressions confort... »), à « Partis » (cl. 139 l. 6) et à « maison » (cl. 139 l. 20) : après les deux minimes du « n », le tracé remonte franchement au-dessus de l''œil en grande haste de « s » final puis redescend sous la ligne, de manière rigoureusement identique au « s » final de « Impressions » au cl. 141 l. 18 (alors que le « n » final de « maison » ne remonte jamais au-dessus de l''œil). Lecture « Impressions » indubitable.'
+- ligne: 21
+  avant: fait accueil très affectueux
+  apres: fait accuiel très affectueux
+  justification: 'Zooms natif et contrasté (zoom HD) : après « a-c-c-u », on observe sans équivoque une minime pointue non bouclée (« i ») surmontée à sa droite d''un gros point d''i appuyé, suivie d''une grande boucle ouverte d''« e » directement devant le « l » final. La forme des lettres comme la position du point (décalé à droite du « i » et à gauche du centre de l''« e ») prouvent indubitablement la métathèse autographe « accuiel ».'
+- ligne: 23
+  avant: au 1er etage – —
+  apres: au 1^{er} etage – —
+  justification: 'Zooms natif et contrasté (zoom HD) comparés à « 1^{er} » au cl. 137 l. 1 (zoom HD) : la base de « er » est nettement surélevée à mi-hauteur du « 1 », alignée sur le sommet de « au » et de « etage » et bien au-dessus de la ligne de base commune. Suscription franche conforme à BALISAGE.md.'

@@ -166,3 +166,20 @@ collation_2026_11:
   avant: leurs habitants
   apres: leur habitants
   justification: « leur » écrit au singulier sans -s final
+collation_2026_12:
+- ligne: 7
+  avant: \add{Arrivé par gare , l. est compt déserte}
+  apres: \add{Arrivé par gare, l. est compt déserte}
+  justification: Sur les zooms brut et contrasté, la virgule rétablie par collation_2026_11 est bien tracée juste après le « e » de « gare » avant un large blanc précédant « l. » ; l'espace indue avant la virgule dans « gare , l. » est une simple scorie du remplacement « (l. » -> « , l. ».
+- ligne: 7
+  avant: Continué ensuite sur Armentières
+  apres: \ind Continué ensuite sur Armentières
+  justification: Sur la bande HD et les zooms brut et contrasté, après le blanc \blanc{1.5} ouvrant un nouveau paragraphe, « Continué » débute par un C majuscule en alinéa franc vers x ≈ 0,085–0,09, nettement en retrait de l'ajout « Arrivé » (x ≈ 0,025) et des lignes ordinaires suivantes « Parcouru » (x ≈ 0,04), « Ville » et « Effets » (x ≈ 0,045). Sous-chaîne ciblée sur le début de ligne pour ne pas chevaucher batch_04_10.
+- ligne: 15
+  avant: très atteinte Clocher découronné –
+  apres: très atteinte Clocher découronné
+  justification: Sur les zooms brut et contrasté, l'interligne au-dessus du e final de « découronné » est occupé par le jambage descendant du p de « place » (l. 14) et dépourvu d'accent ; l'unique signe tracé à droite du e final est un croissant concave ouvert vers le haut-droit, identique aux accents aigus en crosse déportés de la page (« Continué » l. 7, « abandonnés » l. 18, « thé » l. 20, « Ensoleillée » l. 21) et tout différent du tiret rectiligne « – » visible juste au-dessus après « mises à nu – » (l. 13). Ce signe unique est l'accent aigu déporté, sans tiret.
+- ligne: 21
+  avant: \ind[2] Fin journée Ensoleillée et \addm{très belle}
+  apres: \ind[2] Fin journée Ensoleillée et \addm{tres belle}
+  justification: Sur les zooms brut et contrasté, l'espace au-dessus de « t-r-e-s » dans l'ajout marginal de gauche est totalement vierge (ni accent grave ni barre de t), à la différence des « très » nettement accentués des l. 9, 11 et 15 sur la même page.

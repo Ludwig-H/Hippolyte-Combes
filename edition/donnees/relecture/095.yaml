@@ -196,3 +196,28 @@ collation_2026_11:
   avant: défilé
   apres: defilé
   justification: premier « e » sans accent aigu
+collation_2026_12:
+- ligne: 3
+  avant: Matinée, venu à pied & s/ 1 lorry j-à Arqueves,
+  apres: matinée, venu à pied & s/ 1 lorry j-à Arqueves,
+  justification: 'Zoom natif et contrasté : le « m » initial est rigoureusement au module d''œil (même hauteur que le « a » suivant et identique aux « m » minuscules de « midi » l. 5, « moyen » l. 14, « mardi » l. 15 et « matin » l. 18), sans la hauteur double des « M » majuscules du carnet (cf. « Mouvement », « Ma », « Matin » cl. 101).'
+- ligne: 5
+  avant: Après-midi, longue randonnée en auto
+  apres: après midi, longue randonnée en auto
+  justification: 'Zoom natif et contrasté comparé à « Après-midi, » l. 19 : à la l. 5, le « a » initial est une minuscule ovale au module d''œil (identique à « à » l. 6, à l''opposé du grand « A » pointu en 4 de la l. 19 ; la grande boucle descendante à gauche appartient au « f » de « ferme » l. 4), et le large blanc entre « après » et « midi » est intégralement vierge de trait d''union (contrairement au tiret appuyé de la l. 19).'
+- ligne: 7
+  avant: Achat de paille et foin \hfill Partis vers 1^{H} \fr{1}{2}
+  apres: achat de paille et foin \hfill Partis vers 1^{H} \fr{1}{2}
+  justification: 'Zoom ultra-serré : les cinq lettres « a-c-h-a-t » commencent par un « a » minuscule ovale à jambage, de même module réduit que le second « a » du mot et que « à » (l. 6), sans la forme pointue ni la hauteur double des « A » majuscules de la même page (« Arqueves » l. 3, « Après-midi » l. 19 ; règle du GUIDE_PALEOGRAPHIQUE.md § 5). (Le petit signe détaché tout au bord gauche à x ≈ 0,005–0,02 — amorce avortée ou « p. »/« pr » marginal serré — est séparé par un blanc du mot « achat » et ne confère pas de majuscule au « a ».)'
+- ligne: 8
+  avant: rentrés seulement \inc{vers} 6^{H}. \hfill giboulées
+  apres: rentrés seulement \inc{vers} 6 h \hfill giboulées
+  justification: 'Zoom natif et contrasté comparé à « 1^{H} » : après « 6 », la lettre est indubitablement un « h » minuscule cursif (une seule haste montante + une arche unique) posé exactement sur la ligne de base du « 6 » (en contraste net avec le « H » majuscule à deux hastes nettement suscrit de « 1^{H} » à la l. 7), et aucun point ne le suit (le trait montant qui recoupe la finale de l''arche est la hampe du « l » de « plaines » l. 9 ; le papier à droite vers « giboulées » est vierge). Double erreur de collation_2026_11 confirmée.'
+- ligne: 9
+  avant: tour à tour, région de plaines et de petites
+  apres: tour à tour, region de plaines et de petites
+  justification: 'Zoom natif et contrasté : aucun accent aigu détaché n''est tracé au-dessus de « r-e-g » ; la fine pointe qui dépasse au-dessus de « e-g » appartient en continu à la hampe montante bouclée du « b » de « bois » (l. 10) qui traverse « region » par-dessous (ou à la fermeture du « g »). L''unique diacritique du mot est le point rond du « i » déporté au-dessus du « o ».'
+- ligne: 23
+  avant: 'de véhicules de ttes sortes : lorries, wagons, caissons'
+  apres: 'de vehicules de ttes sortes : lorries, wagons, caissons'
+  justification: 'Zoom natif et contrasté : entre la pointe inférieure de la parenthèse ouvrante de « (route » (l. 22) au-dessus du « v » et la haste du « h », tout l''interligne au-dessus de « v-e-h » est intégralement vierge d''accent aigu ; seul le point du « i » est visible au-dessus de « i-c ».'

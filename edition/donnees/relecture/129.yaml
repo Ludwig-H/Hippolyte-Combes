@@ -136,3 +136,8 @@ collation_2026_11:
   avant: Froid penetrant — gelé très dur
   apres: Froid penetrant gelé très dur
   justification: 'Aucun tiret autonome ne figure entre « penetrant » et « gelé » : au zoom ×4, le trait horizontal n''est que la longue barre du « t » final de « penetrant », qui part d''au-dessus de l''« a », traverse la hampe du « t » d''un seul jet continu sans levée de plume et s''effile à sec vers la droite (fait déjà diagnostiqué dans relecture/129.yaml l. 57 et 92, mais où le « — » avait été laissé par oubli dans la transcription ; même tour sans ponctuation qu''au cl. 127 l. 5–6 « Nuit ext^{t} froide gelé très / fort »).'
+collation_2026_12:
+- ligne: 7
+  avant: 'A Gezaincourt : enregt bag. : \hfill 10c'
+  apres: 'A Gézaincourt : enregt bag. : \hfill 10c'
+  justification: 'Confirmé sur zoom 2× natif et contrasté (zoom HD) : dans un interligne totalement vierge sous « Voiturier », un grand croissant courbe « ( » net, entièrement détaché du « G » comme du « e », coiffe le haut du « z » (3e lettre). L''ancienne interprétation (« tête du G ») est réfutée : le « G » initial est déjà complet (identique à « Gzaincourt » 051 l. 7 et « Germaine » 131 l. 5, sans jamais d''arc détaché sur la 3e lettre), et les « z » sans « é » (« Gzaincourt » 051 l. 7, « horizon » 128 l. 14, « chz » 131 l. 10) sont nus, tandis que les trois « Gézaincourt » de janvier 1917 (128 l. 20, 128 l. 24, 129 l. 7) portent tous ce même croissant d''accent aigu.'

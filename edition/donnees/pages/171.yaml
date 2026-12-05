@@ -9,23 +9,23 @@ transcription: |
   \ind Lieut 63^{rd} div, couché \inc{ds} lit
   une chambre. Parti avec son unité 8^{h} matin
   \ind Toute la nuit, vent soufflé en rafales extt violentes.
-  Durant matinée, neige, tombée à gros flocons —
+  Durant matinée, neige. tombé à gros flocons —
   \ind Liberté entière, journée
   \blanc{2}
   21 \sl{Merc.}
   \ind Nuit très froide Tout le jour, ciel couvert,
   pluie fine & neige, par intermittence —
   \ind Matin, course en auto à Puchevillers et
-  Arqueves, Belle Eglise Farm, M. \inc{Houtteman} —
+  Arqueves, Belle Eglise Farm, M. Houtteman —
   \ind Après-midi, par Contay & Warloy,
   venus à Senlis. Routes encombrées par troupes
-  moving. Admiré cavrie indienne & anglaise
+  moving. Admiré cav^{rie} indienne & anglaise
   (Death or Glory Boys, 17^{th} Lancers)
   22 \sl{Jeudi}
   \ind matin & soir, tourmentes de neige.
   matin, courses en auto à Puchevillers, Mirvaux
   Pierregot & Molliens-au-Bois.
-  \ind Après-midi, Senlis & Albert très longuement
+  \ind Après-midi, Senlis & Albert Très longuement
   regardé à Albert maisons atteintes par obus \trait
   \ind Retour par gd route d'Amiens : à droite &
   à g., champs couverts de neige
@@ -42,16 +42,12 @@ apparat:
   lemme: Farm
   type: emprunt
   note: 'ferme : Belle-Église Farm, ferme de Belle-Église'
-- ligne: 11
-  lemme: \inc{Houtteman}
-  type: lecture
-  note: 'lecture incertaine ; autre lecture : Houttemann ; cf. M\textsuperscript{me} Houtteman, f.~54~r\textsuperscript{o}'
 - ligne: 14
   lemme: moving
   type: emprunt
   note: en mouvement, en déplacement
 - ligne: 14
-  lemme: cavrie
+  lemme: cav^{rie}
   type: abreviation
   note: cavalerie
 - ligne: 15

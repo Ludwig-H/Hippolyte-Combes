@@ -13,8 +13,8 @@ transcription: |
   \ind Après-midi, liberté entière. Visite de
   Morris à mon billet. Causé de tt 1 peu
   \ind Temps froid, neige & pluie glaciale
-  \crochet{1}— Mandat-poste à Imbert, opticien,
-  Paris, pour réparat^{on} pince-nez et pour
+  \ind [ — Mandat-poste à Imbert, opticien,
+  Paris, pour réparatn pince-nez et pour
   1 neuf (d'après ordonnance : 19 fr.
   \blanc{1}
   \sl{11 J} – Neige & pluie fine, presque tt le jour
@@ -28,7 +28,7 @@ transcription: |
   retour d'Authie & sur la route d'Arqueves,
   plateaux de Louvencourt
   \ind Courses en auto : Louvencourt, St-Léger
-  Raincheval, Beauquesne, où déjeuné au
+  Raincheval, Beauquesne, où dejeuné au
   Café Continental
   \ind Après-midi, à Septenville & Rubempré
   Rentré vers 6^{H}, nuit noire.
@@ -42,7 +42,7 @@ apparat:
   type: abreviation
   note: Saint-Léger(-lès-Authie)
 - ligne: 10
-  lemme: réparat^{on}
+  lemme: réparatn
   type: abreviation
   note: réparation
 - ligne: 13
@@ -58,7 +58,7 @@ apparat:
   type: lecture
   note: 'lecture incertaine ; autre lecture : mouvt'
 historique: |
-  La canonnade, déjà notée le 9 (voir f.~60~v\textsuperscript{o}), prépare deux opérations du XIII~Corps au nord de l'Ancre : le 10 à 2~h, le 2\textsuperscript{nd} Border (7\textsuperscript{th} Division) attaque « The Triangle », à 1~000~yards à l'est de Beaumont-Hamel ; le 11, la 91\textsuperscript{st} Brigade prend \textit{Munich Trench} (OH~\mbox{1917-I}, p.~67--69). Belle-Église avait été tête de ligne pour les vivres en juillet 1916 (OH~\mbox{1916-I}, p.~274). Imbert est l'opticien du boulevard Saint-Michel à qui Hippolyte Combes a envoyé une boîte recommandée fin décembre (f.~58~r\textsuperscript{o}) ; le 27~janvier, il passera chez lui et le trouvera mobilisé (f.~65~v\textsuperscript{o}).
+  La canonnade, déjà notée le 9 (voir f.~60~v\textsuperscript{o}), prépare deux opérations du XIII~Corps au nord de l'Ancre : le 10 à 2~h, le 2\textsuperscript{nd} Border (7\textsuperscript{th} Division) attaque « The Triangle », à 1~000~yards à l'est de Beaumont-Hamel ; le 11, la 91\textsuperscript{st} Brigade prend Munich Trench (OH~\mbox{1917-I}, p.~67--69). Belle-Église avait été tête de ligne pour les vivres en juillet 1916 (OH~\mbox{1916-I}, p.~274). Imbert est l'opticien du boulevard Saint-Michel à qui Hippolyte Combes a envoyé une boîte recommandée fin décembre (f.~58~r\textsuperscript{o}) ; le 27~janvier, il passera chez lui et le trouvera mobilisé (f.~65~v\textsuperscript{o}).
 sources:
 - Falls, C., Military Operations, France and Belgium, 1917, vol. I, The German Retreat to the Hindenburg Line and the Battles of Arras, Londres, Macmillan, 1940, p. 67–69.
 - 'Edmonds, J. E., Military Operations, France and Belgium, 1916, vol. I, Sir Douglas Haig''s Command to the 1st July : Battle of the Somme, Londres, Macmillan, 1932, p. 274.'

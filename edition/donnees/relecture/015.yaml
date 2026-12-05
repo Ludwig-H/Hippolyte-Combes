@@ -99,3 +99,8 @@ collation_2026_11:
   avant: \ind Routes si poussiéreuse que impossible
   apres: \ind Route si poussiéreuse que impossible
   justification: Au zoom [0.04 0.69 0.72 0.82], le mot s'achève après « t » par une petite boucle de « e » prolongée d'un court délié horizontal ondulé sans « s » final (même tracé exactement que le singulier « Route poussiéreuse » au cliché 012, l. 11, en accord avec « poussiéreuse » au singulier).
+collation_2026_12:
+- ligne: 4
+  avant: Achevé de m'installer et le mieux possible
+  apres: Acheve de m'installer et le mieux possible
+  justification: 'Sur les zooms brut et contrasté, « A-c-h-e-v-e » s''achève par un e ovale prolongé d''un délié horizontal, sans aucun accent aigu au-dessus ni à droite : l''arc au-dessus du v est la virgule après « Bien, » (l. 3) et le trait oblique descendant devant « de » est le jambage du p de « reposé » (l. 3), par contraste net avec les croissants d''accent aigu de « reposé » (l. 3) et « Journée » (l. 5) sur le même zoom.'

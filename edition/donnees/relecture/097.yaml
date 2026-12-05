@@ -157,3 +157,24 @@ collation_2026_11:
   avant: Lu, écrit réfléchi,
   apres: Lu, ecrit, reflechi,
   justification: aucun accent sur « ecrit » ni « reflechi », séparés par une virgule
+collation_2026_12:
+- ligne: 4
+  avant: Lu, ecrit, reflechi,
+  apres: Lu, ecrit reflechi,
+  justification: 'Zoom natif et contrasté : aucune virgule entre « ecrit » et « reflechi » (contrairement aux virgules verticales nettes après « Lu, » et « reflechi, ») ; les deux hautes boucles montantes sous cet intervalle sont indubitablement les deux « l » de « nouvelle » (l. 5), l''espace au-dessus étant parfaitement vierge. Erreur de collation_2026_11 confirmée.'
+- ligne: 4
+  avant: devant bon feu.
+  apres: devant bon feu
+  justification: 'Zoom natif et contrasté : « feu » (« f-e-u ») s''achève par un simple délié cursif relevé dans du papier parfaitement blanc et vierge jusqu''au bord droit, sans aucun point final.'
+- ligne: 9
+  avant: ciel éclairé par
+  apres: ciel eclairé par
+  justification: 'Zoom natif et contrasté : le papier au-dessus de « e-c-l » est entièrement blanc et vierge (la descente du « q » de « remarqué » l. 8 passe à gauche sur le « l » de « ciel ») ; aucun accent aigu sur le premier « e », seuls les signes de fin de mot (« é » et point du « i ») étant tracés.'
+- ligne: 12
+  avant: B Battery, marché
+  apres: B Battery, \inc{marched}
+  justification: 'Zoom ultra-serré natif et contrasté : après « m-a-r-c-h-e », aucun accent aigu n''est posé au-dessus de « e », et le mot s''achève sans levée de plume par une panse surmontée d''une haute boucle fermée en goutte penchée à droite avec pied court — tracé rigoureusement identique au « d » final de « pied » juste au-dessus à la l. 11. Le balisage prudent « \inc{marched} » (emprunt/lapsus anglais immédiatement après « B Battery, »), accompagné d''une note d''apparat obligatoire mentionnant « marché », est pleinement justifié.'
+- ligne: 12
+  avant: Batt^{t} F.A–,
+  apres: Bat^{t} F.A–,
+  justification: 'Zoom ultra-serré natif et contrasté : on ne compte exactement que deux hastes de « t » sous la barre commune — la première posée sur la ligne de base, la seconde nettement surélevée en exposant (« ^{t} ») ; le petit tracé d''œil entre la panse et le premier « t » est le « a » (après « B » en ℓo), moitié moins haut que les « t » et non barré. Forme « Bat^{t} » à deux « t » conforme à ABREVIATIONS.md (corrige le ghost « Batt^{t} » à trois « t »).'

@@ -7,7 +7,6 @@ plier chaque cahier en son milieu, puis assembler les cahiers dans l'ordre.
 """
 from __future__ import annotations
 
-import sys
 from pathlib import Path
 
 import pymupdf
@@ -28,7 +27,8 @@ def ordre(n_pages: int, s: int = CAHIER) -> list[str]:
 
 
 def main() -> None:
-    n = pymupdf.open(EDITION / "livre_journal.pdf").page_count
+    with pymupdf.open(EDITION / "livre_journal.pdf") as doc:
+        n = doc.page_count
     pages = ",".join(ordre(n))
     tex = rf"""% Imposition en livret (générée par src/livret.py) : cahiers de {CAHIER} pages, deux pages de l'édition
 % (160 × 226 mm, réduites à 92,8 %) par face de feuille A4 paysage. Impression recto verso,

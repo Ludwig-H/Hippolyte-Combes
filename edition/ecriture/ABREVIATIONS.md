@@ -1,238 +1,203 @@
 # Table des abréviations du *Livre-Journal*
 
-Forme diplomatique (lettres suscrites en `^{…}`) → développement ; les variantes d'une même abréviation sont
-groupées sur une ligne ; « ? » = développement non assuré. Hippolyte Combes ne met presque jamais de point aux contractions ;
-la suspension (mot coupé) est souvent suivie d'un point.
+Synchronisée sur la table imprimée (`../textes/annexe_abreviations.tex`) après la collation intégrale des 186 clichés HD (décembre 2026).
+Forme diplomatique (lettres suscrites en `^{…}`) → développement et nombre d'occurrences ; les variantes d'une même abréviation sont séparées par une virgule, les mots distincts par un point-virgule ; « ? » = développement non assuré.
 
-*Note pour la relecture (à ne pas imprimer) : la finale des contractions (-t, -re, -le, -te, -x) est tantôt sur la
-ligne, tantôt suscrite ; la table donne la forme vérifiée sur l'image ou, à défaut, la forme sur la ligne. Baliser
-chaque occurrence selon l'image (`^{…}` seulement si la surélévation est nette). L'état antérieur écrit à tort bcp
-(→ bp), lgt/lgts (→ lgs le plus souvent), tjrs (→ tjs ou Tjours), av. (sans point sur l'image) : voir le guide, § 8.*
+## 1. Jours de la semaine
 
-## 1. Jours de la semaine (en-têtes, quantième avant ou après)
-
-| Forme | Développement |
-|---|---|
-| `L`, `L.` | lundi |
-| `Ma`, `Ma.`, `Mar` | mardi |
-| `Me`, `Me.`, `Mer.`, `Merc`, `Merc.`, `merc.` | mercredi |
-| `J`, `J.` | jeudi |
-| `V.`, `Ve`, `Ve.`, `Ven.`, `Vendr.` | vendredi |
-| `S.`, `Sam`, `Sam.` | samedi |
-| `D`, `D.`, `Dim`, `Dim.` | dimanche |
+| Forme | Développement | Occ. |
+|---|---|---:|
+| `L, L.` | lundi | 11 |
+| `Ma, ma, Ma., Mar, Ma^{rdi}` | mardi | 17 |
+| `Me, me, Me., Me –, mer, mer., mer-, Mer., Mer-, Merc, merc, Merc., merc., merc-, merc–` | mercredi | 36 |
+| `J, J.` | jeudi | 12 |
+| `Ve, Ve., Ven, Ven., Ven–, Vendr, Vendr. ; 1^{er} V.` | vendredi | 32 |
+| `S., Sam, Sam.` | samedi (S. aussi Saint) | 33 |
+| `D, D., Dim, Dim.` | dimanche | 36 |
 
 ## 2. Mois et millésimes
 
-| Forme | Développement |
-|---|---|
-| `Sept`, `Sept^{b}`, `Sept^{br}`, `Sept^{bre}` | septembre |
-| `Oct`, `Oct.`, `Oct^{b}`, `Oct^{bre}` | octobre |
-| `Nov`, `Nov.`, `Nov^{bre}` | novembre |
-| `Déc.`, `Déc^{bre}`, `Dec^{b}`, `Dec^{bre}` | décembre |
-| `Janv.` | janvier |
-| `Fév.`, `Févr.` | février |
-| `/16`, `16` ; `/17`, `17` | 1916 ; 1917 |
+| Forme | Développement | Occ. |
+|---|---|---:|
+| `Sept, sept, Sept^{r}, Sept^{bre}, Septb, Septbre` | septembre | 26 |
+| `Oct, oct, Oct., oct., Oct–, Oct^{b}, Oct^{bre}, oct^{bre}, octbr, Octbre` | octobre | 28 |
+| `Nov, Nov., Nov –, Nov^{b}, Nov^{bre}` | novembre | 10 |
+| `Dec, Dec^{b}, Dec^{bre}, Déc.^{b}, Déc^{bre}, Décbre` | décembre | 11 |
+| `Janv, Janv.` | janvier | 6 |
+| `Fev, Fev., Fevr, Fevr., Fév-, Févr.` | février | 7 |
+| `/16, 16 ; /17, /17., 17, '17` | 1916 ; 1917 | 78 |
 
 ## 3. Mots grammaticaux et mots courants
 
-| Forme | Développement |
-|---|---|
-| `&` | et |
-| `+` | plus (de + en +, le + possible) |
-| `=` | même (moi-=) |
-| `1` (`d'1`, `l'1`, `1 peu`) | un, une |
-| `ds`, `Ds` | dans |
-| `ns`, `Ns` | nous |
-| `s/` | sur |
-| `pr`, `pr.`, `p.` | pour (`p.` aussi paire : 1 p. socks) |
-| `av` | avec |
-| `chz`, `ch.` | chez |
-| `cme`, `Cme` | comme |
-| `tt`, `Tt` | tout |
-| `tte`, `Tte` ; `ttes` | toute ; toutes |
-| `ts`, `Ts` | tous |
-| `qq`, `Qq` | quelque, quelques |
-| `q. mnts` | quelques minutes (?) |
-| `bp` | beaucoup |
-| `tr.` | très |
-| `as.`, `asz` | assez |
-| `plusrs`, `plus.`, `pl.` | plusieurs (`pl.` aussi place) |
-| `presq` | presque |
-| `pt` | peut |
-| `v.` | vers |
-| `e.` | encore (?) |
-| `ft` | fait (?) |
-| `b.` | belle |
-| `c.` | certain (1 c. temps) ; dans les comptes : centimes |
-| `l.` | laquelle (de l. notre coy) ; devant lait : litre(s) |
-| `j.` | jeune |
-| `g^{d}`, `Gd` ; `g^{de}`, `Gde` ; `g^{ds}`, `g^{des}` | grand ; grande ; grands, grandes (aussi `g^{d}-mère`) |
-| `tjs`, `Tjs` ; `Tjours`, `tjours` | toujours |
-| `lgs`, `lgt`, `longt` | longtemps |
-| `aujd'hui`, `Auj'hui` | aujourd'hui |
-| `j-à`, `j-au`, `j-aux`, `j'que`, `j'après` | jusqu'à, jusqu'au, jusqu'aux, jusque, jusqu'après |
-| `à g.`, `g.` ; `à d.`, `dr.` | à gauche ; à droite |
-| `etc.`, `etc. etc.` | et cetera |
-| `"`, `id.` | idem |
-| `Cf.` | confer, comparer |
+| Forme | Développement | Occ. |
+|---|---|---:|
+| `&` | et | 383 |
+| `+ ; de + en + ; +tot ; La +` | plus ; de plus en plus ; plutôt ; la plupart | 31 |
+| `=, moi-=, de =, cette =` | même | 5 |
+| `1, 1 peu, d'1, l'1, à 1 ; les 1` | un, une ; les uns | 104 |
+| `ds, Ds` | dans | 141 |
+| `ns, ns., Ns` | nous | 22 |
+| `s/` | sur | 55 |
+| `pr, pr., p.` | pour | 21 |
+| `av` | avec | 31 |
+| `chz, Chz, ch` | chez | 31 |
+| `cme, Cme, co—e` | comme | 14 |
+| `tt, Tt ; tte, Tte ; ttes ; ts, Ts` | tout ; toute ; toutes ; tous | 92 |
+| `qq, Qq ; ql. mnts` | quelque, quelques ; quelques moments (ou minutes ?) | 37 |
+| `bp` | beaucoup | 14 |
+| `trè` | très | 1 |
+| `asz, assz` | assez | 14 |
+| `plusrs, Plusrs, plusis, plus., pl.` | plusieurs (pl. aussi place) | 11 |
+| `presq ; pt ; e. ; n.` | presque ; peut ; encore ; nombre | 5 |
+| `b., b` | belle, belles ; bonne (de b heure) | 9 |
+| `c. ; l., sur l. ; j.` | certain(s) ; laquelle, lui ; jeune, jamais, jolis | 12 |
+| `d` | de (d l'office, d St Hippte) | 2 |
+| `gd, G^{d}, g^{d}, gr, grd ; gde, g^{de} ; gds, g^{ds}, gdes, g^{des}` | grand ; grande ; grands, grandes \textup{(aussi gd-mère, g^{d}-route, gd-place)} | 55 |
+| `tjs, Tjs ; Tjours, tjours, toujrs` | toujours | 32 |
+| `lgs, Lgs, lgt, lgt., longt, long^{t}, long` | longtemps | 32 |
+| `aujd'hui, Aujd'hui, aujdhui, auj'dhui, Auj'hui, Auj'd'hui, Auj-dhui` | aujourd'hui | 12 |
+| `j-à, J-à, j'à, jà, j à, j.à, j. à, jusq à, Jusq'à, j'que ; j-au, jus, j ; j-aux ; j-après` | jusqu'à, jusque ; jusqu'au ; jusqu'aux ; jusqu'après | 50 |
+| `à g., A g., g. ; à d., dr.` | à gauche ; à droite | 11 |
+| `côt ; Aprè-midi, aprè` | côté ; après-midi, après | 3 |
+| `etc, etc., etc. etc.` | et cetera | 34 |
+| `", id.` | idem | 5 |
+| `Cf.` | confer | 1 |
+| `Y` | il y a | 1 |
+| `x (de x)` | nombre indéterminé : de nombreux | 1 |
 
 ## 4. Adverbes en -ment
 
-| Forme | Développement |
-|---|---|
-| `ext^{t}`, `extrt`, `extrêm^{t}` | extrêmement |
-| `mervt`, `merveillt` | merveilleusement |
-| `affrt`, `affreust` | affreusement |
-| `absolt`, `abst` | absolument |
-| `admirab^{t}`, `admirablt` | admirablement |
-| `entt`, `entiert` | entièrement |
-| `fort^{t}` | fortement |
-| `rapidt` | rapidement |
-| `défint`, `définitt` | définitivement |
-| `complt`, `complètt` | complètement |
-| `délict`, `délicieust` | délicieusement |
-| `principt` | principalement |
-| `magnif^{t}` | magnifiquement |
-| `considt` | considérablement |
-| `lamentablt` | lamentablement |
-| `exceptt` | exceptionnellement |
-| `légèrt`, `inutilt`, `contrt`, `profondt`, `plaintivt`, `parallelt` | légèrement, inutilement, contrairement, profondément, plaintivement, parallèlement |
-| `infinimt`, `aimablt`, `visibt`, `abondt`, `notamt`, `excessvt` | infiniment, aimablement, visiblement, abondamment, notamment, excessivement |
-| `seulemt`, `lentemt` | seulement, lentement |
+| Forme | Développement | Occ. |
+|---|---|---:|
+| `ext^{t}, extt, extr., extr^{t}, Extremt, extrêm^{t}` | extrêmement | 25 |
+| `merv^{t}, merv.^{t}, mervt, merveillt, merveill^{t}` | merveilleusement | 12 |
+| `affr^{t}, affrt, affreut, affreust` | affreusement | 4 |
+| `absol^{t}, absolt, abst, abt` | absolument | 6 |
+| `admir^{t}., Admirab^{t} ; aimablt ; visibl^{t}` | admirablement ; aimablement ; visiblement | 4 |
+| `ent^{t}, entt, entièrt, entier^{t}` | entièrement | 9 |
+| `fort^{t}, fortt ; rapid^{t}, rapidt, rap^{t}.` | fortement ; rapidement | 12 |
+| `definit^{t}, définit^{t}, définitt` | définitivement | 3 |
+| `comp^{t}, compt, complet^{t}, complèt^{t}` | complètement | 4 |
+| `délic.^{t}, delict, délicieus^{t}.` | délicieusement | 3 |
+| `principt ; magnif^{t} ; considt ; lamentablt` | principalement ; magnifiquement ; considérablement ; lamentablement | 5 |
+| `except^{t} ; excessv^{t} ; infinit ; notam ; abond^{t} ; contr^{t}` | exceptionnellement ; excessivement ; infiniment ; notamment ; abondamment ; contrairement | 6 |
+| `inutilt ; profondt ; plaintivt ; parallel^{t} ; seulemt ; lentemt` | inutilement ; profondément ; plaintivement ; parallèlement ; seulement ; lentement | 6 |
 
-## 5. Substantifs et adjectifs contractés
+## 5. Substantifs et adjectifs contractés ou suspendus
 
-| Forme | Développement |
-|---|---|
-| `appart^{t}` | appartement |
-| `compartt`, `compartimt` | compartiment |
-| `bombardemt`, `bombardt` | bombardement |
-| `changemt`, `commt`, `mouvt`, `dérang^{t}`, `arrangt` | changement, commencement, mouvement, dérangement, arrangement |
-| `sentim^{t}`, `épanchts`, `enchevêtrt` | sentiment, épanchements, enchevêtrement |
-| `renseigts`, `enregt`, `cantonnemt` | renseignements, enregistrement, cantonnement |
-| `dépt`, `départt` ; `régt` | département ; régiment |
-| `propr^{e}`, `proprre`, `proprios` | propriétaire(s) |
-| `militre`, `mil^{re}` ; `ordinre` ; `annivre` ; `commre` | militaire ; ordinaire ; anniversaire ; commissionnaire |
-| `tempér^{re}`, `tempér.` | température |
-| `chal^{r}` | chaleur |
-| `frse`, `fse`, `fr.` ; `anglse` | française, français ; anglaise |
-| `cath^{le}` | cathédrale |
-| `horiz^{le}` ; `artif^{lles}` ; `abomles` | horizontale ; artificielles ; abominables |
-| `Normle Supre.` | (École) normale supérieure |
-| `merv^{x}`, `merve.` | merveilleux, merveilleuse |
-| `nbx` ; `chvx` ; `jx` | nombreux ; cheveux ; journaux |
-| `Exc^{te}` ; `imptes` ; `symphe` | excellente ; importantes ; sympathique |
-| `correspce` ; `conférce` ; `intellge` | correspondance ; conférence ; intelligence |
-| `conversn` ; `siton` ; `autorison` ; `confirmaton` | conversation ; situation ; autorisation ; confirmation |
-| `installat°` (° = -ion) | installation |
-| `habts` ; `voyrs` ; `permissionns` | habitants ; voyageurs ; permissionnaires |
-| `nouvl` ; `100ne` | nouveau ; centaine |
-| `cie` (en cie de) | compagnie |
-| `Divon`, `divon`, `Div.` | division (`Div.`, `div.` aussi diverses) |
+| Forme | Développement | Occ. |
+|---|---|---:|
+| `appart^{t}, appartt ; compart^{t}, compartt, compartimt, Compartimt` | appartement ; compartiment | 15 |
+| `bombard^{t}, bombardt, bombardt.` | bombardement | 5 |
+| `changem, changemt ; comm^{t}, Comm^{t}, commt ; mouv^{t}, mouvt, mouvemt ; croisemt` | changement ; commencement ; mouvement ; croisement | 10 |
+| `derangt ; arrangt ; attachemt ; gémisst ; sentimt ; epanchts ; enchevêtrt` | dérangement ; arrangement ; attachement ; gémissement ; sentiment ; épanchements ; enchevêtrement | 7 |
+| `renseig^{ts}, renseigts ; enregt, Enregt ; cantonnem^{t}, cantonnts` | renseignements ; enregistrement ; cantonnement(s) | 7 |
+| `dep^{t}, départt ; rég^{t}` | département ; régiment | 3 |
+| `prop^{re}, propr^{e}, propre, propri, propr^{ie}, Proprie ; propriét^{res}, proprios` | propriétaire ; propriétaires | 13 |
+| `mil^{re}, milit^{re} ; ord^{re}, ordin^{re} ; annivre ; comm^{re} ; canicul^{re}` | militaire ; ordinaire ; anniversaire ; commissionnaire ; caniculaire | 9 |
+| `auxil^{re} ; célib^{re} ; sous-pref^{re} ; permiss^{re}, permiss^{res}, permissrin` | auxiliaire ; célibataire ; sous-préfecture ; permissionnaire(s) | 6 |
+| `tempér^{re}, Tempér^{re}, Temper^{re}, Temper^{e}, Tempérre ; chal^{r}` | température ; chaleur | 11 |
+| `fr, fr., fr^{e}, Fr.^{se}, Fr^{se}, fr^{se}, F^{se}, f^{se}, frse, Fse, F^{r}, F^{r}. ; frs, frç ; anglse` | française ; français ; anglaise | 32 |
+| `cath^{le}, cathle ; horiz^{le} ; artif^{lles} ; abomibles` | cathédrale ; horizontale ; artificielles ; abominables | 8 |
+| `merv^{x}, Merv^{x} ; merv^{se} ; affr.` | merveilleux ; merveilleuse ; affreux | 8 |
+| `bienh^{x} ; nouvx ; chevx, chvx ; jx ; Gatx` | bienheureux ; nouveaux ; chevaux, cheveux ; journaux ; gâteaux | 6 |
+| `exc^{te}, Exc^{te} ; imptes ; verdoyte ; intermitt: ; extre` | excellente ; importantes ; verdoyante ; intermittente(s) ; extrême | 6 |
+| `symphe ; pittoresq ; elastiq ; nuag, nuagx, nuagex ; eff^{l}` | sympathique ; pittoresques ; élastiques ; nuageux ; effilé | 8 |
+| `Corresp^{ce}, Correspce, correspce ; confer^{ce} ; intellige ; intermitt^{ce} ; reconnaissce` | correspondance ; conférence ; intelligence ; intermittence ; reconnaissance | 9 |
+| `convers^{n}, Conver^{it}. ; sit^{on} ; autorison ; confirmaton ; install°` | conversation ; situation ; autorisation ; confirmation ; installation | 7 |
+| `réparatn, répar ; Assomptn ; progro—` | réparation ; Assomption ; programme | 4 |
+| `100ne ; douz. ; instrum^{ts}` | centaine ; douzaines ; instruments | 3 |
+| `cie, Cie` | compagnie | 10 |
+| `divi ; Div., div.` | division ; diverses | 5 |
+| `égl., egl ; Hoes ; fem.` | église ; hommes ; femmes | 4 |
+| `cl, cl., Cl.` | classe | 12 |
+| `F^{me} ; chps ; chamb ; Bd, B^{d} ; carref` | ferme ; champs ; chambre ; boulevard ; carrefour | 8 |
+| `ét. ; rez-de-ch. ; bag. ; voy. ; voy^{rs} ; hab^{ts} ; souvrs` | étage ; rez-de-chaussée ; bagages ; voyages ; voyageurs ; habitants ; souvenirs | 7 |
+| `choc^{t} ; diam ; Trams, Tram, trams, tram ; T^{re}` | chocolat ; diamant ; tramway(s) ; teinture \textup{(T^{re} d'iode)} | 34 |
+| `dejeun, Dejeun ; Lev.` | déjeuner, déjeuné ; levé | 10 |
+| `renseig ; surchauff (en fin de ligne)` | renseigner ; surchauffée | 2 |
+| `Mag, Mag. ; Chge` | magasins ; change | 3 |
+| `Ptit ; l'ext^{té}, l'ext^{te} ; long^{ues} ; à l –` | petit ; extrémité ; longues ; à lettres | 5 |
+| `Geog., geog. ; Exerc. ; prof^{r}, prof` | géographie, géographiques ; exercices ; professeur | 5 |
+| `M-Age ; s. (XIIIe s.)` | Moyen Âge ; siècle | 2 |
+| `Norm^{le} Sup^{re} ; Poly^{te}` | (École) normale supérieure ; (École) polytechnique | 2 |
 
-## 6. Mots suspendus
+## 6. Titres, grades, fonctions
 
-| Forme | Développement |
-|---|---|
-| `égl.`, `Egl` | église |
-| `Hoes` ; `fem.` | hommes ; femmes |
-| `cl.` | classe (billets de chemin de fer) |
-| `F^{me}` ; `chps` | ferme ; champs |
-| `Bd`, `Bvd` ; `carref.` | boulevard ; carrefour |
-| `ét.` ; `rez-de-ch.` | étage ; rez-de-chaussée |
-| `bag.` ; `voy.` | bagages ; voyages |
-| `douz.` ; `élastiq.` ; `choc` | douzaine(s) ; élastiques ; chocolat |
-| `répar.` ; `déjeun.` | réparation(s) ; déjeuner |
-| `Mag.` ; `Chge` | magasins ; change |
-| `Pt.`, `Ptit` ; `Bne` ; `extré` | petit ; bonne ; extrémité |
-| `Géog.` ; `Exerc.` ; `Assompt.` | géographie ; exercices ; Assomption |
-| `M. Age`, `M-Age` ; `s.` (après un ordinal) | Moyen Âge ; siècle |
-| `Poly` | (École) polytechnique |
-| `prof.` | professeur |
+| Forme | Développement | Occ. |
+|---|---|---:|
+| `M., M – ; M^{me}, Mme, & M ; Mlle` | Monsieur ; Madame ; Mademoiselle | 59 |
+| `Vve – —` | veuve | 1 |
+| `M^{e} ; Dr. ; P. ; PP.` | Maître (notaire) ; docteur ; Père ; Pères | 4 |
+| `St, St., S., S^{t} ; Ste, S^{te}` | Saint ; Sainte (aussi dans les noms de lieux) | 58 |
+| `Lt, Lt., L^{t}, l^{t}, Lieut, Lieu^{t}, lieut^{t}, Lieut^{t}` | lieutenant | 36 |
+| `Sec^{d} Lt` | Second Lieutenant (sous-lieutenant) | 1 |
+| `cap, Cap, cap., Cap., cap^{e}, cap^{ne}, Cap^{ne}` | capitaine | 40 |
+| `Capt., Cap^{t}` | Captain | 2 |
+| `Col.` | colonel | 1 |
+| `gal, gen^{l}, genl` | général | 3 |
+| `mar^{l}, ma^{l} (devant logis)` | maréchal (des logis) | 3 |
+| `int^{te}, intte, interp^{te}, interpte, intpte` | interprète | 7 |
+| `off, off., offs, offs., offrs, off^{rs}, off^{r}, off.^{r} ; ss-off` | officier, officiers ; sous-officier | 31 |
 
-## 7. Titres, grades, fonctions
+## 7. Heures, mesures, ordinaux
 
-| Forme | Développement |
-|---|---|
-| `M.` ; `M^{me}` ; `Mlle` | Monsieur ; Madame ; Mademoiselle |
-| `Me` (devant un nom) | Maître (notaire) |
-| `Dr` | docteur |
-| `P.` ; `P.P.` | Père ; Pères |
-| `St`, `St.`, `S^{t}` ; `S^{te}` | Saint ; Sainte |
-| `Lt`, `Lt.`, `Lieut.`, `lieut^{t}` | lieutenant |
-| `Secd Lt` | second lieutenant (sous-lieutenant) |
-| `Cap.`, `cap.`, `Cap`, `cap^{ne}` ; `Capt.` | capitaine ; captain |
-| `Col.` | colonel |
-| `gal`, `génal` | général |
-| `Maral`, `maral` | maréchal (des logis) |
-| `intte` | interprète |
-| `off.`, `off`, `offs` | officier(s) |
+| Forme | Développement | Occ. |
+|---|---|---:|
+| `7^{H}, 11^{Hm}, 9 H, 2 h, 2 h., h.` | heure, heures | 251 |
+| `m, m. ; s, s. (après l'heure)` | du matin ; du soir | 75 |
+| `½, 1/2 ; au ½ ; ½ jour` | demi, et demie ; au milieu ; demi-jour, midi | 95 |
+| `¼, 1/4` | quart | 5 |
+| `m, m. (après un nombre)` | minutes | 11 |
+| `m. (2m. 40, 50 m.)` | mètres | 3 |
+| `K^{ils}, kil, kils, kilom. ; kos, kos., kil'g. ; cm ; l.` | kilomètres ; kilos ; centimètres ; litres | 11 |
+| `1^{er}, 1er, 1^{ers} ; 1^{re}, 1^{ere}, 1^{ère}, 1^{e}, 1^{ères}` | premier, premiers ; première, premières | 23 |
+| `2^{e}, 2^{de}, 2e, 2ème, 3^{e}, 4^{e}, 4^{me}, 54^{me} ; XIII^{e}, XIIIe, V^{e}, Ve, 5^{me}, xviiie` | deuxième, seconde, troisième, quatrième… ; treizième, cinquième (corps d'armée, armée) | 25 |
+| `no, n^{os} ; 7b` | numéro, numéros ; bis | 13 |
+| `ct, ct.` | courant (du mois) | 4 |
 
-## 8. Unités, sigles militaires et administratifs
+## 8. Monnaie et comptes
 
-| Forme | Développement |
-|---|---|
-| `Coy`, `Coy.`, `coy`, `Cy` | Company (compagnie britannique) |
-| `A.S.C.` | Army Service Corps (train des équipages britannique) |
-| `H.Q.` | Headquarters (quartier général) |
-| `R.T.O.` | Railway Transport Officer (commissaire de gare) |
-| `N.C.O.`, `N.C.O's` | Non-Commissioned Officer(s) (sous-officiers) |
-| `Q.M.S.` | Quartermaster Sergeant (sergent fourrier) |
-| `M.P.'s` | Military Police (gendarmes militaires) |
-| `M.O.` ; `M.T.` ; `G.S.` | Medical Officer ; Motor Transport ; General Service |
-| `R.F.A.` ; `F.A.` ; `R.E.` | Royal Field Artillery ; Field Artillery ; Royal Engineers |
-| `R. Fus^{rs}` ; `Bedfs` | Royal Fusiliers ; Bedfords (Bedfordshire Regiment) |
-| `Batt`, `Bat^{t}` | Battery (batterie) |
-| `Exp. F.` | Expeditionary Force |
-| `Vth` (Army) | Fifth (Ve armée britannique) |
-| `D.O.S.T.` | sans doute D.D.S.T. : Deputy Director of Supplies and Transport |
-| `Y.M.C.A.` | Young Men's Christian Association (foyer du soldat) |
-| `R.A.T.` | réserve de l'armée territoriale |
-| `miss. fr.`, `Mission Frse`, `M.F.` | Mission française (auprès de l'armée britannique) |
-| `artrie`, `infrie`, `cavrie` | artillerie, infanterie, cavalerie |
-| `A.P.C.`, `R.2` | non résolus |
-| `W.C.` ; `G.V.` ; `P.L.M.` | water-closet ; grande vitesse ; Paris-Lyon-Méditerranée |
-| `2nd`, `13th`, `17th`, `31st`, `63rd` | ordinaux anglais : second, thirteenth… |
+| Forme | Développement | Occ. |
+|---|---|---:|
+| `1^{f}, 29^{f}, 2 f, 3f, 5 f. ; 1 fr, 84 fr., fr. ; 1 fc, 1 fc.` | franc, francs | 166 |
+| `60c, 60 c, 20c., 25 c, 10^{c}` | centimes | 237 |
+| `90., 70., 60..` | centimes (unité non écrite) | 3 |
+| `C^{tes} p^{les}, c^{tes} p^{les}, C^{tes} ples, c^{tes} ples, Ctes ples, ctes ples, ctes p^{les}, Cartes ples, Cartes p^{les}, cartes ples, Carte ple, C. ples, C. P ; ples, p^{les} ; Cte` | cartes postales ; postales ; carte | 55 |
 
-## 9. Heures, mesures, ordinaux, numéros
+## 9. Noms de personnes et de lieux
 
-| Forme | Développement |
-|---|---|
-| `9^{h}`, `7^{H}`, `9 H` | heure(s) |
-| `1 h.` (durée) | heure |
-| `m.`, `s.` (après l'heure) | matin, soir |
-| `m.`, `mnts` (après un nombre) | minutes |
-| `\fr{1}{2}`, `1/2` ; `1/4` ; `2/3` | demi ; quart ; deux tiers |
-| `K^{ils}`, `kil.`, `kilm.`, `k` | kilomètres |
-| `kg.`, `kgs`, `kilog.` ; `cm` | kilogramme(s) ; centimètres |
-| `1^{er}`, `1^{ère}`, `1^{re}` ; `2^{e}`, `54^{e}` | premier, première ; deuxième, cinquante-quatrième |
-| `n^{o}`, `n°` | numéro |
-| `c^{t}` (le 17 c^{t}) | courant (du mois en cours) |
+| Forme | Développement | Occ. |
+|---|---|---:|
+| `Marg^{te}, Margte, Marg., M^{te}, Mte, Mt` | Marguerite (Calmels) | 43 |
+| `C^{tis}, Curt^{is} ; C^{zt} ; C^{h}, Cl ; B. Mm` | Curtis ; Crouzet ; Mme Calmels ; Bonne-Maman (?) | 10 |
+| `W, W., W^{m}, W^{–}` | Williams (capitaine) | 9 |
+| `Pant ; Cap. H.` | Panton (?), capitaine non identifié ; Huguet (?) | 5 |
+| `Hippte ; Mad^{ne} ; Ls ; Cuis^{r}` | Hippolyte ; Madeleine ; Louis (XI) ; Cuisinier | 4 |
+| `B^{te} ; Guilh` | Baptiste (?) ; Guilhem (?) | 2 |
+| `B ; Tl^{s}, Toul ; St Ser.` | Bailleul ; Toulouse ; Saint-Sernin | 4 |
+| `Ach, Achx ; P.^{v} ; Pas. ; Miraumt ; d'Hér^{t} ; St. Leg` | Acheux ; Puchevillers ; Pas-en-Artois ; Miraumont ; Hérissart ; Saint-Léger | 7 |
+| `Achiet-le-P^{t}. ; Molliens-au-B ; SFl` | Achiet-le-Petit ; Molliens-au-Bois ; Saint-Flochel | 3 |
+| `Luxemb ; Langdc ; V Hugo, V. Hugo ; Bournmth` | Luxembourg ; Languedoc (Thermes du) ; Victor-Hugo (marché) ; Bournemouth | 5 |
 
-## 10. Comptes et monnaie
+## 10. Anglais abrégé, sigles et unités
 
-| Forme | Développement |
-|---|---|
-| `1^{f}`, `1^{f} 50`, `2 f`, `1 f.` | franc(s) (f suscrit après le chiffre, ou à la ligne) |
-| `fr`, `fr.`, `frs` | francs |
-| `60c`, `60 c`, `90c.` | centimes |
-| `78.75 c`, `0.05` | 78 francs 75 ; 5 centimes |
-| `+` ; `=` | plus ; égale (total) |
-| `C^{tes} p^{les}`, `cartes p^{les}`, `C. p^{les}`, `C. P.` | cartes postales |
-| `Cte` (Cte d'Etat-major) | carte |
-
-## 11. Noms propres abrégés
-
-| Forme | Développement |
-|---|---|
-| `Marg^{te}`, `Marg.`, `M^{te}` | Marguerite (Calmels) |
-| `C^{tis}` | Curtis (lieutenant) |
-| `C^{zt}` | Crouzet |
-| `W.`, `W^{m}`, `Wms` | Williams (capitaine) |
-| `Pant.` | Panton (capitaine) |
-| `Hippte` ; `Madne` | Hippolyte ; Madeleine |
-| `B.` | Bailleul |
-| `Tls` | Toulouse |
-| `St Fl.` ; `St-Ser.` | Saint-Flochel ; Saint-Sernin |
-| `V. Hugo` | Victor-Hugo (marché, Toulouse) |
-| `Achiet-le-Pt.` ; `Bus.` | Achiet-le-Petit ; Bus-lès-Artois |
+| Forme | Développement | Occ. |
+|---|---|---:|
+| `Coy, Coy., Cy` | Company (compagnie britannique) | 20 |
+| `A.S.C., A.S.C` | Army Service Corps (train des équipages) | 5 |
+| `H.Q., HQ^{rs}` | Headquarters (quartier général) | 3 |
+| `R.T.O.` | Railway Transport Officer (commissaire de gare) | 2 |
+| `N.C.O., N.C.O's ; Q.M.S` | Non-Commissioned Officer(s) ; Quartermaster-Serjeant | 4 |
+| `M.P.s ; M.O ; M.T. ; G.S. ; L^{ns}` | Military Police ; Medical Officer ; Mechanical (ou Motor) Transport ; General Service ; Lines | 5 |
+| `R.F.A. ; Bat^{t} F.A– ; R. Fus^{rs}, R.F. ; Bedfs` | Royal Field Artillery ; Battery, Field Artillery ; Royal Fusiliers ; Bedfords | 6 |
+| `Exp. F. ; Army P. Board` | Expeditionary Force (Canteen) ; Army Purchase Board | 2 |
+| `2^{nd}, 13^{th}, 17^{th}, 18^{th}, 63^{rd}, 81^{st} ; V^{th}` | second, thirteenth… ; Fifth (Ve armée) | 10 |
+| `div, div., Div^{n}, div^{on} (81^{st} div, 63^{rd} div., 18^{th} div^{on})` | Division | 7 |
+| `Y.M.C.A., Y.M.C.A, Y.M-C-A-` | Young Men's Christian Association (foyer du soldat) | 14 |
+| `handk^{ch} ; p. (1 p. socks)` | handkerchief (mouchoir) ; pair | 2 |
+| `D.O.S.T.` | sigle non attesté ; sans doute Director ou Deputy Director of Supplies and Transport (?) | 1 |
+| `miss^{ion} fr. ; M. F^{se}` | Mission française | 2 |
+| `artrie ; inf^{rie} ; cav^{rie}` | artillerie ; infanterie ; cavalerie | 4 |
+| `R.A.T. ; G.V. ; P.L.M. ; W.C` | réserve de l'armée territoriale ; grande vitesse ; Paris-Lyon-Méditerranée ; water-closet | 4 |
+| `A.P.C ; R2` | sigles non résolus | 2 |

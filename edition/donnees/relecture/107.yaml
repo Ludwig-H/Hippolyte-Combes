@@ -174,3 +174,8 @@ collation_2026_11:
   avant: nouvel off., Cap. Williams, 20 ans ! après
   apres: nouvel off., Cap. Williams, 20 ans ! apres
   justification: Sous le blanc qui suit « \droite etc » (l. 16), le papier au-dessus de « a-p-r-e-s » en fin de l. 17 est entièrement vierge de tout accent grave (même omission d'accent que dans « l'apres-midi » au cl. 090 l. 20).
+collation_2026_12:
+- ligne: 1
+  avant: \sl{5 Mardi.} \hfill Dec^{bre} \sl{1916}
+  apres: 5 \sl{Mardi.} \hfill Dec^{bre} \sl{1916}
+  justification: Aux zooms couleur et contrasté (c107_l1_2_mardi_matinee), le trait horizontal de soulignement commence strictement sous l'attaque du « M » de « Mardi. » et se termine exactement sous le point final, laissant le quantième « 5 » entièrement à gauche hors du trait (papier vierge sous le « 5 »), conformément à « 3 \sl{Dim.} » (106 l. 1), « 4 \sl{L} » (106 l. 18) et « 7 \sl{Jeudi}. » (108 l. 1).

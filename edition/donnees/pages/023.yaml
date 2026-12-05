@@ -15,15 +15,15 @@ transcription: |
   \ind Bien reposé chambre fin journée
   Moral \inc{redevenu} excellent Réagi contre
   depression des jours precedents – Me \inc{fich} \ill
-  \inc{Repare} déjà départ semaine prochaine
-  de ma fenetre , haute & large, découvre
-  gd \inc{horizons} : prairies, champs, boqueteaux
+  \inc{Repare} deja départ semaine prochaine
+  de ma fenetre, haute & large, découvre
+  gds horizons : prairies, champs, boqueteaux
   Paysage d'1 banalité & platitude extrême
   \filet
-  21 L. Journée very belle. Soleil, brillé
+  21 L. Journée very belle. Soleil, brille
   matin & soir. Ciel couvert pendant 1 c. temps
   Fin jour trè belle merv^{x} sunset, que
-  j'ai admiré de ma fenêtre. Lignes de
+  j'ai admiré de ma fenetre. Lignes de
   nuages, frangés d'or etincelant
   \ind Allége mes bagages en
   expédiant 1 sac à Nogent –
@@ -55,14 +55,10 @@ apparat:
   lemme: \inc{Repare}
   type: lecture
   note: lecture incertaine ; pour Prépare ?
-- ligne: 13
-  lemme: \inc{horizons}
-  type: lecture
-  note: 'lecture incertaine ; autre lecture : horizon'
 - ligne: 15
   lemme: very belle
   type: emprunt
-  note: très belle (very anglais)
+  note: très belle (\textit{very}, très)
 - ligne: 16
   lemme: c.
   type: abreviation

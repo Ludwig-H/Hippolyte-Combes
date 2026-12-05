@@ -162,3 +162,20 @@ collation_2026_11:
   avant: Le Miroir de Modes (no de janvier)
   apres: Le Miroir des Modes (n^{o} de janvier)
   justification: « des » écrit au pluriel (titre exact du périodique) et « o » suscrit
+collation_2026_12:
+- ligne: 2
+  avant: Allumé g^{d} feu
+  apres: Allumé gd feu
+  justification: 'Zoom 4× brut et contrasté [0.44, 0.04, 0.72, 0.13] : la base du « d » repose exactement sur la ligne de base commune à la panse du « g », à « Allumé » et à « feu », sans aucune surélévation (en contraste franc avec le vrai « ^{H} » suscrit de « 7^{H} » au début de la même ligne). Suscription fautive de collation_2026_11.'
+- ligne: 3
+  avant: Me suis prélassé s/
+  apres: Me suis prelassé s/
+  justification: 'Zoom 4× brut et contrasté [0.36, 0.06, 0.66, 0.16] : l''interligne au-dessus de « p-r-e-l-a » est totalement vierge d''encre violette (le point à gauche de « p » appartient au « i » de « suis », et le très fin filament brun-vert sous « Allumé » est une fibre du papier, non un trait d''encre ; seul le « é » final porte un accent aigu traversant le pied du « f » de « feu »). Accent aigu fautivement ajouté par collation_2026_11.'
+- ligne: 7
+  avant: revue av un
+  apres: revue avec un
+  justification: 'Zoom 4× brut et contrasté [0.12, 0.21, 0.36, 0.30] comparé à « avec » (cl. 133 l. 6 et 8, cl. 134 l. 11) et aux vrais « av » abrégés (cl. 142 l. 3, cl. 141 l. 19) : après la panse sombre « a », on compte distinctement trois sommets/éléments (« v », « e », puis la courbe « c » prolongée d''un long délié horizontal), sur une largeur nettement supérieure à « un » qui suit et exactement superposable au « avec » de « diné avec » (cl. 133 l. 8). Mot complet « avec » indubitable.'
+- ligne: 20
+  avant: (n^{o} de janvier)
+  apres: (no de janvier)
+  justification: 'Zoom 4× brut et contrasté [0.42, 0.88, 0.68, 0.97] : le « o » de « no » est de plein module (même calibre que le « o » de « Modes » juste avant) et son pied repose intégralement sur la ligne de base, légèrement plus bas encore que le pied du « n » qui précède et au niveau exact de « de ». Aucune surélévation : normalisation typographique fautive introduite par collation_2026_11.'

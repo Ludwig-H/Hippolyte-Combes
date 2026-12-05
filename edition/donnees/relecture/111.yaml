@@ -204,3 +204,20 @@ collation_2026_11:
   avant: chaussees
   apres: chaussées
   justification: accent aigu tracé sur « chaussées »
+collation_2026_12:
+- ligne: 3
+  avant: tt fondu matinée et chaussées, recouvertes \add{\inc{ruisseaux}}
+  apres: tt fondu matinée et chaussees, recouvertes \add{\inc{ruisseaux}}
+  justification: 'Vérifié sur zooms natif et rehaussé : l''interligne au-dessus de « e-e-s » dans « chaussees » est entièrement blanc, sans aucun accent aigu (même déporté à droite). Les seuls traits descendant dans cette zone sont la queue courbe du « s » final de « Mais » (au-dessus du second « e ») et la hampe descendante du « p » de « pluie » (à droite du « s » final), tous deux issus de la l. 2. L''accent ajouté par collation_2026_11 est inexistant.'
+- ligne: 14
+  avant: de coté et d'autre. Fatigue extrême
+  apres: de cote et d'autre. Fatigue extrême
+  justification: 'Vérifié sur zooms natif et rehaussé : le seul trait supérieur touche la gauche de la haste du « t » (barre du « t ») ; tout l''espace au-dessus du « e » final et jusqu''à « et » est parfaitement blanc (le point plus haut appartient à « ressaute. » l. 13). Aucun accent aigu n''est tracé, par contraste net avec « secoué » et « jeté » immédiatement au-dessus (l. 13).'
+- ligne: 16
+  avant: chaussées luisantes de boue liquide
+  apres: chaussees luisantes de boue liquide
+  justification: 'Vérifié sur zooms natif et rehaussé : le papier au-dessus de « e-e-s » et entre « chaussees » et « luisantes » est totalement vierge ; seuls les jambages descendants du « j » (sur « u ») et du « s » final (touchant le premier « e ») de « Tjours » (l. 15) descendent sur le mot. Aucun accent aigu n''est tracé ; l''ajout de collation_2026_11 est erroné.'
+- ligne: 22
+  avant: peu agréable.
+  apres: peu agreable.
+  justification: 'Vérifié sur zooms natif et rehaussé : tout l''interligne au-dessus de « r-e-a-b-l-e » est parfaitement vierge de tout diacritique détaché (seul le bas de la hampe du « p » de « cap. » l. 21 descend à gauche du « a » initial). Aucun accent aigu sur « agreable. ».'

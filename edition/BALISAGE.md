@@ -84,7 +84,7 @@ Varia : 75 c
 - Les variantes de forme des lettres (s long, r ou d bouclés, etc.) ne sont pas reproduites : « s » s'écrit s. Le chiffre « 1 » mis pour « un, une » reste un chiffre.
 
 - Ne pas corriger l'orthographe, ni restituer d'accents absents (« Aout », « chateau » restent tels quels), ni ajouter de ponctuation.
-- Abréviations : transcrire la forme abrégée exacte (lettres suscrites comprises) ; le développement va dans l'apparat.
-- Mots anglais : tels qu'écrits ; traduction dans l'apparat.
+- Abréviations : transcrire la forme abrégée exacte (lettres suscrites comprises) ; les formes récurrentes figurent dans l'annexe des abréviations, et seules les formes rares ou obscures sont développées dans l'apparat.
+- Mots anglais : tels qu'écrits ; le vocabulaire courant figure dans le glossaire en annexe, et seules les expressions rares ou contextuelles sont glosées dans l'apparat.
 - Chiffres et montants : exactement comme écrits (`1 f 75`, `0.50 c`, `2^{f}`).
 - Lorsqu'un mot reste douteux, `\inc{…}` + entrée d'apparat donnant l'analyse lettre à lettre et les autres lectures possibles.

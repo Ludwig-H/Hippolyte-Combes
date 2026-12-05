@@ -224,3 +224,8 @@ collation_2026_11:
   avant: Aurais preferé rester
   apres: Aurais preféré rester
   justification: 'Si la syllabe initiale « pre- » est sans accent, les deux « é » suivants de « preféré » portent chacun un net accent aigu décalé d''environ une demi-lettre à droite : un premier trait d''accent net au-dessus de « -er- » juste à droite de la hampe du « f » (Combes ne barre jamais le sommet de ses « f », cf. « sacrifiant », « froid », « free »), et un second trait d''accent après l''« e » final devant « rester ».'
+collation_2026_12:
+- ligne: 2
+  avant: \sl{Février 1917} –
+  apres: \sl{Février} 1917 –
+  justification: 'Zoom contrasté (zoom HD) : le trait appuyé de soulignement débute sous « ev » et s''interrompt nettement avant le « 1 » de « 1917 », sans couvrir aucun chiffre du millésime, exactement comme « \sl{Janvier} 1917 » au cl. 135 l. 1 (zoom HD).'

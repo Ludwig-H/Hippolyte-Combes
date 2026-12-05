@@ -7,22 +7,22 @@ titre: Officier australien et nouvel interprète ; Doullens ; démarche à la Mi
 transcription: |
   6 \sl{mardi} \hfill — \sl{Mars 1917} —
   \ind tout le jour, soufflé
-  bise glaciale. Ciel resté nuageux
-  matinée, entier^{t} libre. Nouvel off. arrivé,
-  australien, plutôt vulgaire
+  bise glaciale. Ciel resté nuageux.
+  matinée, entier^{t} libre Nouvel off. arrivé,
+  australien, plutot vulgaire.
   \ind après-midi, venu à Doullens, avec cap. W^{m} —
   Nouvel interprète, arrivé, très sympathique
   \ind Vers 6^{H} s allé à pied Toutencourt, Mission f^{se}.
-  mar^{al} logis \inc{Granger} m'a conduit chz le cap
+  mar^{l} logis \inc{Spanger} m'a conduit chz le cap
   \inc{Renouleau}, l. a demandé divers renseig^{ts}.
-  mar^{al} logis \inc{Granger} m'a promis de me
+  mar^{l} logis \inc{Spanger} m'a promis de me
   faire donner bon poste —.
   \ind Fini journée au mess, en cie nouvel intpte
   \blanc{2}
   \crochet{3}A Doullens : papeterie : 3^{f} + 1^{f} 50
   Carte ple : 15 c. — 2 boîtes pastilles chlorate : 1^{f}
-  \droite Quête pour wounded : 50c
-  \droite (Hôpital auxil^{re})
+  \droite Quête pour Wounded : 50c
+  \droite (Hopital auxil^{re})
   7 \sl{Mercredi}
   \ind Matin & soir, inoccupé
   Préparé lentement paquets & sacs
@@ -47,13 +47,13 @@ apparat:
   type: abreviation
   note: française
 - ligne: 9
-  lemme: mar^{al}
+  lemme: mar^{l}
   type: abreviation
   note: maréchal (des logis)
 - ligne: 9
-  lemme: \inc{Granger}
+  lemme: \inc{Spanger}
   type: lecture
-  note: 'lecture incertaine ; autre lecture : Grauger'
+  note: 'lecture incertaine ; autres lectures : Spauger, Spranger'
 - ligne: 10
   lemme: \inc{Renouleau}
   type: lecture
@@ -67,7 +67,7 @@ apparat:
   type: abreviation
   note: renseignements
 - ligne: 11
-  lemme: \inc{Granger}
+  lemme: \inc{Spanger}
   type: lecture
   note: lecture incertaine, comme à la l.~9
 - ligne: 13
@@ -75,7 +75,7 @@ apparat:
   type: abreviation
   note: interprète
 - ligne: 16
-  lemme: wounded
+  lemme: Wounded
   type: emprunt
   note: blessés
 - ligne: 17
@@ -87,7 +87,7 @@ apparat:
   type: lecture
   note: 'lecture incertaine ; autre lecture : du'
 historique: |
-  L'officier australien est peut-être le « Lt. Wentworth » nommé à partir du 17~mars (voir f.~84~v\textsuperscript{o}). Le nouvel interprète est soit Evar (?), qui revient le 8 avec Valet, interprète de la 2\textsuperscript{nd} Australian Division, soit Valet lui-même (voir f.~82~r\textsuperscript{o}). Relevé, Combes cherche une affectation auprès de la Mission française de la Fifth Army à Toutencourt (voir f.~75~r\textsuperscript{o}), qui tient les fiches et carnets de notes des interprètes (SHD, GR 17 N 447--448, 463--479). Le maréchal des logis « Granger » et le capitaine « Renouleau », de lecture incertaine, ne sont pas identifiés. Doullens, à 15~km au nord-nord-ouest, avait des hôpitaux militaires français et britanniques (CWGC) ; l'hôpital auxiliaire n'est pas identifié. Sur les pastilles de chlorate de potasse, voir f.~69~r\textsuperscript{o}.
+  L'officier australien est peut-être le « Lt. Wentworth » nommé à partir du 17~mars (voir f.~84~v\textsuperscript{o}). Le nouvel interprète est soit Evar (?), qui revient le 8 avec Valet, interprète de la 2\textsuperscript{nd} Australian Division, soit Valet lui-même (voir f.~82~r\textsuperscript{o}). Relevé, Combes cherche une affectation auprès de la Mission française de la Fifth Army à Toutencourt (voir f.~75~r\textsuperscript{o}), qui tient les fiches et carnets de notes des interprètes (SHD, GR 17 N 447--448, 463--479). Le maréchal des logis « Spanger » et le capitaine « Renouleau », de lecture incertaine, ne sont pas identifiés. Doullens, à 15~km au nord-nord-ouest, avait des hôpitaux militaires français et britanniques (CWGC) ; l'hôpital auxiliaire n'est pas identifié. Sur les pastilles de chlorate de potasse, voir f.~69~r\textsuperscript{o}.
 sources:
 - Nicot, J., Schillinger, P., Ficat, J., Inventaire sommaire des archives de la guerre 1914-1918. Grand quartier général des armées alliées (15 N), GQG (16 N), Missions militaires françaises (17 N), Vincennes, Service historique de l'Armée, 1972, p. 263-269.
 - Commonwealth War Graves Commission, Doullens Communal Cemetery Extension No. 1, notice historique (cwgc.org).

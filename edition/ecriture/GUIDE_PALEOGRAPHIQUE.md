@@ -1,15 +1,14 @@
 # Guide paléographique : l'écriture d'Hippolyte Combes (*Livre-Journal*, 1916–1917)
 
-Synthèse des études E1 (clichés 002–060), E2 (066–131) et E3 (abréviations, lectures suspectes) ; à lire avec
-`BALISAGE.md`, `ABREVIATIONS.md`, `LEXIQUE.md` ; 24 extraits types vérifiés : `planche.yaml`. Renvoi « 049
+Synthèse des études E1 (clichés 002–060), E2 (066–131) et E3 (abréviations, lectures suspectes), mise à jour après les collations d'octobre–décembre 2026 ; à lire avec
+`../BALISAGE.md`, `ABREVIATIONS.md`, `LEXIQUE.md` ; 27 extraits types vérifiés : `../donnees/planche.yaml`. Renvoi « 049
 [.19 .843 .345 .89] dormi » = cliché, rectangle x0 y0 x1 y1 relatif à la photographie entière (074–079 : image telle
-qu'enregistrée), mot ; « l. » = ligne de l'état antérieur. Afficher :
-`python3 /workspaces/hc_work/scripts/vue.py zoom 49 .19 .843 .345 .89 2` (ajouter `1` pour rehausser l'encre).
+qu'enregistrée), mot ; « l. » = ligne de texte (filets et blancs exclus).
 
 ## 1. Ductus
 
 - Cursive liée, **penchée à droite (25–35°)**, plume souple (pleins appuyés, déliés fins). Œil ≈ 1/60 de la hauteur
-  du cliché ; interligne ≈ 0,045 ; 16 à 25 lignes par page.
+  du cliché ; interligne ≈ 0,045 ; 6 à 27 lignes de texte par page (le plus souvent 16 à 25).
 - **Hampes et jambages longs de 2–3 œils** (f, p, q, g, j, ſ, z, 9) : ils entrent dans les lignes voisines. Une boucle
   isolée au-dessus d'un mot vient souvent de la ligne précédente ; au-dessous, de la suivante.
 - **Barres de t, points et accents posés après coup, décalés vers la droite** : accent = court tiret au-dessus de la
@@ -17,8 +16,8 @@ qu'enregistrée), mot ; « l. » = ligne de l'état antérieur. Afficher :
 - Finales prolongées en **long délié** horizontal ou plongeant (e, s, t, n) ; un délié sans boucle peut valoir -e.
 - **Minimes** (i, u, n, m, r, v, w) souvent indistinctes : compter les attaques ; u et v se confondent.
 - **Encres** : violette (002–004, 045–097, 131–184), noire virée au brun ou gris-noir (007–041, 103–124), crayon
-  (003 comptes ; 166). Un changement d'encre dans la page signale un ajout postérieur (027 colonne de droite ; 117
-  total) : le dire dans `critique`. La **transparence du verso** (031, 038) donne des fantômes inversés.
+  (003 comptes ; 166). Un changement d'encre dans la page signale souvent un ajout postérieur (027 colonne de droite ; 117
+  total). La **transparence du verso** (031, 038) donne des fantômes inversés (par sobriété éditoriale, les remarques d'encre et de transparence ne sont plus imprimées dans le registre `critique`).
 
 ## 2. Méthode de lecture lettre à lettre
 
@@ -26,7 +25,7 @@ qu'enregistrée), mot ; « l. » = ligne de l'état antérieur. Afficher :
 2. **Placer les repères** : majuscules, d en ∂, lettres descendantes (g, q, p, f, ſ, z, j), t barré, x en croix,
    signes (&, s/, +) ; puis **compter les minimes** entre deux repères (m = 3, n = 2, u = 2, i = 1 + point).
 3. **Formuler le mot** et contrôler que *chaque tracé est employé* et *chaque lettre proposée visible*. Lettre absente :
-   abréviation (`ABREVIATIONS.md`) ou délié final ; tracé sans emploi : lettre ou signe oublié (090 l. 14, un « 5 »).
+   abréviation (`ABREVIATIONS.md`) ou délié final ; tracé sans emploi : lettre ou signe oublié (090 l. 13, un « 5 »).
 4. **Comparer** avec la même lettre ou le même mot sur la page (même encre, même module), puis avec `LEXIQUE.md`.
 5. **Transcrire l'image, non la langue** : accents absents (ecrit, Chateau, Aout), initiale minuscule (162 matin, ciel), ponctuation telle quelle. L'état antérieur n'est qu'une
    hypothèse (§ 8).
@@ -44,12 +43,12 @@ qu'enregistrée), mot ; « l. » = ligne de l'état antérieur. Afficher :
 - **Corps** : marge gauche nulle ; alinéa = retrait de 0,08–0,15 de la largeur (`\ind`, `\ind[2]`) ; trait de
   remplissage en fin de phrase ou de journée (`\trait`, 071 [.74 .80 .92 .835]) ; blancs (`\blanc{n}`).
 - **Comptes** : en fin de journée, après un filet ou intercalés et précédés d'un tiret (007 l. 16–17) ; souvent en
-  deux colonnes (`\hfill`) ; montant rejeté à droite ou sur la ligne suivante (`\droite`, 021 l. 12). Signe
+  deux colonnes (`\hfill`) ; montant rejeté à droite ou sur la ligne suivante (`\droite`, 021 l. 13). Signe
   d'ouverture : **grand crochet** `\crochet{n}`, haste verticale à deux pieds (041 [0 .872 .40 1.0], trois lignes ;
   le pied fixe n), **équerre** ⌜ `\equerre{n}` (010 [0 .49 .32 .57] ; 100 l. 25 ⌜…⌝ `\equerred`),
   **barre** `\barre{n}` (079 l. 6–7). Aucune accolade relevée : n'en pas inventer.
 - **Ajouts** : interlinéaires écrits petit (`\add{…}`, 041 « des postes » sous la l. 11), dans un blanc à droite
-  (117 « (déprimé) »), en marge (`\addm{…}`, 014 l. 9).
+  (117 l. 21 « (\add{très} déprimé »), en marge (`\addm{…}`, 014 l. 5).
 - **Pages en travers 074–079** : même module, lignes de 50–60 signes.
 
 ## 4. Minuscules
@@ -113,7 +112,7 @@ qu'enregistrée), mot ; « l. » = ligne de l'état antérieur. Afficher :
   [.295 0 .495 .058] ; 100 [0 .13 .14 .19]) ; à barre oblique → `1/2` (006 [.08 .055 .55 .095]) ; 2/3 oblique (083).
 - **Millésime** : « 1916 », « /16 » ou « 16 ». La barre du t de « Sept » prolongée n'est pas « / » ; la barre de
   « /16 », plus longue et plus inclinée, n'est pas un 1 (090 [.64 0 .92 .08] : non « 116 »).
-- **Montants** : `1^{f} 50`, `75c`, `84 fr.` ; décimale à point (`78.75 c`, 046 ; `0.05`) ; total `= 88 fr. —`.
+- **Montants** : `1^{f} 50`, `75c`, `84 fr.` ; décimale à point (`78^{f}. 75 c`, 046 ; `0.05`) ; total `= 88 fr. —`.
 
 ## 7. Signes
 
@@ -124,7 +123,7 @@ qu'enregistrée), mot ; « l. » = ligne de l'état antérieur. Afficher :
   boucle pleine en bas à gauche, haste coupée d'une barre (090 [.603 .718 .955 .79]) ; (5) **Y à pied droit** (031
   [.18 .295 .23 .35]). **Critères** dans l'ordre : (1) tête fermée ou barre = &, V ouvert = y ; (2) fin de descente vers la droite = &, vers la gauche = y ; (3) & relie deux termes de même
   nature (Matin & après-midi), y précède un verbe ou suit « il » ; (4) 2 bouclé : bouton de tête, boucle basse, pied,
-  devant un nom compté (023 [.86 .945 .99 .995]) ; (5) « à » : a en ɔ + long accent (097 l. 18 a la forme du &). Le
+  devant un nom compté (023 [.86 .945 .99 .995]) ; (5) « à » : a en ɔ + long accent (097 l. 17 « Soir, \fr{1}{2} repas » a longtemps été confondu avec « à » ou « & »). Le
   « et » en toutes lettres coexiste (071 [.36 .52 .45 .565]) : ne pas normaliser.
 - **+** croix droite détachée = plus (comptes ; « de + en + », « + tot ») 071 [.015 .525 .31 .59] ; ≠ t (aucune
   liaison). **=** deux traits superposés = même (« moi-= », 012 [.08 .12 .30 .16]) ou total (117 « = 88 fr. — »).
@@ -158,20 +157,20 @@ qu'enregistrée), mot ; « l. » = ligne de l'état antérieur. Afficher :
    éléments, `av` si le mot s'arrête au v (058 [.38 .835 .45 .865]).
 5. **Lettres suscrites** jamais marquées par l'état antérieur (heures, francs, finales) : contrôler chaque cas.
 6. **Fractions** : `1/2` oblique ou `\fr{1}{2}` empilé selon l'image ; l'empilé a été lu 3, « t. », [illis.] (047 l. 2).
-7. **f monétaire fantôme** : un 5 à haste ou à crochet lu f (046 [.40 .82 .78 .89] `78.75 c` ; 059 l. 19 `1.25`) ;
+7. **f monétaire fantôme** : un 5 à haste ou à crochet lu f (059 l. 20 `1 25` ; 046 l. 12 porte en revanche bien un f suscrit : `78^{f}. 75 c`) ;
    inversement, le f suscrit a souvent été omis.
-8. **& / y / à** : critères § 7 ; 097 [.03 .735 .36 .82] « Soir, à repas » porte la forme du &.
-9. **2 bouclé lu &** : 023 l. 23 « & eggs) » a plutôt la forme du 2 (« 2 eggs ») [.86 .945 .99 .995].
+8. **& / y / à / ½** : critères § 7 ; 097 l. 17 [.03 .735 .36 .82] « Soir, \fr{1}{2} repas » (demi-repas, non « à repas »).
+9. **2 bouclé lu &** : 023 l. 23 porte conjointement esperluette et chiffre 2 (« (cooking, washing & 2 eggs) ») [.86 .945 .99 .995].
 10. **chez → chz** (c-h-z, z plongeant : 007 [0 .70 .45 .745]) ; ch. (suspension) est une autre forme.
 11. **moi-m. → moi-=** (signe = pour « même » : 012 [.08 .12 .30 .16]).
 12. **j. à, j'à → j-à, j-au** : trait d'union court (021 [0 .18 .30 .225]).
 13. **pr / par / et** : pr = p + bosse + délié ; par = p + a fermé + r (118 [.55 .76 .98 .805]) ; 042 l. 23 « pr 1ère fois » = « et 1^{ère} fois » [.30 .885 .75 .94].
 14. **ts / tt** : même tracé (deux hampes, barre commune) ; la syntaxe seule tranche (100 [.20 .465 .32 .52]).
-15. **à / ds** : 059 l. 12 « à mon appartt » → `\inc{ds}` (haste haute, aucun accent) [.02 .595 .30 .645].
-16. **Faux illisibles** : 023 l. 6 [illis.] = C^{tis} [.52 .17 .80 .215] ; 090 l. 15 [verbe illis.] = juché.
+15. **à / ds** : 059 l. 12 « à mon appartt » → `ds mon appart^{t}` (haste haute, aucun accent) [.02 .595 .30 .645].
+16. **Faux illisibles** : 023 l. 6 [illis.] = C^{tis} [.52 .17 .80 .215] ; 090 l. 14 [verbe illis.] = juché.
 17. **Découpage des lignes** : « des postes » (041) est un ajout de la l. 11, non une ligne ; 162 l. 2–3 : la ligne
     s'arrête après « brouillard » [0 .04 1.0 .11]. Une ligne de texte = une ligne manuscrite.
-18. **Note de tête** (014 « Chaleur accablante », 002 « Bien reposé ») : l. 1 ou ligne propre, selon l'image.
+18. **Note de tête** (014 « Chaleur accablante », 002 « Bien repose ») : l. 1 ou ligne propre, selon l'image.
 19. **Signes d'ouverture des comptes** omis ou rendus par « [ » : `\crochet{n}` (compter n au pied : 041 = 3),
     `\equerre{n}` (010, 100, 112), `\barre{n}` (079).
 20. **Tracés de la ligne voisine** pris pour des lettres (071 [.80 .44 .99 .53] ; 007 l. 11 : g de « grenier »
@@ -187,11 +186,11 @@ qu'enregistrée), mot ; « l. » = ligne de l'état antérieur. Afficher :
 26. **H suscrit ou à la ligne** : comparer la base de l'H à celle du chiffre (066 [.62 .315 .725 .372] 7^{H} 25 ;
     083 « 9 H s. ») ; le s. du soir peut se réduire à un 1 (131 [0 .30 .20 .36]).
 27. **Adverbes en -t** : ext^{t}, extrêm^{t} (117, circonflexe visible), admirab^{t}, magnif^{t}, mervt (060
-    [.345 .035 .465 .08]) ; « lamentables » ou `lamentabl^{t}` (110 l. 9 et l. 20) à décider sur l'image.
-28. **Noms propres** : Lupin/Lépin (023, 085, 090), Steenwerck/Steenwerk (023 l. 22), « Bertin » = V-a… (104
-    [.84 .145 1.0 .195]), « Cap. W. » = cap. W^{m} (112 l. 18), « Bne Maman » = Bonn… (059 [.79 .88 1.0 .995]),
+    [.345 .035 .465 .08]) ; au cl. 110 : « lamentables » (l. 9) et « lamentablt » sans suscription (l. 20).
+28. **Noms propres** : Lupin/Lepin (023, 085, 090), Steenwerck/Steenwerk (023 l. 22), « Bertin » = `\inc{Vasse}` (104
+    [.84 .145 1.0 .195], famille Chevy-Vasset), « Cap. W. » = `cap. W^{m}` (112 l. 18), « Bne Maman » = `\inc{Bonny}` (059 [.79 .88 1.0 .995]),
     relire lettre à lettre.
-29. **Chiffre isolé omis** : 090 [.20 .53 .62 .60] « billet 5 & ts mes » ; le « 1 » article (1 peu, d'1 gde) se
+29. **Chiffre isolé omis** : 090 l. 13 [.20 .53 .62 .60] « billet 5 & ts mes » ; le « 1 » article (1 peu, d'1 gde) se
     transcrit en chiffre.
 30. **Instruments** : montants au crayon (003 [.25 .79 .99 .89]), total ajouté à l'encre violette (117
-    [.45 .855 1.0 .96]), colonne ajoutée (027) : décrire dans `critique` ou l'apparat.
+    [.45 .855 1.0 .96]), colonne ajoutée (027) — utile pour la datation relative des ajouts (non repris dans le registre `critique` imprimé).

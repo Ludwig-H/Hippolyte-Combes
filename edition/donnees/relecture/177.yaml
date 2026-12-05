@@ -209,3 +209,8 @@ collation_2026_11:
   avant: \ind Admiré paysage \trait
   apres: \ind admire paysage \trait
   justification: 'Au zoom ×5 (/tmp/hc_bands/z_rem08_177_z5_liberte_admire.jpg) : 1° l''initiale « a » est de même module bas que les « a » minuscules de « paysage » et opposée au grand « A » majuscule de « Après-midi » l. 21 (cf. « admiré champs » cl. 175 l. 10) ; 2° la finale « -re » s''achève en petite boucle d''« e » fermée sous le blanc précédant « m''ont » (l. 23), sans aucune trace d''accent aigu (comparer « Promené » l. 22).'
+collation_2026_12:
+- ligne: 14
+  avant: \ind After dinner, devant poêle rouge, causé lgs
+  apres: \ind After dinner, devant poêle rouge, causé \inc{long}
+  justification: 'Aux zooms natif et contrasté (zoom HD) et par comparaison directe avec les vrais « lgs » de cl. 179 l. 5 (zoom HD) et cl. 082 (zoom HD) ainsi qu''avec « long » de cl. 082 (zoom HD) : le dernier mot de la l. 14 se compose d''un « l » bouclé suivi d''une petite boucle ovale (« o ») et d''un court tracé (« n » écrasé) sur la ligne de base, puis d''un « g » final à panse ouverte et grande boucle inférieure fermée traversant « pamphlets » (l. 15) ; aucun « s » final ne suit le « g » jusqu''au bord droit vierge du feuillet (contrairement aux vrais « lgs » où le « g » suit immédiatement le « l » et est suivi d''un « s » descendant net). La leçon actuelle « lgs » est donc indubitablement erronée ; le tracé répond à « long » (abréviation tronquée en bord de page pour « longtemps », cf. « causé longt » cl. 006) et justifie la balise « \inc{long} », qui doit impérativement recevoir une note d''apparat correspondante en ligne 14.'

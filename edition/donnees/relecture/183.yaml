@@ -218,3 +218,12 @@ collation_2026_11:
   avant: cantonnées —
   apres: cantonnées –
   justification: tiret court après « cantonnées »
+collation_2026_12:
+- ligne: 16
+  avant: Magnifiques
+  apres: magnifiques
+  justification: 'Confirmé au zoom natif ×2 et par comparaison sur la même page : l''initiale « m » présente une attaque courte suivie de deux arches arrondies strictement à la hauteur d''œil du « a », identique aux minuscules « m » de « chemin » (l. 16), « promenade » (l. 15) et « matin » (l. 3), et nettement différente du grand « M » majuscule anguleux à trois sommets hauts de « Métiers » (l. 3), « Mirvaux » (l. 15), « Montigny » (l. 17) et « Matinée » (l. 21).'
+- ligne: 16
+  avant: échappées
+  apres: echappées
+  justification: 'Confirmé aux zooms natif et contrasté ×2 : l''accent aigu sur « -ées » est sombre et net, mais tout l''interligne au-dessus du premier « e » et de « c-h » est entièrement vierge d''encre (seules de pâles rousseurs du papier y apparaissent).'

@@ -140,3 +140,12 @@ collation_2026_11:
   avant: Région, moins banale
   apres: Region, moins banale
   justification: Aucun accent aigu n'est tracé au-dessus de l'« e » de « Region » (papier entièrement vierge au-dessus de « Re- » ; la boucle qui descend à droite toucher la panse du « g » est le jambage du « q » de « qui » à la l. 6, et les traits au-dessus de « -ion » relèvent du point de l'« i »). Reliquat de normalisation.
+collation_2026_12:
+- ligne: 1
+  avant: \sl{Jeudi 8 (suite)} \hfill Février 1917
+  apres: \sl{Jeudi 8 (suite)} \hfill Février \sl{1917}
+  justification: Zooms natif et contrasté. Un net trait horizontal appuyé terminé à droite par la petite crosse descendante « ┐ » propre aux soulignements de date de Combes (comparé aux cl. 147 et 148) court sous « 1917 » (depuis l'extrême fin de « Février » jusqu'au second « 1 »). Il est indépendant de « soleil ardent » à la l. 2 (dont le « t » final porte sa propre barre transversale plus à droite). Conformément à GUIDE_PALEOGRAPHIQUE.md § 3, seul le millésime couvert par le trait doit être balisé \sl{1917}.
+- ligne: 18
+  avant: Matinée, liberté complète. Mais trop froid
+  apres: Matinee, liberté complète. Mais trop froid
+  justification: Zooms natif/contrasté et micro-zoom ×4, comparés directement à « matinee, » cl. 150 l. 14 ainsi qu'à « liberté », « pouvoir » et « ecrire » voisins. Au-dessus de « M-a-t-i-n-e-e » ne figurent que la barre horizontale du « t » et un unique petit point rond « · » décalé à droite au-dessus du premier « e » (point du « i », rigoureusement identique par la forme et la position à « matinee » cl. 150 l. 14 et aux points d'« i » de « pouvoir » et « ecrire » dessous). L'espace au-dessus du second « e » et jusqu'à la virgule est entièrement vierge d'accent aigu, contrairement au net croissant d'accent sur « liberté » deux centimètres plus à droite.

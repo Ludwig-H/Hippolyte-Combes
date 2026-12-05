@@ -171,3 +171,20 @@ collation_2026_11:
   avant: Mais ce soir, pris \add{mon} parti – et résigné
   apres: mais ce soir, pris \add{mon} parti – et resigné
   justification: 'Deux rectifications diplomatiques : 1° l''initiale de « mais » présente le module bas à trois jambages liés des minuscules (identique à « matinée » l. 18 et « mon » l. 20, sans attaque haute de majuscule contrairement à « Mars » l. 1 et « Malgré » l. 6) ; 2° aucun accent aigu ne figure sur le premier « e » de « resigné » (espace blanc vierge au-dessus de « r-e-s », les deux petits points au-dessus de « -si- » provenant du point dédoublé du « i », tandis que le « é » final porte seul un fort accent aigu à droite).'
+collation_2026_12:
+- ligne: 7
+  avant: mois. Incertitude lendemain. & situation precaire
+  apres: mois. Incertitude lendemain. & situation \inc{precaire}
+  justification: 'Zoom natif et contrasté serré (0.65-1.00, 0.16-0.30 et 0.80-1.00, 0.19-0.275) : le dernier mot de la l. 7 diverge massivement de « precaire » lettre à lettre — aucune haste descendante de « p » à l''initiale (attaque en crochet courbe suivi de minimes, d''un « a », d''un « r » et d''un « i » pointé), puis une très longue haste droite descendant jusqu''à la l. 8 entre « v-e-r » et « s » de « vers », suivie d''une petite boucle surmontée d''un second point rond et d''un trait final au bord droit. La balise \inc{} (avec entrée d''apparat obligatoire) s''impose absolument.'
+- ligne: 14
+  avant: \ind ciel nuageux – Temps très doux —
+  apres: \ind ciel nuagex – Temps très doux —
+  justification: 'Zoom natif et contrasté serré (0.15-0.37, 0.435-0.495) confrontés à « nuageux » complet aux cl. 163 l. 3 et cl. 164 l. 15 : après la boucle du « g », on n''a qu''une unique petite boucle d''« e » qui file d''un seul trait continu directement vers le bras supérieur du « x », sans aucun jambage ni minime de « u » entre « e » et « x ». Lapsus calami « nuagex » indubitable.'
+- ligne: 18
+  avant: matinée, tt pénetré melancolie
+  apres: matinée, tt pénétré melancolie
+  justification: 'Zoom natif et contrasté serré (0.25-0.62, 0.53-0.665 et 0.31-0.55, 0.565-0.635) confrontés à « penétré » la veille (cl. 164 l. 22) : outre le premier accent sur le jambage de « n » (déjà retenu) et le troisième accent à droite du « t », un second accent aigu en crochet courbe nettement détaché est tracé juste à gauche de la haste non barrée du « t » (exactement superposable au second accent de « penétré » cl. 164 l. 22, et non une barre de « t » qui traverserait le jambage vers la droite). Rectifie l''omission de collation_2026_11.'
+- ligne: 19
+  avant: mais ce soir, pris \add{mon} parti – et resigné
+  apres: mais ce soir, pris \add{mon} parti – et résigné
+  justification: 'Zoom natif et contrasté serré (0.70-1.00, 0.58-0.71 et 0.79-1.00, 0.61-0.68) : deux diacritiques nettement séparés par un large espace blanc d''une largeur de lettre et de formes distinctes surmontent « -s-i-g- » dans une zone vierge de toute interférence supérieure — à gauche, au-dessus du « s » (déporté +1 lettre à droite du premier « e »), un court trait oblique épais « \ » = accent aigu ; à droite, au-dessus du « g » (déporté +1 lettre à droite du « i »), un petit point rond = point du « i ». L''hypothèse d''un « point dédoublé du i » de collation_2026_11 est réfutée.'

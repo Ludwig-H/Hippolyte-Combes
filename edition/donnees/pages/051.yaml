@@ -8,17 +8,17 @@ transcription: |
   \sl{25 Lundi.} (Suite) \hfill \sl{Sept /16}
   au ciel bleu, qq saucisses, nettement detachées.
   Enfin, vers 3^{H} 1/, départ
-  Doucement bercé par mouvement train. Et caresse
-  brise legère
+  Doucement bercé par mouvemt train. Et caresse
+  brise légère
   Verdures etincelantes de lumière. Bois ensoleillés.
   A Gzaincourt, vers 4^{H}\fr{1}{2}, changé train.
   Reparti à 5^{H} ds train venant de Doullens
   A Amiens, vers 8^{H} s
   Monté train de \inc{permissrin} pr Paris. Compartimt
   de 3^{e} cl., av grossiers poilus, barbus & sales
-  Roulé tte nuit
-  Après avoir quitté Amiens, et au croisement
-  de Longueau, survolé par des Taubes qui
+  Roulé tte nuit.
+  Après avoir quitté Amiens, et au croisemt
+  de Longueau, survolé par des taubes qui
   jeté bombes obus ds les airs. Ciel fouillé
   par les projecteurs. Très beau spectacle
   \blanc{4}
@@ -33,6 +33,10 @@ apparat:
   lemme: 3^{H} 1/
   type: abreviation
   note: 3~heures et demie (fraction inachevée)
+- ligne: 4
+  lemme: mouvemt
+  type: abreviation
+  note: mouvement
 - ligne: 7
   lemme: Gzaincourt
   type: graphie
@@ -49,8 +53,12 @@ apparat:
   lemme: 3^{e} cl.
   type: abreviation
   note: troisième classe
+- ligne: 13
+  lemme: croisemt
+  type: abreviation
+  note: croisement
 - ligne: 14
-  lemme: Taubes
+  lemme: taubes
   type: autre
   note: avions allemands (all. \textit{Taube}, « colombe »)
 - ligne: 17

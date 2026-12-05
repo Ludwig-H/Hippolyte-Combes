@@ -216,3 +216,20 @@ collation_2026_11:
   avant: tt pensif tristesse,
   apres: tt penétré tristesse,
   justification: 'lecture certaine : « tt penétré tristesse, » (avec accent aigu sur le second e)'
+collation_2026_12:
+- ligne: 10
+  avant: \ind Aussitôt thé pris, allé à pied Mission fr^{se},
+  apres: \ind aussitôt thé pris, allé à pied Mission fr^{se},
+  justification: 'Zoom natif et contrasté (0.00-0.35, 0.30-0.42) confrontés à « allé » sur la même ligne (0.35-0.65, 0.31-0.39) et aux « A » majuscules d''« Albert » (l. 8) et d''« Après » (l. 24) : l''initiale est un petit « a » minuscule à panse ovale au strict module bas de « -u-s-s-i- », identique au « a » de « allé » et sans aucun trait de majuscule.'
+- ligne: 14
+  avant: route très sèche. Temps
+  apres: route très sèche, temps
+  justification: 'Zoom natif et contrasté serré (0.68-1.00, 0.43-0.55 et 0.74-1.00, 0.455-0.525) confrontés à « Très » (début l. 14) et « Toutencourt » (l. 11) : 1° le signe après « sèche » est une virgule verticale courbe nette, non un point rond ; 2° le « t » initial de « temps » est une simple haste droite minuscule dépourvue de toute barre de tête majuscule (contrairement aux « T » de « Très » et « Toutencourt »). Rectifie l''erreur de collation_2026_11.'
+- ligne: 16
+  avant: \sl{9 Vendredi.} — Nuit, moins froide. Gelé un peu.
+  apres: 9 \sl{Vendredi.} — Nuit, moins froide. Gelé un peu.
+  justification: 'Zoom natif et contrasté (0.00-0.35, 0.52-0.67) : le trait de soulignement commence nettement à droite du chiffre « 9 » (le papier sous la panse et la queue du « 9 » est entièrement vierge), au-dessus de la partie droite du « E » de « Eveillé » (l. 17), et court uniquement sous « Vendredi. ».'
+- ligne: 17
+  avant: Éveillé chants d'oiseaux.
+  apres: Eveillé chants d'oiseaux.
+  justification: 'Zoom natif et contrasté serré (0.00-0.22, 0.57-0.655) : le « E » majuscule initial ne porte aucun accent aigu — sa barre horizontale supérieure se termine par un petit empattement qui touche directement le soulignement de « Vendredi. », et tout l''espace blanc au-dessus de « v-e » (zone habituelle d''un accent déporté) est totalement vierge. Seul le « é » final porte un fort accent aigu. Rectifie l''ajout fautif de collation_2026_11.'

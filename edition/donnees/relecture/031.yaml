@@ -116,3 +116,8 @@ collation_2026_11:
   avant: dû aller, champs
   apres: dû aller champs
   justification: 'Aucune virgule entre « aller » et « champs » : le trait oblique visible sous la ligne de base est uniquement le sommet de la haute hampe du f de « fourrage » (l. 9), continu d''un seul tenant.'
+collation_2026_12:
+- ligne: 1
+  avant: \sl{30 Me} \hfill Aout \sl{1916}
+  apres: \sl{30 Me} \hfill Août \sl{1916}
+  justification: 'CONFIRME aux zooms 2× et 4× brut et contrasté : « Août » comporte indiscutablement deux traits distincts — la barre horizontale médiane du « t » filant vers la droite ET au-dessus du « u » un épais accent circonflexe détaché montant vers le sommet du « t » avec retour descendant parallèle à la haste du « t » (même ductus que « Août » en 026 l. 1 et 027 l. 1, par opposition à « Aout/16 » en 032 l. 1 qui n''a que la seule barre du « t »).'

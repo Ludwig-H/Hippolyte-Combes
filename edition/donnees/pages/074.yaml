@@ -10,7 +10,7 @@ transcription: |
   Au mess, lgs avant 9 h. \hfill définitt
   ciel couvert de gros nuages. Pluie fine
   matinée perdue à attendre moment départ
-  Enfin, en route vers 11^{H} 15 m.
+  Enfin, en route vers 11^{H} 15 m
   Lente chevauchée à travers région paisible et pittoresque
   Arrets fréquents le long routes
   Au delà de , averses très fortes
@@ -40,7 +40,7 @@ apparat:
   type: emprunt
   note: blanchissage et reprisage
 - ligne: 15
-  lemme: \inc{15}
+  lemme: \inc{15} c
   type: lecture
   note: 'lecture incertaine ; autre lecture : 5 c'
 critique: Page écrite en travers du carnet. Les comptes de Beauval se poursuivent en tête du f.~38~v\textsuperscript{o}.

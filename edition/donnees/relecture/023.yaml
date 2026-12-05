@@ -160,3 +160,24 @@ collation_2026_11:
   avant: fenêtre ;
   apres: fenetre ,
   justification: aucun circonflexe sur « fenetre » ; virgule seule (sans point supérieur)
+collation_2026_12:
+- ligne: 11
+  avant: \inc{Repare} déjà départ semaine prochaine
+  apres: \inc{Repare} deja départ semaine prochaine
+  justification: 'Sur les zooms brut, contrasté et serré 4× : (1) « deja » est indubitablement sans accent aigu sur e ni grave sur a (interligne totalement vierge, seule la boucle du j de « jours » l. 10 effleurant la droite du a) — confirmé ; (2) en revanche, sur « départ », un net croissant concave épais repose directement sur le sommet du p (déporté d''une lettre à droite du e), absent de tous les p voisins (« depression », « precedents », « Repare », « prairies ») et identique à l''accent aigu sur le p de « départ » en 017 l. 14 et sur le g d''« Allége » en 023 l. 20 — accent de « départ » maintenu.'
+- ligne: 12
+  avant: de ma fenetre , haute & large, découvre
+  apres: de ma fenetre, haute & large, découvre
+  justification: Sur les zooms brut et contrasté, la virgule simple retenue par collation_2026_11 est exacte, mais l'espace indue avant la virgule dans « fenetre , » est une scorie typographique du remplacement « fenêtre ; » -> « fenetre , » à supprimer.
+- ligne: 13
+  avant: 'gd \inc{horizons} : prairies, champs, boqueteaux'
+  apres: 'gds horizons : prairies, champs, boqueteaux'
+  justification: 'Sur les zooms brut, contrasté et serré 4×, l''abréviation initiale présente indubitablement trois lettres : g (panse + longue haste), d (panse + hampe bouclée) et un s final bien formé en crochet recourbé sur la ligne (bien détaché du P de « Paysage » dessous, et absent des « gd » singuliers en 022 l. 11 et l. 19). Dans « horizons », après h-o-r-i-z-o-n, le trait oblique final caractéristique du s de Combes (cf. « ondées » 020, « puis » 021) est nettement tracé avant « : ». L''accord « gds horizons » lève l''incertitude.'
+- ligne: 15
+  avant: 21 L. Journée very belle. Soleil, brillé
+  apres: 21 L. Journée very belle. Soleil, brille
+  justification: Sur les zooms brut et contrasté, l'interligne entre « b-r-i-l-l-e » et le filet supérieur est totalement vierge de tout accent aigu (seul le petit point du i touche la gauche du premier l), contrairement aux accents aigus hauts de « Journée » (même ligne 15) ou de « brillé » en 096 l. 5 ; le trait montant final contre le bord droit part de la ligne de base dans le prolongement du e et n'est pas un accent suscrit. Le présent « Soleil, brille » est attesté ailleurs dans le carnet (046, 074, 159, 168, 184).
+- ligne: 18
+  avant: j'ai admiré de ma fenêtre. Lignes de
+  apres: j'ai admiré de ma fenetre. Lignes de
+  justification: Sur les zooms brut et contrasté, une seule barre droite horizontale traverse la hampe du t vers la droite (barre du t) ; l'espace au-dessus du second e jusqu'à « merv^{x} » (l. 17) est entièrement vierge de tout accent circonflexe, exactement comme en 019 l. 16 et 023 l. 12.

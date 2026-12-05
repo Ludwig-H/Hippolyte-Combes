@@ -86,6 +86,11 @@ class MNT:
                 lon0, lat0 = tie[3], tie[4]
                 h, w = p.shape
             self.dalles.append({"f": f, "lon0": lon0, "lat0": lat0, "sx": sx, "sy": sy, "w": w, "h": h, "a": None})
+        if not self.dalles:
+            raise FileNotFoundError(
+                f"Aucune dalle Copernicus_DSM_COG_10_*_DEM.tif trouvée dans {dossier} "
+                "(fournir --dem <dossier> contenant les MNT Copernicus GLO-30)."
+            )
 
     def _tableau(self, d):
         if d["a"] is None:
@@ -578,9 +583,13 @@ def generer(spec: dict, lieux: dict, fronts: dict, mnt: MNT | None, ne_gris: Pat
         fig.text(0.0, y, note, fontsize=5.6, va="top", color="#555555")
         y -= 3.0 / h_mm
     import textwrap
-    src = spec.get("sources", "Fond : relief d'après Copernicus DEM GLO-30 (© DLR e.V. 2010–2014 et © Airbus Defence and Space "
-                   "GmbH 2014–2018, programme Copernicus), cours d'eau IGN BD TOPO (Licence Ouverte 2.0) ; "
-                   "repères actuels ; projection Lambert-93.")
+    default_src = (
+        "Fond : relief d'après Copernicus DEM GLO-30 (© DLR e.V. 2010–2014 et © Airbus Defence and Space "
+        "GmbH 2014–2018, programme Copernicus), cours d'eau IGN BD TOPO"
+        + (" et frontière IGN ADMIN EXPRESS" if spec.get("frontiere") else "")
+        + " (Licence Ouverte 2.0) ; repères actuels ; projection Lambert-93."
+    )
+    src = spec.get("sources", default_src)
     src = typo(src)
     fig.text(0.0, 0.2 / h_mm, "\n".join(textwrap.wrap(src, 170)), fontsize=4.6, va="bottom", color="#777777",
              linespacing=1.15)
@@ -630,8 +639,16 @@ def main():
                     if not pts or pts[-1] != pt:
                         pts.append(pt)
             fronts[nom] = {"nom": nom, "couleur": fronts[parts[0]].get("couleur", ROUGE), "points": pts}
-    mnt = MNT(Path(a.dem))
-    ne = Path(a.dem) / "ne_gray" / "GRAY_HR_SR_OB_DR.tif"
+    dem_dir = Path(a.dem)
+    if not dem_dir.is_dir():
+        raise SystemExit(
+            f"Erreur : répertoire MNT introuvable ({dem_dir}). "
+            "Passer --dem <dossier> contenant les dalles Copernicus GLO-30 et ne_gray/GRAY_HR_SR_OB_DR.tif."
+        )
+    mnt = MNT(dem_dir)
+    ne = dem_dir / "ne_gray" / "GRAY_HR_SR_OB_DR.tif"
+    if not ne.is_file():
+        raise SystemExit(f"Erreur : raster Natural Earth introuvable ({ne}).")
     for s in specs:
         if a.seule and s["id"] != a.seule:
             continue

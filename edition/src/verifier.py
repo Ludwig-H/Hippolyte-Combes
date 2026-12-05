@@ -57,18 +57,47 @@ def verifier_donnees(erreurs: list[str]) -> list[dict]:
             erreurs.append(f"{p.name} : balisage : {e}")
             continue
         n = sum(1 for r in rangees if r.type == "texte")
+        textes_par_ligne = {r.numero: balisage._brut(r.corps) for r in rangees if r.type == "texte"}
+        lignes_avec_app = set()
         for e in d.get("apparat") or []:
-            if not 1 <= int(e.get("ligne", 0)) <= n:
+            ln = int(e.get("ligne", 0))
+            if not 1 <= ln <= n:
                 erreurs.append(f"{p.name} : apparat hors limites (ligne {e.get('ligne')})")
+            else:
+                lignes_avec_app.add(ln)
             if e.get("type") not in TYPES:
                 erreurs.append(f"{p.name} : type d'apparat inconnu {e.get('type')}")
             try:
-                balisage.rendre(str(e.get("lemme", "")))
+                balisage.rendre(str(e.get("lemme") or ""))
             except Exception as ex:  # noqa: BLE001
                 erreurs.append(f"{p.name} : lemme mal balisé ({ex})")
+        for r in rangees:
+            if r.type == "texte" and r"\inc{" in r.corps and r.numero not in lignes_avec_app:
+                erreurs.append(f"{p.name} : \\inc{{}} sans note d'apparat (ligne {r.numero})")
         for champ in ("date", "lieux"):
             if not d.get(champ) and c["statut"] == "page":
                 erreurs.append(f"{p.name} : champ {champ} vide")
+    # Contrôle d'index.yaml (bornes des attestations, doublons d'id)
+    idx_path = EDITION / "donnees" / "index.yaml"
+    if idx_path.exists():
+        entites = charger(idx_path) or {}
+        cliches_actifs = {c["cliche"] for c in pages}
+        nb_lignes = {}
+        for c in pages:
+            d = charger(EDITION / "donnees" / "pages" / f"{c['cliche']:03d}.yaml")
+            nb_lignes[c["cliche"]] = sum(1 for r in balisage.analyser(d["transcription"]) if r.type == "texte")
+        for cat in ("personnes", "lieux"):
+            vus_ids = set()
+            for e in entites.get(cat, []) or []:
+                eid = e.get("id")
+                if eid in vus_ids:
+                    erreurs.append(f"index.yaml ({cat}) : identifiant dupliqué {eid!r}")
+                vus_ids.add(eid)
+                for n_cl, k_lg in e.get("attestations", []) or []:
+                    if n_cl not in cliches_actifs:
+                        erreurs.append(f"index.yaml ({cat}/{eid}) : cliché inexistant ou inactif {n_cl}")
+                    elif not 1 <= k_lg <= nb_lignes[n_cl]:
+                        erreurs.append(f"index.yaml ({cat}/{eid}) : ligne {k_lg} hors bornes pour cliché {n_cl}")
     return pages
 
 
@@ -187,6 +216,20 @@ def verifier_pdf(pages: list[dict], erreurs: list[str], avertissements: list[str
         erreurs.append(f"Libertinus absente du PDF ({sorted(polices)[:6]})")
     avertissements.append(f"{len(pages)} vis-à-vis et images incorporées contrôlés ; export JSON confronté aux YAML")
     avertissements.append(f"PDF : {d.page_count} pages, {pdf.stat().st_size / 1e6:.1f} Mo")
+    # Contrôle du livret A4 et de l'export Markdown
+    livret_pdf = EDITION / "livret_A4.pdf"
+    if not livret_pdf.exists():
+        erreurs.append("livret_A4.pdf absent")
+    else:
+        with pymupdf.open(livret_pdf) as dl:
+            attendu_faces = (-(-d.page_count // 16) * 16) // 2
+            if dl.page_count != attendu_faces:
+                erreurs.append(f"livret_A4.pdf : {dl.page_count} faces A4 trouvées, {attendu_faces} attendues pour {d.page_count} pages")
+            else:
+                avertissements.append(f"Livret A4 : {dl.page_count} faces ({attendu_faces // 8} cahiers de 16 pages)")
+    md_path = EDITION.parent / "transcriptions" / "livre_journal_transcription.md"
+    if not md_path.exists() or md_path.stat().st_size < 1000:
+        erreurs.append("export Markdown absent ou vide")
 
 
 def main() -> int:

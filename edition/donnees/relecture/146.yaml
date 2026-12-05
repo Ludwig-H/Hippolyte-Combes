@@ -153,3 +153,12 @@ collation_2026_11:
   avant: Après m'être rasé, lavé, brossé, sorti,
   apres: Après m'etre rasé, lavé, brossé, sorti,
   justification: 'Aucun accent circonflexe n''est tracé sur le premier « e » de « m''etre » : après l''apostrophe et l''« e », seule la barre horizontale du « t » surmonte « t-r » (même graphie sans circonflexe qu''au cl. 140 l. 8).'
+collation_2026_12:
+- ligne: 1
+  avant: \sl{Février 1917}
+  apres: \sl{Fevrier 1917}
+  justification: Zooms natif et contrasté, comparés à « Février 1917 » cl. 150. Après la barre supérieure à crochet du « F », l'interligne au-dessus de « e-v-r » est 100 % vierge de tout accent aigu détaché (et le « v » n'a même pas de grand crochet supérieur) ; seul figure le point rond du « i » décalé au-dessus du second « e ». (Sous-chaîne exacte isolée pour s'appliquer sans conflit avec batch_25_06 sur la même ligne 1.)
+- ligne: 1
+  avant: \sl{merc. 7}
+  apres: \sl{Merc. 7}
+  justification: Zooms natif et contrasté, comparés aux « m » minuscules de « minuit » l. 5 et de l'en-tête « mardi 6 » du cl. 145. L'initiale est un grand « M » majuscule anguleux à long délié d'attaque et trois pointes hautes, de même module que le « 7 » et que le « V » majuscule de « Voyagé » dessous, nettement plus grand que « e-r-c ». (Sous-chaîne exacte isolée pour s'appliquer sans conflit avec batch_25_07 sur la même ligne 1.)

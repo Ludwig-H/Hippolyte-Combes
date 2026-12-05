@@ -145,3 +145,12 @@ collation_2026_11:
   avant: à Bernaville et \inc{visé} mon titre de
   apres: à Bernaville et remis mon titre de
   justification: 'Au zoom ×4, la lecture « remis » est certaine : « r » initial à grande boucle d''attaque fermée (Guide § 4, très différent du « v » de « venu » juste au-dessus l. 6), suivi de « e », « m » à trois jambages, « i » surmonté de son point-tiret décalé et « s » final droit descendant (ce qui explique l''absence de boucle d''« e » final). Formule réglementaire exacte (« remis mon titre de permission au bureau de la Mission Fse » ; adapter le titre de 067, supprimer la note d''apparat l. 7 et rectifier « fait viser » dans l''historique de 069).'
+collation_2026_12:
+- ligne: 10
+  avant: chambre, chz Mme Ve – —
+  apres: chambre, chz Mme Vve – —
+  justification: 'Zooms natif et contrasté comparés à quatre « V » majuscules de Combes (« Ven. » 067 l. 1, « Vendredi » 066 l. 1, « Venu » 066 l. 5, « Voyagé » 064 l. 4) : chez Combes, « V » majuscule n''a jamais qu''un seul jambage descendant suivi d''une branche montante terminée en l''air. Ici on compte indubitablement trois lettres : 1° « V » (long délié d''attaque + 1er jambage épais descendant sous la ligne + branche montante), 2° « v » minuscule (arche + 2e jambage épais descendant à la ligne de base + remontée en arche), 3° « e » (boucle basse + délié plongeant ; la grande boucle sombre au-dessus est le second « l » réencré de « billet » l. 9, et non le « g » de « gde » situé loin à droite). Lecture « Vve » établie.'
+- ligne: 14
+  avant: 'A Doullens, Cartes ples: 50 c'
+  apres: '\ind A Doullens, Cartes ples: 50 c'
+  justification: 'Zoom contrasté : sous le filet des comptes, le « A » de « A Doullens » (l. 14) attaque à x≈0,10, dans l''alignement vertical exact des deux lignes déjà balisées \ind (« \ind A " » l. 15 et « \ind Gift » l. 18, toutes deux à x≈0,10), alors que « A Bernaville » (l. 16) et « A Barlette » (l. 17) attaquent tout à gauche à x≈0,02. Retrait d''alinéa \ind indubitable (Guide § 3).'

@@ -180,3 +180,8 @@ collation_2026_11:
   avant: \ind Enfin, dû ns separe, par
   apres: \ind Enfin, dû ns sépare, par
   justification: Accent aigu en crochet « ⊂ » très net juste au-dessus de la hampe du « p » de « sépare » (contrairement aux « p » nus de « par » l. 20 et « pour » l. 21), bien séparé de « cour » à la ligne supérieure (adapter le lemme d'apparat « separe » → « sépare »).
+collation_2026_12:
+- ligne: 3
+  avant: Lentement préparé depart Enlevé & rentré
+  apres: Lentement préparé depart Enlevé & rentre
+  justification: 'Zoom natif, ligne complète et haut de page : aucun accent aigu détaché ne figure au-dessus ni à droite de « rentre » (interligne et marge droite totalement vierges), contrairement à tous les participes accentués de cette page (« préparé », « Enlevé », « quitté », « Monté », « Passé ») qui portent des crochets ou traits détachés très nets. La petite pointe au bout du « e » final prolonge en continu sa boucle.'

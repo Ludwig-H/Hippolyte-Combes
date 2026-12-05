@@ -180,3 +180,12 @@ collation_2026_11:
   avant: 'Consommations : \inc{50} c'
   apres: 'Consommations : \inc{40} c'
   justification: 'Le premier chiffre présente le tracé d''un 4 à base croisée et haste verticale droite (identique au « 40c. » de 032 l. 20 sur /tmp/hc_bands/z_lot04_032_l16_20.jpg) plutôt que d''un 5 ; adapter l''apparat l. 25 (autres lectures : 50, 20).'
+collation_2026_12:
+- ligne: 1
+  avant: \sl{6 Me} Enfin beau temps. – \hfill \sl{Septbre 1916}
+  apres: \sl{6 Me} Enfin beau temps – \hfill \sl{Septbre 1916}
+  justification: 'Zoom 2x natif et contrasté comparé à « b. journée – » (l. 11) : entre le s long final de « temps » et le soulignement de « Septbre 1916 », un unique signe est tracé — un court tiret épais « – » identique à celui de la l. 11 — encadré de papier vierge des deux côtés, sans aucun point préalable.'
+- ligne: 13
+  avant: lentement et faits haltes fréquentes ds le
+  apres: lentement et faits haltes frequentes ds le
+  justification: 'Zoom 2x natif couleur et contrasté : aucun accent aigu sur « frequentes » ; le seul trait descendant au-dessus du premier e est la boucle inférieure continue (encre brune) du g de « campagne » (l. 12 juste au-dessus), et l''espace au-dessus de q-u-e-n-t-e-s est vierge.'

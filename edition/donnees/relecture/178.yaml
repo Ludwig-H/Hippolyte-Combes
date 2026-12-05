@@ -195,3 +195,24 @@ collation_2026_11:
   avant: Eclaircies de soleil sans durée
   apres: Eclaircies de soleil sans durée.
   justification: Point final rond d'encre violette très net posé sur la ligne de base à droite de « durée », bien en dessous de l'accent à crochet surplombant « -ée » (vérifié au zoom ×5 dans /tmp/hc_bands/z_rem08_178_z5_giboulees_duree_apres.jpg).
+collation_2026_12:
+- ligne: 2
+  avant: Matinée et \fr{1}{2} aprè-midi, temps \inc{merveillt} beau
+  apres: Matinée et \fr{1}{2} après-midi, temps \inc{merveillt} beau
+  justification: 'Confirmé aux zooms natif et contrasté ×2 : après « a » fermé, haste descendante de « p », « r » et petite boucle de « e », on observe nettement le crochet final remontant vers la droite du « s » réduit (forme 4 du guide) directement sous l''accent grave déporté avant le trait d''union — ductus rigoureusement identique aux « après-midi » du cl. 180 l. 18 et l. 21 et à « très » l. 21 de la même page.'
+- ligne: 5
+  avant: Chaleur \inc{assez} forte
+  apres: Chaleur dejà forte
+  justification: 'Indubitable aux zooms natif et contrasté ×2 : 1° « d » à panse basse et haute haste inclinée à droite (bien distincte de la pointe du jambage du « f » de « feuilles » l. 4 qui s''arrête à sa gauche) ; 2° « e » étroit sans accent aigu (interligne vierge au-dessus) ; 3° « j » à tête épaisse et longue haste droite plongeant sous la ligne jusqu''au niveau de « Toutencourt » l. 6 ; 4° « à » final à panse ouverte en haut et barre d''accent grave horizontale appuyée — identique lettre pour lettre au « à » de « à Toutencourt » juste dessous (l. 6) et calque exact du « dejà » attesté au cl. 066 l. 6. Aucun « z » final.'
+- ligne: 7
+  avant: aprè-midi, à Harponville & Rubempre — \addm{Beauquesne}
+  apres: après-midi, à Harponville & Rubempre — \addm{Beauquesne}
+  justification: 'Confirmé aux zooms natif et contrasté ×2 : après « a-p-r » et la boucle de « e », le crochet final remontant vers la droite du « s » réduit est nettement formé sous l''accent grave oblique déporté, avant le trait d''union — identique aux l. 2 et 20 et au cl. 180 l. 18 et l. 21.'
+- ligne: 15
+  avant: Routes etat lamentable. Auto rebondissant à cause
+  apres: Routes état lamentable. Auto rebondissant à cause
+  justification: 'Confirmé aux zooms natif et contrasté ×2 et par comparaison systématique : un crochet d''accent aigu « ╰ » très net est posé en haut à gauche du sommet du premier « t » (déporté à droite du « e »), au-dessus et détaché par un décrochement visible de la barre transversale plus basse unissant les deux « t » (espace vierge au-dessus entre « Courses » et « matin » l. 14). Tracé rigoureusement identique à « état » aux cl. 173 l. 3, 174 l. 13, 175 l. 4 et 104 l. 3, par opposition directe à « etat » sans crochet supérieur au cl. 181 l. 3.'
+- ligne: 20
+  avant: Courses aprè-midi à Frechencourt & Contay
+  apres: Courses après-midi à Frechencourt & Contay
+  justification: 'Confirmé aux zooms natif et contrasté ×2 : après « a-p-r » et la boucle du « e », le crochet final remontant du « s » réduit précède le trait d''union sous la barre horizontale de l''accent grave, identique à la finale « -rès » de « très » tracée juste dessous (l. 21) et aux « après-midi » du cl. 180.'

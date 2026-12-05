@@ -192,3 +192,12 @@ collation_2026_11:
   avant: 2 offs, qui m'ont donné renseigts très intéressants
   apres: '& off.^{r}, qui m''ont donné renseigts très intéressants'
   justification: 'Au zoom ×5 (/tmp/hc_bands/z_rem08_ref_170_l26l.jpg), le premier signe n''est pas le chiffre « 2 » (comparer la base plate horizontale de « 1 des 2 lits » l. 23), mais l''esperluette « & » en boucle haute fermée redescendant à la ligne avec pied relevé à droite (même ductus qu''aux cl. 178 l. 4/11 et cl. 180 l. 5), suivie de « off », d''un point bas sur la ligne et du « r » suscrit en « 7 » identique au cl. 166 l. 16 (/tmp/hc_bands/z_rem08_ref_166_offr.jpg), puis de la virgule. Cette lecture conjointe des l. 25–26 (« Fait parler clerk / & off.^{r}, qui m''ont donné… ») résout l''incohérence grammaticale du texte édité avec le singulier des l. 23–24 (« par off. 63^{rd} div., naval div., de passage. Son rég^{t}… ») : un unique officier de passage et un commis (« clerk ») forment le sujet pluriel de « qui m''ont donné ».'
+collation_2026_12:
+- ligne: 18
+  avant: 19 Lundi. \hfill Tout le jour, temps couvert. Pluie
+  apres: 19 Lundi. \hfill Tout le jour temps couvert. Pluie
+  justification: 'Au zoom HD natif et contrasté (0.35-0.72, 0.60-0.75), aucune virgule n''est tracée après « jour » : le trait oblique dans l''espace entre « jour » et « temps » se raccorde de façon parfaitement continue au haut premier jambage du « M » majuscule de « Matinée » à la l. 19.'
+- ligne: 24
+  avant: naval div., de passage. Son rég^{t} revient des
+  apres: naval div. de passage. Son rég^{t} revient des
+  justification: Au zoom HD natif et contrasté (0.04-0.40, 0.81-0.96), seul un petit point/trait abréviatif détaché suit « div » ; le trait oblique descendant entre « div. » et « de » se raccorde continûment au premier jambage surélevé du « M » majuscule de « Miraumont » à la l. 25 (tandis que la virgule de « tranchées, » l. 25 est bien distincte plus à gauche). Aucune virgule après « div. ».

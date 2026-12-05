@@ -156,3 +156,12 @@ collation_2026_11:
   avant: etoiles,
   apres: étoiles,
   justification: accent aigu tracé sur « étoiles »
+collation_2026_12:
+- ligne: 2
+  avant: auto à Forceville – avec major Hughes & Curtis
+  apres: auto à Forceville – avec major \inc{Hughs} & Curtis
+  justification: 'Zoom ultra-serré natif et contrasté : après « H-u-g-h » (deux hastes parallèles, « u », « g » à boucle descendante, « h » à haste haute et arche), une seule lettre suit avant l''esperluette (panse ovale fermée + jambage droit descendant, aspect « a » ou « s » écrasé), sans aucune boucle d''« e » avant « s ». L''affirmation de collation_2026_11 est réfutée sur le scan : rétablir « \inc{Hughs} » avec note d''apparat obligatoire.'
+- ligne: 19
+  avant: transformé en marécage — Alors, ciel
+  apres: transforme en marécage — Alors, ciel
+  justification: 'Zoom natif et contrasté : tout l''interligne au-dessus de « -me » et entre « transforme » et « en » est intégralement vierge d''accent aigu (en contraste flagrant avec l''accent appuyé de « Resté » l. 17 juste au-dessus). Le fin trait oblique qui effleure le sommet de la grande boucle du « e » final est la queue descendante continue du « 5 » de « 152 » à la l. 18.'

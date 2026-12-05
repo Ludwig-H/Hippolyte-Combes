@@ -217,3 +217,20 @@ collation_2026_11:
   avant: 'Trams : 20, 30 \hfill Marche V. Hugo :'
   apres: 'Trams : 20, 30 \hfill Marche V Hugo :'
   justification: 'Contrairement à « Victor. Hugo » (l. 6), l''espace situé sous et après l''arche finale du V de « Marche V Hugo : » est entièrement blanc et dépourvu de tout point abréviatif (les traits situés plus à gauche sous le montant initial du V appartiennent au point du i et à la haste du t de « fruits » à la l. 18). Adapter le lemme d''apparat de la l. 17 (« V. » → « V »).'
+collation_2026_12:
+- ligne: 5
+  avant: rue Alsace et déjeuné à l'Automate
+  apres: rue Alsace et dejeuné à l'Automate
+  justification: 'Zooms natif et contrasté : au-dessus de « d-e-j-e » ne figure qu''un unique petit point rond (le point du « j »), la marque verticale à gauche étant la virgule de « cath^{le}, » (l. 4) et la diagonale traversant « e » étant le jambage descendant du « p » de « parle » (l. 4). Aucun accent aigu sur le premier « e » (contrairement au grand crochet net sur le « é » final), en pleine cohérence avec « dejeun » l. 9 sur le même feuillet.'
+- ligne: 6
+  avant: Fait \sl{ensemble} marché à Victor. Hugo
+  apres: Fait ensemble marché à Victor. Hugo
+  justification: 'Zooms natif et contrasté : « ensemble » n''est pas souligné. Le court trait horizontal détaché (large d''une seule lettre, uniquement sous le « n ») est situé exactement à la verticale du « s » final de « Separés » (l. 7) et présente exactement la même longueur, graisse, forme et décalage à droite que les accents aigus voisins de « marché » (l. 6) et « Rentré » (l. 8). Il s''agit indubitablement de l''accent aigu final de « Separés ».'
+- ligne: 7
+  avant: Separes devant magasins Capitole
+  apres: Separés devant magasins Capitole
+  justification: 'Zooms natif et contrasté : corollaire direct de batch_10_37 ; le court tiret horizontal détaché au-dessus du « s » final (0,5–1 lettre à droite du second « e ») est l''accent aigu de « Separés », strictement identique aux accents aigus de « marché » (l. 6) et « Rentré » (l. 8). Au-dessus du « p », la petite courbe continue avec la haste descendante est l''attaque du « p » (pas d''accent sur le premier « e »).'
+- ligne: 9
+  avant: après déjeun, venus av B. \inc{Mm} & Mte à
+  apres: après dejeun, venus av B. \inc{Mm} & Mte à
+  justification: 'Zooms natif et contrasté : au-dessus de « d-e-j-e-u-n » n''apparaît que le petit point rond du « j » (au-dessus de « j-e ») ; l''espace au-dessus de « d-e » est totalement vierge de tout accent aigu, conformément à « dejeuné » l. 5 et aux autres occurrences de « dejeun » (cl. 058 l. 6, cl. 059 l. 6).'

@@ -177,3 +177,16 @@ collation_2026_11:
   avant: en plein soleil cuisant ai
   apres: en plein soleil canicul^{re}
   justification: 'lecture certaine : « canicul^{re} » (caniculaire) avec finale « re » suscrite, et non « cuisant ai »'
+collation_2026_12:
+- ligne: 8
+  avant: Prêtre en chaire. Assis s/ un petit pont ruisseau
+  apres: Pretre en chaire. Assis s/ un petit pont ruisseau
+  justification: 'Zoom natif et contrasté (zoom HD) : seule la barre horizontale unique du « t » est tracée ; l''espace au-dessus de « e-t » est totalement vierge, sans aucun accent circonflexe (le jambage à gauche du « e » est la boucle du « g » d''« Eglise » l. 7).'
+- ligne: 23
+  avant: dû conduire 1 waggon to the fields
+  apres: dû conduire 1 wagon to the fields
+  justification: 'Zooms natif et contrasté (zoom HD) : le mot s''analyse lettre à lettre en « w » (trois sommets/deux creux), « a » (panse ovale fermée au-dessus d''une petite tache d''encre isolée non bouclée), un UNIQUE « g » (panse et une seule boucle descendante), « o » et « n ». Il n''y a indubitablement qu''un seul « g » (« wagon »).'
+- ligne: 26
+  avant: à ma ferme. – Sur crête boisée, moulins
+  apres: à ma ferme. – Sur crete boisée, moulins
+  justification: 'Zooms natif et contrasté (zoom HD) : au-dessus de « crete », seule figure la barre horizontale unique du « t » (avec son petit crochet d''attaque gauche habituel, identique à « vent » l. 27 au-dessous) ; tout l''espace au-dessus de « e-t » est vierge, sans aucun circonflexe.'

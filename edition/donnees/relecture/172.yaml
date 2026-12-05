@@ -188,3 +188,16 @@ collation_2026_11:
   avant: 'l''après-midi :'
   apres: tt l'après-midi.
   justification: « tt » devant « l'après-midi. » terminé par un point
+collation_2026_12:
+- ligne: 2
+  avant: nuit gelé très fort
+  apres: nuit gelé très fort.
+  justification: Au zoom HD natif et contrasté (0.18-0.54, 0.01-0.14), un point rond net à l'encre violette saturée (de même encre et calibre que le point après « durci. » l. 4) est posé à droite de « fort », sous l'extrémité droite de la barre du « t » et bien détaché au-dessus du sommet du « t » de « couvertes » (l. 3, mot dépourvu de « i »).
+- ligne: 8
+  avant: Lu et ecrit, office & chambre.
+  apres: Lu et ecrit, office & chamb
+  justification: 'Au zoom HD natif et contrasté (0.42-0.85, 0.19-0.32), la sur-correction de collation_2026_11 est clairement réfutée : après « c-h-a-m », la haste haute non bouclée du « b » redescend à la ligne et se prolonge directement, sans aucune levée de plume, en un trait horizontal terminé en massue, sans aucun « -re » ni point final détaché (à la différence des graphies complètes « chambre » cl. 168 l. 15 et « chambre. » cl. 171 l. 3). Forme abrégée « chamb » déjà répertoriée dans l''annexe des abréviations (l. 123).'
+- ligne: 16
+  avant: \ind Après-midi, venus à pied à Rubempré
+  apres: \ind après-midi, venus à pied à Rubempré
+  justification: Au zoom HD natif et contrasté (0.00-0.38, 0.52-0.67), l'initiale d'« après-midi » est un petit « a » minuscule ouvert en haut, strictement au module de la hauteur d'œil (« r-e-s », « m-i-d-i »), identique au « a » minuscule d'« après-midi » au cl. 169 l. 16 et au cl. 172 l. 21, et sans rapport avec le grand « A » majuscule pointu d'Hippolyte Combes.

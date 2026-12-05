@@ -158,3 +158,16 @@ collation_2026_11:
   avant: Dernière nuit, chambre, préoccupé
   apres: Dernière nuit, chambre, preoccupé
   justification: 'Aucun accent aigu n''est tracé sur le premier « e » de « preoccupé » : papier vierge au-dessus de « preo- », seul l''accent final épais après « -pé » est présent (vérifié dans /tmp/hc_bands/z_rem01_c047.jpg ; la virgule après « nuit, » est quant à elle confirmée au zoom ×4 comme distincte du sommet du « f » de « faire » l. 13).'
+collation_2026_12:
+- ligne: 11
+  avant: gde deception — & mélancolie —
+  apres: g^{de} deception — & mélancolie —
+  justification: 'Sur les zooms brut et rehaussé, la finale « de » est franchement surélevée : sa base se situe au niveau du sommet de la panse du « g » et au-dessus de toute la hauteur d''œil de « deception », encore plus nettement que « g^{ds} » en 044 l. 11.'
+- ligne: 12
+  avant: Dernière nuit, chambre
+  apres: Dernière nuit chambre
+  justification: 'Contre-vérification de collation_2026_11 sur les zooms brut et rehaussé : l''intervalle entre le « t » de « nuit » et le « c » de « chambre » est entièrement vierge de toute virgule ; l''unique trait violet montant dans cet espace est de façon continue la boucle supérieure du « f » de « faire » (l. 13), sans discontinuité ni signe propre à la l. 12. Erreur avérée de collation_2026_11. Sous-chaîne bornée à « Dernière nuit, chambre » pour compatibilité indépendante de l''ordre avec batch_08_18 sur la même ligne.'
+- ligne: 12
+  avant: chambre, preoccupé
+  apres: chambre, préoccupé
+  justification: 'Contre-vérification de collation_2026_11 sur les zooms brut et rehaussé : un accent aigu courbe à l''encre violette, net et bien détaché, figure au-dessus du « o » (déporté d''une demi-lettre à droite du premier « e », sous un blanc complet de la l. 11, dans un mot sans « i » ni « t »), s''ajoutant à l''accent aigu final épais après « -pé ». Erreur avérée de collation_2026_11.'

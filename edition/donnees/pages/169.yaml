@@ -6,7 +6,7 @@ lieux: Hérissart, Mirvaux, Pierregot, Contay, Warloy-Baillon, Senlis-le-Sec, Al
 titre: Gel ; Albert, Ribemont ; à pied à Puchevillers avec le Lt Wentworth ; cavalerie
 transcription: |
   Ven. \sl{16} \hfill — \sl{Mars 1917} —
-  \ind[2] Nuit trè froide. Gelé
+  \ind[2] Nuit très froide. Gelé
   dur. Au reveil, trouvé boue sechée.
   \ind Matin, courses à Mirvaux & Pierregot
   Early lunch terminé venus à Albert, par
@@ -15,11 +15,11 @@ transcription: |
   etc. etc. & troupes australiennes cantonnées.
   Au retour, long arrêt à Ribemont. pour
   acheter fourrage. Heureux de revoir ce village
-  où laissé connaissances trè sympathiques
+  où laissé connaissances très sympathiques
   \blanc{2}
   [Blacksmith d'Herissart : répar à ferrure \inc{sac} : 30 c
   \sl{Sam. 17 —}
-  \ind Trè belle journée. Soleil printanier.
+  \ind Très belle journée. Soleil printanier.
   Matinée, venu à pied & retour id. Toutencourt
   après-midi, promenade à pied à Puchevillers
   & retour de \inc{=}, avec Lt. Wentworth. air si
@@ -30,10 +30,6 @@ transcription: |
   [A Toutencourt c^{tes} p^{les} : 1^{f} + 15 c
   \ind[3] et a soie)
 apparat:
-- ligne: 2
-  lemme: trè
-  type: abreviation
-  note: très
 - ligne: 5
   lemme: Early lunch
   type: emprunt
@@ -63,7 +59,7 @@ apparat:
   type: ajout
   note: cartes postales, dont de soie
 historique: |
-  Le 16~mars est le premier « jour de marche » du repli allemand sur la ligne Hindenburg (OH~\mbox{1917-I}, p.~110--115) ; le 17, la 8\textsuperscript{th} Australian Brigade entre dans Bapaume (p.~131--132). Combes revoit Albert, quittée le 2~novembre 1916 (voir f.~45~v\textsuperscript{o}) ; les Australiens qui y cantonnent sont du I Anzac Corps (p.~74). Ribemont-sur-Ancre : voir ff.~52~v\textsuperscript{o} et 76~v\textsuperscript{o}. Les \textit{workshops} sont les ateliers du transport automobile de l'A.S.C. (Puckle 1917, p.~19--21) ; l'auto y est le 18 (voir f.~85~r\textsuperscript{o}). Le lieutenant Wentworth est peut-être l'Australien arrivé le 6~mars (voir f.~81~v\textsuperscript{o}). La cavalerie « indigène » est indienne, peut-être de la Lucknow Cavalry Brigade, qui monte à Albert le 17 (OH~\mbox{1917-I}, p.~138). Les cartes « à soie » sont sans doute des cartes postales brodées.
+  Le 16~mars est le premier « jour de marche » du repli allemand sur la ligne Hindenburg (OH~\mbox{1917-I}, p.~110--115) ; le 17, la 8\textsuperscript{th} Australian Brigade entre dans Bapaume (p.~131--132). Combes revoit Albert, quittée le 2~novembre 1916 (voir f.~45~v\textsuperscript{o}) ; les Australiens qui y cantonnent sont du I Anzac Corps (p.~74). Ribemont-sur-Ancre : voir ff.~52~v\textsuperscript{o} et 76~v\textsuperscript{o}. Les \textit{workshops} sont les ateliers du transport automobile de l'A.S.C. (Puckle 1917, p.~19--21) ; l'auto y est le 18 (voir f.~85~r\textsuperscript{o}). Le lieutenant Wentworth est peut-être l'Australien arrivé le 6~mars (voir f.~81~v\textsuperscript{o}). La cavalerie « indigène » est indienne, peut-être de la Lucknow Cavalry Brigade, qui monte à Albert le 17 (OH~\mbox{1917-I}, p.~138). Les cartes « a soie » sont sans doute des cartes postales brodées.
 sources:
 - Falls, C., Military Operations, France and Belgium, 1917, vol. I, Londres, Macmillan, 1940, p. 74, 110-115, 131-132, 138.
 - Puckle, F. K., The Army Service Corps of the British Army and the Organization of the Transport and Transportation at the Front in France, Washington, Government Printing Office, 1917, p. 19-21.

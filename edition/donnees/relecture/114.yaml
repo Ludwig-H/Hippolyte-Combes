@@ -164,3 +164,16 @@ collation_2026_11:
   avant: rasséréné
   apres: rasseréné
   justification: premier « e » sans accent aigu
+collation_2026_12:
+- ligne: 5
+  avant: Mission fr^{se}
+  apres: Mission Fr^{se}
+  justification: 'Zooms natif et rehaussé comparés à « Fin » l. 16 et aux « f » minuscules de « faire » l. 5 et « fâcheux » l. 3 : l''initiale présente une barre de tête ondulée, une haste droite arrêtée net sur la ligne de base (sans jambage descendant) et une barre médiane — tracé strictement identique au « F » majuscule de « Fin » l. 16 et opposé aux « f » minuscules bouclés à long jambage de la même page.'
+- ligne: 5
+  avant: Dois-je faire
+  apres: Dois je faire
+  justification: 'Zooms natif et rehaussé : l''espace entre « Dois » et « je » est large et intégralement blanc, sans la moindre trace de trait d''union. L''ajout de collation_2026_11 est fautif.'
+- ligne: 12
+  avant: rasseréné
+  apres: rasséréné
+  justification: 'Zooms natif et rehaussé : les TROIS accents aigus sont tous nettement et distinctement tracés à l''encre noire dans l''interligne dégagé au-dessus de « rasséréné » : 1° un crochet courbe « ( » bien détaché au-dessus de « e-r », 2° un trait oblique au-dessus de « e-n », 3° un trait horizontal au-dessus/à droite du « e » final. La suppression du premier accent par collation_2026_11 est fautive.'

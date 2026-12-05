@@ -201,3 +201,28 @@ collation_2026_11:
   avant: 'desobligeante de Curtis : fâché'
   apres: 'désobligeante de Curtis : faché'
   justification: accent aigu sur « désobligeante » ; aucun circonflexe sur « faché »
+collation_2026_12:
+- ligne: 9
+  avant: revenant de l'avant –
+  apres: revenant de l'avant
+  justification: 'Zoom ultra-serré natif et contrasté : (1) Suppression de l''apostrophe REJETÉE : contrairement à l''affirmation du premier lecteur, l''espace supérieur entre « l » et « a » n''est pas vierge ; un trait diagonal d''encre très net descend obliquement depuis le haut (bien distinct du sommet du « l ») jusque dans l''intervalle entre « l » et « a » (apostrophe présente, à la différence de « lattendre » l. 14). (2) Suppression du tiret final « – » CONFIRMÉE : le trait horizontal appuyé au-dessus du « t » final est la barre transversale déportée du « t » de « l''avant », et le papier à droite du mot jusqu''à la marge est intégralement vierge.'
+- ligne: 14
+  avant: Dû l'attendre ds
+  apres: Dû lattendre ds
+  justification: 'Zoom ultra-serré natif et contrasté : la haste simple du « l » se lie directement par la base au « a » d''« attendre », et tout l''espace supérieur entre « l » et « a » est intégralement blanc et vierge d''apostrophe (le trait horizontal au-dessus de « a-t » est la barre commune des deux « t »). Erreur de collation_2026_11 confirmée.'
+- ligne: 18
+  avant: brouillard matin & soir
+  apres: brouillard, matin & soir.
+  justification: 'Zooms natifs et contrastés : (1) une virgule oblique très nette est posée sur la ligne de base entre « brouillard » et « matin », bien séparée du « 1 » de « 1 peu » (l. 19) en dessous ; (2) un point final « . » bien encré est nettement posé à droite du délié final de « soir » dans du papier vierge (distinct du point du « i » déporté près du filet).'
+- ligne: 18
+  avant: epais brouillard
+  apres: Epais brouillard
+  justification: 'Zoom natif et contrasté comparé à « Et » l. 9 : l''initiale est indubitablement un « E » majuscule cursif à double panse superposée (en ℰ), de même hauteur que le « M » de « Ma » et atteignant le filet supérieur, sans aucun accent aigu distinct au-dessus, d''où « Epais ». Régression de collation_2026_11 confirmée.'
+- ligne: 18
+  avant: \sl{21 Ma.}
+  apres: 21 \sl{Ma –}
+  justification: 'Zoom natif et contrasté comparé à « 20 Lundi – » l. 1 et au point final de « soir. » l. 18 : le trait de soulignement commence nettement sous « Ma » et laisse « 21 » totalement libre (papier vierge dessous) ; de plus, le signe après « Ma » est un court tiret horizontal épais « – » (identique à « 20 Lundi – ») et non un point rond « . ». Double régression de collation_2026_11 confirmée.'
+- ligne: 23
+  avant: à Léalvillers. Au retour,
+  apres: à Lealvillers. Au retour,
+  justification: 'Zoom natif et contrasté : entre la boucle haute du « L » et la haste du « l » (au-dessus de « e-a » et sous « Matin » l. 22), le papier est intégralement blanc et vierge ; aucun accent aigu n''est tracé sur le premier « e » de « Lealvillers. » (en contraste avec l''accent appuyé de « désobligeante » juste en dessous à la l. 24). Sur-correction de collation_2026_11 confirmée.'

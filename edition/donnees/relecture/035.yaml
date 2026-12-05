@@ -146,3 +146,16 @@ collation_2026_11:
   avant: menaçantes, venu
   apres: menacantes, venu
   justification: Aucune cédille sous le c de « menacantes » (espace inférieur entièrement vierge).
+collation_2026_12:
+- ligne: 11
+  avant: Matin, \inc{prairie},
+  apres: Matin, prairie,
+  justification: 'Zoom natif et contrasté comparé au f à grande boucle haute de « confirmaton » (l. 13) : toutes les lettres de « prairie » sont parfaitement nettes — p à haste droite sans boucle supérieure (identique aux p de « par » l. 11 et « pr » l. 12, excluant matériellement « frairie »), suivi de r-a-i-r-i-e avec les deux points d''i nets (décalés à droite sur r et e). Sens parfaitement cohérent en style télégraphique avec les « prairies derrière ferme » du cantonnement de Marquay (031 l. 5). (Sous-chaîne ciblée pour se combiner sans conflit avec batch_06_13 sur la même l. 11.)'
+- ligne: 11
+  avant: \sl{5 Ma.}
+  apres: 5 \sl{Ma.}
+  justification: 'Zoom 2x natif et contrasté : le chiffre « 5 » est entièrement hors du soulignement (papier blanc dessous) ; le trait horizontal commence nettement sous le pied gauche du M de « Ma. » et ne couvre que « Ma. ». (Sous-chaîne ciblée pour se combiner sans conflit avec batch_06_14 sur la même l. 11.)'
+- ligne: 18
+  avant: menacantes, venu à pied à Roellecourt.
+  apres: menaçantes, venu à pied à Roellecourt.
+  justification: 'Zooms 2x et serré natifs et contrastés comparés à « menaçant » (034 l. 12) : une cédille détachée noire, épaisse et parfaitement nette en crochet concave ◡ flotte dans l''interligne directement sous le c de « menaçantes », séparée par un blanc net du e de « retour » (l. 19, mot sans accent dont le t porte sa propre barre juste à droite). Elle est strictement identique à la cédille de « menaçant » en 034 l. 12 ; l''affirmation de collation_2026_11 (« espace inférieur entièrement vierge ») est contredite par l''image HD.'

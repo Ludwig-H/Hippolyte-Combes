@@ -156,3 +156,20 @@ collation_2026_11:
   avant: fin journee,
   apres: fin journée,
   justification: accent aigu tracé sur « journée »
+collation_2026_12:
+- ligne: 3
+  avant: mission f^{se}. Parti à cheval \inc{par} 10^{H} – mis près
+  apres: mission f^{se}. Parti à cheval \inc{par} 10^{H} – mis pres
+  justification: 'Zooms natif et contrasté (zoom HD) : l''espace blanc au-dessus de « p-r-e-s » et à droite du « s » final est totalement vierge, sans aucun accent grave (le seul point visible à gauche est le point du « i » de « mis », et l''accent grave plus haut appartient à « où » l. 2).'
+- ligne: 8
+  avant: \ind Ciel d'abord menacant. qq gouttes de pluie
+  apres: \ind Ciel d'abord menaçant. qq gouttes de pluie
+  justification: 'Zooms 4x-5x natif et contrasté (zoom HD) : une cédille courbe, courte et bien encrée est indubitablement tracée centrée juste sous le « c » de « menaçant », nettement détachée par du papier blanc de « Vent » à la l. 9 au-dessous (où aucune lettre n''appelle de diacritique à cet aplomb).'
+- ligne: 11
+  avant: \ind Tout laprès-midi et fin journée, reposé garret.
+  apres: \ind Tout laprès-midi et fin journee, reposé garret.
+  justification: 'Zooms haut (l. 8-11) et serré natif/contrasté (zoom HD) : la marque foncée visible au-dessus de la finale de « journee » et prise pour un accent aigu par collation_2026_11 est indubitablement le pied recourbé de la longue haste descendante continue du « g » de « nuages » (l. 9), qui plonge sans rupture à travers le blanc à droite de « precedents » (l. 10) jusqu''au-dessus du second « e » de « journee ». Le point au-dessus du « r » est celui du « j » ; aucun accent aigu n''est tracé (contrairement à « reposé » juste à droite).'
+- ligne: 17
+  avant: silence —
+  apres: silence
+  justification: 'Zoom natif et contrasté (zoom HD) : le trait horizontal qui prolonge le « e » final de « silence » est un délié final continu tracé sans aucune levée de plume et arrêté vers x ≈ 0,24 (loin de la marge droite) ; il ne s''agit ni d''un tiret « — » détaché ni d''un `\trait`.'

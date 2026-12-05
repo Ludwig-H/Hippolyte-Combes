@@ -18,24 +18,27 @@ from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
 import numpy as np
+import yaml
 from PIL import Image, ImageFilter
 
 RACINE = Path(__file__).resolve().parents[2]
 SRC = RACINE / "scans_haute_qualite"
 DST = RACINE / "edition" / "fac-similes"
+CODICO = RACINE / "edition" / "donnees" / "codicologie.yaml"
 COTE = 1400
 QUALITE = 66
 PAPIER = np.array([222.0, 218.0, 206.0])  # ton commun du papier (R, V, B)
-MARQUE = b"fac-simile LJ : redresse, rogne sans toucher l'encre, eclairage et ton harmonises (v3)"
+MARQUE = b"fac-simile LJ : redresse, rogne sans toucher l'encre, eclairage et ton harmonises (v4)"
+MARQUE_COUV = b"fac-simile LJ : couverture reduite sans retouche (v4)"
 
 
 def masque_table(a: np.ndarray) -> np.ndarray:
-    """Pixels du bois de la table (brun, plus sombre que le papier)."""
+    """Pixels du bois de la table et de son ombre sombre en bordure (brun/chaud, plus sombre que le papier)."""
     r, g, b = (a[..., i].astype(np.int32) for i in range(3))
     lum = (r + g + b) / 3
     h, w = lum.shape
     pap = np.percentile(lum[h // 4:3 * h // 4, w // 4:3 * w // 4], 70)
-    return ((r - b) > 30) & (lum < 0.80 * pap)
+    return (((r - b) > 30) & (lum < 0.80 * pap)) | (((r - b) > 10) & (lum < 0.42 * pap))
 
 
 def bande(m: np.ndarray, bord: str) -> np.ndarray:
@@ -43,6 +46,19 @@ def bande(m: np.ndarray, bord: str) -> np.ndarray:
     x = {"gauche": m, "droite": m[:, ::-1], "haut": m.T, "bas": m.T[:, ::-1]}[bord]
     nt = ~x
     return np.where(nt.any(axis=1), nt.argmax(axis=1), x.shape[1])
+
+
+def masque_bord_table(m: np.ndarray) -> np.ndarray:
+    """Masque des seuls pixels de table contigus aux 4 bords (n'inclut jamais l'intérieur du feuillet)."""
+    h, w = m.shape
+    out = np.zeros_like(m, dtype=bool)
+    cols = np.arange(w)[None, :]
+    rows = np.arange(h)[:, None]
+    out |= cols < bande(m, "gauche")[:, None]
+    out |= cols >= (w - bande(m, "droite")[:, None])
+    out |= rows < bande(m, "haut")[None, :]
+    out |= rows >= (h - bande(m, "bas")[None, :])
+    return out
 
 
 def inclinaison(m: np.ndarray) -> float:
@@ -61,42 +77,47 @@ def inclinaison(m: np.ndarray) -> float:
     return float(np.mean(angs)) if angs else 0.0
 
 
-def encre_proche(a: np.ndarray, bord: str, pap: float) -> int:
-    """Distance (pixels) du bord à la première ligne ou colonne qui porte de l'écriture (traits sombres)."""
+def encre_proche(a: np.ndarray, bord: str, pap: float, bord_table: np.ndarray | None = None) -> int:
+    """Distance (pixels) du bord à la première ligne ou colonne qui porte de l'écriture sur le feuillet."""
     r, g, b = (a[..., i].astype(np.int32) for i in range(3))
     lum = (r + g + b) / 3
     sombre = (lum < 0.62 * pap) & ((r - b) < 30)  # encre violette, noire ou crayon ; pas le bois de la table
+    if bord_table is not None:
+        sombre &= ~bord_table
     x = {"gauche": sombre.T, "droite": sombre.T[::-1], "haut": sombre, "bas": sombre[::-1]}[bord]
-    lignes = np.where(x.sum(axis=1) >= 3)[0]
+    lignes = np.where(x.sum(axis=1) >= 4)[0]
     return int(lignes[0]) if len(lignes) else x.shape[0]
 
 
 def redresser_rogner(im: Image.Image) -> Image.Image:
     """Redresse le feuillet et rogne les bandes de table, sans jamais toucher l'écriture : le rognage d'un bord
-    s'arrête avant la première trace d'encre et ne dépasse pas 1,2 % de la dimension ; les coins découverts par
-    la rotation prennent le ton du papier."""
+    s'arrête avant la première trace d'encre sur le feuillet et ne dépasse pas 3,5 % de la dimension (borné par
+    la bande de table) ; les coins découverts par la rotation prennent le ton du papier."""
     a = np.asarray(im)
     h, w = a.shape[:2]
     lum = a.astype(np.float32).mean(axis=2)
     centre = lum[h // 4:3 * h // 4, w // 4:3 * w // 4]
     pap = float(np.percentile(centre, 70))
-    ang = inclinaison(masque_table(a))
+    m0 = masque_table(a)
+    bt0 = masque_bord_table(m0)
+    ang = inclinaison(m0)
     # pas de rotation si l'écriture s'approche d'un bord plus que le déplacement des coins
     depl = np.tan(np.radians(abs(ang))) * max(w, h) / 2 + 6
-    if abs(ang) > 0.12 and min(encre_proche(a, bd, pap) for bd in ("gauche", "droite", "haut", "bas")) > depl:
+    if 0.12 < abs(ang) < 2.5 and min(encre_proche(a, bd, pap, bt0) for bd in ("gauche", "droite", "haut", "bas")) > depl:
         c = a[h // 4:3 * h // 4, w // 4:3 * w // 4].reshape(-1, 3)
         clair = c[c.mean(axis=1) > np.percentile(c.mean(axis=1), 60)]
         fond = tuple(int(v) for v in np.median(clair, axis=0))
         im = im.rotate(-ang, resample=Image.BICUBIC, expand=False, fillcolor=fond)
         a = np.asarray(im)
     m = masque_table(a)
+    bt = masque_bord_table(m)
     rog = {}
     for bord, dim in (("gauche", w), ("droite", w), ("haut", h), ("bas", h)):
         b = bande(m, bord)
         k = len(b)
         v = int(np.percentile(b[int(k * .05):int(k * .95)], 75))
         v = v + 2 if v > 2 else 0
-        v = min(v, int(0.012 * dim), max(0, encre_proche(a, bord, pap) - 4))
+        v = min(v, int(0.035 * dim), max(0, encre_proche(a, bord, pap, bt) - 6))
         rog[bord] = v
     return im.crop((rog["gauche"], rog["haut"], w - rog["droite"], h - rog["bas"]))
 
@@ -118,31 +139,39 @@ def harmoniser(im: Image.Image) -> Image.Image:
 
 
 def traiter(args):
-    n, nom = args
+    n, nom, statut = args
     out = DST / f"{n:03d}.jpg"
     src = SRC / nom
-    if out.exists() and out.stat().st_mtime >= src.stat().st_mtime:
+    marque = MARQUE_COUV if statut == "couverture" else MARQUE
+    script_mtime = Path(__file__).stat().st_mtime
+    if out.exists() and out.stat().st_mtime >= max(src.stat().st_mtime, script_mtime):
         with Image.open(out) as deja:
-            if max(deja.size) == COTE and deja.info.get("comment") == MARQUE:
+            if max(deja.size) == COTE and deja.info.get("comment") == marque:
                 return n, False
-    im = Image.open(src).convert("RGB")
-    if n != 1:
+    with Image.open(src) as raw:
+        im = raw.convert("RGB")
+    if statut != "couverture":
         im = redresser_rogner(im)
     im.thumbnail((COTE, COTE), Image.LANCZOS)
-    if n != 1:
+    if statut != "couverture":
         im = harmoniser(im)
-    im.save(out, "JPEG", quality=QUALITE, optimize=True, progressive=True, subsampling=2, comment=MARQUE)
+    im.save(out, "JPEG", quality=QUALITE, optimize=True, progressive=True, subsampling=2, comment=marque)
     return n, True
 
 
 def main():
     DST.mkdir(parents=True, exist_ok=True)
-    fichiers = sorted(f for f in os.listdir(SRC) if f.endswith(".jpg"))
-    if len(fichiers) != 186:
-        sys.exit(f"186 photographies attendues, {len(fichiers)} trouvées")
+    with open(CODICO, encoding="utf-8") as f:
+        cliches = yaml.safe_load(f)["cliches"]
+    actifs = [(c["cliche"], c["fichier"], c["statut"]) for c in cliches if c["statut"] in ("page", "couverture")]
+    for c in cliches:
+        if c["statut"] == "doublon":
+            obs = DST / f"{c['cliche']:03d}.jpg"
+            if obs.exists():
+                obs.unlink()
     with ProcessPoolExecutor(max_workers=os.cpu_count()) as ex:
-        faits = sum(1 for _, f in ex.map(traiter, enumerate(fichiers, 1)) if f)
-    print(f"{faits} fac-similés préparés dans {DST}")
+        faits = sum(1 for _, f in ex.map(traiter, actifs) if f)
+    print(f"{faits} fac-similés préparés dans {DST} ({len(actifs)} actifs)")
 
 
 if __name__ == "__main__":

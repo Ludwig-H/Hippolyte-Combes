@@ -57,25 +57,25 @@ changements:
   justification: la grande boucle après Ribemont est la tête du f de « fait » (l. 21) ; tiret attaché au t final de Colart, pas de virgule ; ligne en retrait
   confiance: moyenne
 difficultes:
-- ligne: 10
+- ligne: 11
   lemme: '1915'
   analyse: 1-9-1 nets ; dernier chiffre à haste et drapeau de tête prolongé en tiret, pied crochu, sans boucle basse fermée (forme du 5 en ſ) ; vérifié au zoom ×3 [.12 .43 .30 .50]
   alternatives:
   - '1916'
-- ligne: 7
+- ligne: 8
   lemme: courses
-  analyse: c-o-u-r-s-e puis long trait plongeant attaché au e (s final en ʒ) ; le q de « presque » (l. 6) s'arrête bien au-dessus, sans contact ; zoom [.26 .30 .46 .365]
+  analyse: c-o-u-r-s-e puis long trait plongeant attaché au e (s final en ʒ) ; le q de « presque » (l. 7) s'arrête bien au-dessus, sans contact ; zoom [.26 .30 .46 .365]
   alternatives:
   - course
-- ligne: 13
+- ligne: 14
   lemme: assz
   analyse: a fermé, deux s montants, finale plongeante en z ; pas de e distinct
   alternatives:
   - asz
   - assez
-- ligne: 20
+- ligne: 21
   lemme: A Ribemont revu
-  analyse: boucle haute fermée puis haste oblique vers la gauche entre Ribemont et revu, descendant jusqu'au-dessus de « fait » (l. 21), dont le f n'a pas d'autre tête ; lue comme tête de ce f ; à défaut, virgule à boucle ou &
+  analyse: boucle haute fermée puis haste oblique vers la gauche entre Ribemont et revu, descendant jusqu'au-dessus de « fait » (l. 22), dont le f n'a pas d'autre tête ; lue comme tête de ce f ; à défaut, virgule à boucle ou &
   alternatives:
   - A Ribemont, revu
 - ligne: 0
@@ -112,44 +112,44 @@ resume: Le 18 avril, pluie fine toute la journée ; routes en état lamentable ;
 noms:
   personnes:
   - forme: Gilbert
-    ligne: 11
+    ligne: 12
     identite: lieutenant (Second Lieutenant) britannique
   - forme: Colart
-    ligne: 20
+    ligne: 21
     identite: famille de Ribemont, anciens hôtes
   lieux:
   - forme: Bresle
-    ligne: 7
-    identite: Bresle (Somme)
-  - forme: Lavieville
-    ligne: 7
-    identite: Laviéville (Somme)
-  - forme: Henencourt
     ligne: 8
+    identite: Bresle (Somme)
+  - forme: Laviéville
+    ligne: 8
+    identite: Laviéville (Somme)
+  - forme: Hénencourt
+    ligne: 9
     identite: Hénencourt (Somme)
   - forme: Warloy
-    ligne: 8
+    ligne: 9
     identite: Warloy-Baillon (Somme)
   - forme: Contay
-    ligne: 8
+    ligne: 9
     identite: Contay (Somme)
   - forme: Abbeville
-    ligne: 11
+    ligne: 12
     identite: Abbeville (Somme)
   - forme: Rubempré
-    ligne: 15
+    ligne: 16
     identite: Rubempré (Somme)
   - forme: Senlis
-    ligne: 15
+    ligne: 16
     identite: Senlis-le-Sec (Somme)
   - forme: Albert
-    ligne: 17
+    ligne: 18
     identite: Albert (Somme)
   - forme: Buire
-    ligne: 17
+    ligne: 18
     identite: Buire-sur-l'Ancre (Somme)
   - forme: Ribemont
-    ligne: 17
+    ligne: 18
     identite: Ribemont-sur-Ancre (Somme)
 source: contrôle
 collation_2026_11:
@@ -189,3 +189,12 @@ collation_2026_11:
   avant: Colart—
   apres: Colart –
   justification: espace et tiret court après « Colart »
+collation_2026_12:
+- ligne: 8
+  avant: Laviéville,
+  apres: Lavieville,
+  justification: 'Confirmé aux zooms natif et contrasté ×2 : seuls deux signes diacritiques figurent au-dessus du mot — un point rond décalé à droite au-dessus de « i/e » (point du 1er « i », identique aux deux points de « plaisir » juste dessous à la l. 9) et un second point contre le 1er « l » (point du 2e « i »), exactement comme dans « Lavieville » au cl. 186 l. 6. Aucun accent aigu sur le « e » ; collation_2026_11 a confondu le point du premier « i » avec un accent aigu.'
+- ligne: 17
+  avant: Après-midi,
+  apres: Apres-midi,
+  justification: 'Confirmé aux zooms natif et contrasté ×2 : tout l''interligne au-dessus d''« Apres- » jusqu''à « course » (l. 16) est parfaitement vierge ; seuls les deux points des « i » de « midi » (déportés à droite) sont tracés.'

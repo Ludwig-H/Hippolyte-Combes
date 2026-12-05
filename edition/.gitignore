@@ -1,4 +1,5 @@
 fac-similes/
+cartes/pdf/*.png
 *.aux
 *.log
 *.out

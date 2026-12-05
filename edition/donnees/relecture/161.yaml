@@ -189,3 +189,16 @@ collation_2026_11:
   avant: \inc{s/}
   apres: s/
   justification: abréviation usuelle « s/ » (sur) certaine
+collation_2026_12:
+- ligne: 3
+  avant: 'Après-midi, course, en auto : Rubempré, au château'
+  apres: 'après-midi, course, en auto : Rubempré, au château'
+  justification: Sur le zoom HD brut et contrasté (cl. 161 l. 3), l'initiale de « après-midi » est un petit « a » ovale strictement au module minuscule (moitié de la hauteur du « M » de « Montigny » l. 4 et du « B » de « Brume » l. 7), nettement opposé au grand « A » pointu majuscule de « Après-midi » à la l. 21 de la même page (GUIDE_PALEOGRAPHIQUE.md § 5).
+- ligne: 6
+  avant: \ind Après le thé, promenade sur route de Contay.
+  apres: \ind après le thé, promenade sur route de Contay.
+  justification: Sur le zoom HD brut et contrasté (cl. 161 l. 6), l'initiale de « après » est le même petit « a » ovale au module minuscule qu'à la l. 3, deux fois moins haut que le « l » contigu de « le » et que le « B » de « Brume » juste dessous, à l'opposé du grand « A » majuscule de la l. 21.
+- ligne: 14
+  avant: projetées s/ le sol. Halo lunaire. Impression
+  apres: projetées \inc{sur} le sol. Halo lunaire. Impression
+  justification: 'Sur le zoom HD brut et contrasté (cl. 161 l. 14), confronté à un vrai « s/ » à deux traits obliques parallèles (cl. 159 l. 3) et à « sur » en toutes lettres sur la même page (cl. 161 l. 6), aucune barre oblique « / » n''existe : le mot est un tracé horizontal compact noyé d''un pâté d''encre violette sur la ligne de base (courte pointe montante de « s » à gauche, centre empâté, crochet bas vers la droite évoquant « sur »). collation_2026_11 a levé à tort l''incertitude en affirmant « s/ » certain ; l''empâtement impose de maintenir \inc{sur} (GUIDE_PALEOGRAPHIQUE.md § 8 n° 23) avec note d''apparat obligatoire.'

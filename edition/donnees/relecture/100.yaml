@@ -174,3 +174,16 @@ collation_2026_11:
   avant: Routes détrempées, vraies fondrières
   apres: Routes detrempées, vraies fondrières
   justification: Au zoom ×2.5 (/tmp/hc_bands/z_rem02_u4_100_deferlant_solde.jpg), le papier est parfaitement vierge au-dessus de « d-e » avant la haste barrée du t de « detrempées » (sous « mais peu » l. 23) ; seul l'accent aigu final sur « -ées » est tracé (la virgule après « detrempées, » est quant à elle bien confirmée sous la boucle descendante du f de « fondue » l. 23).
+collation_2026_12:
+- ligne: 18
+  avant: on dirait énormes vagues
+  apres: on dirait enormes vagues
+  justification: 'Zoom natif et contrasté : le « à » de la l. 17 se trouve au-dessus de l''espace entre « dirait » et « enormes » (sa queue s''arrêtant au-dessus du « e » initial, son accent grave flottant à droite avant « coups »), et tout l''espace interlinéaire au-dessus de « e-n-o-r » est entièrement blanc et vierge d''accent aigu (seules de pâles traces de transparence du verso sont visibles plus à droite).'
+- ligne: 25
+  avant: '3 C^{tes} p^{les} : 30 c'
+  apres: '3 Ctes ples : 30 c'
+  justification: 'Zoom natif et contrasté comparé directement à « C^{tes} p^{les}. » du cl. 097 l. 19 : l''absence de surélévation est ici absolument nette et sans aucun doute (règle de COORDINATION_GEMINI_CODEX.md l. 89 satisfaite). Les bases de « tes » et « les » reposent directement sur la ligne de base commune de « 3 », de la panse de « p » et de « 30 c », au module plein — en contraste total avec le cl. 097 l. 19 où « tes » et « les » flottent nettement au niveau du sommet de « C » et de « p ».'
+- ligne: 25
+  avant: 'solde : 88 \inc{fr} – —'
+  apres: 'solde : 88 \inc{+ 4f} – —'
+  justification: 'Zoom ultra-serré natif et contrasté comparé à « = 88 fr. — » et « 4^{f} 75 » (cl. 098 l. 23) : entre « 88 » et les deux tirets « – — », on observe nettement trois tracés : (1) un signe « + » détaché en haut (distinct de « vraies » l. 24), (2) un « 4 » fermé (boucle à gauche, traverse vers la droite, jambage descendant), (3) un « f » cursif complet à boucle haute et longue haste descendante, sans aucun « r » final (contrairement au « r » très net du cl. 117). La leçon balisée « 88 \inc{+ 4f} » rend compte de chaque trait visible.'

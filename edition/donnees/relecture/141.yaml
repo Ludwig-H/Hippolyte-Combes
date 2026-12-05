@@ -188,3 +188,24 @@ collation_2026_11:
   avant: la messe.
   apres: la messe,
   justification: virgule après « messe »
+collation_2026_12:
+- ligne: 1
+  avant: \sl{Dim. 4} \hfill \sl{Févr. '17}
+  apres: \sl{Dim. 4} \hfill \sl{Fevr '17}
+  justification: 'Zooms natif et contrasté (zoom HD) : double ajout fautif de collation_2026_11 avéré — 1° le trait oblique au-dessus du « e » prolonge sans rupture la barre supérieure du « F » majuscule (finial constant du « F » comme en cl. 139, 140, 142, 143, 144 et « Saint-Flour »), et l''espace au-dessus de « e-v-r » est vierge de tout accent détaché ; 2° entre le petit crochet terminal continu du « r » et l''apostrophe « ''17 », le papier est totalement blanc, sans aucun point abréviatif (contrairement aux points francs de « Fev. » en cl. 140 et 142).'
+- ligne: 12
+  avant: sangloté
+  apres: sanglote
+  justification: 'Zooms natif et contrasté (zoom HD) : tout l''espace au-dessus et à droite du « e » final (terminé par un délié courbe relevé) est entièrement vierge ; la boucle au-dessus de « o-t » appartient au « p » de « peu » (l. 11), le trait haut à droite est la virgule de « peu, » (l. 11) et le trait sous la ligne est le point du « i » d''« Insomnie » (l. 13). Ajout fautif de collation_2026_11 confirmé.'
+- ligne: 19
+  avant: Déjeuné av Marg^{te}
+  apres: Déjeuné av Margte
+  justification: 'Zooms natif et contrasté (zoom HD) comparés à « M^{te} » juste au-dessous l. 20 (zoom HD) : « t » et « e » de « Margte » reposent strictement sur la même ligne de base horizontale que « M-a-r-g » et au même module, sans la moindre surélévation (contrairement à « M^{te} » l. 20 où « te » est perché à mi-hauteur du « M »). Erreur de collation_2026_11 confirmée.'
+- ligne: 21
+  avant: la messe, alors
+  apres: la messe alors
+  justification: 'Ultra-zooms natif et contrasté (zoom HD) : le « e » final de « messe » se prolonge d''un seul jet continu en un long délié courbe remontant terminé par un petit bouton de levée de plume (strictement identique à la finale de « sanglote » l. 12), sans aucune virgule détachée ni point entre « messe » et « alors ». Ajout fautif de collation_2026_11 confirmé. (Sous-chaîne non chevauchante avec batch_24_15 ; combinées, les deux corrections donnent « la messe alors monté chambre. Reve ».)'
+- ligne: 21
+  avant: chambre. Rêvé
+  apres: chambre. Reve
+  justification: 'Zooms natif et contrasté (zoom HD) : dans « R-e-v-e », aucun accent circonflexe ne surplombe le premier « e » (le petit crochet courbe au sommet gauche du « v » est l''attaque habituelle continue du « v » de Combes, identique aux « v » de « Fevr »/« Fevrier » cl. 139–144, et « à » de la l. 20 est séparé au-dessus par un blanc net), et aucun accent aigu ne figure au-dessus ni à droite de la grande boucle finale du second « e » (papier totalement vierge). (Combiné avec batch_24_14 : « la messe alors monté chambre. Reve ».)'

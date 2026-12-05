@@ -132,3 +132,8 @@ collation_2026_11:
   avant: malaise – Insécurité
   apres: malaise – Insecurité
   justification: Au zoom [0.36 0.36 1.00 0.55], le papier au-dessus du premier « e » de « Insecurité » est entièrement blanc ; seuls le point du « i » et l'accent en crochet du « é » final sont présents.
+collation_2026_12:
+- ligne: 3
+  avant: Après-midi, de 2 à 3, 40 ou 50 obus
+  apres: Après-midi, de 2 a 3, 40 ou 50 obus
+  justification: Sur les zooms brut et contrasté, le « a » entre « 2 » et « 3 » est entièrement nu ; tout l'interligne au-dessus du a est vierge de tout accent grave, et le trait horizontal à droite est la barre supérieure continue du chiffre 3.

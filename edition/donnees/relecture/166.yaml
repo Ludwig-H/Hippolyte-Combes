@@ -172,3 +172,16 @@ collation_2026_11:
   avant: suis installé définitivement, après depart
   apres: suis installé definitivement, après départ
   justification: 'Inversion des accents entre les deux mots dans le texte actuel : 1° « definitivement » ne porte aucun accent sur son premier « e » (la boucle du « d » en ∂ enchaîne directement sur « e-f » sous un interligne vierge, comme « definit^{t} » cl. 165 l. 8) ; 2° « départ » porte au contraire un fort accent aigu oblique à l''encre violette à droite de la boucle du « d » au-dessus de « ep », dans le blanc vierge situé sous « 220. » (l. 19).'
+collation_2026_12:
+- ligne: 9
+  avant: sacs au mess des interprète, no , rue
+  apres: sacs au mess des interprètes, no , rue
+  justification: 'Zoom natif et contrasté serré (0.38-0.76, 0.26-0.38 et 0.43-0.70, 0.285-0.355) : après la haste du second « t » apparaissent distinctement la petite boucle fermée du « e », PUIS un « s » final complet et bien formé (trait montant en pointe sous la barre déportée du « t » puis panse/pied courbe vers la droite, identique aux « s » finaux de Combes), suivi d''un blanc puis de la virgule. Pluriel « interprètes » indubitable.'
+- ligne: 12
+  avant: \ind Mais au bureau mission appris que,
+  apres: \ind Mais au bureau mission, appris que,
+  justification: 'Zoom natif et contrasté serré (0.38-0.99, 0.38-0.51 et 0.55-0.73, 0.405-0.485) : une virgule verticale nette à l''encre violette pend juste sous la ligne de base de la l. 12 dans l''intervalle entre « mission » et « appris » (nettement au-dessus de la ligne de base de « du major » l. 13, au niveau supérieur du « m »), de même tracé que les virgules après « que, » (l. 12) et « Levy, » (l. 13). Elle rend compte du trait resté inexpliqué devant « major » dans relecture/166.yaml.'
+- ligne: 16
+  avant: tt jeune off^{r}, charmant.
+  apres: tt jeune off^{r}, charmant . – .
+  justification: 'Zoom natif et contrasté serré (0.28-0.75, 0.52-0.65 et 0.35-0.72, 0.545-0.62) : trois signes d''encre violette parfaitement alignés, équidistants et indubitables suivent « charmant » sur la ligne de base dans un blanc vierge au-dessus de « Toutencourt vers » (sans aucun « i ») : un point rond, un tiret court horizontal, puis un second point rond (« . – . », notation attestée sous cette forme espacée aux cl. 043, 106, 109, 118, 174).'

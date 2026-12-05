@@ -153,3 +153,16 @@ collation_2026_11:
   avant: brigade encore là. Monté sur 1
   apres: brigade, encore là. Monté sur 1
   justification: Virgule verticale nette posée sur la ligne de base entre « brigade » et « encore », venant toucher par le haut le sommet arrondi de la boucle du « l » de « lorries » (l. 16 ; toutes les autres boucles de « l » de la page ont un sommet rond et lisse sans pointe verticale).
+collation_2026_12:
+- ligne: 13
+  avant: 'informé. – Coïncidence heureuse : les'
+  apres: 'informé. – Coincidence heureuse : les'
+  justification: 'Zooms natif et contrasté : sur-correction fautive de collation_2026_11. Le mot « Coincidence » ne comporte en tout et pour tout que DEUX marques suscrites (pour ses deux « i ») : 1° un unique petit tiret continu oblique au-dessus du « n » (point du premier « i » décalé à droite, strictement identique au point en tiret du « i » de « station » juste au-dessus), 2° un point rond isolé beaucoup plus à droite devant la haste du « d » (point du second « i »). Aucun tréma (il n''y a pas deux marques côte à côte sur le premier « i »).'
+- ligne: 14
+  avant: lorries (supply column) de la 54^{e}
+  apres: lorries (supply column) de la 54^{me}
+  justification: 'Zooms natif et contrasté comparés à « 3^{e} » et à « 4^{me} » : la suscription à droite de « 54 » est presque deux fois plus large que le « 4 » et comprend une petite boucle d''attaque suivie de deux creux/arches et d''un délié remontant final — clone exact du « ^{me} » de « 4^{me} » (cl. 130 l. 21) et sans rien de commun avec la minuscule boucle simple « ^{e} » de « 3^{e} » (cl. 064 l. 10).'
+- ligne: 15
+  avant: brigade, encore là. Monté sur 1
+  apres: brigade encore là. Monté sur 1
+  justification: 'Zooms natif et contrasté : sur-correction fautive de collation_2026_11. L''espace entre le délié final de « brigade » et l''initiale de « encore » est totalement vierge de ponctuation ; le petit bec pointu encré pris pour une virgule est en stricte continuité avec la boucle ascendante du « l » de « lorries » à la l. 16 inférieure (même croisement sommital pointu que sur le « l » de « supply » à la l. 14 au-dessus).'

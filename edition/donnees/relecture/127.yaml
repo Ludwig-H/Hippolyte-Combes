@@ -154,3 +154,24 @@ collation_2026_11:
   avant: fait étinceler neige durcie champs & cours
   apres: fait etinceler neige durcie champs & cours
   justification: 'Aucun accent aigu ne surmonte le « e » initial de « etinceler » : seuls la barre horizontale coupant la haste du « t » et le point rond sur l''« i » sont présents (même graphie sans accent initial que « etincellent » au cl. 128 l. 13).'
+collation_2026_12:
+- ligne: 2
+  avant: \ind Soir, Y.M.C.A hut,
+  apres: \ind soir, Y.M.C.A hut,
+  justification: 'Confirmé sur zoom 2× natif et contrasté (zoom HD) : l''initiale est un « s » minuscule montant à petite panse fermée et haste oblique sans boucle haute ni retombée (forme 1 du guide § 4, aspect « d »), de même module que « o-i-r » et identique aux « s » minuscules de « seau » (127 l. 8) et « soleil » (127 l. 9), à l''opposé des vrais « S » majuscules (« Soir » 124 l. 26, « Sam. » 130 l. 1 et 131 l. 1, « Soleil » 128 l. 10).'
+- ligne: 6
+  avant: fort Vitres couvertes d'1 epaisse couche –
+  apres: fort Vitres couvertes d'1 épaisse couche –
+  justification: 'Confirmé sur zoom 2× natif et contrasté (zoom HD) : un net croissant courbe « ( » en pleine encre violette, concave vers la droite, coiffe le sommet de la haste du « p » (décalé de ~0,5 lettre à droite du « e »), en zone libre d''intrus (le jambage du « f » de « froide » l. 5 passe à gauche du « 1 » et la boucle du « g » de « gelé » descend à droite sur « a-i »). Contrôle contradictoire positif : aucun « p » après « e » non accentué ou sans « é » préalable ne porte ce croissant (« Repos » 126 l. 2, « repas » 131 l. 8, « Reparti » 051 l. 8, « pot » 127 l. 8, « pour/partir » 127 l. 19, premier « p » de « préparant » 131 l. 7), tandis que ce croissant est le ductus exact de l''accent aigu de Combes dans ce cahier (« Dépenses » 127 l. 20, « épaisse » 127 l. 14, « Départ » 131 l. 17). Collation_2026_11 avait tort.'
+- ligne: 14
+  avant: couvertes epaisse couche mate pointillée.
+  apres: couvertes épaisse couche mate pointillée.
+  justification: 'Confirmé sur zoom 2× natif et contrasté (zoom HD) : un épais croissant courbe « ( » en pleine encre violette coiffe nettement la tête du « p » (~0,5 lettre à droite du « e »), séparé par un franc intervalle de papier blanc du court tiret de « Jeudi – » (l. 13) situé au-dessus. Mêmes contrôles négatifs que pour batch_22_02 (« Repos », « repas », « pot », « pour », « partir », premier « p » de « préparant » tous à haste rectiligne nue) ; tracé identique aux accents aigus de « épaisse » (l. 6), « Dépenses » (l. 20) et « Départ » (131 l. 17). Collation_2026_11 a cherché l''accent à la verticale exacte du « e ».'
+- ligne: 17
+  avant: \ind Nuit & matinée, violent bombardemt.
+  apres: \ind Nuit & matinée, violent bombardt.
+  justification: 'Confirmé sur zoom 2× natif et contrasté (zoom HD) : après soustraction des intrus de la l. 16 (jambage du « p » de « champs » sur « m », pied du « & » sur le second « b »), lecture lettre à lettre indubitable : b-o-m-b-a-r-d (panse basse + longue haste rejetée vers la droite) immédiatement accolé à t (haste haute parallèle barrée horizontalement vers la droite) + point final rond. Aucune minime ni espace entre « d » et « t » pour « -em- ».'
+- ligne: 19
+  avant: faits pour partir demain 3^{H} 1/2
+  apres: faits pour partir demain 3^{H} s
+  justification: 'Confirmé sur zoom 2× natif et contrasté (zoom HD) et par comparaison directe avec « 10^{H}30. s. » (cl. 128 l. 24) : après « 3 », le « ^{H} » suscrit (haste gauche, traverse, haste droite) est traversé à droite par la longue boucle descendante du « g » d''« arrangements » (l. 18), prise à tort pour « / ». À droite figure un unique signe (délié montant vers une pointe aiguë, plein descendant, angle fermé et long pied horizontal, aspect « ∠_ »), jumeau exact du « s » (« soir ») de « 10^{H}30. s. » (128 l. 24), sans aucune tête ronde ni boucle basse de « 2 » bouclé, et sans point final (la minuscule moucheture grise visible au-dessus du pied n''est pas de l''encre). Concordance pleine avec le départ effectif du lendemain (128 l. 8 et 19 : « vers 2^{H} ... après 3^{H} s – »).'

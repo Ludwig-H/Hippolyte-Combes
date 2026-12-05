@@ -1,69 +1,37 @@
 cliche: 93
 fichier: 20251126_104647.jpg
-date: 2 (soir) – 3 novembre 1916 [seconde prise]
-lieux: Acheux, Raincheval, Albert (Somme)
-titre: Seconde prise photographique du f.~46~r\textsuperscript{o} (2--3~novembre 1916)
+date: Jeudi 2 novembre 1916 (suite) ; vendredi 3 novembre 1916
+lieux: Acheux-en-Amiénois, Raincheval et Albert (Somme)
+titre: Visite au major Levy à Raincheval ; aller-retour à Albert ; solde de la Mission (doublon photographique du f.~46~r\textsuperscript{o})
 transcription: |
-  Après le dîner, course en auto à Raincheval.
-  Vu Major Levy, of the D.O.S.T.
-  Nuit très noire. — Couché assez tard.
+  après le diner, \add{course} en auto à Raincheval.
+  Vu major Levy, of the D.O.S.T.
+  nuit très noire. — Couché assz tard
+  \crochet{3}Donné à Victor Duchateau : 5^{f} —
+  Mess, octobre : 47^{f} 70
+  Acheux : c^{tes} p^{les} : 15 c
   \filet
-  [ Donné à Victor Duchâteau : 5 f —
-  Mess, octobre : 47 f 70
-  Acheux : c^{tes} p^{les} : 15 c ]
-  \filet
-  \sl{3 Ve.} Matin, ciel couvert, 1 peu de soleil
-  l'après-midi.
+  \sl{3 Ve} matin, ciel couvert, 1 peu de soleil
+  \ind[2] l'apres-midi
   Partis en auto avec L^{t} Curtis. Resté à Albert
-  et revenu seul s/ 1 lorry. Routes
-  mauvaises et sillonnées de véhicules divers.
-  Revenu au camp, 152 C^{oy} et au
+  et revenu seul s/ 1 lorry \trait Routes
+  mauvaises et sillonnées de véhicules divers
+  Revenu au camp, 152 Coy et au
   bureau mission.
-  Après lunch, 2^{h} 30, Acheux.
-  Passé journée ds ma chambre — au bureau.
-  \filet
-  [ — Mission, Albert : 58 f 75 (30 f retenus pour
-  6 jours de permission) ]
+  \ind après lunch, 2^{H} 30, acheux
+  passé journée ds ma chambre. — au bureau
+  \blanc{2}
+  — Mission, Albert : 48^{f} 75 (30^{f} retenus pour
+  \droite 6 jours de permission)
 apparat:
 - ligne: 2
   lemme: of the
   type: emprunt
-  note: du ; relie le major au sigle de service suivant
+  note: de la
 - ligne: 2
   lemme: D.O.S.T.
-  type: lecture
-  note: Sigle conservé ; développement institutionnel non établi par cette page.
-- ligne: 5
-  lemme: Mess
-  type: emprunt
-  note: table commune des officiers ; popote
-- ligne: 6
-  lemme: ctes ples
-  type: abreviation
-  note: cartes postales
-- ligne: 9
-  lemme: Lt
-  type: abreviation
-  note: lieutenant
-- ligne: 10
-  lemme: s/
-  type: abreviation
-  note: sur
-- ligne: 10
-  lemme: lorry
-  type: emprunt
-  note: camion
-- ligne: 12
-  lemme: Coy
-  type: abreviation
-  note: 'Company : compagnie'
-- ligne: 14
-  lemme: lunch
-  type: emprunt
-  note: déjeuner
-- ligne: 15
-  lemme: ds
-  type: abreviation
-  note: dans
-critique: \textbf{l.~1--17 :} Reproduction de la même page manuscrite que le f\textsuperscript{o}~45~v\textsuperscript{o} (journées des 2 et 3~novembre 1916).
-historique: 'Cette photographie reproduit la \textbf{même page que le f.~46~r\textsuperscript{o}} : rencontre du \textbf{major Levy} à Raincheval, don de 5~F à Victor Duchâteau, puis compte de 58,75~F à la Mission d''Albert avec retenue de 30~F pour six jours de permission. Le sigle D.O.S.T. reste non développé ; la demande de Levy pour le maintien au Purchase Board est attestée plus tard, au f.~83~r\textsuperscript{o}. Aucun règlement général de solde n''est reproduit.'
+  type: autre
+  note: sigle non attesté ; peut-être D. of S. and T. (voir commentaire)
+critique: Reproduction de la même page manuscrite que le f.~46~r\textsuperscript{o} (cliché~091 ; journées des 2 et 3~novembre 1916).
+historique: 'Cette photographie reproduit la même page que le f.~46~r\textsuperscript{o} (cliché~091) : rencontre du major Levy à Raincheval, don de 5~F à Victor Duchâteau, puis compte de 48,75~F à la Mission d''Albert avec retenue de 30~F pour six jours de permission (soit 78,75~F, solde exacte d''une quinzaine). Voir le commentaire du f.~46~r\textsuperscript{o}.'
+mois: Novembre 1916

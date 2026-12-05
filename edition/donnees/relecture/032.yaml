@@ -192,3 +192,16 @@ collation_2026_11:
   avant: Au fond vallon, s'étend
   apres: Au fond vallon s'étend
   justification: 'Aucune virgule après « vallon » : l''espace entre le délié final de « vallon » et « s''étend » est entièrement blanc.'
+collation_2026_12:
+- ligne: 10
+  avant: Rues en pente aboutissant à gd-place
+  apres: Rues en pente aboutissant à gde-place
+  justification: 'Zoom 2x natif et contrasté comparé à « promenade à pied » (032 l. 3), « g^{d}-route » (l. 7), « fond » (l. 8), « de de » (l. 9), « gd air » (034 l. 14) et « gde place » (037 l. 19) : chez Hippolyte Combes, un d final sans e s''arrête net au sommet de sa haste montante (pied, g^{d}, fond, gd), alors qu''ici le trait redescend de la haste du d jusqu''à la ligne de base pour former le petit arceau/délié d''un e cursif (identique à « promenade » l. 3 et au premier « de » l. 9), suivi d''un blanc net puis d''un trait d''union séparé devant « place ».'
+- ligne: 12
+  avant: (1697 – Remarqué intérieur plaque
+  apres: 1697 – Remarqué intérieur plaque
+  justification: 'Zoom 2x natif et contrasté comparé à « eglise » (032 l. 15) : la grande boucle ovale à gauche de « 1697 » est intégralement la boucle inférieure descendante du g d''« Eglise » (l. 11 directement au-dessus), tracée d''un seul tenant et remontant sans rupture directement dans la hampe du l d''« Eglise ». Aucune parenthèse ouvrante autonome devant « 1697 », ce qui explique aussi l''absence de parenthèse fermante.'
+- ligne: 18
+  avant: 'A Saint-Pol : 12 ctes ples : 50c — \hfill Varia : \inc{10}c'
+  apres: 'A Saint-Pol : 12 c^{tes} ples : 50c — \hfill Varia : \inc{10}c'
+  justification: 'Zoom 2x avec repères horizontaux de ligne de base : dans « 12 c^{tes} », la base de « tes » est indubitablement surélevée d''une pleine hauteur d''œil, alignée sur le sommet du c et nettement au-dessus de la ligne de base de « A Saint-Pol : 12 c » et « 50c » (plus nette encore que « C^{tes} » en 037 l. 24). En revanche, pour « ples », la base de « les » redescend sous le niveau de « tes » et repose quasiment sur la ligne de base générale (au même niveau que « 12 c », « 50c » et « Varia », plus bas encore que « cartes ples » en 041 l. 21) : conformément à COORDINATION_GEMINI_CODEX.md (« suscrits seulement si les lettres sont nettement au-dessus de la ligne ; dans le doute, forme gardée »), seule la suscription « c^{tes} » est retenue et « ples » reste non suscrit.'

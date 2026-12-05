@@ -163,3 +163,32 @@ collation_2026_11:
   avant: (tant
   apres: (tout
   justification: « (tout » (avec « ou » et « t » barré), non « (tant »
+collation_2026_12:
+- ligne: 1
+  avant: \sl{1^{er} Ven.} \hfill Décembre 1916
+  apres: \sl{1^{er} Ven.} \hfill Décembre \sl{1916}
+  justification: 'Zooms natifs couleur et contrastés (c105_l1_left, c105_l1_right, s105_l1_full) : 1° à gauche, le soulignement commence dès le « e » de « ^{er} » (couvrant tout « ^{er} Ven. », seul le chiffre « 1 » dépassant légèrement à gauche du délié d''attaque) : exclure « 1^{er} » de \sl{...} couperait le trait au milieu du groupe, ce point est donc rejeté ; 2° à droite, un épais trait horizontal de même ductus, pente légèrement ascendante, attaque effilée, arrêt crochu et distance sous la ligne de base que le soulignement de gauche court sous « bre 19 » (réfutant l''hypothèse de relecture/105.yaml qui y voyait la barre du t de « billet », située bien plus à droite). Par analogie exacte avec le soulignement partiel d''en-tête transcrit « Dec^{bre} \sl{1916} » au cl. 107 l. 1 (s107_l1_decbre), le rétablissement de « Décembre \sl{1916} » est confirmé.'
+- ligne: 8
+  avant: bureau mission f^{se} \inc{5^{me}} armée, cap. Bresson
+  apres: bureau mission F^{se} \inc{5^{me}} armée, cap. Bresson
+  justification: 'Aux zooms couleur et contrasté (c105_l8_10_Fse, c105_l4_5_cmpF), l''initiale de « F^{se} » l. 8 est un « F » majuscule indubitable : fût droit incliné posé sur la ligne de base sans aucun jambage inférieur, coiffe supérieure ondulée/bouclée et petite barre médiane horizontale, strictement identique au « F » de « M. F^{se} » (l. 10) et « Franvillers » (l. 4), et tout à fait distinct du « f » minuscule à grande boucle supérieure et profond jambage inférieur de « faire » (l. 2) et « affaires » (l. 5).'
+- ligne: 13
+  avant: \crochet{2}\ind[2] A Curtis, pour ma part de
+  apres: \crochet{2}\ind[2] — A Curtis, pour ma part de
+  justification: Aux zooms couleur et contrasté (c105_l13_14_curtis_dep), un épais tiret horizontal plat « — » (de même graisse que la barre supérieure du crochet « [ ») siège nettement sur la ligne de base de la l. 13 juste devant « A Curtis », aligné avec la traverse du « A » et quatre lettres trop à droite (au-dessus de « -nses ») pour pouvoir être l'accent de « depenses » l. 14. L'interprétation de relecture/105.yaml est réfutée.
+- ligne: 14
+  avant: 'dépenses du mess à Acheux : 70^{f}'
+  apres: 'depenses du mess à Acheux : 70^{f}'
+  justification: Aux zooms couleur et contrasté (c105_l13_14_curtis_dep), le fort tiret horizontal appartenant indiscutablement à la l. 13 (« — A Curtis », batch_18_31), l'espace au-dessus de « d-e-p-e » est entièrement vierge d'encre recto (seule une légère ombre grisâtre de transparence du verso apparaît en couleur). Absence d'accent aigu confirmée.
+- ligne: 18
+  avant: \ind Nuit, gelé très fortt Temps sec & froid
+  apres: \ind nuit, gelé très fortt Temps sec & froid
+  justification: Aux zooms couleur et contrasté (c105_l15_18_nuit_cmp), « nuit » commence indubitablement par un « n » minuscule bas à deux jambages à stricte hauteur d'œil (module identique à « u » et « i » voisins, sans aucune élévation majuscule).
+- ligne: 24
+  avant: '\ind surpris : visib^{t} découragé — que faire)'
+  apres: '\ind surpris : visibl^{t} découragé — que faire)'
+  justification: 'Aux zooms couleur et contrasté (c105_l24_visiblt), le mot comporte clairement DEUX hautes boucles ascendantes successives avant le « t » barré suscrit : la boucle du « b » suivie d''une seconde haute boucle de « l » parfaitement détachée et bien formée, d''où la graphie indubitable « visibl^{t} ».'
+- ligne: 26
+  avant: \ind[2] vu Cap. H.
+  apres: \ind[2] vu Cap. H
+  justification: Aux zooms couleur et contrasté (c105_l26_capH), « Cap. » est suivi d'un point rond bien noir, mais « H » s'achève par un long délié final courbe horizontal vers la droite, suivi de papier totalement blanc sans aucun point abréviatif.

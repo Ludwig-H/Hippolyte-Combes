@@ -217,3 +217,20 @@ collation_2026_11:
   avant: matinée,
   apres: 'matinée :'
   justification: deux-points après « matinée »
+collation_2026_12:
+- ligne: 3
+  avant: 'Chambre ou office : lu & toilette.'
+  apres: 'Chambre ou office : lu \inc{à} toilette.'
+  justification: 'Zooms HD brut et contrasté [0.50, 0.03, 0.95, 0.16] + comparaison avec « à Amiens » l. 18 ([0.38, 0.72, 0.78, 0.87]) : le signe entre « lu » et « toilette. » n''a ni la boucle haute ni la longue haste descendante sous la ligne des esperluettes « & » de la page (dont « Champs & toits » juste dessous l. 4 et « Hier & aujdhui » l. 17) ; c''est un petit a cursif sur la ligne surmonté à droite d''un fort trait d''accent horizontal « — », strictement identique au « à » de « à Amiens » l. 18. La lecture « & » de collation_2026_11 est fautive ; le retour à \inc{à} avec note d''apparat s''impose.'
+- ligne: 15
+  avant: après-midi, liberté. Commencé preparatifs
+  apres: après-midi, liberté. Commencé préparatifs
+  justification: 'Zooms HD brut et contrasté [0.68, 0.58, 1.00, 0.74] : un fort accent aigu courbé « ( » monte nettement du sommet du second p de « préparatifs » (déporté d''une lettre à droite du é, exactement comme dans « réparatn » 122 l. 10, alors que le premier p juste à gauche n''a aucune corne et que l''interligne sous « 3 tins : 30c » l. 14 est totalement blanc).'
+- ligne: 17
+  avant: \sl{23 Mardi} [ Hier & auj'dhui, liberté entière
+  apres: \sl{23 Mardi} [ Hier & aujdhui, liberté entière
+  justification: 'Zooms HD brut et contrasté [0.38, 0.72, 0.78, 0.87] : au-dessus du j de « aujdhui » ne figure qu''un unique petit point rond (identique aux points des i de « aujdhui », « liberté » et « Amiens »), qui est le point du j ; l''espace entre j et d est vierge d''apostrophe. La virgule finale est bien présente et conservée. Fausse apostrophe introduite par collation_2026_11.'
+- ligne: 19
+  avant: 'Tempér^{re} très basse, nuit & matinée : gelé très'
+  apres: 'Temper^{re} très basse, nuit & matinée : gelé très'
+  justification: 'Zooms HD brut et contrasté [0.00, 0.79, 0.26, 0.93] + comparaison avec « Tempér^{re} » en 125 l. 10 ([0.42, 0.39, 0.78, 0.50]) : en 126 l. 19 figure uniquement l''ondulation suscrite ^{re} à droite du r (identique à ^{ne} dans « Cap^{ne} » l. 18), tandis que tout l''interligne au-dessus de T-e-m-p-e-r est vierge (à la différence de 125 l. 10 où accent aigu et ^{re} sont distinctement tracés).'

@@ -109,3 +109,12 @@ collation_2026_11:
   avant: Delicieux ds la proprieté
   apres: Délicieux ds la proprieté
   justification: Accent aigu en crochet caractéristique (⊂, identique à celui de « Payé » l. 2) nettement tracé au-dessus de l'« e » et mordant sur le flanc gauche de la boucle du « l » (les « l » de Combes n'ont jamais de corne d'attaque à gauche).
+collation_2026_12:
+- ligne: 2
+  avant: – Payé à Guiraud, pour façon
+  apres: \ind – Payé à Guiraud, pour façon
+  justification: 'Zoom contrasté : le tiret initial de la l. 2 commence à x≈0,105 (et « Payé » à x≈0,16), soit le double du retrait des autres lignes à tiret du même bloc (« – Semestre » l. 4 à x≈0,04 ; « – Cie » l. 6 à x≈0,05 ; « – Fleurs » l. 7 à x≈0,055) et en net retrait par rapport à « & fournitures » l. 3 (x≈0,008). Retrait d''alinéa \ind caractérisé (plage 0,08–0,15 du Guide § 3).'
+- ligne: 5
+  avant: \ind[2] (Juillet \add{1916} – Janvier 1917)
+  apres: \ind[2] (juillet \add{1916} – janvier 1917)
+  justification: 'Zooms natifs et contrasté : les deux « j » initiaux sont indubitablement minuscules — tête strictement à hauteur d''œil sans haste montante et point rond violet très net juste au-dessus de chaque « j » (deux points distincts dans « juillet » sur « j » et « i », et point rond net sur « j » dans « janvier »).'

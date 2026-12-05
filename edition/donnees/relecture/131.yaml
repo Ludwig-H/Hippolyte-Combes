@@ -227,3 +227,12 @@ collation_2026_11:
   avant: Depart
   apres: Départ
   justification: accent aigu tracé sur « Départ »
+collation_2026_12:
+- ligne: 7
+  avant: preparant Poly^{te}, absents
+  apres: préparant Poly^{te}, absents
+  justification: 'Confirmé sur zoom 2× natif et contrasté (zoom HD) : contraste interne probant dans le mot lui-même entre le premier « p » (sans « é » préalable), à haste rectiligne entièrement nue (comme « repas » l. 8 juste en dessous), et le second « p » (suivant « é »), coiffé d''un net croissant courbe « ( » d''accent aigu en zone dégagée, rigoureusement identique à celui de « Départ » (l. 17 de la même page, rétabli par collation_2026_11).'
+- ligne: 15
+  avant: Descendu quais. Installé compart^{t} bien
+  apres: Descendu quais. Installé compartt bien
+  justification: 'Confirmé sur zoom 2× et ultra-zoom 3× natif et contrasté (zoom HD et u_131_compartt15_raw) : le second « t » de « compartt » est de plein module (même hauteur que le premier « t ») et son pied repose exactement sur la ligne de base de « c-o-m-p-a-r-t-t » et de « bien », sans aucune surélévation ni réduction de corps (en contraste total avec les vraies suscriptions flottantes d''« appart^{t} » 131 l. 2 et « compart^{t} » 128 l. 16). Collation_2026_11 avait introduit une suscription abusive contraire au guide § 7.'

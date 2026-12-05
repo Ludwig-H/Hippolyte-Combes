@@ -181,3 +181,20 @@ collation_2026_11:
   avant: fraîches
   apres: fraiches,
   justification: aucun circonflexe sur « fraiches », suivi d'une virgule
+collation_2026_12:
+- ligne: 8
+  avant: Traversé plusis gares imp^{tes} sans arrêt
+  apres: Traversé plusis gares imptes sans arrêt
+  justification: 'CONFIRME aux zooms 2× et 3× brut et contrasté : « tes » repose rigoureusement sur la même ligne de base que « gares », « imp » et « sans », avec un module normal et une haute haste de « t » ; seule la haste descendante du « p » donne une illusion d''élévation. Fausse suscription de collation_2026_11 (d''ailleurs ABREVIATIONS.md donne « imptes » sur la ligne).'
+- ligne: 14
+  avant: campagne plate et monotone du nord.
+  apres: campagne plate et monotone du nord !
+  justification: 'CONFIRME aux zooms 3× et 6× brut et contrasté : après « nord », le signe final se compose indubitablement de deux marques distinctes de même encre gris-noir dense : un petit trait oblique appuyé suspendu à hauteur de tête de « n-o-r » / mi-hauteur de la haste du « d », et directement dans son axe sur la ligne de base un petit point rond bien net (nullement un défaut de papier). Même structure en deux pièces que le « ! » de « quelle torture! » (029 l. 21), et impossible pour un simple point final (cf. « Bailleul. » l. 4, « boisée. » l. 15, « printemps. » l. 16 sur la même page).'
+- ligne: 17
+  avant: pas moissonnés et les gerbes d'or entassées
+  apres: pas moissonnés, et les gerbes d'or entassées
+  justification: 'CONFIRME aux zooms 2× et 3× brut et contrasté : entre « moissonnés » et « et », une virgule oblique/verticale appuyée à l''encre noire dense est nettement tracée sur la ligne de base juste devant « et » (le « e » de « et » ayant son propre trait d''attaque horizontal séparé par du blanc), identique en module, inclinaison et position à la virgule après « meules, » juste au-dessous (l. 18), et sans aucun jambage descendant de la l. 16 (« printemps ») à cet endroit.'
+- ligne: 18
+  avant: en meules, on ne croirait pas etre
+  apres: en meules, on ne croirait pas être
+  justification: 'CONFIRME au zoom 3× brut et contrasté après contre-épreuve systématique sur 49 « t » non précédés de voyelle accentuée ni de « i » dans les clichés 25, 27, 28, 30, 31 (0/49 ne présente cette fourche) : le sommet gauche de la haste du « t » porte un crochet courbe descendant vers la droite (« \ ») formant une fourche en Y, alors que la barre horizontale du « t » est tracée séparément plus bas à droite. Même collision exacte d''un accent déporté de 0,5 lettre à droite avec la haste du « t » que dans « arrêt » (027 l. 8), « côte » (028 l. 18), « détrempées » (030 l. 5) et à comparer avec le même crochet d''accent détaché juste devant le « t » dans « l''été » juste dessous (027 l. 19).'

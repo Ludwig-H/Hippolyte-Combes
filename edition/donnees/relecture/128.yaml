@@ -194,3 +194,16 @@ collation_2026_11:
   avant: Conver^{\inc{it}}. echangé nos impressions & jugements
   apres: Conver^{\inc{it}}. Echangé nos impressions & jugements
   justification: Après le point final de « Conver^{\inc{it}}. », l'initiale présente la boucle supérieure en crochet surmontant l'œil médian caractéristique du « E » majuscule bouclé (« ℰ », guide paléographique § 5), rigoureusement identique au « E » de « Entré » (l. 16) et surtout au « E » de « English » placé juste au-dessous à la l. 18 (et nettement séparé par un blanc de la virgule suivant « interp^{te}, » à la l. 16).
+collation_2026_12:
+- ligne: 14
+  avant: \ind A la ligne de l'horizon, legère buée
+  apres: \ind A la ligne de l'horizon, légère buée
+  justification: 'Confirmé sur zoom 2× natif et contrasté (zoom HD) : entre la boucle haute du « l » et la panse du « g » (~0,5 lettre à droite du premier « e »), un épais croissant courbe « ( » à l''encre violette coiffe le bord supérieur gauche du « g », entièrement isolé par du papier blanc tant du « l » que de la l. 13 (le « y » de « rayons » passe très à gauche). Les contre-exemples de « g » sans « é » préalable (« ligne » même ligne, « neige » l. 11, « grains » l. 12, « jugements » l. 17, « enregistrer » 130 l. 18, ainsi que « Legère » sans premier accent au cl. 125 l. 7) sont tous dépourvus de ce croissant. Collation_2026_11 l''a retiré à tort.'
+- ligne: 20
+  avant: A Gezaincourt, a 4^{H}30
+  apres: A Gézaincourt, a 4^{H}30
+  justification: 'Confirmé sur zoom 2× et ultra-zoom 3× natif et contrasté (zoom HD et u_128_gez20_raw) : la descente du « f » d''« Enfin » (l. 19) passe nettement à gauche (sur « e »), tandis que « i-n » restent sur la ligne de base de la l. 19. Au-dessous de « i-n » et directement sur l''épaule supérieure du « z » (~0,5-1 lettre à droite du « e ») s''élève un grand et net croissant courbe « ( » autonome, rigoureusement identique à ceux des deux autres occurrences totalement dégagées du même toponyme (128 l. 24 et 129 l. 7) et totalement absent des « z » sans « é » préalable (« Gzaincourt » 051 l. 7, « horizon » 128 l. 14 et 125 l. 6, « chz » 131 l. 10). L''ultra-zoom 3× lève l''hésitation.'
+- ligne: 24
+  avant: retard. Quitté Gezaincourt, à 10^{H}30. s.
+  apres: retard. Quitté Gézaincourt, à 10^{H}30. s.
+  justification: 'Confirmé sur zoom 2× natif et contrasté (zoom HD) : séparé par un filet blanc de la finale plongeante du « n » de « Train » (l. 23), un fort croissant courbe « ( » en pleine encre violette coiffe le sommet du « z » (~0,5 lettre à droite du « e »), identique aux occurrences de 128 l. 20 et 129 l. 7 et absent des « z » sans « é » préalable (« Gzaincourt » 051 l. 7, « horizon » 128 l. 14, « chz » 131 l. 10).'

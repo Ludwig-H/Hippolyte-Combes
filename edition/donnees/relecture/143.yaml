@@ -191,3 +191,32 @@ collation_2026_11:
   avant: depart 6^{h} 15.
   apres: départ 6^{H} 15.
   justification: accent aigu sur « départ » et H majuscule suscrit
+collation_2026_12:
+- ligne: 1
+  avant: \sl{Lundi 5} \hfill \sl{Fév '17}
+  apres: \sl{Lundi 5} \hfill \sl{Fev '17}
+  justification: 'Zooms natif et contrasté, comparés à « Saint-Flour » sur la même page, « rever » l. 3 et « Février 1917 » cl. 150. Aucun accent aigu détaché n''est tracé au-dessus de « e-v » : le crochet oblique au-dessus du « e » est en continuité directe avec la barre supérieure du « F » majuscule, suivi de l''attaque continue normale du « v ».'
+- ligne: 3
+  avant: Me suis complu rever g^{de} chambre
+  apres: me suis complu rever g^{de} chambre
+  justification: Zooms natif et contrasté. Le « m » initial de « me » présente trois petits jambages au module exact de l'œil des minuscules (« suis », « complu », « chambre »), sans attaque haute ni surélévation, nettement inférieur au grand « M » majuscule de « M^{te} » à la l. 4.
+- ligne: 4
+  avant: sorti av Mte et ts 2
+  apres: sorti av M^{te} et ts 2
+  justification: Zooms natif et contrasté, comparés aux « Mte » des l. 17–18 sur la même page. À la l. 4, les bases du « t » et du « e » de « M^{te} » sont nettement surélevées à mi-hauteur du « M », bien au-dessus de la ligne de base de « M » et « et », alors qu'à la l. 17 « t » et « e » descendent sur la ligne de base. (Sous-chaîne exacte isolée pour s'appliquer sans conflit avec batch_24_27 sur la même ligne 4.)
+- ligne: 4
+  avant: après déjeuner,
+  apres: après dejeuner,
+  justification: 'Zooms natif et contrasté. Une seule marque diacritique existe au-dessus de « d-e-j-e-u-n-e-r » : un unique petit point rond placé au-dessus du second « e », décalé de ~0,7 lettre à droite du « j » (point du « j »). L''interligne au-dessus de « d-e-j » est entièrement vierge d''accent aigu. (Sous-chaîne exacte isolée pour s''appliquer sans conflit avec batch_24_28 sur la même ligne 4.)'
+- ligne: 8
+  avant: Terminé journée +
+  apres: Terminé journée, +
+  justification: 'Zooms natif et contrasté. Entre le délié final de « journée » et le signe « + », un trait vertical appuyé et autonome à l''encre violette repose sur la ligne de base : c''est la virgule verticale typique de Combes (identique à celle après « Adieux, » à la l. 9), entièrement isolée des lignes voisines 7 et 9. (Sous-chaîne exacte isolée pour s''appliquer sans conflit avec batch_24_30 sur la même ligne 8.)'
+- ligne: 8
+  avant: douce intimité.
+  apres: douce intimite.
+  justification: 'Zooms natif et contrasté. Quatre marques surplombent « i-n-t-i-m-i-t-e » et sont toutes employées avant le second « t » : point du 1er « i » (sur « n »), barre oblique du 1er « t » (sur « i »), point en tiret du 2e « i » (sur le début du « m ») et point rond du 3e « i » (devant le 2e « t »). L''espace au-dessus et à droite du « e » final est entièrement vierge de tout accent. (Sous-chaîne exacte isolée pour s''appliquer sans conflit avec batch_24_29 sur la même ligne 8.)'
+- ligne: 12
+  avant: Enfin, installé compartiment 2^{e} Cl.
+  apres: Enfin, installé compartiment 2 Cl.
+  justification: 'Zooms natif et contrasté. Après le « 2 » bouclé, un espace blanc entièrement vierge précède immédiatement le grand arc « C », le « l » bouclé et le point « . » : il n''existe strictement aucun « e » suscrit entre « 2 » et « Cl. ».'

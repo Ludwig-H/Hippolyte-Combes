@@ -202,3 +202,20 @@ collation_2026_11:
   avant: de troupe,
   apres: de troupes,
   justification: -s final tracé à « troupes »
+collation_2026_12:
+- ligne: 2
+  avant: ensoleillée,
+  apres: ensoleillee,
+  justification: 'Zooms natif et rehaussé : « ensoleillee » ne porte qu''un fin point sur le « i » entre « l » et « ll », se termine par un délié horizontal plat sur le dernier « e », et tout l''espace supérieur au-dessus de « -llee » jusqu''à la virgule en « 7 » est absolument vierge d''encre (à l''opposé de « journée » juste à gauche, nettement accentué).'
+- ligne: 5
+  avant: Bertrancourt et Authie
+  apres: Bertrancourt et authie
+  justification: 'Zooms natif et rehaussé comparés à « auto » l. 4, « aujourdhui » l. 15 et aux « A » majuscules pointus de la même page (« Arquèves » l. 14, « Après-midi » l. 17, « Avis » l. 24, « A.S.C. » l. 10) : le « a » initial d''« authie » est une petite panse ronde minuscule exactement au module du « u » voisin, sans ni la forme pointue ni la taille d''un « A » majuscule (Guide § 5).'
+- ligne: 6
+  avant: Après-midi, liberté entière —
+  apres: après-midi, liberté entière —
+  justification: 'Zooms natif et rehaussé comparés directement au grand « A » majuscule pointu d''« Après-midi » à la l. 17 de la même page : le « a » initial de la l. 6 est un petit ovale minuscule exactement à la hauteur d''œil de « p-r-e-s » (le long trait oblique descendant vers la gauche appartient à l''attaque du « S » de « Soir » l. 7). Cohérent avec « après-midi » minuscule en début de ligne en 124.yaml l. 4 et 126.yaml l. 15.'
+- ligne: 8
+  avant: Chants du \inc{jour}. —
+  apres: Chants du jour. —
+  justification: 'Zooms natif et rehaussé comparés à « journée » l. 2 et l. 22 : « j » bouclé à gauche sans équivoque (écartant « ſ »/« soir »), suivi de trois pointes serrées reproduisant exactement le ductus « o-u-r » de « journée » l. 2 (et non les 5 minimes de « u-i-n ») et d''UN seul point décalé à droite au-dessus de « u » (identique à « journée » l. 22, alors que « juin » appellerait deux points). Ajouté à l''impossibilité grammaticale (« du juin ») et calendaire (6 janvier 1917), « jour » est paléographiquement et sémantiquement certain.'

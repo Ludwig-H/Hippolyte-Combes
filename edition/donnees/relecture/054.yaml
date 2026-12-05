@@ -121,3 +121,16 @@ collation_2026_11:
   avant: arrivé a Toulouse
   apres: arrivé à Toulouse
   justification: accent grave tracé sur « à »
+collation_2026_12:
+- ligne: 3
+  avant: A 7^{H} 30 m., arrivé à Toulouse
+  apres: A 7^{H} 30 m., arrivé a Toulouse
+  justification: 'Zooms natif et contrasté ×2 : le trait courbe oblique à gauche du « a » est l''accent aigu déporté à droite de « arrivé » (identique à « passé » l. 2 et « monté » l. 5). L''espace au-dessus du « a » est totalement vierge, et la barre ondulée à droite appartient d''un seul trait continu à la barre de tête bouclée du « T » majuscule de « Toulouse » (alors que « monté à » l. 5 montre bien deux accents distincts). Erreur avérée de collation_2026_11.'
+- ligne: 5
+  avant: A 11^{Hm} – monté à S^{te} Marie-des-Champs. Les dames
+  apres: A 11^{Hm} – monté à S^{te} Marie-des-Champs Les dames
+  justification: 'Zooms natif et contrasté ×2 : après le « s » final bouclé lié au « p » de « Champs », la ligne de base jusqu''au « L » de « Les » est entièrement vierge d''encre violette. Le minuscule point brunâtre visible beaucoup plus bas sous le « L » (à hauteur de l. 6 entre « que » et « ce ») est une rousseur du papier, non un point d''encre.'
+- ligne: 7
+  avant: Déjeuné chz les Crouzet, ds la + gd intimité
+  apres: Dejeuné chz les Crouzet, ds la + gd intimité
+  justification: 'Zooms natif et contrasté ×2 : entre « Dejeuné » et « Calmels » (l. 6), il n''existe qu''un unique petit point rond situé au-dessus du second « e » (~0,5 lettre à droite du « j » = point du « j »), outre l''accent aigu courbe en finale à droite du « e » final. Aucun accent aigu sur le premier « e ».'

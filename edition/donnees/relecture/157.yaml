@@ -220,3 +220,16 @@ collation_2026_11:
   avant: \ind Après-midi, liberté
   apres: \ind Après-midi, liberte
   justification: Seule l'épaisse barre horizontale du « t » se prolonge à droite ; l'interligne au-dessus de « -erte » (sous « -aticable » de la l. 23, sans jambage descendant) ne présente aucun accent aigu (même graphie sans accent qu'au cl. 156 l. 4 « liberte. »).
+collation_2026_12:
+- ligne: 1
+  avant: \sl{Février 1917}
+  apres: \sl{Fevrier 1917}
+  justification: Sur le zoom HD brut et contrasté (cl. 157 l. 1), confronté aux « F » majuscules de « Fini » (cl. 162 l. 9) et « Flixecourt » (cl. 162 l. 17) ainsi qu'aux en-têtes « Fevrier » / « Février » (cl. 150, 152, 154, 155, 156, 158, 159, 160), le crochet oblique final à droite de la barre supérieure du « F » appartient à la calligraphie constante du « F » majuscule (identique devant « i » ou « l ») et la boucle d'attaque du « v » lui est continûment liée (comme aux cl. 154, 155, 156 et 160). L'interligne au-dessus de « e-v-r » est entièrement vierge d'accent détaché (seul figure le point du « i » au-dessus du second « e »), à l'opposé des accents nettement détachés au-dessus du « v » dans « Février » (cl. 150, 152, 158) et « Fév- » (cl. 159).
+- ligne: 4
+  avant: Matinée, malgré pluie & routes boueuses,
+  apres: Matinee, malgré pluie & routes boueuses,
+  justification: 'Sur le zoom HD brut et contrasté (cl. 157 l. 4), seuls deux signes diacritiques surmontent « M-a-t-i-n-e-e » : (1) la barre horizontale détachée du « t » (dont la hampe n''est pas coupée), posée immédiatement à droite au-dessus de « i-n » ; (2) le point rond du « i » déporté à droite au-dessus du second « e » (de forme circulaire identique au point du « i » de « Petites » juste au-dessus). Aucun troisième signe ni trait d''accent aigu n''apparaît au-dessus de « -ee » ou avant la virgule, contrairement aux occurrences accentuées « matinée » (cl. 156 l. 2, cl. 160 l. 10) et « Matinée » (cl. 160 l. 14) qui cumulent barre du « t », point du « i » et trait/crochet d''accent aigu, et à l''identique de « matinee » sans accent au cl. 158 l. 23.'
+- ligne: 23
+  avant: boueuse & impraticable
+  apres: boueuses & impraticable
+  justification: 'Sur le zoom HD brut et contrasté (cl. 157 l. 23), confronté directement à « boueuses » (cl. 157 l. 4) et au singulier « boueuse » (cl. 159 l. 5), le mot se lit indubitablement « b-o-u-e-u-s-e-s » : deux « s » cursifs montants de pleine hauteur encadrent un petit « e » médian, le second « s » épais retombant nettement sur la ligne de base devant « & » (alors que « boueuse » au cl. 159 l. 5 ne présente qu''un seul « s » suivi d''un « e » bas à délié plat).'

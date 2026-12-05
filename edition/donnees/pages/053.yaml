@@ -5,7 +5,7 @@ mois: Septembre 1916
 lieux: Paris
 titre: 'Paris : Notre-Dame, tour Saint-Jacques ; départ d''Orsay ; comptes du séjour'
 transcription: |
-  mardi – \sl{26} \hfill \sl{Sept 16}
+  mardi – \sl{26} \hfill \sl{Sept /16}
   Dejeun – B^{d} St-Germain
   Reposé jardin Notre-Dame
   Magasins de l'Hotel-de-Ville
@@ -15,18 +15,18 @@ transcription: |
   \blanc{3}
   Après diner, venu lentemt, par le
   quais à gare d'Orsay
-  Depart train vers 8 H s
+  Depart train vers 8^{H} s
   \filet
   Tramway : Bourget - gare du nord : 50 c
-  Metro : 1 f   \inc{Envois} : 10 c, 1 f, 2 f, 2 f (Ste \inc{Therese})
-  Billet 2e cl. Toulouse \fr{1}{4} place : 15^{f} \add{Coupe (chvx} 1 f
+  Metro : 1 f.   \inc{Envois} : 10 c, 1 f, 2 f, 2 f (\inc{Therese})
+  Billet 2e cl. Toulouse \fr{1}{4} place : 15^{f} \add{(Coupe chvx} 1 f
   Christofle : 12^{f} 50, remise, une \ill : 10^{f}50
-  Zyromski : L'orgueil humain : 4^{f}. net : 3^{f}20
+  Zyromski : Lorgueil humain : 4^{f}. net : 3^{f}20
   Maeterlink : Les Debris : 3^{f}50. – Cirage : 25 c
   Dejeun : 1^{f}60. – Diner : 1^{f}60. – C^{tes} p^{les} : 15 c
   Fleurs artif^{lles}, Hotel de Ville : 8^{f}50 & couronne \trait
   Kepi (au Bon Marché : 8^{f}75. – Consigne : \inc{15 c}
-  Carte de Verdun : \inc{10 c} – \inc{Entretien} souliers : 30 c
+  Carte de Verdun : 50 c – \inc{Entretien} souliers : 30 c
   Carte Roumanie : 30 c – \inc{Divers} : W.C : 15 c
 apparat:
 - ligne: 2
@@ -62,7 +62,7 @@ apparat:
   type: lecture
   note: 'autre lecture : Envoi'
 - ligne: 12
-  lemme: (Ste \inc{Therese})
+  lemme: (\inc{Therese})
   type: lecture
   note: 'autres lectures : Germaine, Thomas'
 - ligne: 13
@@ -97,10 +97,6 @@ apparat:
   lemme: \inc{15 c}
   type: lecture
   note: 'autres lectures : 10 c, 1 c'
-- ligne: 20
-  lemme: \inc{10 c}
-  type: lecture
-  note: 'lecture incertaine ; autre lecture : 50 c'
 - ligne: 20
   lemme: \inc{Entretien}
   type: lecture

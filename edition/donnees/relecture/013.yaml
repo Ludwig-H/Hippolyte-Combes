@@ -194,3 +194,12 @@ audit:
   avant: 'critique : Le verso du f. 6, entre le 5 et le 6 août, n''a pas été photographié.'
   apres: 'critique : Le verso du f. 6, entre le 5 et le 6 août, a bien été photographié : la page est vierge, Hippolyte Combes n''y a rien écrit.'
   justification: 'information de l''utilisateur : le verso du f. 6 figure parmi les photographies, mais il est vide ; la critique doit le dire au lieu de le donner pour manquant. Transcription contrôlée mot à mot (zooms sur anglse, où, 90c.., prop^{re}, Dim – 6., usine) : aucune lecture à changer'
+collation_2026_12:
+- ligne: 2
+  avant: \ind Levé dès 7^{H} \fr{1}{2} –
+  apres: \ind Leve dès 7^{H} \fr{1}{2} –
+  justification: 'Sur les zooms brut et contrasté, le mot se lit L-e-v-e (e final ovale suivi d''un simple délié horizontal) : tout l''interligne blanc entre v-e (et jusqu''au d de « dès ») et le trait de soulignement continu de « Dim – 6. » au-dessus est entièrement vierge, sans aucun accent aigu (même déporté à droite).'
+- ligne: 7
+  avant: d'écluse – Promené campagne à la
+  apres: d'ecluse – Promené campagne à la
+  justification: Sur les zooms brut et contrasté, l'interligne au-dessus du e initial et du c jusqu'à « au » (l. 6) est totalement vierge de tout accent aigu. Le trait à gauche entre d et e est l'apostrophe ; le crochet haut sur le c est le ductus normal de « e-c » chez Combes, identique dans « ecouté » sur la même page et dans « Insecurité » (017 l. 12).

@@ -143,3 +143,20 @@ noms:
     ligne: 22
     identite: Rubempré (Somme)
 source: contrôle
+collation_2026_12:
+- ligne: 6
+  avant: \sl{15 Dim.} – Pluie fine et tiède
+  apres: \sl{15 Dim.} – Pluie fine et \add{air} tiède
+  justification: 'Indubitable aux zooms ultra-serrés natif et contrasté : un ajout interlinéaire « air » de petit module est inscrit juste sous l''intervalle entre « et » et « tiède » (au-dessus de « froid. » l. 7) : « a » ovale fermé superposé au sommet du « f » de « froid. », « i » surmonté de son point rond très net décalé à droite (distinct des points des « i » de « tiède » et « froid. »), puis « r » cursif à patte descendante — strictement identique trait pour trait à « l''air » au cl. 178 l. 4 et au cl. 183 l. 10. Syntagme « Air tiède » déjà attesté au cl. 117 l. 3.'
+- ligne: 17
+  avant: ' \hfill Temps toujours affreux. Averses'
+  apres: ' Temps toujours affreux. Averses'
+  justification: 'Confirmé sur le zoom de la ligne entière : « Temps toujours affreux. Averses » suit « 17 Mardi. » après un simple blanc de séparation courant (~1,5–2 largeurs de lettre) et remplit la ligne jusqu''à la marge droite ; la balise \hfill est injustifiée.'
+- ligne: 17
+  avant: \sl{17 Mardi.}
+  apres: 17 \sl{Mardi}.
+  justification: 'Confirmé au zoom natif ×2 : le papier sous « 1 » et sous la haste de « 7 » est vierge ; le trait de soulignement commence juste sous le début de « Mardi » et s''arrête nettement sous le « i », bien avant le point isolé situé plus à droite à mi-hauteur (même disposition que « 10 \sl{Mardi}. » cl. 178 l. 17 et « 20 \sl{Vendredi}. » cl. 181 l. 14).'
+- ligne: 18
+  avant: intermittentes. Après-midi neige et grêle
+  apres: intermittentes. après-midi neige et grêle
+  justification: 'Confirmé au zoom contrasté ×2 : l''initiale est un petit « a » minuscule arrondi strictement dans la hauteur d''œil, identique au « a » de « après-midi » l. 21 et nettement plus petit que le grand « A » majuscule en « 4 » d''« Après-midi » l. 4 et d''« Averses » l. 17.'

@@ -121,3 +121,16 @@ collation_2026_11:
   avant: aménagés
   apres: amenages
   justification: aucun accent aigu tracé sur « amenages »
+collation_2026_12:
+- ligne: 5
+  avant: Après-midi, avec 2 de mes offs., venu
+  apres: après-midi, avec 2 de mes offs., venu
+  justification: 'Zooms 2× natif et contrasté avec grille de mesure sur les l. 5–6 : l''initiale d''« après-midi » est un « a » minuscule ovale de 60 px de hauteur, rigoureusement au même module que les minuscules voisines (« avec » 58 px, « r-e-s » 60 px, « mes » 60 px, « à » l. 6 : 57 px), près de deux fois plus petit que le A majuscule de « Albert » à la l. 6 (105 px) ou de « Après » aux cl. 082 l. 9 et 083 l. 5. Conforme au guide paléographique (§ 5) et aux transcriptions « apres-midi » (087 l. 6) et « après-midi » (089 l. 11).'
+- ligne: 9
+  avant: Visité longuement german dug-out. Ces
+  apres: Visité longuement german dug-outs. Ces
+  justification: 'Zooms 2× natif et contrasté sur « dug-outs. Ces » : après le « o » ovale et les deux jambages du « u » (le premier rejoint par la haste du « t » d''« habilement » l. 10), on distingue nettement DEUX hautes hastes parallèles ayant chacune leur pied propre sur la ligne de base : d''abord le « t » montant jusqu''à la barre, puis un « s » final droit (aspect 1, identique au « s » de « Ces » immédiatement à droite) qui traverse la barre en s''élevant plus haut que le « t » et redescend droit sur la ligne devant le point. Pluriel indubitable et accordé avec « Ces abris souterrains ».'
+- ligne: 10
+  avant: abris souterrains, très habilement amenages
+  apres: abris souterrains, très habilement aménages
+  justification: 'Zooms 2× natif et contrasté sur « aménages » : sur-correction partielle de collation_2026_11 (« aménagés » -> « amenages »). Un grand accent aigu en croissant « ( » très net, parfaitement isolé dans l''interligne vierge sous « Ces », coiffe le sommet du premier jambage du « n » (décalage habituel de 0,5 à 1 lettre à droite du premier « e », exactement comme dans « église » 083 l. 6, « régiments » 083 l. 12, « épinglé » et « décorations » 089 l. 13). En revanche, l''interligne au-dessus et à droite du second « e » (« -ges ») est totalement vierge. Graphie diplomatique confirmée : « aménages ».'

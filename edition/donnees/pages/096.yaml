@@ -6,7 +6,7 @@ lieux: Acheux-en-Amiénois, Forceville, Albert, Varennes, Warloy-Baillon, Senlis
 titre: Forceville, Albert, Varennes en auto ; thé à la 152\textsuperscript{nd} Company ; Albert bombardé
 transcription: |
   \sl{8 me} matin course en \hfill \sl{Nov^{bre} 1916}
-  auto à Forceville – avec major Hughes & Curtis
+  auto à Forceville – avec major \inc{Hughs} & Curtis
   \ind Après lunch, venu en auto à Albert – en
   passant par Varennes – Warloy – Senlis.
   Soleil, brillé 1 peu. Délicieuse promenade
@@ -24,7 +24,7 @@ transcription: |
   affreust boueuses
   \ind Resté pour le thé au mess-hut
   de la 152 Coy, s/ plateau au sol
-  transformé en marécage — Alors, ciel
+  transforme en marécage — Alors, ciel
   eclairci, qq étoiles, pleine lune magnifique
   \ind Bombardement commence sur Albert \trait
 apparat:
@@ -32,15 +32,19 @@ apparat:
   lemme: major
   type: emprunt
   note: 'grade britannique : commandant'
+- ligne: 2
+  lemme: \inc{Hughs}
+  type: lecture
+  note: 'lecture incertaine ; pour Hughes ; autre lecture : Hugha'
 - ligne: 16
   lemme: affreust
   type: abreviation
   note: affreusement
 historique: |
-  Forceville, à 2~km à l'est d'Acheux, abrite alors des brigades de la 51\textsuperscript{st} (Highland) Division, dont la 152\textsuperscript{nd} partira le 12 au soir pour l'assaut de Beaumont-Hamel (OH~\mbox{1916-II}, p.~480--491). La route d'Albert traverse Varennes, où sont installés depuis octobre les 4\textsuperscript{th} et 11\textsuperscript{th} Casualty Clearing Stations (LLT), et Senlis-le-Sec, QG du II~Corps (LLT). La Mission d'Albert paiera encore Hippolyte Combes le 18 (f.~50~r\textsuperscript{o}). La 152\textsuperscript{nd} Company cantonne toujours sur le plateau d'Albert ; la 18\textsuperscript{th} Division tient le secteur de Regina Trench (Nichols 1922, p.~133--136). La pleine lune tombe le 9 (Espenak). Albert est bombardé, comme les 24 et 31~octobre (voir f.~43~r\textsuperscript{o} et f.~44~v\textsuperscript{o}), alors que le guide Michelin le dit hors de portée dès octobre 1916 (Michelin 1919, p.~31--35).
+  Forceville, à 2~km à l'est d'Acheux, abrite alors des brigades de la 51\textsuperscript{st} (Highland) Division, dont la 152\textsuperscript{nd} partira le 12 au soir pour l'assaut de Beaumont-Hamel (OH~\mbox{1916-II}, p.~480--491). La route d'Albert traverse Varennes, où sont installées depuis octobre les 4\textsuperscript{th} et 11\textsuperscript{th} Casualty Clearing Stations (LLT), et Senlis-le-Sec, QG du II~Corps (LLT). La Mission d'Albert paiera encore Hippolyte Combes le 18 (f.~50~r\textsuperscript{o}). La 152\textsuperscript{nd} Company cantonne toujours sur le plateau d'Albert ; la 18\textsuperscript{th} Division tient le secteur de Regina Trench (Nichols 1922, p.~133--136). La pleine lune tombe le 9 (Espenak). Albert est bombardé, comme les 24 et 31~octobre (voir f.~43~r\textsuperscript{o} et f.~44~v\textsuperscript{o}), alors que le guide Michelin le dit hors de portée dès octobre 1916 (Michelin 1919, p.~31--35).
 sources:
 - Miles, W., Military Operations, France and Belgium, 1916, vol. II, Londres, Macmillan, 1938, p. 480-491.
 - Baker, C., The Long, Long Trail, « Locations of British Casualty Clearing Stations » (copie Wayback Machine du 13 janvier 2018) et « The British II Corps in France and Flanders » (copie Wayback Machine du 6 novembre 2024).
-- Nichols, G. H. F., The 18th Division in the Great War, Edinburgh et Londres, Blackwood, 1922, p. 133-136.
+- Nichols, G. H. F., The 18th Division in the Great War, Édimbourg et Londres, Blackwood, 1922, p. 133-136.
 - 'Espenak, F., Six Millennium Catalog of Phases of the Moon, table « Phases of the Moon : 1901 to 2000 » (astropixels.com).'
-- Michelin, The Somme, vol. 1, The First Battle of the Somme (1916-1917), Clermont-Ferrand, Michelin, 1919, p. 31-35.
+- Michelin, The Somme, vol. I, The First Battle of the Somme (1916-1917), Clermont-Ferrand, Michelin, 1919, p. 31-35.

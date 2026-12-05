@@ -190,3 +190,8 @@ collation_2026_11:
   avant: C^{tis} revenu
   apres: C^{tis}, revenu
   justification: virgule nettement tracée après « C^{tis} »
+collation_2026_12:
+- ligne: 11
+  avant: Oté veste & gilet
+  apres: Ôté veste & gilet
+  justification: 'Zooms natif et contrasté (zoom HD) : centré directement au-dessus du « O » initial (à gauche de la haste du « t »), dans l''espace blanc sous « où » (l. 10, qui porte son propre accent grave au-dessus du « u »), est nettement tracé un accent circonflexe en courte barre horizontale appuyée ; la barre du « t » (trait concave déporté à droite au-dessus du « e ») reproduit exactement le ductus de la barre du « t » de « veste » juste à droite.'

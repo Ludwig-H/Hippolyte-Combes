@@ -2,17 +2,17 @@ cliche: 121
 fichier: 20251126_105908.jpg
 date: Samedi 6 – mardi 9 janvier 1917
 mois: Janvier 1917
-lieux: Acheux-en-Amiénois, Louvencourt, Bertrancourt, Authie, Arquèves, Raincheval et Hédauville (Somme)
+lieux: Acheux-en-Amiénois, Louvencourt, Bertrancourt, Authie, Arquèves, Raincheval, Saint-Léger-lès-Authie et Hédauville (Somme)
 titre: Courses autour d'Acheux ; routes encombrées ; 150\textsuperscript{th} Company à Hédauville
 transcription: |
   6 \sl{Sam} \hfill Janv. \sl{1917}
-  \ind Très belle journée ensoleillée,
+  \ind Très belle journée ensoleillee,
   mais 1 peu froide
   \ind Matinée course en auto à Louvencourt,
-  Bertrancourt et Authie
-  Après-midi, liberté entière —
+  Bertrancourt et authie
+  après-midi, liberté entière —
   Soir, au concert Y.M.C.A. Programme
-  des 2 fois précédentes. Chants du \inc{jour}. —
+  des 2 fois précédentes. Chants du jour. —
   \ind Matinée, routes encombrées : déplacement
   de troupes, convois d'artillerie, de A.S.C. etc
   \blanc{1}
@@ -32,10 +32,6 @@ transcription: |
   très violente canonnade
   \ind — Avis de réception pour Imbert : 15c —
 apparat:
-- ligne: 8
-  lemme: \inc{jour}
-  type: lecture
-  note: 'lecture incertaine ; autre lecture : juin'
 - ligne: 10
   lemme: A.S.C.
   type: abreviation
@@ -61,7 +57,8 @@ apparat:
   type: emprunt
   note: sorti à cheval
 historique: |
-  Les routes encombrées annoncent les relèves du 7 au 21~janvier : le V Corps reprend le secteur du XIII, et les 2\textsuperscript{nd} et 18\textsuperscript{th} Divisions remplacent les 51\textsuperscript{st} et 61\textsuperscript{st} (OH~\mbox{1917-I}, p.~66, 69--70). La 18\textsuperscript{th}, au repos près d'Abbeville, revient le 16 (Nichols 1922, p.~139) ; la 150\textsuperscript{th} Company de son train la précède sans doute. Morris, vu le 5 (f.~60~r\textsuperscript{o}), y sert vraisemblablement ; Hippolyte Combes l'appelle « mon vieux Morris » le lendemain (f.~61~r\textsuperscript{o}). La « très violente canonnade » prépare l'attaque de « The Triangle », à l'est de Beaumont-Hamel, le 10 à 2~h (OH~\mbox{1917-I}, p.~67--69). L'avis de réception est celui de la boîte envoyée le 28~décembre à l'opticien Imbert (f.~58~r\textsuperscript{o}).
+  Les routes encombrées annoncent les relèves du 7 au 21~janvier : le V~Corps reprend le secteur du XIII, et les 2\textsuperscript{nd} et 18\textsuperscript{th} Divisions remplacent les 51\textsuperscript{st} et 61\textsuperscript{st} (OH~\mbox{1917-I}, p.~66, 69--70). La 18\textsuperscript{th}, au repos près d'Abbeville, revient le 16 (Nichols 1922, p.~139) ; la 150\textsuperscript{th} Company de son train la précède sans doute. Morris, vu le 5 (f.~60~r\textsuperscript{o}), y sert vraisemblablement ; Hippolyte Combes l'appelle « mon vieux Morris » le lendemain (f.~61~r\textsuperscript{o}). La « très violente canonnade » prépare l'attaque de « The Triangle », à l'est de Beaumont-Hamel, le 10 à 2~h (OH~\mbox{1917-I}, p.~67--69). L'avis de réception est celui de la boîte envoyée le 28~décembre à l'opticien Imbert (f.~58~r\textsuperscript{o}).
 sources:
 - Falls, C., Military Operations, France and Belgium, 1917, vol. I, Londres, Macmillan, 1940, p. 66-70.
-- Nichols, G. H. F., The 18th Division in the Great War, Edinburgh et Londres, Blackwood, 1922, p. 139.
+- Nichols, G. H. F., The 18th Division in the Great War, Édimbourg et Londres, Blackwood, 1922, p. 139.
+critique: Pas d'entrée propre pour les 7 et 8~janvier, évoqués par « Hier & avant-hier » sous la date du 9.

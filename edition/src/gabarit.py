@@ -35,7 +35,7 @@ def editorial(s: str) -> str:
         return ""
     s = str(s).strip()
     s = re.sub(r"\\(sll|sl|del|addm|add|inc|fr)\{", lambda m: _DIPLO[m.group(1)] + "{", s)
-    s = re.sub(r"\\sur\{([^{}]*)\}\{([^{}]*)\}", r"\2", s)
+    s = re.sub(r"\\sur\{(?:[^{}]|\{[^{}]*\})*\}\{((?:[^{}]|\{[^{}]*\})*)\}", r"\1", s)
     s = re.sub(r"\\ill\[(\d+)\]", r"\\LJill{\1}", s)
     s = re.sub(r"\\ill(?![a-zA-Z{])", r"\\LJill{}", s)
     s = re.sub(r"(?<![\\\w{])(\d+)--(\d+)(?!\w)", r"\\mbox{\1--\2}", s)  # intervalle jamais coupé
@@ -44,8 +44,14 @@ def editorial(s: str) -> str:
     s = re.sub(r"\\hfill(?![a-zA-Z])\s*", " ", s)
     s = re.sub(r"«[ \t]+", "«~", s)
     s = re.sub(r"[ \t]+»", "~»", s)
-    s = re.sub(r"\^\{([^{}]*)\}", r"\\textsuperscript{\1}", s)
-    s = re.sub(r"\^([A-Za-z0-9])", r"\\textsuperscript{\1}", s)
+    # Ne pas convertir ^ en \textsuperscript à l'intérieur d'un segment mathématique $...$
+    parts = re.split(r"(\$[^$]*\$)", s)
+    for idx in range(0, len(parts), 2):
+        p = parts[idx]
+        p = re.sub(r"\^\{([^{}]*)\}", r"\\textsuperscript{\1}", p)
+        p = re.sub(r"\^([A-Za-z0-9])", r"\\textsuperscript{\1}", p)
+        parts[idx] = p
+    s = "".join(parts)
     s = re.sub(r"(?<!\\)([&%#])", r"\\\1", s)
     return s
 
@@ -101,14 +107,14 @@ TYPES_IMPRIMES = None  # tous les types d'entrées sont imprimés
 
 
 def _langue(note: str) -> str:
-    """Langue d'un emprunt : latin si la note le dit, anglais sinon."""
-    return "lat." if re.search(r"\blatin\b|^lat\.", note) else "angl."
+    """Langue d'un emprunt : latin si la note le marque comme tel, anglais sinon."""
+    return "lat." if re.search(r"^(?:lat\.|latin)\b|\((?:lat\.|latin)\)", note) else "angl."
 
 
 def _sans_langue(note: str, lemme: str) -> str:
     """Retire de la note d'un emprunt la mention de langue, que l'apparat imprime déjà (« angl. », « lat. »)."""
     n = re.sub(r"^\s*(angl\.|anglais|lat\.|latin)\s*:?\s*", "", note)
-    n = re.sub(r"^\(latin\)\s*|\s*\(latin\)", "", n)
+    n = re.sub(r"^\((?:latin|anglais|angl\.)\)\s*|\s*\((?:latin|anglais|angl\.)\)", "", n)
     l = re.escape(re.sub(r"\\[a-z]+\{([^{}]*)\}", r"\1", str(lemme)).strip())
     n = re.sub(r"\s*\((?:anglais|angl\.)\s+%s\)" % l, "", n, flags=re.I) if l else n
     n = re.sub(r"^(?:angl\.|anglais)\s+%s\s*:\s*" % l, "", n, flags=re.I) if l else n
@@ -126,8 +132,8 @@ def _note(e: dict) -> str:
     if t == "emprunt":
         corps = r"\textit{%s} " % _langue(note) + _angl(editorial(_sans_langue(note, lemme))) if note else ""
     elif t == "abreviation":
-        # le développement en italique ; un commentaire (après « ; », « : » ou entre parenthèses) en romain
-        m = re.search(r" ; | : | \(", note)
+        # le développement en italique ; un commentaire (après « ; », « : » ou parenthèse finale/avant ;/:) en romain
+        m = re.search(r" ; | : | \((?=[^)]*\)(?:\s*$| ; | : ))", note)
         dev, sep, reste = (note[:m.start()], m.group(0), note[m.end():]) if m else (note, "", "")
         corps = r"\textit{%s}" % editorial(dev) + (sep + _angl(editorial(reste)) if sep else "")
     else:
@@ -159,7 +165,11 @@ def colonne_apparat(apparat: list[dict], positions: dict[int, float], notes_auto
     def ajouter(n, lemme, e):
         lig = textes.get(n, "")
         brut = _brut(str(lemme or "")).strip()
-        pos = lig.find(brut) if brut and lig else -1
+        pos = -1
+        if brut and lig:
+            # priorité à une correspondance sur frontières de mot (évite ex. 'a' dans 'au' sur cl090 l.3)
+            m = re.search(r"(?<!\w)" + re.escape(brut) + r"(?!\w)", lig)
+            pos = m.start() if m else lig.find(brut)
         liste = par_ligne.setdefault(n, [])
         liste.append((pos if pos >= 0 else 10 ** 6, len(liste), _note(e)))
 
@@ -169,12 +179,22 @@ def colonne_apparat(apparat: list[dict], positions: dict[int, float], notes_auto
     # une note automatique (rature, ajout, surcharge tirées du balisage) sur le même mot qu'une note de l'éditeur
     # est fondue avec elle, ou omise si la note de l'éditeur la contient déjà
     manuelles = {}
+    par_ligne_man = {}
     for e in apparat:
-        manuelles.setdefault((int(e.get("ligne", 0)), cle(e.get("lemme", ""))), []).append(e)
+        ln = int(e.get("ligne", 0))
+        manuelles.setdefault((ln, cle(e.get("lemme", ""))), []).append(e)
+        par_ligne_man.setdefault(ln, []).append(e)
     fusion: dict[int, dict] = {}
     for n, liste in notes_auto.items():
         for lemme, t, note in liste:
             cible = manuelles.get((n, cle(lemme)))
+            if not cible:
+                # si une note manuelle de même type englobe le lemme automatique (ex. 0\sur{5}{8}0 pour auto '8'), fusionner
+                cl_auto = cle(lemme)
+                for cand in par_ligne_man.get(n, []):
+                    if cand.get("type") == t and cl_auto and cl_auto in cle(cand.get("lemme", "")):
+                        cible = [cand]
+                        break
             if cible:
                 e = fusion.setdefault(id(cible[0]), dict(cible[0]))
                 if cle(note) not in cle(e.get("note", "")):

@@ -135,3 +135,28 @@ collation_2026_11:
   avant: depart
   apres: départ
   justification: accent aigu tracé sur « départ »
+collation_2026_12:
+- ligne: 6
+  avant: détrempé, impraticable \trait
+  apres: détrempé, impraticable
+  justification: 'Confirmé sur zoom HD [0.00 0.18 0.99 0.37] : après l''« e » final d''« impraticable », il n''y a qu''un court délié final naturel ondulé sans levée de plume (~5 % de la largeur de page, arrêté vers x ≈ 0,56, laissant presque la moitié droite vierge), plus bref encore que le délié naturel de « formidable » (081 l. 5, non balisé). Aucun trait de remplissage \trait.'
+- ligne: 7
+  avant: abrité sous tente verte du mess ,
+  apres: Abrité sous tente verte du mess ,
+  justification: 'Confirmé sur zoom HD serré contrasté [0.00 0.24 0.28 0.35] comparé à « attendu » juste au-dessous (l. 8) et aux « Albert » de 080 l. 20 et 079 l. 7 : l''initiale est un grand « A » majuscule cursif à large arc gauche englobant qui monte presque à la hauteur de la boucle du « b » (deux fois plus haut que le « a » minuscule d''« attendu » à la ligne suivante), de tracé identique au « A » d''« Albert » (079 l. 7, 080 l. 20).'
+- ligne: 8
+  avant: attendu départ \trait
+  apres: attendu départ
+  justification: 'Confirmé sur zoom HD [0.00 0.18 0.99 0.37] et serré contrasté [0.18 0.28 0.48 0.37] : aucun trait de remplissage après « départ » ; le court trait horizontal arrêté vers x ≈ 0,42 (~5 % de largeur) traverse la haste du « t » final et n''est que la barre ordinaire du « t » (comparable à « et » à la l. 13). L''accent aigu en croissant sur le haut du « p » de « départ » est par ailleurs confirmé.'
+- ligne: 12
+  avant: où ns devons bivouaquer \trait
+  apres: où ns devons bivouaquer
+  justification: 'Confirmé sur zoom HD [0.00 0.48 0.99 0.65] : après le « r » final de « bivouaquer », simple délié final naturel ondulé sans levée de plume (~6,5 % de largeur, arrêté à x ≈ 0,73), identique au délié naturel de « formidable » (081 l. 5, non balisé) et très différent du trait rectiligne appuyé et deux fois plus long de « sous pluie battante \trait » deux lignes plus bas sur le même zoom.'
+- ligne: 18
+  avant: \ind Toute nuit, bruit ininterrompu \trait
+  apres: \ind Toute nuit, bruit ininterrompu
+  justification: 'Confirmé sur zoom HD [0.00 0.78 0.99 0.93] comparé à « ininterrompu » en 079 l. 1 [0.45 0.00 0.99 0.09] : après le « p », le tracé est simplement le « u » final prolongé d''un très court délié d''1,5 largeur de lettre (~3–4 % de page), strictement identique à l''occurrence médiane de 079 l. 1 ; la phrase se poursuit d''ailleurs sans rupture sur la l. 19. Aucun \trait.'
+- ligne: 19
+  avant: très forte canonnade \trait
+  apres: très forte canonnade
+  justification: 'Confirmé sur zoom HD [0.00 0.78 0.99 0.93] : après « canonnade », fin et court délié final plongeant d''à peine 1,5 à 2 largeurs de lettre (~5 % de page, arrêté vers x ≈ 0,61), sans levée de plume ni trait de remplissage.'

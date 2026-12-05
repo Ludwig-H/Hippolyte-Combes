@@ -176,3 +176,12 @@ collation_2026_11:
   avant: Mortreux —
   apres: Mortreux –
   justification: tiret court après « Mortreux »
+collation_2026_12:
+- ligne: 1
+  avant: \sl{26 jeudi.}
+  apres: \sl{26 jeudi}.
+  justification: 'Confirmé aux zooms natif et contrasté ×2 : le trait de soulignement sous « 26 jeudi » s''arrête franchement juste après le pied du « i » ; l''espace directement sous le point isolé à mi-hauteur plus à droite est entièrement vierge (comme en 181 l. 5 « \sl{19 Jeudi}. »). collation_2026_11 a englobé le point à tort dans \sl{}.'
+- ligne: 10
+  avant: courses
+  apres: course
+  justification: 'Confirmé au zoom natif ×2 : le mot se lit « c-o-u-r-s-e » au singulier — après le « s » médian montant, le « e » final se termine par un simple délié horizontal sans aucun « s » final (ni plongeant en « ʒ », ni crochet), identique au singulier « course » des cl. 181 l. 16 et 183 l. 3, 4 et 21, par contraste avec le pluriel « courses »/« Courses » à « s » plongeant des cl. 181 l. 8 et 186 l. 3.'

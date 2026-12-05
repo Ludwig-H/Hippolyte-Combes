@@ -164,3 +164,12 @@ collation_2026_11:
   avant: mère ds mon appartt. Marg^{te}, charmante
   apres: mère ds mon appart^{t}. Marg^{te}, charmante
   justification: 'Même finale suscrite nette qu''à la l. 2 : le second « t » barré est tracé à la hauteur d''exposant du « te » de « Marg^{te} » voisin, bien au-dessus de la ligne de base, suivi du point sur la ligne (vérifié dans /tmp/hc_bands/z_rem01_c059.jpg).'
+collation_2026_12:
+- ligne: 17
+  avant: A 9^{H} 30, avec Jean, partis \trait
+  apres: A 9^{H} 30, avec Jean, partis —
+  justification: 'Zoom contrasté : après « partis » (achevé net sur un « s » vers x≈0,63) s''ouvre un large blanc suivi d''un tiret long détaché (~11 % de la largeur) qui s''arrête dès x≈0,75, laissant un quart de page vierge jusqu''à la marge droite. C''est un tiret long détaché « — », strictement analogue à « en tram. — » (cl. 058 l. 13), et non un \trait tiré jusqu''à la marge ni un délié final prolongé.'
+- ligne: 20
+  avant: \droite 1.25
+  apres: \droite 1 25
+  justification: 'Zooms natif et contrasté : l''espace entre « 1 » et « 25 » (2 empâté + 5 en ℓ) est totalement blanc, sans aucun point décimal ; le seul point voisin est nettement au-dessus du « 1 », aligné sur la ligne de base de « pr. » à la l. 19.'

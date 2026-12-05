@@ -175,3 +175,20 @@ collation_2026_11:
   avant: neige. tombé
   apres: neige, tombée
   justification: virgule après « neige » et accord féminin « tombée »
+collation_2026_12:
+- ligne: 5
+  avant: Durant matinée, neige, tombée à gros flocons —
+  apres: Durant matinée, neige. tombé à gros flocons —
+  justification: 'Au zoom HD natif et contrasté (0.28-0.74, 0.11-0.24), la double sur-correction grammaticale de collation_2026_11 est clairement démentie par le manuscrit : 1° après « neige » figure un point rond franc posé sur la ligne de base, sans queue verticale courbe (contrairement aux vraies virgules après « matinée, » l. 5 et « entière, » l. 6) ; 2° « tombé » comporte t-o-m-b bouclé et un unique « e » suivi d''un accent aigu net à droite, sans aucun second « e » (contrairement à la finale double « -ée » nettement visible dans « journée » juste en-dessous l. 6).'
+- ligne: 11
+  avant: Arqueves, Belle Eglise Farm, M. \inc{Houtteman} —
+  apres: Arqueves, Belle Eglise Farm, M. Houtteman —
+  justification: Au zoom HD natif et contrasté (0.65-1.00, 0.40-0.53), les neuf lettres « H-o-u-t-t-e-m-a-n » sont toutes nettement formées et parfaitement lisibles (H à deux hastes, « o-u », double « t » sous barre commune, boucle « e », trois jambages « m », ovale « a », deux jambages « n » sans second « n » final), confirmées par la comparaison avec « Mme Houtteman » au cl. 108 l. 6. La balise \inc{} est à lever.
+- ligne: 14
+  avant: moving. Admiré cavrie indienne & anglaise
+  apres: moving. Admiré cav^{rie} indienne & anglaise
+  justification: 'Au zoom HD natif et contrasté (0.40-0.66, 0.51-0.62), après « cav » posé sur la ligne de base, le délié du « v » remonte obliquement vers « rie », dont toute la base est nettement surélevée à la hauteur de la ligne de tête de « cav » et d''« indienne », avec un net blanc au-dessous (surélévation au moins aussi marquée que « 17^{th} » juste en-dessous l. 15). Note : « Admiré » conserve sa majuscule conformément au rejet de batch_29_12.'
+- ligne: 20
+  avant: \ind Après-midi, Senlis & Albert très longuement
+  apres: \ind Après-midi, Senlis & Albert Très longuement
+  justification: Au zoom HD natif et contrasté (0.66-0.96, 0.77-0.92), l'initiale de « Très » présente la grande haste surmontée de la barre de tête recourbée en crochet caractéristique du « T » majuscule d'Hippolyte Combes, rigoureusement identique à « Toute » (l. 4), « Tout » (l. 8) et « Très » (cl. 169 l. 14), et nettement distincte du « t » minuscule droit sans barre de tête de « très » (l. 8).

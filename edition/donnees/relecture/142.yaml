@@ -180,3 +180,32 @@ collation_2026_11:
   avant: \droite \sl{feuille} speciale)
   apres: \droite \sl{feuille} spéciale)
   justification: accent aigu tracé sur « spéciale »
+collation_2026_12:
+- ligne: 1
+  avant: \sl{Dim. 4 (Suite)} \hfill \sl{Fév. '17}
+  apres: \sl{Dim. 4 (Suite)} \hfill \sl{Fev. '17}
+  justification: 'Zooms natif et contrasté comparés à « Saint-Flour » cl. 143 l. 16, « Flocons » cl. 144 l. 16, « rever » cl. 143 l. 3 et « Février 1917 » cl. 150. Aucun accent aigu détaché ne surplombe « e » ou « v » (à la différence du cl. 150 où un croissant détaché flotte au-dessus du « v ») : le trait oblique épais au-dessus du « e » prolonge sans rupture la barre de tête du « F » majuscule (finial constant), et la courbe à droite appartient à l''attaque continue normale du « v » après « e ».'
+- ligne: 5
+  avant: à 6^{H}15, cédant aux instances de tous,
+  apres: a 6^{H}15, cédant aux instances de tous,
+  justification: Zooms natif et contrasté. L'interligne au-dessus du « a » initial et à sa droite jusqu'à « 6^{H}15 » est entièrement vierge de tout accent grave (en contraste net avec l'accent grave très appuyé juste au-dessous sur « à » de « visite à l'oncle » l. 6). La boucle descendante à gauche du « a » est le jambage du « j » de « joué » (l. 4).
+- ligne: 6
+  avant: visite à l'oncle & \inc{tantes} Thérèse (Layral)
+  apres: visite à l'oncle & \inc{tantes} Therèse (Layral)
+  justification: 'Zooms natif et contrasté. Un unique diacritique figure au-dessus du prénom : l''accent grave horizontal en crochet « ╰— » placé au-dessus de « e-s » pour le second « è ». L''espace au-dessus de « h-e-r » est 100 % vierge d''accent aigu (la notice historique de 142.yaml cite d''ailleurs encore « Therèse »).'
+- ligne: 7
+  avant: Temps très sec. Rues désertes.
+  apres: Temps très sec. Rue déserte
+  justification: 'Les zooms HD confirment sans réserve « Rue déserte » : « Rue » finit par un « e » ouvert à délié lisse sans « s », et « déserte » (dont l''accent aigu en croissant sur le « s » est bien réel) finit par un « e » prolongé d''un long délié horizontal continu terminé en petit bouton d''arrêt de plume, sans « s » final ni point détaché. En revanche, la suppression du « s » de « Temps » est RÉFUTÉE par le micro-zoom ×4 comparé à « Temps » cl. 144 l. 2, « Temps » cl. 149 l. 2, « temps » cl. 145 l. 11 et « Champs » cl. 144 l. 7 : dans tous ces témoins, Combes trace la finale « ps » par une boucle basse de « p » immédiatement suivie d''un trait vertical parallèle épais (le « s » final réduit en aspect « 1 », GUIDE_PALEOGRAPHIQUE § 4). « Temps » doit donc être maintenu.'
+- ligne: 10
+  avant: Ds ma chambre, à 11^{H} 50 ;
+  apres: Ds ma chambre, à 11^{H} \inc{40}.
+  justification: 'Zooms natif et contrasté. Double erreur confirmée : 1° la ponctuation après le « 0 » est un simple point rond « . » et non un point-virgule « ; », le trait oblique sous le point étant indubitablement la haste montante du « f » de « froide » à la l. 11 ; 2° le chiffre des dizaines présente une boucle basse fermée à gauche et une haste montante à droite, touchée en tête par la traverse prolongée du « H » qui imite un drapeau de « 5 » ; la lecture « 50 » n''étant pas certaine, le retour à \inc{40}. s''impose.'
+- ligne: 13
+  avant: par sonneries cloches, eglises et
+  apres: par sonneries cloches, églises et
+  justification: Zooms natif/contrasté et micro-zoom ×4, comparés au « g » ordinaire de « nuageux » l. 11. Sur le flanc gauche du « g » (décalé de ~0,7 lettre à droite du « e » initial), un trait courbe vertical en croissant « ( » dépasse nettement la hauteur d'œil jusqu'à mi-hauteur de la haste du « l » ; il n'appartient ni à un « g » normal ni à la l. 12 au-dessus (séparée par un large blanc), et reproduit exactement le ductus d'accent aigu en croissant vertical posé sur la consonne suivante dans « déserte » (l. 7) et « spéciale » (l. 16) sur la même page.
+- ligne: 15
+  avant: \droite (Cf. Journal,
+  apres: \droite (Cf. Journal,)
+  justification: Zooms natif/contrasté et micro-zoom ×4. À droite de la virgule verticale après « Journal » figure indubitablement une grande parenthèse fermante « ) » d'environ 1 cm, symétrique à la parenthèse ouvrante « ( » de « (Cf. », amorcée par un petit crochet supérieur au niveau du sommet du « l » de « Journal » et descendant à travers le « s » minuscule de « spéciale » sans appartenir à ce « s ». L'ajout ultérieur en marge basse de la l. 16 (« \sl{feuille} spéciale) ») avec insertion d'une virgule et d'une seconde parenthèse explique ce double tracé.

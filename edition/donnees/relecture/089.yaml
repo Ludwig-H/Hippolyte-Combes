@@ -162,3 +162,16 @@ collation_2026_11:
   avant: Ça et là,
   apres: Çà et là,
   justification: accent grave tracé sur « Çà »
+collation_2026_12:
+- ligne: 9
+  avant: \ind à coté, champ tt rempli de croix blanches &
+  apres: \ind à côté, champ tt rempli de croix blanches &
+  justification: 'Zooms 2× natif et contrasté sur « à côté, » : sur-correction avérée de collation_2026_11. Trois crochets diacritiques concaves « ╰ » identiques se succèdent en série : (1) accent grave à droite de « a » (« à »), (2) circonflexe centré directement au-dessus du « o » et nettement détaché de la hampe du « t » par un jour blanc (incompatible avec une barre de t, qui chez Hippolyte Combes traverse la hampe ou se déporte à droite ; cf. « dépôts » 084 l. 8 et « enquête » 087 l. 7), (3) accent aigu à droite du « t » pour « é ». Graphie exacte : « à côté, ».'
+- ligne: 13
+  avant: écossais épinglé
+  apres: ecossais épinglé
+  justification: 'Zooms 2× natif et contrasté sur la l. 13 : l''interligne au-dessus de « e-c-o-s-s-a » dans « ecossais » est intégralement vierge de tout accent aigu (seul le point rond du « i » apparaît en fin de mot), en contraste net avec les grands croissants d''accent aigu bien visibles sur « épinglé » et « décorations » immédiatement à droite sur la même ligne. Graphie diplomatique confirmée : « ecossais ».'
+- ligne: 13
+  avant: 'gén^{l} '
+  apres: 'gen^{l} '
+  justification: 'Zooms 2× natif et contrasté sur « gen^{l} » (l. 13) : sur-correction avérée de collation_2026_11. Le papier au-dessus de « g-e-n » et du « l » suscrit est intégralement vierge (seul le jambage du « p » de « prise » l. 12 descend à gauche du « g »). Aucun accent aigu n''est tracé : « gen^{l} ».'

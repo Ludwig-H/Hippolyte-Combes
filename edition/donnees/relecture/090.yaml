@@ -160,3 +160,24 @@ collation_2026_11:
   avant: juché au kit de Lt. Curtis
   apres: juché au kit de Lt. Curtis.
   justification: Un point rond net à l'encre violette est posé exactement sur la ligne de base immédiatement à droite du s final de « Curtis. », de même module, d'encre et de position que les points de « Curtis. » (l. 11), « bagages. » (l. 13) et « Lt. » (l. 14).
+collation_2026_12:
+- ligne: 1
+  avant: \sl{2 J.} — Levé 6^{h} m. En 1 h., \hfill \sl{Nov^{bre} /16}
+  apres: \sl{2 J.} — Levé 6^{H} m. En 1 h., \hfill \sl{Nov^{bre} /16}
+  justification: 'Zoom natif ×3 et contrasté : après « 6 », la lettre suscrite est un « H » majuscule à deux hastes parallèles égales traversées d''une barre prolongée vers la droite (identique à « 11^{H} » l. 16 et « 9^{H} » l. 12), nettement distinct du « h » minuscule à haste unique et arche basse sur la ligne dans « 1 h. » juste à droite.'
+- ligne: 5
+  avant: Cap. Pant, approuvé.
+  apres: Cap Pant, approuvé.
+  justification: 'Zoom natif ×3 et contrasté : après la haste descendante du « p » de « Cap », le tracé se prolonge en un seul délié continu incurvé vers la droite et légèrement relevé à l''extrémité, sans levée de plume, suivi d''un papier totalement vierge jusqu''au « P » de « Pant » ; aucun point abréviatif détaché (contrairement aux points nets de « approuvé. » l. 5, « Office. » l. 9, « Curtis. » l. 11).'
+- ligne: 8
+  avant: \ind allé trouver ds sa chambre Lt \inc{Pizzi}. —
+  apres: \ind allé trouver ds sa chambre L^{t} \inc{Pizzi}. —
+  justification: 'Zoom natif ×2/×3 et grille pixel : le « t » barré est nettement détaché et surélevé au-dessus de la boucle inférieure du « L » (pied du « t » à y=292 contre base du « L » à y=355 et queue horizontale à y=320, avec un franc espace blanc au-dessus de la ligne de base de « chambre » et « Pizzi » à y=305–318), la barre haute du « t » (y=248) se trouvant au niveau de la boucle supérieure du « L » — suscription indubitable, identique à 091 l. 9 et 085 l. 9.'
+- ligne: 12
+  avant: a 9^{h} \fr{1}{2}
+  apres: a 9^{H} \fr{1}{2}
+  justification: 'Zoom natif ×3 et contrasté : la lettre suscrite après « 9 » montre deux courtes hastes verticales parallèles traversées par une barre horizontale prolongée vers la droite (« H » majuscule suscrit, identique à « 6^{H} » l. 1 et « 11^{H} » l. 16, sans arche basse de « h » minuscule).'
+- ligne: 12
+  avant: enfin auto
+  apres: enfin, auto
+  justification: 'Zoom natif ×3 et contrasté sur les l. 12–13 : entre « enfin » et « auto », un trait vertical effilé vers le bas, posé au niveau de la ligne de base (même hauteur que le pied de « \fr{1}{2} » et même tracé que les virgules de « Pant, » l. 5, « bureau, » l. 6, « ecrit, » l. 7), est nettement séparé par un espace blanc de la barre horizontale complète du « 5 » de la l. 13 au-dessous ; le point du « i » d''« enfin » étant déjà posé en fin de mot, il s''agit indubitablement d''une virgule.'

@@ -218,3 +218,20 @@ collation_2026_11:
   avant: mervt etoilée,
   apres: merv^{t} étoilée,
   justification: « t » suscrit et accent aigu sur « étoilée »
+collation_2026_12:
+- ligne: 1
+  avant: \sl{mardi 13 –} \hfill \sl{Février 1917}
+  apres: \sl{mardi 13 –} \hfill Février \sl{1917}
+  justification: Sur les zooms HD natif et contrasté, le trait de soulignement ne débute que sous l'extrémité du « r » final de « Février » et ne souligne que « 1917 » (tout « Févrie- » surplombe du papier vierge, exactement comme aux cl. 153 l. 1 et 155 l. 1).
+- ligne: 12
+  avant: Au réveil, trouvé mes
+  apres: Au reveil, trouvé mes
+  justification: Sur les zooms HD natif et contrasté, l'interligne au-dessus de « r-e-v-e » est entièrement vierge ; le seul diacritique est le point en court tiret du « i » collé à gauche de la boucle du « l ». Sur-correction de collation_2026_11 confirmée.
+- ligne: 17
+  avant: Couin et Acheux, où pris repas au café
+  apres: \inc{Couin} et Acheux, où pris repas au café
+  justification: Sur les zooms HD natif et contrasté, le toponyme débute par un « G » majuscule complet (boucle supérieure fermée + panse + grande boucle fermée descendant profondément sous la ligne, identique au « G » de « Gelé » cl. 151 l. 17) suivi de « o » et de seulement quatre minimes pointés sur le 3e/4e (« Gouin » / « Gouni »). Le rétablissement de \inc{Couin} (avec note d'apparat) est donc pleinement justifié et rétablit la cohérence avec « titre » (« Couin (?) ») et « historique » (« si la lecture est bonne »).
+- ligne: 21
+  avant: M. Lefèvre
+  apres: M. Lefevre
+  justification: Sur les zooms HD natif et contrasté, aucun accent grave n'est tracé au-dessus du deuxième « e » ni de « v-r-e » de « Lefevre » (papier entièrement vierge ; la virgule plus haut à droite appartient à « tea, » l. 20). Sur-correction de collation_2026_11 confirmée.

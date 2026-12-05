@@ -175,3 +175,8 @@ collation_2026_11:
   avant: \add{annonçant} orage
   apres: \add{annoncant} orage
   justification: Aucune cédille sous le c de « annoncant » dans l'ajout interlinéaire (contrairement à la grande cédille nette de « menaçant » à la l. 12).
+collation_2026_12:
+- ligne: 1
+  avant: \sl{2 S.} \hfill \sl{Sepbr /16}
+  apres: \sl{2 S.} \hfill \sl{Sept^{bre} /16}
+  justification: 'Zoom natif et contrasté comparé aux en-têtes de 033 l. 1, 035 l. 1 et 036 l. 1 : après S-e-p (haste du p plongeant sous le trait de soulignement), deux hautes hastes distinctes se succèdent — d''abord la haste droite non bouclée du t, puis la finale contractée ^{bre} nettement suscrite (haute boucle du b suivie de l''ondulation re en exposant devant /16), ductus rigoureusement identique à « Sept^{bre} » des clichés voisins.'

@@ -183,3 +183,48 @@ collation_2026_11:
   avant: \inc{jetté}
   apres: jeté
   justification: lecture certaine de « jeté » avec un seul « t »
+collation_2026_12:
+- ligne: 1
+  avant: \sl{Déc^{bre} 1916}
+  apres: \sl{Dec^{bre} 1916}
+  justification: 'Zooms natif et rehaussé comparés à cl. 112, 114 et 117 : on lit D, e, puis le c à tête crochue (aspect ε, identique à Dec 1916 cl. 112, Dec^{b} cl. 114 et Dec^{bre} cl. 117), sans aucun accent aigu détaché au-dessus de D-e-c. L''ajout de collation_2026_11 est réfuté.'
+- ligne: 4
+  avant: village \add{tr} calme
+  apres: village \add{tres} calme
+  justification: 'Zooms natif et rehaussé : l''ajout interlinéaire compte 4 éléments nets — haste de t non barrée + arche de r (aspect h) + boucle de e + s final à petit chapeau plat (identique au s final d''« Apres » l. 14 et au ductus constant « hu » de « très » sur cl. 111 l. 12 et cl. 113 l. 12, 13, 18). L''abréviation « tr » sans point n''existe nulle part ailleurs dans les 185 pages. Aucun accent grave détaché n''est tracé ici : « \add{tres} ».'
+- ligne: 9
+  avant: XIII^{e} C.
+  apres: XIIIe C.
+  justification: 'Zooms natif et rehaussé : le « e » de « XIIIe » repose exactement sur la ligne de base de « XIII » et de « C », à pleine hauteur sans aucune surélévation. La suscription introduite par collation_2026_11 est fautive.'
+- ligne: 10
+  avant: 'Solde etc : 84 fr'
+  apres: 'Solde etc — : 84 fr'
+  justification: 'Zooms natif et rehaussé : entre « etc » et « : 84 fr », un tiret long horizontal « — » (de même longueur que le « — » devant « Bureau » l. 9) est tracé dans la même encre brun pâle que toute la l. 10, nettement au-dessus et distinct de la barre de t à l''encre noire de « Carte » (l. 11).'
+- ligne: 12
+  avant: gelé tr fort^{t}.
+  apres: gelé tres fort^{t}.
+  justification: 'Zooms natif et rehaussé : même ductus cursif complet à 4 éléments en « hu » (t non barré + r + e + s final à petit chapeau plat, identique au s final d''« Apres » l. 14 et à « tres » l. 4) ; l''espace sous le filet au-dessus du mot est vierge d''accent grave détaché : « tres ».'
+- ligne: 12
+  avant: \sl{20 Merc}.
+  apres: \sl{20 Merc.}
+  justification: 'Zooms natif et rehaussé : le trait de soulignement appuyé court sous « 20 Merc », passe directement sous le point abréviatif et se prolonge d''environ deux largeurs de lettre au-delà avant de se recourber en crosse. Le point est entièrement couvert par le soulignement (conforme aux conventions du corpus : \sl{25 Lundi.}, \sl{25 Merc.}).'
+- ligne: 13
+  avant: sec et tr pénétrant
+  apres: sec et très pénétrant
+  justification: 'Zooms natif et rehaussé : ductus cursif constant « t-r-e-s » (aspect « hu », identique à « très » au cl. 111 l. 12) surmonté d''un fort accent grave oblique nettement détaché juste au-dessus de « e-s ». Lecture « très » indubitable.'
+- ligne: 14
+  avant: Après-midi, en auto.
+  apres: Apres-midi, en auto.
+  justification: 'Zooms natif et rehaussé comparés à « Après-midi » accentué à la l. 5 : aucun accent grave n''est tracé au-dessus de « A-p-r-e-s- » (le crochet au-dessus du s est la terminaison continue du d de « Froid » l. 13).'
+- ligne: 15
+  avant: moins jeté et
+  apres: moins \inc{jetté} et
+  justification: 'Zooms natif et rehaussé comparés directement à « jeté » du cl. 111 l. 13 : entre « Je » et le « é » final (pointé/accentué), on voit indubitablement DEUX hautes hampes parallèles non barrées suivies d''une petite pointe avant « é ». L''affirmation de collation_2026_11 (« un seul t ») est démentie par le scan ; rétablir « \inc{jetté} » avec sa note d''apparat obligatoire.'
+- ligne: 16
+  avant: qu à l'arrière —
+  apres: qu à l'arriere —
+  justification: 'Zooms natif et rehaussé : l''interligne entier au-dessus de « l''arriere » (sous « moins » l. 15) est parfaitement vierge de tout accent grave (et même de point sur le i) ; le trait à droite est le tiret final « — ».'
+- ligne: 18
+  avant: étoiles tr brillantes.
+  apres: étoiles très brillantes.
+  justification: 'Zooms natif et rehaussé : même ductus cursif constant « t-r-e-s » (aspect « hu ») surmonté d''un accent grave noir épais et nettement détaché juste au-dessus de « e-s ». Indubitablement « très ».'

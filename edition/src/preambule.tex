@@ -1,8 +1,9 @@
 % !TEX program = xelatex
 % Préambule de l'édition du Livre-Journal d'Hippolyte Combes (généré par edition/src/generer.py)
+\RequirePackage{fix-cm}
 \documentclass[10pt,twoside,openany]{book}
 \usepackage[paperwidth=160mm,paperheight=226mm,inner=10.5mm,outer=8.5mm,top=7.5mm,bottom=8.5mm,
-            includehead,headheight=10pt,headsep=2.6mm,nofoot]{geometry}
+            includehead,headheight=10pt,headsep=2.6mm,includefoot=false,footskip=4pt]{geometry}
 \usepackage{fontspec}
 \setmainfont{LibertinusSerif}[
   Extension = .otf,
@@ -140,7 +141,6 @@
 % ---------------------------------------------------------------------------
 % Signes diplomatiques (en ligne)
 % ---------------------------------------------------------------------------
-\newlength{\LJsoul}
 \newcommand{\LJsl}[1]{\leavevmode\setbox0\hbox{#1}\rlap{\rule[-0.32ex]{\wd0}{0.42pt}}\box0\relax}
 \newcommand{\LJsll}[1]{\leavevmode\setbox0\hbox{#1}\rlap{\rule[-0.32ex]{\wd0}{0.42pt}}\rlap{\rule[-0.62ex]{\wd0}{0.42pt}}\box0\relax}
 \newcommand{\LJsup}[1]{\textsuperscript{#1}}
@@ -149,7 +149,7 @@
 \newcommand{\LJadd}[1]{\textsuperscript{\textbackslash{}#1/}}
 \newcommand{\LJaddm}[1]{\textsuperscript{\textbackslash{}#1/}}
 \newcommand{\LJinc}[1]{#1\kern0.06em\textsuperscript{\textup{\color{LJgris}?}}}
-\NewDocumentCommand{\LJill}{m}{[\textit{\ifx\relax#1\relax illis.\else #1~mots illis.\fi}]}
+\NewDocumentCommand{\LJill}{m}{[\textit{\ifx\relax#1\relax illis.\else\ifnum#1=1 1~mot illis.\else #1~mots illis.\fi\fi}]}
 \newcommand{\LJlac}{[\textit{lacune}]}
 \newcommand{\LJtrait}{\leaders\hbox{\rule[0.48ex]{1pt}{0.42pt}}\hfill\kern0.2em}
 % trait au milieu d'une ligne (suivi de texte) : longueur fixe
@@ -216,7 +216,7 @@
 % Rangées de la colonne de transcription. Hauteur d'une ligne de texte = \LJpitch (contenu « écrasé »
 % pour que la géométrie reste exacte : la position verticale de chaque ligne est connue du générateur).
 % #1 numéro (vide si non imprimé) ; #2 retrait (em) ; #3 alignement g/c/d ; #4 signes (TikZ) ; #5 texte
-\newcommand{\LJnum}[1]{\llap{\LJchiffres\fontsize{6pt}{6pt}\selectfont\color{LJgris}#1\hspace{5.2mm}}}
+\newcommand{\LJnum}[1]{\llap{\LJchiffres\fontsize{6pt}{6pt}\selectfont\color{LJgris}#1\hspace{3.0mm}}}
 \newcommand{\LJt}[5]{%
   \setbox\LJboxN\hbox{\LJtaille\LJpolice\NoAutoSpacing\hskip#2em\relax#5}%
   \ifdim\wd\LJboxN>\LJcol \setbox\LJboxN\hbox{\resizebox{\LJcol}{!}{\box\LJboxN}}\fi

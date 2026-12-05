@@ -128,3 +128,24 @@ collation_2026_11:
   avant: Ciel fouillé.
   apres: Ciel fouillé
   justification: aucun point final après « fouillé »
+collation_2026_12:
+- ligne: 4
+  avant: Doucement bercé par mouvement train. Et caresse
+  apres: Doucement bercé par mouvemt train. Et caresse
+  justification: 'Zoom ×2 et ×3 natif et contrasté comparé à Doucement sur la même ligne : comptage lettre à lettre m (3 attaques) - o - u (2) - v (arche haute arrondie), puis seulement 3 à 4 minimes (e écrasé + m) suivis directement de la liaison courbe montante au t final, sans aucun -en- (alors que Doucement sur la même ligne développe 6–7 minimes pour -ement). Tracé identique à compartimt (c50 l. 15) et croisemt (c51 l. 13).'
+- ligne: 5
+  avant: brise legère
+  apres: brise légère
+  justification: 'Zoom ×3 natif et contrasté comparé à léger (c50 l. 3) : un accent aigu courbe, épais et très net s''élève sur l''épaule supérieure gauche du g (décalé de ~0,5 lettre à droite du premier e), strictement identique au tracé de léger au f. 25 v° l. 3 ; aucun jambage ne descend de Doucement (l. 4) au-dessus. Le grave sur è est également bien visible au-dessus du e final. Suppression erronée par collation_2026_11.'
+- ligne: 12
+  avant: Roulé tte nuit
+  apres: Roulé tte nuit.
+  justification: 'Zoom ×2 natif et contrasté : sur la ligne de base immédiatement au-delà de la barre oblique du t de nuit, un point rond d''encre violette recto est nettement posé avant la nouvelle phrase « Après avoir quitté Amiens… » (l. 13). Il n''appartient à aucun i voisin (nuit, avoir et quitté ont tous déjà leur propre point/accent, et le i d''Amiens est loin à droite).'
+- ligne: 13
+  avant: Après avoir quitté Amiens, et au croisement
+  apres: Après avoir quitté Amiens, et au croisemt
+  justification: 'Zoom ×3 natif et contrasté : comptage lettre à lettre c - r - o - i (pointé au-dessus du s) - s, puis seulement 3 attaques comprimées (e-m) suivies directement de la liaison courbe montante au t final au bord droit de la feuille, sans aucun -en-. Contraction en -emt strictement identique à mouvemt (l. 4).'
+- ligne: 14
+  avant: de Longueau, survolé par des Taubes qui
+  apres: de Longueau, survolé par des taubes qui
+  justification: 'Zoom ×2 natif et contrasté comparé aux t minuscules (et juste au-dessus l. 13, train l. 4, tte l. 12) et au T majuscule (Très l. 16) : l''initiale de taubes est une minuscule t ordinaire (simple haste droite liée par le bas au a et coupée d''une barre droite aux deux tiers), sans aucune barre de tête ondulée ni crochet gauche de T majuscule.'

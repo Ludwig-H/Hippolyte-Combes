@@ -15,6 +15,7 @@ def _folio(c: dict) -> str:
 
 def _cle_tri(s: str) -> str:
     s = re.sub(r"\\[a-zA-Z]+\{?|[{}]", "", s)
+    s = s.replace("œ", "oe").replace("Œ", "oe").replace("æ", "ae").replace("Æ", "ae").replace("~", " ")
     s = unicodedata.normalize("NFKD", s)
     return "".join(ch for ch in s if not unicodedata.combining(ch)).lower()
 
@@ -22,7 +23,7 @@ def _cle_tri(s: str) -> str:
 def _motifs(entite: dict) -> list[re.Pattern]:
     out = []
     for f in entite.get("formes", []):
-        out.append(re.compile(r"(?<![\w-])" + f + r"(?![\w])"))
+        out.append(re.compile(r"(?<![\w-])(?:" + f + r")(?![\w])"))
     return out
 
 
@@ -45,14 +46,17 @@ def occurrences(lecture: list[dict], pages: dict[int, dict], entites: dict) -> d
                         pos[(n, k)] = min(trouves)
             # attestations ajoutées à la main (formes abrégées non repérables automatiquement)
             for n, k in e.get("attestations", []) or []:
+                if n not in pages:
+                    raise ValueError(f"index ({cat}/{e['id']}) : cliché inconnu {n}")
+                lignes = texte_simple(pages[n]["transcription"])
+                if not 1 <= k <= len(lignes):
+                    raise ValueError(f"index ({cat}/{e['id']}) : ligne hors bornes ({n}, {k} > {len(lignes)})")
                 if (n, k) not in liste:
                     liste.append((n, k))
                     # place dans la ligne, pour l'ordre des renvois d'une même ligne : nom court, sans accents
-                    lignes = texte_simple(pages[n]["transcription"]) if pages.get(n) else []
-                    if 0 < k <= len(lignes):
-                        i = _cle_tri(lignes[k - 1]).find(_cle_tri(e.get("court", e["nom"])))
-                        if i >= 0:
-                            pos[(n, k)] = i
+                    i = _cle_tri(lignes[k - 1]).find(_cle_tri(e.get("court", e["nom"])))
+                    if i >= 0:
+                        pos[(n, k)] = i
             ordre = {c["cliche"]: c["ordre"] for c in lecture}
             liste.sort(key=lambda x: (ordre.get(x[0], 0), x[1]))
             if liste:

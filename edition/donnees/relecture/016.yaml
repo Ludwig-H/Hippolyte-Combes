@@ -190,3 +190,12 @@ collation_2026_11:
   avant: de la rivière
   apres: de la rivière.
   justification: Au zoom [0.05 0.43 0.65 0.68], un point rond d'encre noire très net est posé sur la ligne de base à droite de « rivière ».
+collation_2026_12:
+- ligne: 8
+  avant: à 3 ou 4 \inc{kilom.} — Ne pas depassé pont
+  apres: à 3 ou 4 \inc{kilom.} – Ne pas depassé pont
+  justification: Sur le zoom HD, le tiret après \inc{kilom.} est très court (largeur inférieure à celle du e de « Ne »), identique au tiret court « – » après « arrosées – » et nettement distinct des tirets longs « — » des l. 3 et 20.
+- ligne: 14
+  avant: lgt avec l'eclusier de notre genl
+  apres: lgs avec l'eclusier de notre genl
+  justification: 'Sur les zooms brut et contrasté, après le l bouclé et le g descendant, une liaison en arche mène à une troisième haste oblique raide qui ne dépasse pas la hauteur d''œil, ne porte aucune barre horizontale de t et plonge profondément sous la ligne de base (bien au-dessous d''« avec »). Ce tracé est rigoureusement identique au « lgs » de référence en 082 et aux s finaux plongeants de « murs » et « berges » sur cette même page (l. 10–11), et tout différent du t barré sur la ligne dans « \inc{lgt} » (l. 5). Abréviation usuelle déjà en table (20+ occurrences, dont 018) : aucune note d''apparat requise.'

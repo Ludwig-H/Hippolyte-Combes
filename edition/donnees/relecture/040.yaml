@@ -118,3 +118,16 @@ collation_2026_11:
   avant: Voyage très agréable –
   apres: Voyage très agreable –
   justification: Aucun accent aigu au-dessus de r-e-a dans « agreable » (le point rond isolé plus haut appartient à la ligne de base de la l. 5 après « 11^{H} m »).
+collation_2026_12:
+- ligne: 8
+  avant: et peu à peu hauteurs boisées.
+  apres: et peu à peu hauteurs boisees.
+  justification: 'Zoom 2x natif et contrasté : le seul diacritique au-dessus de « boisees. » est le court trait horizontal au-dessus du premier s (à gauche du premier e), soit le point du i décalé d''une lettre à droite (identique à celui de « puis » juste au-dessus). Au-dessus de e-e-s ne descend que le pied continu du t de « coteaux » (l. 7), sans aucun accent aigu.'
+- ligne: 10
+  avant: Campagne verdoyte. regions fertiles.
+  apres: Campagne verdoyte ; regions fertiles.
+  justification: 'Zoom natif et contrasté : entre « verdoyte » et « regions » figure nettement un point-virgule « ; » formé d''un point supérieur isolé (papier vierge au-dessus entre « à » et « Oppy ») et d''une virgule verticale courbe au-dessous, nettement détachée par un blanc du a de « haut » (l. 11) ; le premier p d''« Oppy » (l. 9) descend plus à droite sur le r de « regions ».'
+- ligne: 17
+  avant: Tout jour, mangé au mes off
+  apres: Tout jour, mangé au mes offs
+  justification: 'Zoom 2x natif et contrasté comparé à « offs » en 039 l. 19 et « mes offs » en 041 l. 18 : après o et les deux f plongeants, le trait remonte nettement former un s final en barre verticale appuyée (strictement identique au s final de « mes » juste à gauche et aux deux parallèles de 039 l. 19 et 041 l. 18) avant de s''achever en délié.'

@@ -149,3 +149,20 @@ collation_2026_11:
   avant: affrt
   apres: affr^{t}
   justification: « t » final suscrit
+collation_2026_12:
+- ligne: 3
+  avant: état lamentable, transformées en cloaque.
+  apres: etat lamentable, transformées en cloaque.
+  justification: Aux zooms natif et contrasté (zoom HD), l'espace au-dessus de « e » est entièrement vierge d'encre violette (seule une minuscule fibre gris-brun du papier apparaît tout à gauche). Le crochet recourbé sur le flanc gauche du premier « t » est l'attaque crochue habituelle des « t » de Combes, identique sur « detrempées » (l. 13), « intermittentes » (l. 19, sans aucun « é » précédent) et « etat » (cl. 174 l. 12). Aucun accent aigu n'est tracé.
+- ligne: 13
+  avant: détrempées
+  apres: detrempées
+  justification: Aux zooms natif et contrasté (zoom HD), l'espace au-dessus de « d-e » est entièrement vierge d'encre violette (le trait courbe plus haut au-dessus du « d » appartient à « Rubempré » l. 12). Le crochet sur le flanc gauche de la haste du « t » est l'attaque crochue usuelle du « t » de Combes (cf. « intermittentes » l. 19 et « detrempées » cl. 174 l. 23), tandis que le second « é » porte bien un accent aigu oblique net au-dessus de « -és ». Avec batch_29_23 également confirmé, la fin de la l. 13 devient « Routes detrempées, ».
+- ligne: 13
+  avant: trempées
+  apres: trempées,
+  justification: Aux zooms natif et contrasté (zoom HD), sous la finale « -ées » de « detrempées » et à droite du jambage descendant du « p », figure une virgule oblique effilée (« / ») nette à l'encre violette du recto, isolée en plein papier blanc très au-dessus de « Tout le jour, » (l. 15, dont le point du « j » est bien plus bas et à gauche), sans trace en miroir au verso (cl. 172), et identique par son tracé et sa finesse à la virgule après « Fin après-midi, » (l. 10 de la même page). Sous-chaîne « trempées » -> « trempées, » choisie pour être commutativement compatible avec batch_29_22.
+- ligne: 14
+  avant: affr^{t}
+  apres: affrt
+  justification: Aux zooms natif et contrasté (zoom HD), le « t » final de « affrt » est lié par le bas au « r » et repose intégralement sur la ligne de base au même niveau que « a », « r » et la base de « boueuses », avec le même module et la même hauteur de barre que les « t » ordinaires de « quitté » juste dessous (l. 15) — à l'opposé des vrais « ^{t} » suscrits flottant nettement au-dessus de la ligne (« fort^{t} » cl. 172 l. 13, « ext^{t} » cl. 174 l. 23). Erreur avérée de collation_2026_11.

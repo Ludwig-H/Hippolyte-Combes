@@ -174,3 +174,28 @@ collation_2026_11:
   avant: p. Margte – 2^{f}25
   apres: 'p. Marg^{te} : 2^{f}25'
   justification: « te » suscrit suivi de deux-points
+collation_2026_12:
+- ligne: 4
+  avant: Allumé g^{d} feu
+  apres: Allumé gd feu
+  justification: 'Zoom 4× brut et contrasté [0.08, 0.11, 0.30, 0.19] : le pied du « d » repose pleinement sur la ligne de base exactement à la hauteur de la panse du « g », de la finale d''« Allumé » et de « eu » de « feu », et sa haste reste inférieure au « f » de « feu ». Aucune surélévation : suscription fautive introduite par collation_2026_11.'
+- ligne: 8
+  avant: feuille postale disparues.
+  apres: feuille postal disparues.
+  justification: 'Zoom 4× brut et contrasté [0.65, 0.25, 0.95, 0.35] : le mot s''achève par la grande haste du « l » (traversée par la barre oblique décalée du « t ») qui redescend droit en pointe sèche jusqu''à la ligne de base et s''arrête net, suivie d''un blanc vierge avant « disparues. », sans aucune boucle « e » ni délié horizontal (contraste net avec « feuille » juste avant et « Capitole » l. 16). Lapsus graphique « postal » confirmé.'
+- ligne: 8
+  avant: ouverture, & feuille
+  apres: ouverture, et feuille
+  justification: 'Zoom 4× brut et contrasté [0.40, 0.24, 0.64, 0.35] comparé aux « & » (l. 10, 14, 16) et à « et » (l. 13) sur la même page : sur le zoom brut en couleur, la différence d''encrage est décisive — le jambage descendant épais et sombre du « f » de « fleurs » (l. 7) s''arrête net au sommet du mot de la l. 8, tracé dans une encre violette plus pâle identique à « ouverture, » ; ce mot se compose sans ambiguïté d''une boucle « e » posée sur la ligne de base liée à une haste droite « t » traversée d''une longue barre horizontale filant jusque dans « feuille » (exactement comme « et » l. 13 et cl. 133 l. 8, alors que les « & » de Combes n''ont jamais de barre horizontale et plongent sous la ligne).'
+- ligne: 19
+  avant: notre tram p^{r} Côte Pavée.
+  apres: notre tram pr Côte Pavée.
+  justification: 'Zoom 4× brut et contrasté [0.22, 0.71, 0.46, 0.81] comparé à « p. » (cl. 134 l. 23) et « pr » (cl. 135 l. 13) : le « r » final est de plein module et descend pleinement jusqu''à la ligne de base commune à « tram » et « Côte » (son pied est même au niveau exact de la base du « C » de « Côte » et sous la panse du « p »), sans la moindre surélévation. La suscription « p^{r} » introduite par collation_2026_11 est injustifiée.'
+- ligne: 23
+  avant: 'p. Marg^{te} :'
+  apres: 'p. Margte :'
+  justification: 'Zoom 4× brut et contrasté [0.46, 0.89, 0.68, 0.975] : 1° « Margte » sans suscription est INDUBITABLE — « t » (haste pleine) et « e » reposent exactement sur la ligne de base de « M-a-r-g » et « 2 » ; 2° en revanche, le remplacement de « : » par « – » est RÉFUTÉ : entre « Margte » et « 2 », on observe nettement les DEUX points superposés d''un vrai deux-points « : » à l''encre violette vive du recto (un point supérieur légèrement oblong et un point inférieur rond très net à l''aplomb exact, identique au deux-points de « Capitole : boîte » juste au-dessus à gauche l. 22, et situé au-dessus du blanc entre « de » et « St-Sernin » l. 24 donc étranger à la ligne inférieure). On ne confirme donc que « Marg^{te} » -> « Margte » en conservant « : ».'
+- ligne: 23
+  avant: 2^{f}25 –
+  apres: 2^{f}25c –
+  justification: 'Zoom 3× brut et contrasté [0.42, 0.88, 0.82, 0.98] : immédiatement à droite du « 5 » en « ℓ » de « 2^{f}25 » et devant le tiret « – », un grand « c » en croissant concave vers la droite est nettement tracé à l''encre violette pleine sur la ligne de base, rigoureusement identique au « c » de « 30c » sur la même ligne et des « 10c » de la l. 21, entièrement détaché de « Sernin » (l. 24). Lecture « 2^{f}25c » indubitable.'

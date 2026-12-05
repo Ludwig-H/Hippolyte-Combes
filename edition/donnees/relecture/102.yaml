@@ -216,3 +216,12 @@ collation_2026_11:
   avant: légère
   apres: legère
   justification: premier « e » sans accent aigu
+collation_2026_12:
+- ligne: 17
+  avant: spongieux & mou. sèche
+  apres: spongieux & mou. seche
+  justification: 'Zooms HD natif couleur et contrasté (zoom HD, zoom HD, zoom HD) : « seche » est tracé d''une encre noire très dense et l''interligne au-dessus de « s-e » est entièrement vierge. Le petit crochet d''attaque en haut du « c » forme un seul trait continu avec le corps du « c » (même attaque cursive que dans « eclairs » 104 l. 10), tandis que le court tiret horizontal détaché au-dessus de « c » est tracé de l''encre brun clair chaud de la l. 16 (« 1 peu froid – »), aligné sur la ligne de base de « froid » et déjà transcrit comme son tiret final. Sur-correction de collation_2026_11 confirmée.'
+- ligne: 24
+  avant: tout à fait rétabli legère indisposition
+  apres: tout à fait rétabli légère indisposition
+  justification: 'Zooms HD natif couleur et contrasté (zoom HD, zoom HD, confrontés à « rétabli » zoom HD et « léger » l. 6 zoom HD) : un trait oblique appuyé et allongé (« \ ») est nettement tracé au-dessus de la jonction « e-g » (décalé d''une demi-lettre à droite du premier « e »), franchement séparé par un filet blanc de la finale de « obscure » (l. 23), et rigoureusement identique en calibre, inclinaison et hauteur à l''accent aigu de « rétabli » immédiatement à gauche (alors que les points de cette page sont des points ronds et ne précèdent jamais un tiret « – »). Erreur de collation_2026_11 confirmée.'

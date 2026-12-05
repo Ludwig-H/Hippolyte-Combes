@@ -14,16 +14,16 @@ transcription: |
   rues bien abritées. Visité Hotel d'assezat,
   Daurade & Dalbade
   Puis montés mon appart^{t} et y reposé 2 long^{ues}
-  heures. Évité troubler qq grandes précieuses
+  heures. Evité troubler qq grandes precieuses
   A S^{te} Marie, ver 6^{H}\fr{1}{2}. Retour à pied, ver
   9^{H}. Legers flocons neige tombaient sur le sol
   durci.
-  \crochet{8}\ind Halles Victor Hugo : Gigot d'agneau : 5^{f} —
+  \crochet{8}— Halles Victor Hugo : Gigot d'agneau : 5^{f} —
   Petits fromages (gervais & blancs) : 90. —
-  \fr{1}{2} l. beurre : 60c. — Boite sardines : \inc{2^{f}} —
+  \fr{1}{2} beurre : 60c. — Boite sardines : \inc{2^{f}} —
   gâteaux : 20c. — 1 livre de dattes : 1^{f} — id. de
   figues : 1^{f} — gâteau aux noix : 1^{f} 25 c —
-  gâteau des allées : 1^{f} 90. — chz \inc{Henri} \inc{Testet}
+  gâteau des allées : 1 \inc{90}. — chez \inc{Henry} \inc{Testex}
   \ind Trams : 30c., 30c.
   Télégramme à Mme Spagnol, Nice : 2^{f} —
 apparat:
@@ -52,7 +52,7 @@ apparat:
   type: abreviation
   note: longues
 - ligne: 10
-  lemme: grandes précieuses
+  lemme: grandes precieuses
   type: lecture
   note: « précieuses » employé comme nom
 - ligne: 15
@@ -60,7 +60,7 @@ apparat:
   type: abreviation
   note: 90~centimes
 - ligne: 16
-  lemme: \fr{1}{2} l. beurre
+  lemme: \fr{1}{2} beurre
   type: compte
   note: demi-livre de beurre
 - ligne: 16
@@ -72,15 +72,19 @@ apparat:
   type: abreviation
   note: idem (une livre)
 - ligne: 19
-  lemme: \inc{Henri}
+  lemme: \inc{Henry}
   type: lecture
-  note: 'lecture incertaine ; autre lecture : Henry'
+  note: 'lecture incertaine ; autre lecture : Henri'
 - ligne: 19
-  lemme: \inc{Testet}
+  lemme: \inc{Testex}
   type: lecture
   note: 'lecture incertaine ; autre lecture : Tester'
+- ligne: 19
+  lemme: \inc{90}
+  type: lecture
+  note: 'lecture incertaine : un seul signe plongeant entre 1 et 0 mêlant un 9 et une boucle de f ; autres lectures : 1~f~0, 1~f~10'
 historique: |
-  Pendant la vague de froid (mi-janvier -- mi-février), Toulouse a onze jours de neige et vingt-cinq de gelée, avec $-$8,3~°C le 4~février (Barbé 1917, p.~182). La halle métallique de la place Victor-Hugo était le plus grand des trois marchés couverts de la ville (Archives municipales de Toulouse) ; Combes y avait fait le marché avec Marguerite en octobre (voir f.~30~v\textsuperscript{o}). L'hôtel d'Assézat, « construit en 1555 sur les plans de N. Bachelier », abrite depuis 1895 l'Académie des Jeux floraux ; la Daurade a été « rebâtie de 1773 à 1790 » (Baedeker 1912, p.~303--305). Le clocher de la Dalbade, le plus haut de Toulouse, s'effondrera le 11~avril 1926 (Office de tourisme de Toulouse). Le télégramme à M\textsuperscript{me} Spagnol concerne sans doute le panier de fleurs de Nice (voir f.~67~r\textsuperscript{o}).
+  Pendant la vague de froid (mi-janvier -- mi-février), Toulouse a onze jours de neige et vingt-cinq de gelée, avec −8,3~°C le 4~février (Barbé 1917, p.~182). La halle métallique de la place Victor-Hugo était le plus grand des trois marchés couverts de la ville (Archives municipales de Toulouse) ; Combes y avait fait le marché avec Marguerite en octobre (voir f.~30~v\textsuperscript{o}). L'hôtel d'Assézat, « construit en 1555 sur les plans de N. Bachelier », abrite depuis 1895 l'Académie des Jeux floraux ; la Daurade a été « rebâtie de 1773 à 1790 » (Baedeker 1912, p.~303--305). Le clocher de la Dalbade, le plus haut de Toulouse, s'effondrera le 11~avril 1926 (Office de tourisme de Toulouse). Le télégramme à M\textsuperscript{me} Spagnol concerne sans doute le panier de fleurs de Nice (voir f.~67~r\textsuperscript{o}).
 sources:
 - Barbé, G., « L'hiver 1916-1917 », Journal d'agriculture pratique, n. s., t. 30, 1917, p. 181-182.
 - Archives municipales de Toulouse, Histoire des marchés toulousains et Marchés dans la ville (archives.mairie-toulouse.fr).

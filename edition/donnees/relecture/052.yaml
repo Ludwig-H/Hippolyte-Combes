@@ -147,3 +147,24 @@ audit:
     par un planton jà la porte \trait
   justification: |
     zoom ×3 [.42 .20 .53 .24] : j puis a lié sans aucun trait entre eux (ni apostrophe ni trait d'union, à la différence de j-à l. 8) ; le trait appuyé au-dessus et à droite de l'a descend de gauche à droite : c'est l'accent grave de à, décalé vers la droite comme celui de j-à l. 8
+collation_2026_12:
+- ligne: 5
+  avant: obtenu l'autorison de sortir et accompagné
+  apres: obtenu l'autorison de sortir et accompagne
+  justification: 'Zoom ×3 natif et contrasté jusqu''au bord physique droit du feuillet : le e final forme une grande boucle continue redressée faute de place au bord de page, sans aucun trait d''accent aigu détaché au-dessus ni à droite (à la différence de l''accent bien détaché de changé l. 10 ou Là l. 4).'
+- ligne: 6
+  avant: par un planton jà la porte \trait
+  apres: par un planton jà la porte
+  justification: 'Zoom ×2 natif et contrasté et comparaison à largeur entière avec les autres fins de ligne du cliché 52 : le trait qui prolonge porte sort sans aucune levée de plume de la boucle du e final et s''arrête dès x≈0,82 (délié final naturel d''environ un dixième de largeur, comparable à gare c50 l. 16), en plein milieu du syntagme « la porte / du Bourget ». Ce n''est pas un trait de remplissage \trait.'
+- ligne: 9
+  avant: du Nord. De là, par metro, arrivé
+  apres: du Nord. De là, par métro, arrivé
+  justification: 'Zoom ×3 natif et contrasté : deux tracés parfaitement indépendants se distinguent sur le t de métro : (1) à mi-hauteur, la barre horizontale droite du t se prolongeant au-dessus de r-o ; (2) nettement plus haut, à gauche du sommet du t (~0,5 lettre à droite du e), un accent aigu courbe et appuyé, jumeau exact de celui de changé immédiatement dessous (l. 10). Aucun jambage ne descend de conduit (l. 8).'
+- ligne: 12
+  avant: Me suis rendu à la place (hotel.
+  apres: Me suis rendu à la place (hôtel.
+  justification: 'Zoom ×3 et ×5 natif et contrasté comparé à Hotel-de-Ville (c53 l. 4) et Hotel de Ville (c53 l. 18) : deux signes nettement séparés accompagnent le t de hôtel. : (1) plus bas, la barre horizontale caractéristique du t (amorce en petit crochet gauche + barre droite, déportée à droite sur e-l) ; (2) plus haut, au sommet gauche du t (~0,5 lettre à droite du o), un signe anguleux/arqué en circonflexe (^ / ⌜) totalement absent des t sans accent (et au-dessus, autorison dessous, Hotel c53). Parallèle exact du dédoublement accent + barre de t de métro (l. 9 du même feuillet).'
+- ligne: 13
+  avant: des Invalides, pr demande autorison de
+  apres: des Invalides, pr demande autoris^{on} de
+  justification: 'Zoom ×2 et ×3 natif et contrasté comparé à l''autorison (l. 5) et milit^{re} (l. 4) : sur une ligne de base parfaitement horizontale entre demande, autoris et de, la finale contractée -on est totalement détachée du s et nettement surélevée, ses deux pieds reposant à la ligne de tête de autoris et de (laissant dessous un large blanc où vient se loger la boucle supérieure du R de Revenu, l. 14). Contraste flagrant avec l''autorison sur la ligne à la l. 5.'

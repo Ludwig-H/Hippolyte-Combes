@@ -223,3 +223,28 @@ collation_2026_11:
   avant: considt
   apres: consid^{t}
   justification: t final suscrit
+collation_2026_12:
+- ligne: 1
+  avant: 16 Mardi \hfill \sl{Janvier 1917}
+  apres: 16 Mardi \hfill — \sl{Janvier 1917}
+  justification: 'Zooms HD brut et contrasté [0.52, 0.00, 1.00, 0.11] : un fort tiret horizontal appuyé « — » est nettement tracé à hauteur médiane immédiatement à gauche du J de « Janvier 1917 », distinct du soulignement inférieur.'
+- ligne: 7
+  avant: au retour, dévalé en vitesse coteaux pente
+  apres: au retour, dévalé en vitesse \del{coteaux} pente
+  justification: 'Zooms HD brut et contrasté [0.58, 0.16, 1.00, 0.29] : un long trait diagonal appuyé part du bas de c/o et biffe tout « coteaux » jusqu''au-delà du x vers « pente », parfaitement distinct de la barre du t (au-dessus) et du x (comparé à « Coteaux » non biffé juste dessous l. 8). La biffure rétablit aussi la syntaxe.'
+- ligne: 9
+  avant: 'encore couverts neige : g^{des} & mornes étendues'
+  apres: 'encore couverts neige : gdes & mornes étendues'
+  justification: 'Zooms HD brut et contrasté [0.42, 0.23, 0.82, 0.36] : après le g, les lettres d-e-s reposent exactement sur la même ligne de base que la panse du g et que « mornes » ; aucune surélévation de suscription. Retour justifié sur collation_2026_11.'
+- ligne: 10
+  avant: blanches \trait
+  apres: blanches
+  justification: 'Zooms HD [0.00, 0.26, 0.55, 0.38] et bande 124_top.jpg : après le s final de « blanches », un court délié bouclé sans levée de plume s''arrête dès x ≈ 0,21 (les 80 % restants de la ligne sont vierges), sans commune mesure avec un \trait de remplissage.'
+- ligne: 14
+  avant: \ind Tout le jour, en course Venu j-à
+  apres: \ind Tout le jour, en course Venu jà
+  justification: 'Zooms HD brut et contrasté [0.70, 0.46, 0.98, 0.59] : le j se lie directement et sans levée de plume au a ouvert surmonté d''un fort accent horizontal « — », sans aucun trait d''union intermédiaire (à la différence de 126 l. 9). Normalisation erronée de collation_2026_11.'
+- ligne: 24
+  avant: Soir, température s'est radoucie consid^{t}
+  apres: Soir, température s'est radoucie considt
+  justification: 'Zooms HD brut et contrasté [0.74, 0.84, 1.00, 0.98] + comparaison avec « abond^{t} » (124 l. 12, [0.40, 0.41, 0.78, 0.51]) : le t final est accolé au d au même niveau vertical (sommet égal à la haste du d, barre à hauteur du corps de c-o-n-s-i-d, pied presque sur la ligne de base légèrement montante en fin de ligne), sans aucune surélévation de suscription comparable à « abond^{t} ». Retour justifié sur collation_2026_11.'

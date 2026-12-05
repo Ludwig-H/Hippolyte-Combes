@@ -191,3 +191,36 @@ collation_2026_11:
   avant: parait inhabite
   apres: paraît inhabité
   justification: circonflexe sur « paraît » et aigu sur « inhabité »
+collation_2026_12:
+- ligne: 3
+  avant: ondées torrentielles
+  apres: ondées torrentielles.
+  justification: Aux zooms natif et contrasté (zoom HD), un point ovale très net à l'encre violette du recto est posé sur la ligne de base à droite du « s » final de « torrentielles », identique au point après « froid. » (l. 2) ; il ne peut appartenir ni à la ligne 2 (« froid. Mais, ») ni à la ligne 4 (« courses en auto », dépourvue de « i »).
+- ligne: 12
+  avant: Routes, état lamentable,
+  apres: Routes, etat lamentable,
+  justification: Aux zooms natif et contrasté (zoom HD), l'espace au-dessus du « e » initial est entièrement vierge. Le crochet en « Y » en haut à gauche du premier « t », qui se prolonge directement en barre horizontale vers le second « t », est l'attaque crochue ordinaire de la barre du « t » chez Combes (attestée sans aucun « é » dans « intermittentes » cl. 173 l. 19 et « ext^{t} » cl. 174 l. 23, ainsi que sur « etat » cl. 173 l. 3). Sur-correction normalisatrice avérée de collation_2026_11.
+- ligne: 17
+  avant: rapides. État lyrique.
+  apres: rapides. Etat lyrique.
+  justification: Aux zooms natif et contrasté (zoom HD), le « E » majuscule cursif de « Etat » est surmonté de papier entièrement vierge, sans aucun accent aigu (pas davantage au-dessus du premier « t », dont la barre horizontale droite traverse les deux « t »). Sur-correction normalisatrice avérée de collation_2026_11. Sous-chaîne choisie pour être commutativement compatible avec batch_29_32.
+- ligne: 17
+  avant: lyrique. –
+  apres: lyrique. —
+  justification: 'Aux zooms natif et contrasté (zoom HD et zoom HD), le tiret suivant le point après « lyrique. » mesure la largeur de 3 à 4 lettres : il est identique au tiret long cadratin « — » de la l. 8 (« délicieux — ») et environ trois fois plus long que les tirets courts « – » de « 31 Sam. – » (l. 18), « Raineville – – » (l. 20) et « grèle – grelons » (l. 22). Retour justifié sur le raccourcissement fautif de collation_2026_11. Sous-chaîne choisie pour être commutativement compatible avec batch_29_31.'
+- ligne: 20
+  avant: Rainneville – – acheté paille
+  apres: Raineville – – acheté paille
+  justification: 'Aux zooms natif et contrasté (zoom HD), le comptage exact des jambages entre « a » (contre le « R » empâté) et les deux « ll » donne exactement 6 pics : « i » (1 pic, point rond net au-dessus) + « n » (exactement 2 jambages/arches) + « e » (1 petite boucle étroite) + « v » (creux et remontée) + « i » (1 pic, point rond net au-dessus), soit indubitablement « Raineville » avec un seul « n » (l''orthographe normalisée « Rainneville » demeurant dans les métadonnées lieux).'
+- ligne: 22
+  avant: grêle – grêlons,
+  apres: grèle – grelons,
+  justification: 'Aux zooms natif et contrasté (zoom HD) : (1) « grèle » porte au-dessus du premier « e » un pur trait oblique droit descendant de gauche à droite (« \ »), accent grave franc sans aucune branche montante gauche de circonflexe ; (2) dans « grelons », l''interligne au-dessus de « g-r-e-l-o-n-s » est totalement vierge de tout accent. Double sur-correction normalisatrice avérée de collation_2026_11.'
+- ligne: 23
+  avant: ext^{t} détrempées
+  apres: ext^{t} detrempées
+  justification: Aux zooms natif et contrasté (zoom HD), l'espace au-dessus de « d-e » est entièrement vierge de tout accent aigu ; le crochet recourbé sur le flanc gauche de la haste du « t » est l'attaque crochue usuelle de la barre du « t » (identique à celle de « ext^{t} » juste à gauche et de « detrempées » cl. 173 l. 13). Sur-correction normalisatrice avérée de collation_2026_11.
+- ligne: 24
+  avant: troupes, paraît inhabité
+  apres: troupes, parait inhabite
+  justification: 'Aux zooms natif et contrasté (zoom HD) : (1) dans « parait », l''interligne au-dessus de « r-a-i » est vierge (seule la queue du « p » de « detrempées » l. 23 frôle le « i ») et le « t » final porte une unique barre horizontale simple à petite attaque crochue, sans aucun accent circonflexe ; (2) dans « inhabite », les deux points des « i » sont nets, le « t » n''est pas barré, et tout le papier au-dessus et à droite de « t-e » est entièrement vierge de tout accent aigu. Double sur-correction normalisatrice avérée de collation_2026_11.'

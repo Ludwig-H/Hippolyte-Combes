@@ -184,3 +184,44 @@ collation_2026_11:
   avant: funebre
   apres: funèbre
   justification: accent grave tracé sur « funèbre »
+collation_2026_12:
+- ligne: 3
+  avant: Ciel resté nuageux
+  apres: Ciel resté nuageux.
+  justification: 'Zoom 2× natif et contrasté (0.55-0.90, 0.03-0.14 et 0.62-0.99, 0.04-0.15) : point rond d''encre violette bien posé immédiatement à droite du « x » de « nuageux », dans le prolongement de la ligne de base légèrement montante du mot (comme le point après « off. » juste au-dessous et « glaciale. » plus à gauche). Il surplombe le « a » d''« arrivé, » (l. 4), soit trois lettres à gauche du « i » (alors que sur « arrivé, » cl. 163 l. 7, Combes place le point du « i » déporté à droite au-dessus du « v »). Point final indubitable.'
+- ligne: 4
+  avant: entier^{t} libre. Nouvel
+  apres: entier^{t} libre Nouvel
+  justification: 'Zoom natif, contrasté et ultra-zoom (0.37-0.54, 0.088-0.142) : le « e » final de « libre » s''achève par un délié continu et ininterrompu qui traverse le haut de la boucle du « l » de « vulgaire » (l. 5) et se relève en un minuscule crochet de levée de plume. Tout le blanc jusqu''à « Nouvel » est entièrement vierge de tout point détaché (le trait court plus bas est le point du « i » de « vulgaire »).'
+- ligne: 5
+  avant: vulgaire
+  apres: vulgaire.
+  justification: 'Zoom natif et contrasté (0.38-0.72, 0.10-0.21) : un point rond net à l''encre violette (distinct des taches rousses du papier) est posé sur la ligne de base immédiatement à droite du délié final de « vulgaire », au-dessus de « Doullens » (l. 6, sans « i » ni signe diacritique), fermant le paragraphe avant l''alinéa de la l. 6.'
+- ligne: 5
+  avant: plutôt
+  apres: plutot
+  justification: 'Zoom natif et contrasté (0.16-0.50, 0.10-0.21) : sur « p-l-u-t-o-t », l''interligne au-dessus du « o » et du second « t » est totalement vierge de tout accent circonflexe ; seul figure le trait horizontal rectiligne barrant le second « t » (comparable à celui d''« entier^{t} » au-dessus).'
+- ligne: 9
+  avant: mar^{al} logis
+  apres: mar^{l} logis
+  justification: 'Zoom natif et contrasté serré (0.00-0.16, 0.255-0.315) : on lit strictement « m-a-r » sur la ligne de base suivi d''un unique « l » bouclé suscrit (« mar^{l} »), sans aucun second « a » dans la suscription. La sur-correction « mar^{al} » de collation_2026_11 est fautive.'
+- ligne: 9
+  avant: \inc{Granger}
+  apres: \inc{Spanger}
+  justification: 'Zoom natif et contrasté (0.20-0.52, 0.23-0.42 et 0.22-0.45, 0.255-0.325) confrontés aux références de « S » (« Soleil » cl. 166 l. 4 et cl. 167 l. 4, « Samedi » cl. 165 l. 1) et « G » (« Gelé » cl. 164 l. 2 et 16, « Godare » cl. 166 l. 15) : 1° la majuscule à boucle basse gauche sur la ligne de base, haste oblique montante à crochet sommital et traverse horizontale est un « S » caractérisé (alors que le « G » de Combes comporte toujours une grande panse ovale haute et une longue boucle descendante sous la ligne) ; 2° la 2e lettre possède une longue haste droite plongeant nettement sous la ligne sans boucle inférieure = « p » (identique à « pied » l. 8 et « poste » l. 12, excluant « r ») ; 3° suivent « a-n-g-e-r ». Le maintien de \inc{Spanger} reste prudent.'
+- ligne: 11
+  avant: mar^{al} logis
+  apres: mar^{l} logis
+  justification: 'Zoom natif et contrasté serré (0.00-0.16, 0.33-0.39) : tracé parfaitement dégagé et lisible, strictement « m-a-r » sur la ligne suivi d''un seul « l » bouclé nettement suscrit (« mar^{l} »), sans aucun « a » avant le « l ». Rectifie « mar^{al} » de collation_2026_11.'
+- ligne: 11
+  avant: \inc{Granger}
+  apres: \inc{Spanger}
+  justification: 'Zoom natif et contrasté serré (0.25-0.49, 0.325-0.395) : seconde occurrence encore plus dégagée que celle de la l. 9 ; initiale « S » majuscule rigoureusement identique à « Soleil » (cl. 166 l. 4, cl. 167 l. 4), suivie d''un « p » à longue haste droite descendant sous la ligne (identique à « promis » sur la même ligne et « poste » l. 12), puis « a-n-g-e-r ». « Granger » est formellement réfuté.'
+- ligne: 16
+  avant: '\droite Quête pour wounded : 50c'
+  apres: '\droite Quête pour Wounded : 50c'
+  justification: 'Zoom natif et contrasté (0.35-0.99, 0.50-0.64 et 0.60-0.90, 0.525-0.595) confrontés au « W » majuscule de « W^{m} » (cl. 163 l. 6) et au « w » minuscule de « walk » (cl. 164 l. 14) : le « W » initial présente un grand module majuscule à jambages aigus deux fois plus hauts que « -ounded » (presque à la hauteur des hampes des « d »), alors que le « w » minuscule de « walk » reste strictement au module bas du « a » voisin. Majuscule « Wounded » indubitable.'
+- ligne: 17
+  avant: \droite (Hôpital auxil^{re})
+  apres: \droite (Hopital auxil^{re})
+  justification: 'Zoom natif et contrasté serré (0.56-0.85, 0.555-0.635) : l''espace entre le « o » de « Hopital » et la base du « W » de « Wounded » (l. 16) est parfaitement vierge de tout accent circonflexe (à comparer avec les circonflexes bien formés de « boîtes » l. 15 et « Quête » l. 16 dans le même cadrage) ; le trait supérieur du « o » n''est que sa ligature de fermeture vers le « p », et le point plus à droite appartient au « i » de « Hopital ».'

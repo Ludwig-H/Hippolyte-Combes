@@ -220,3 +220,36 @@ collation_2026_11:
   avant: dégelé rapidt et
   apres: degelé rapid^{t} –
   justification: premier « e » de « degelé » sans accent, « t » suscrit, suivi d'un tiret court
+collation_2026_12:
+- ligne: 1
+  avant: 3 \sl{Dim.} \hfill — \sl{Déc^{bre} 1916}
+  apres: 3 \sl{Dim.} \hfill — \sl{Décbre 1916}
+  justification: Aux zooms couleur et contrasté (c106_l1_decbre), « b-r-e » sont de plein module et reposent intégralement sur la même ligne de base que « Déc » et « 1916 » (juste au-dessus du soulignement), en contraste net avec les véritables suscriptions « Dec^{bre} » des cl. 107 l. 1 (s107_l1_decbre) et 108 l. 1 (s108_l1_decbre) où « bre » s'élève franchement à hauteur du haut du « c ». Sur-correction de collation_2026_11 confirmée.
+- ligne: 3
+  avant: précédente.
+  apres: précédente
+  justification: 'Au super-zoom 4× couleur et contrasté (s106_l3_prec_4x) : 1° la suppression des deux accents aigus est RÉFUTÉE — deux accents aigus crochus jumeaux, noirs et parfaitement détachés sous « Nuit » l. 2, sont nettement tracés en position déportée à droite (le premier juste au-dessus du « c », le second juste au-dessus de « e-d ») ; 2° la suppression du point final ajouté par collation_2026_11 est en revanche CONFIRMÉE — le long trait descendant prolongeant la barre du « t » au-dessus du « e » final est un seul trait continu achevé par une légère goutte de levée de plume, suivi de papier entièrement vierge sans aucun point détaché.'
+- ligne: 10
+  avant: Retour par Warfusée-\inc{Ablyncourt}.
+  apres: Retour par Warfusée-\inc{Ablincourt}.
+  justification: Au super-zoom 4× (s106_l10_ablin_4x) et zooms 2× (c106_l10_ablincourt), entre « l » et « c » figurent un jambage de « i » suivi d'un « n » à deux arceaux dont le second jambage plonge courtement (ductus usuel du « n » chez Combes, cf. « bien » l. 4 et « moins » l. 2), surmonté d'un point noir losangique bien détaché sous le « u » de « Bretonneux » (point du « i » déporté à droite au-dessus du « n »). La préférence pour « \inc{Ablincourt} » (avec maintien de \inc{} et mention de « Ablyncourt » en apparat) est confirmée.
+- ligne: 18
+  avant: 4 \sl{L} Matinée, degelé rapid^{t} –
+  apres: 4 \sl{L} Matinée, dégelé rapidt et
+  justification: 'Triple erreur manifeste de collation_2026_11 confirmée sur zooms serrés couleur et contrasté (c106_l18_tight, c106_l18_19_deg_boue) : 1° « dégelé » porte deux accents aigus noirs très nets (le premier crochu « ╰ » en plein blanc au-dessus de « e-g », le second juste à droite du « é » final) ; 2° le « t » final de « rapidt » repose sur la ligne de base au même niveau que « d » (non suscrit) ; 3° la ligne s''achève indubitablement par la conjonction « et » (« e » ovale + haut « t » barré d''un long trait fuyant au bord droit, identique au « et » de la l. 5), et non par un tiret court « – ».'
+- ligne: 19
+  avant: \ind routes, redevenues boueuses
+  apres: \ind routes, redevenues boueuses —
+  justification: Aux zooms couleur et contrasté (c106_l18_19_deg_boue), « boueuses » est suivi d'un fort trait horizontal plat, épais et appuyé à bout carré, parfaitement rectiligne et d'épaisseur uniforme (tiret long « — » identique à ceux de la l. 1 et du cl. 105 l. 13, nullement un délié final naturel).
+- ligne: 20
+  avant: Tout le matin, ds la grange de Mme Guerle
+  apres: Tout le matin, ds la \inc{grange} de Mme Guerle
+  justification: 'Aux zooms couleur et contrasté (c106_l20_grange) comparés à « champs » et « glaciale » (c106_l11_12_cmp_ch), le ductus lettre à lettre donne indubitablement « c-h-a-n-g-e » : petit « c » ouvert sans panse ni jambage inférieur, haute haste inclinée avec arceau de « h » strictement jumelle du « ch » de « champs » (l. 12), puis « a-n-g-e » (avec « g » à long jambage descendant). La divergence graphique (lapsus probable pour « grange », contamination possible avec « chambre ») impose la balise \inc{grange} + note d''apparat selon l''usage de l''édition (cf. cl. 107 l. 4 \inc{d''} et l. 6 \inc{Coigneux}).'
+- ligne: 24
+  avant: \ind Rentré pour le thé et dès lors liberté
+  apres: \ind Rentré pour le thé et des lors liberté
+  justification: Aux zooms couleur et contrasté (c106_l24_des), l'espace au-dessus de « d-e-s » est totalement blanc et vierge de tout accent grave (la marque sombre à droite est le pied continu du « s »/« ) » final d'« Arqueves » à la l. 23, par contraste avec les forts accents graves de « à » aux l. 23 et 25 voisines).
+- ligne: 26
+  avant: Capt. Williams (charmant et de + en + sympathique
+  apres: Capt. Williams (Charmant et de + en + sympathique
+  justification: Aux zooms couleur et contrasté (c106_l26_charmant) comparés à « courses » l. 22 (c106_l22_cmp_c), l'initiale après la parenthèse ouvrante est un grand « C » majuscule montant à pleine hauteur de hampe, identique en module et courbure au « C » de « Capt. » au début de la même ligne (double du « c » minuscule de « courses »).

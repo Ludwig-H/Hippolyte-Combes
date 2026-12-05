@@ -117,3 +117,20 @@ collation_2026_11:
   avant: '\ind — Canteen station de Raincheval :'
   apres: '\ind — Canteen, station de Raincheval :'
   justification: 'Virgule nette et isolée sur la ligne de base entre « Canteen » et « station » (placée sous un \blanc{2} et exactement au-dessus de l''espace blanc séparant « Cananda » et « In » à la l. 20, sans aucune interférence des lignes voisines ; vérifié dans /tmp/hc_bands/z_rem01_c043.jpg), identique à la l. 16 (« la canteen, station de Raincheval »). Adapter le lemme d''apparat de la l. 19 (« Canteen station » → « Canteen », note : « cantine »).'
+collation_2026_12:
+- ligne: 5
+  avant: les parcs du
+  apres: les parc du
+  justification: Sur les zooms brut et rehaussé, après « les » (« l » bouclé + « e » + « s »), le mot se lit sans ambiguïté « p » (jambage long + panse), « a » (ovale fermé), « r » (pointe), « c » (croissant ouvert arrêté net sur la ligne de base, identique au « c » initial de « château » sur la même ligne et au « c » de « planches » dessous) ; le papier à droite du « c » est entièrement vierge de tout « s » final.
+- ligne: 5
+  avant: du chateau –
+  apres: du château –
+  justification: 'Sur les zooms brut et rehaussé, au-dessus de « château » (un seul « t », aucun « i », aucun « é »), deux traits supérieurs entièrement séparés sont tracés : (1) un accent circonflexe incurvé au-dessus de « a » venant toucher le flanc gauche de la haste du « t » sans la traverser, et (2) une barre droite de « t » totalement détachée à droite du « t » au-dessus de « -eau ». Ductus identique à « château » en 044 l. 10 et 047 l. 9.'
+- ligne: 14
+  avant: de fin ete &
+  apres: de fin eté &
+  justification: 'Sur les zooms brut et rehaussé, « e-t-e » (un seul « t », aucun « i ») porte exactement deux marques supérieures distinctes : (1) une fourche en U/Y au sommet gauche de la haste du « t », qui correspond au ductus usuel de la barre de « t » crochue chez Combes même en l''absence de tout accent initial (cf. « devant » 049 l. 16, « nuit » et « etoilee » 049 l. 20), ce qui empêche de valider un accent aigu sur le premier « e » ; et (2) un trait entièrement détaché après le second « e » (entre « e » et « & »), concave vers le haut à tête gauche appuyée, de forme identique aux accents de la page (« à » l. 4) et à l''accent final de « été » en 046 l. 10. La barre du « t » étant déjà assurée par le crochet en tête du « t » (jamais doublé d''une seconde barre chez Combes), le trait final détaché atteste avec certitude l''accent aigu final (« eté »), tandis que l''accent initial reste non prouvé.'
+- ligne: 19
+  avant: '\ind — Canteen, station de Raincheval :'
+  apres: '\ind — Canteen station de Raincheval :'
+  justification: 'Contre-vérification de collation_2026_11 sur les zooms brut et rehaussé confrontés à la l. 16 : à la l. 16, une virgule verticale basse est nettement détachée avant l''attaque du « s » de « station » ; à la l. 19, l''espace entre le « n » plongeant de « Canteen » et « station » est totalement vierge de virgule — seule la haste du « d » de « Cananda » (l. 20) monte par-dessous, et le trait oblique à droite est le délié d''attaque continu montant au sommet du « s » initial de « station ». Erreur avérée de collation_2026_11.'

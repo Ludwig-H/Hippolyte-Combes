@@ -192,3 +192,16 @@ collation_2026_11:
   avant: Après-midi,
   apres: Apres-midi,
   justification: aucun accent grave tracé au-dessus de « Apres-midi »
+collation_2026_12:
+- ligne: 2
+  avant: 8^{H} m.
+  apres: 8^{H} m
+  justification: 'Zooms 3x-4x natif et contrasté (zoom HD) : la 3e arche du « m » se prolonge en délié plongeant continu vers le bas-droit ; le papier à droite de la lettre (jusqu''à « Bien ») est totalement vierge, sans aucun point abréviatif à l''encre violette (le minuscule grain grisâtre au sommet de la 3e arche n''est pas de l''encre et ne peut être un point abréviatif).'
+- ligne: 3
+  avant: pensé très vivement
+  apres: pensé tres vivement
+  justification: 'Zoom natif et contrasté (zoom HD) : l''espace au-dessus de « tres » (tracé réduit en « hu ») et jusqu''à « vivement » sous « 8^{H} » est entièrement vierge, sans aucun accent grave, en net contraste avec l''accent aigu franc sur « pensé » juste à gauche et l''accent grave appuyé de « très » à la l. 12.'
+- ligne: 12
+  avant: entoure église très
+  apres: entoure eglise très
+  justification: 'Zooms 3x-4x natif et contrasté (zoom HD) : le « e » initial et la panse en « u » du « g » sont tracés à plume presque sèche (comme la fin d''« entoure » juste avant), puis Combes retrempe sa plume sur le trait descendant du « g » pour écrire « glise » à l''encre pleine. Le fin trait pâle montant entre « e » et la hampe encrée du « g » est la paroi droite continue de la panse à sec du « g », nullement un accent aigu détaché (toujours incliné en « \ » chez Combes). L''interligne au-dessus de « e-g » est vierge.'

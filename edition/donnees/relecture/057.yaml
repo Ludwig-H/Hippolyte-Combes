@@ -226,3 +226,40 @@ collation_2026_11:
   avant: gd ami
   apres: g^{d} ami
   justification: d final suscrit
+collation_2026_12:
+- ligne: 4
+  avant: pour cette amie, attachemt profond.. –
+  apres: pour cette amie, attachemt profond. –
+  justification: 'Zooms natif et contrasté : après le « d » de « profond », il n''existe en tout que deux marques d''encre violette — un unique point « . » suivi d''un tiret court « – » — puis du papier vierge. Aucun second point.'
+- ligne: 7
+  avant: av Margte.. –
+  apres: av Margte ...
+  justification: 'Zooms natif et contrasté ×4 : après « Margte », trois points de suspension alignés le long de la ligne de base légèrement ascendante — un point net, un minuscule point plat en position médiane (nettement plus petit qu''un tiret) et un troisième point parfaitement rond situé sous la virgule de « salon, » l. 6 (aucun tiret final « – », ce qui réfute « .. – » ; espacement « ... » conforme aux cl. 29 et 65).'
+- ligne: 11
+  avant: presque 1 echelle. Là-haut,
+  apres: presque 1 echelle Là-haut,
+  justification: 'Zooms natif et contrasté : entre le délié final légèrement relevé du « e » de « echelle » et le « L » de « Là-haut », le papier est totalement blanc, sans aucun point.'
+- ligne: 11
+  avant: raide & très etroit,
+  apres: raide & très étroit,
+  justification: 'Zooms natif et contrasté : sur le flanc supérieur gauche de la hampe du premier « t » (0,5 lettre à droite du « e »), un net crochet diacritique concave vers le haut forme une fourche en « Y », distincte de la barre de « t » séparée à droite au-dessus de « r-o » et du point du « i » (aucun jambage ne descend de « au » l. 10 au-dessus ; absent du second « t » de « étroit »). Erreur avérée de collation_2026_11. (Sous-chaîne bornée à « raide & très etroit, » pour ne pas chevaucher batch_10_22.)'
+- ligne: 14
+  avant: clochers de villages, à l'horizon – — Ciel tout
+  apres: clochers de village, à l'horizon – — Ciel tout
+  justification: 'Zooms natif et contrasté : « village » s''achève par « g-e » suivi d''un délié horizontal sec sans aucun « s » lié (contrairement aux « -s » liés de « clochers », « nuages », « noirs » aux l. 14-15), puis d''un large blanc. Entre « village » et « à », il n''existe qu''un UNIQUE trait vertical détaché (trois fois plus proche de « à » que de « village », identique aux virgules verticales des l. 3, 6, 11 et 22). La leçon « villages, » de collation_2026_11 compte indûment deux fois cet unique trait (comme « -s » et comme virgule).'
+- ligne: 21
+  avant: \inc{Venus} devant caveau des P.P. Jésuites & celui du
+  apres: \inc{Venus} devant caveau des PP. Jésuites & celui du
+  justification: 'Zooms natif et contrasté : les deux « P » majuscules sont immédiatement contigus sur fond blanc totalement vierge, sans aucun point médian ; un seul point rond appuyé suit le second « P » (« PP. »).'
+- ligne: 23
+  avant: de notre g^{d} ami
+  apres: de notre gd ami
+  justification: 'Zooms natif et contrasté : la base du « d » repose strictement sur la ligne de base (même au niveau ou légèrement plus bas que la panse du « g », dans l''alignement exact de « notre » et « ami »), sans aucune surélévation ; identique à « gd » au cl. 054 l. 7. Erreur avérée de collation_2026_11.'
+- ligne: 23
+  avant: profondt émus
+  apres: profondt emus
+  justification: 'Zooms natif et contrasté : « e-m-u-s » ; tout l''interligne au-dessus du mot jusqu''à « Marie-Antoine » (l. 22) est totalement vierge d''encre, sans aucun accent aigu ni crochet sur la lettre suivante. (Sous-chaîne bornée à « profondt émus » pour ne pas chevaucher batch_10_27 sur la même ligne.)'
+- ligne: 26
+  avant: \ind horizon nuageux
+  apres: \ind horizon nuagx
+  justification: 'Zooms natif et contrasté : « n-u-a-g » est immédiatement suivi d''un grand « x » croisé qui coupe le filet de séparation, sans aucune lettre « -eu- » intermédiaire ; abréviation identique à « nuagx. » au cl. 056 l. 2.'

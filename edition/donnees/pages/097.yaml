@@ -8,17 +8,17 @@ transcription: |
   \sl{Ven– 10} Très belle journée. Chaud \hfill \sl{Novembre 1916}
   soleil. Enfin!
   \ind matinée, au bureau, en l'absence du Lt Curtis
-  & du clerk. Lu, ecrit, reflechi, devant bon feu.
+  & du clerk. Lu, ecrit reflechi, devant bon feu
   Impression toute nouvelle —
   \ind Tout l'après-midi, courses en auto : Raincheval
   et Léalvillers. Pu regarder à loisir campagne
   ensoleillée – et remarqué \inc{le} – détails du paysage \trait
-  Nuit ext^{t} belle, ciel éclairé par pleine lune \trait
+  Nuit ext^{t} belle, ciel eclairé par pleine lune \trait
   \blanc{3}
   \filet
   \sl{Sam. 11}– matin, dû me rendre à Varennes pour
   1 question de paille à acheter. Aller & retour à pied –
-  Pour trouver, \add{\inc{Venu voir}} Batt^{t} F.A–, B Battery, marché
+  Pour trouver, \add{\inc{Venu voir}} Bat^{t} F.A–, B Battery, \inc{marched}
   terrain mou, vrai cloaque où les pieds
   enfoncaient et se collaient. Affreux
   Interprète de cette unité, M. \inc{Sorgues}, prof
@@ -41,13 +41,17 @@ apparat:
   type: ajout
   note: 'ajouté dans l''interligne, sous « Pour trouver », non biffé ; lecture incertaine ; autre lecture : Venir voir'
 - ligne: 12
-  lemme: Batt^{t} F.A–
+  lemme: Bat^{t} F.A–
   type: abreviation
   note: 'Battery, Field Artillery : batterie d''artillerie de campagne'
 - ligne: 12
   lemme: B Battery
   type: emprunt
   note: batterie B
+- ligne: 12
+  lemme: \inc{marched}
+  type: lecture
+  note: 'lecture incertaine ; emprunt ou lapsus anglais (marched) ; autre lecture : marché'
 - ligne: 15
   lemme: \inc{Sorgues}
   type: lecture

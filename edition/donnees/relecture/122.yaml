@@ -224,3 +224,16 @@ collation_2026_11:
   avant: 6^{h},
   apres: 6^{H},
   justification: H majuscule suscrit
+collation_2026_12:
+- ligne: 9
+  avant: \crochet{1}— Mandat-poste à Imbert, opticien,
+  apres: \ind [ — Mandat-poste à Imbert, opticien,
+  justification: 'Zooms HD brut et contrasté [0.00, 0.25, 0.35, 0.44] : le crochet ouvrant « [ » a strictement la hauteur d''une seule ligne (son pied inférieur horizontal s''arrête nettement au-dessus de « Paris » à la l. 10), s''aligne sur le retrait d''alinéa de « Temps » (l. 8, \ind) et est suivi d''un espace avant « — Mandat-poste ». Conforme à BALISAGE.md § 5 et à l''usage de 127.yaml (\ind [ — ...).'
+- ligne: 10
+  avant: Paris, pour réparat^{on} pince-nez et pour
+  apres: Paris, pour réparatn pince-nez et pour
+  justification: 'Zooms HD [0.22, 0.31, 0.62, 0.44] et serré [0.32, 0.34, 0.51, 0.41] : après r-é-p-a-r-a-t, la finale repose exactement sur la ligne de base (aucune surélévation, sa queue plonge même sous la ligne) et compte deux sommets (1er pic + creux + 2e arche plongeante), soit un seul n final (cf. « n » de « pince-nez » juste à droite et « mon » l. 5, sans le o de « mon »). La suscription ^{on} de collation_2026_11 est fautive.'
+- ligne: 22
+  avant: Raincheval, Beauquesne, où déjeuné au
+  apres: Raincheval, Beauquesne, où dejeuné au
+  justification: 'Zooms HD [0.55, 0.78, 0.94, 0.93] et comparatif [0.05, 0.77, 0.98, 0.92] + [0.10, 0.54, 0.90, 0.68] : (1) le premier e est indubitablement sans accent — au-dessus de d-e monte seulement la hampe du d vers « Louvencourt », et le seul point rond au-dessus de j-e est le point du j (identique à « jour » l. 14) ; l''ajout de collation_2026_11 est donc erroné. (2) En revanche, le retrait du second accent (-é -> -e) est réfuté : contrairement à l''affirmation du premier lecteur, un arc courbé « ( » bien encré figure immédiatement en haut à droite de la grande boucle du e final, au-dessus de la ligne de base de la l. 21 entre « Louvencourt » et « St-Léger », exactement dans la forme et la position des accents aigus finaux de « diné » (l. 15) et « neigé » (l. 16) (les virgules après « Raincheval, » et « Beauquesne, » étant droites et posées sur la ligne de base). Ne retenir que « dejeuné ».'

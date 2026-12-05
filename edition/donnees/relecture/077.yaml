@@ -90,3 +90,12 @@ collation_2026_11:
   avant: penetrant
   apres: pénétrant
   justification: deux accents aigus tracés sur « pénétrant »
+collation_2026_12:
+- ligne: 7
+  avant: Tte la nuit, plu averse — Froid pénétrant \trait
+  apres: Tte la nuit, plu averse Froid pénétrant \trait
+  justification: 'Confirmé sur zoom HD natif et contrasté [0.26 0.34 0.98 0.52] / [0.36 0.40 0.66 0.49] : aucun tiret détaché entre « averse » et « Froid » ; l''« e » final d''« averse » se prolonge seulement par un fin délié naturel courbe sans levée de plume (~4–5 % de largeur), identique au délié final de « fauteuil-toile » juste au-dessus (l. 6, non balisé). Conformément au Guide paléographique § 4 (délié final sans levée de plume ≠ tiret), le tiret cadratin est à supprimer.'
+- ligne: 8
+  avant: Aucun confort —
+  apres: Aucun confort –
+  justification: 'Confirmé sur zoom HD natif et contrasté [0.00 0.46 0.48 0.59] : le tiret détaché après « confort » est très court (~2 % de la largeur de page, de la largeur d''une seule lettre et plus bref que la barre du « t » de « confort »), exactement du calibre des tirets demi-cadratins « – » en fin de phrase dans cette même séquence (076 l. 11 « 10^{H} m – », 078 l. 4 « nuit très froide – ») et deux fois plus court que le vrai tiret cadratin de 078 l. 3 (« cooks. — Allongé »).'

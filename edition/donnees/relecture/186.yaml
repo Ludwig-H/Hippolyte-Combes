@@ -167,3 +167,8 @@ collation_2026_11:
   avant: lune superbe
   apres: Lune superbe
   justification: L majuscule à « Lune »
+collation_2026_12:
+- ligne: 1
+  avant: \sl{Avril 1917} —
+  apres: — Avril \sl{1917} —
+  justification: 'Confirmé aux zooms natif et contrasté ×2 : 1° un long tiret horizontal droit et appuyé précède « Avril » à gauche du « A » (effleurant le pied de la boucle du « A », lettre qui ne comporte jamais une telle attaque horizontale sur les cl. 175–185), en pendant exact du tiret fermant « — » après « 1917 » (même encadrement « — Avril 1917 — » qu''aux cl. 179–181 et 184–185, cf. en particulier cl. 185 l. 1) ; 2° le soulignement proprement dit laisse « Avr » entièrement vierge, ne commence que sous « i/l » et court sous tout « 1917 » jusqu''au pied du « 7 », étendue strictement identique à « — Avril \sl{1917} — » au cl. 181 l. 1 et au cl. 182 l. 2.'

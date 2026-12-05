@@ -230,3 +230,16 @@ collation_2026_11:
   avant: 'Neuilly : Tuileries – Porte-Maillot.'
   apres: Neuilly. Tuileries – Porte-Maillot.
   justification: Un unique point rond à l'encre violette est posé sur la ligne de base à droite de « Neuilly » (exactement du même niveau et du même calibre que le point final de « Porte-Maillot. »), surmonté d'un espace entièrement vierge dépourvu de point supérieur de deux-points (la minuscule moucheture grise visible plus à gauche près du « y » appartient au grain du papier).
+collation_2026_12:
+- ligne: 7
+  avant: Bd Alsace-Lorraine. Aucune place
+  apres: Bd Alsace-Lorraine. aucune place
+  justification: 'Confirmé sur zoom 2× natif et contrasté (zoom HD) : l''initiale d''« aucune » est un simple « a » minuscule ovale strictement à hauteur d''œil, identique au « a » de « l''abri » (l. 6 juste au-dessus) et de « place », sans aucun trait ni agrandissement de « A » majuscule (comparer le « A » pointu de « Y.M.C.A. » immédiatement au-dessous à la l. 8). Conforme au guide § 5.'
+- ligne: 8
+  avant: Entré à la Y.M.C.A. Hut, à cote gare
+  apres: Entré à la Y.M.C.A. Hut, à coté gare
+  justification: 'Confirmé sur zoom 2× et ultra-zoom 3× natif et contrasté (zoom HD et u_130_cote_raw) : aucun circonflexe sur le « o » (le jambage montant sur le « t » est bien le « b » de « déambulé » l. 9, non le « p » de « place ») ; le « t » porte son petit crochet-barre en haut à gauche ; et immédiatement au-dessus du « e » final apparaît un fin mais net croissant courbe « ( » en pleine encre violette du recto, descendant depuis le bord inférieur du délié horizontal continu de « place » (l. 7, qui se poursuit nettement plus à droite) jusqu''à l''intervalle devant « gare ». Géométriquement étranger à « place », « gare » et « déambulé », ce croissant reproduit exactement l''accent aigu final de Combes (cf. « déambulé » juste en dessous et « coté » 128 l. 10). Collation_2026_11 avait manqué ce trait ; l''ultra-zoom 3× lève l''hésitation.'
+- ligne: 23
+  avant: Maison luxueuse. Au 4^{me} etage, à g.
+  apres: Maison luxueuse. Au 4^{me} étage, à g.
+  justification: 'Confirmé sur zoom 2× natif et contrasté (zoom HD) et par paire minimale avec « Par métro » (cl. 131 l. 10, ctrl_131_metro) : dans un interligne entièrement vierge, pour un mot sans « i » ni « j », deux diacritiques distincts en pleine encre violette sont tracés : 1° un court crochet courbe « ( » appuyé sur le flanc supérieur gauche de la haste du « t » (accent aigu du « é », décalé de ~0,5 lettre) ; 2° une barre horizontale amorcée en crochet « ╰─ » décalée à droite au-dessus de « g-e » (barre du « t », tracé rigoureusement jumeau de la barre du « t » décalée sur le « o » dans « métro » 131 l. 10).'

@@ -118,3 +118,16 @@ collation_2026_11:
   avant: fondrière.
   apres: fondrière,
   justification: virgule finale après « fondrière », non point
+collation_2026_12:
+- ligne: 1
+  avant: \sl{Oct /16}
+  apres: \sl{Oct. /16}
+  justification: 'Zoom 4× natif et zoom 2× contrasté sur « Oct. /16 », confrontés à « oct. /16 » aux cl. 084 l. 1 et 086 l. 1 : sur la ligne de base, juste sous la pointe de la barre du « t » et immédiatement à gauche du pied de la barre oblique « / » (qui descend plus bas et en est séparée par une encoche blanche nette), se trouve un point abréviatif en coin d''encre violette soutenue, identique par la forme et le placement au point d''« oct. /16 » au cl. 086 l. 1. Point abréviatif indubitable.'
+- ligne: 8
+  avant: 'mission F^{se} :'
+  apres: 'mission Fr^{se} :'
+  justification: 'Zooms 2× natif et contrasté sur « Fr^{se} », confrontés à « Fils » (087 l. 9), « Feuilles » (089 l. 17), « M. F^{se} » (105 l. 10) et « fr^{se} » (045 l. 4) : aucun F majuscule d''Hippolyte Combes ne comporte de second jambage descendant. Ici, la barre médiane du F forme l''épaule horizontale d''un « r » minuscule complet qui redescend en plein jusqu''à la ligne de base et se relève en crochet vers la droite (tracé identique au « r » de « fr^{se} » en 045 l. 4), devant la finale suscrite « ^{se} ». Lecture « Fr^{se} » indubitable (déjà mentionnée en alternative dans relecture/085.yaml) ; penser à synchroniser le lemme d''apparat de la l. 8 (`F^{se}` -> `Fr^{se}`).'
+- ligne: 17
+  avant: fondrière, On patauge ds la boue.
+  apres: fondrière. On patauge ds la boue.
+  justification: 'Zooms 2× natif et contrasté sur « fondrière. On » et « Liberté » (l. 18) : sur-correction avérée de collation_2026_11. Après « fondrière », on observe un point rond appuyé sur la ligne de base (identique au point d''« entière. » l. 18, alors que la virgule authentique après « chambrette , » l. 19 est un long trait vertical), nettement séparé par un interstice blanc du sommet de la hampe du « t » de « Liberté » juste au-dessous ; en outre « On » commence par une majuscule. Lecture « fondrière. » indubitable.'

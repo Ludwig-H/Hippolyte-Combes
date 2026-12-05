@@ -200,3 +200,36 @@ collation_2026_11:
   avant: funebre
   apres: funèbre
   justification: accent grave tracé sur « funèbre »
+collation_2026_12:
+- ligne: 2
+  avant: \ind Gelé nuit, mais bp moins fort
+  apres: \ind gelé nuit, mais bp moins fort
+  justification: Sur le zoom HD natif, le « g » initial de « gelé » est une minuscule (petite coupe ouverte nettement plus basse que le « l », suivie d'un jambage droit descendant), strictement identique au « g » minuscule de « gelé » au cl. 155 l. 2 et bien distinct du grand « G » majuscule à boucle supérieure haute de « Gelé » au cl. 151 l. 17.
+- ligne: 8
+  avant: Et ces villages m'ont paru bien vides & tristes.
+  apres: Et ces villages m'ont paru bien vide & triste.
+  justification: 'Sur les zooms HD natifs, aucun « -s » final n''est tracé à ces deux mots : « vide » s''achève après la haste du « d » par une seule boucle de « e » à délié plat (identique à « rapide » l. 17 et « froide » cl. 151 l. 17 / 154 l. 3) ; « triste » ne comporte après la hampe du second « t » qu''un unique tracé courbe de « e » ouvert suivi d''un blanc puis du point. Normalisation grammaticale de collation_2026_11 confirmée.'
+- ligne: 9
+  avant: Des champs couverts de neige,
+  apres: Des champs \add{encore} couverts de neige,
+  justification: Sur les zooms HD, l'ajout interlinéaire « encore » est écrit en x ≈ 0,43–0,51, exactement sous l'intervalle entre « champs » et « couverts » (l. 9), très à droite de « buée grise. » (l. 10, x ≈ 0,03–0,27), où il s'insère syntaxiquement. (Sous-chaîne minimale retenue pour rester orthogonale à batch_26_16 sur « s'élevait ».)
+- ligne: 9
+  avant: s'élevait
+  apres: s'elevait
+  justification: Sur les zooms HD natif et contrasté, l'interligne au-dessus du premier « e » et du « l » de « s'elevait » est totalement vierge ; seuls figurent l'apostrophe droite entre « s » et « e » et le point du « i » près du sommet du « t ».
+- ligne: 10
+  avant: \add{encore} buée grise.
+  apres: buée grise.
+  justification: 'Corollaire confirmé de batch_26_15 : aucun ajout n''apparaît devant « buée grise. » en début de l. 10 ; le mot « encore » figure bien plus à droite sous « champs couverts » (l. 9).'
+- ligne: 11
+  avant: \ind En approchant de Herissart, & nombreux
+  apres: \ind En approchant de Herissart, \inc{d.} nombreux
+  justification: 'Erreur manifeste de collation_2026_11 confirmée au zoom HD natif par comparaison avec les « & » certains de la page : tous les « & » sont des fourches ouvertes en « y » descendant sous la ligne sans point, alors qu''ici le tracé comporte une panse fermée sur la ligne et une haute boucle montante fermée vers la droite (ductus exact du « d » cursif, cf. « ds » l. 7, « de » l. 9 et 17), suivie d''un point rond net à l''encre violette à mi-hauteur. L''incertitude \inc{d.} (avec note d''apparat obligatoire) est pleinement justifiée.'
+- ligne: 14
+  avant: \ind après-midi, liberté
+  apres: \ind après-midi, liberté.
+  justification: Sur les zooms HD natif et contrasté, un point rond net à l'encre violette est posé à hauteur de ligne juste après « liberté » (bien distinct de l'accent aigu en crochet au-dessus du « é » ; « chambrette » immédiatement au-dessous ne contient aucun « i » ni « j »).
+- ligne: 17
+  avant: Dégel très rapide. Croûtes de glace tombant
+  apres: Dégel très rapide. Croutes de glace tombant
+  justification: 'Sur le zoom ultra-serré natif, seule la suppression du circonflexe est confirmée : (1) l''interligne au-dessus de « r-o-u » est entièrement vierge et l''unique trait supérieur, amorcé en crochet à droite de la hampe du « t », est la barre horizontale déportée du « t » ; (2) en revanche, la suppression du « -s » final est RÉFUTÉE : après la hampe du « t », deux lettres distinctes se détachent clairement sous la barre du « t » — une coupe de « e » suivie d''un second jambage descendant net terminé par un petit crochet remontant (« s »), groupe « -es » deux fois plus large que le « -e » final de « triste » (l. 8) ou « rapide » (l. 17). La lecture exacte est donc « Croutes ».'

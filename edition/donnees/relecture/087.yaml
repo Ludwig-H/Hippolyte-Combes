@@ -220,3 +220,16 @@ collation_2026_11:
   avant: apres-midi,
   apres: après midi,
   justification: accent grave sur « après » et absence de trait d'union
+collation_2026_12:
+- ligne: 5
+  avant: enfonce partout –
+  apres: enfonce \ill –
+  justification: 'Zoom 4× natif et contrasté sur le mot après « enfonce », confronté à « Partout » (cl. 092 l. 5) et à « désespérant(e) » (cl. 103 l. 5, 146 l. 10) : la lecture « partout » est paléographiquement impossible. Le tracé montre nettement : (1) « d » (panse ovale fermée + hampe droite penchée, identique au « d » de « midi » au-dessous), (2) petite boucle « e », (3) lettre à tête ouverte en V et court jambage descendant vers la gauche, (4) deux minimes ouvertes (« u »/« a »/« es »), (5) panse fermée suivie d''un très long jambage droit descendant sans boucle (« p »/« q »/« g »), (6) crochet « r » (ou « s »/« e »), (7) « t » barré surélevé (« ^{t} »). Aucune lecture assurée ne s''impose (l''hypothèse « désespérément » contracté reste non attestée ailleurs et la lettre 3 a une tête en V ouvert distincte du « s » de « désespérant »). Le remplacement de la fausse lecture « partout » par « \ill » accompagné d''une note d''apparat lettre à lettre est indubitable.'
+- ligne: 9
+  avant: \ind Fils ainé de M. Duchateau, m^{al} logis
+  apres: \ind Fils ainé de M. Duchateau, ma^{l} logis
+  justification: 'Zooms 2× natif et contrasté sur « ma^{l} logis » : correction partielle avérée de collation_2026_11 (« mal » -> « m^{al} »). Le « a » lié au troisième jambage du « m » repose pleinement sur la ligne de base (aligné sur « Duchateau, » et « logis ») ; seul le « l » final, détaché après un petit blanc, est nettement suscrit (son pied s''arrête à hauteur du sommet du « a », un œil entier au-dessus du pied du « l » de « logis » juste à droite). Graphie exacte : « ma^{l} ».'
+- ligne: 17
+  avant: \ind[2] après midi, durant 3 h. pluie
+  apres: \ind[2] apres midi, durant 3 h. pluie
+  justification: 'Zooms 2× natif et contrasté sur les l. 16–18 : sur-correction avérée de collation_2026_11. Le trait horizontal court et épais visible au-dessus d''« apres » est sans équivoque le tiret « – » de la l. 16 (« 30 L – Matin »), exactement aligné sur la ligne de base de la l. 16 à mi-chemin entre « L » et « Matin » (et déjà transcrit à la l. 16). L''espace sous ce tiret, au-dessus de « a-p-r-e-s », est intégralement blanc — à l''opposé de « j-après » juste au-dessous à la l. 18, qui porte un vrai trait d''accent grave au-dessus du « s ». Graphie exacte : « apres midi ».'

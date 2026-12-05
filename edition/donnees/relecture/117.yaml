@@ -241,3 +241,12 @@ collation_2026_11:
   avant: '\crochet{2}— Dépenses mess : 45^{f} + 10^{f} + 1^{f} + 22 fr —'
   apres: '\crochet{2}— Depenses mess : 45^{f} + 10^{f} + 1^{f} + 22 fr —'
   justification: Au zoom ×4 (/tmp/hc_bands/z_rem03_117_b.jpg), aucun accent aigu n'est tracé au-dessus de « D-e-p » dans « Depenses » (la virgule de « Soir, » à la l. 22 reste haute sur sa propre ligne, laissant le papier blanc au-dessus du premier « e »).
+collation_2026_12:
+- ligne: 21
+  avant: et n'ose plus me regarder en face \trait (\add{très} déprimé
+  apres: et n'ose plus me regarder en face (\add{très} déprimé
+  justification: 'Confirmé sur zoom natif et contrasté (0.55–1.00, 0.72–0.85) : après « f-a-c-e », seul un très bref délié filiforme pâle (~2–3 % de la largeur) prolonge le « e » sans levée de plume jusqu''au bord de la parenthèse ouvrante « ( », en milieu de ligne. Il ne s''agit ni d''un trait de remplissage de fin de ligne (\trait) ni d''un tiret détaché.'
+- ligne: 23
+  avant: + 22 fr —
+  apres: + 22 fr. —
+  justification: 'Confirmé sur zoom natif 2× et contrasté (0.65–1.00, 0.83–0.98) : à droite du « r » de « 22 fr » figure un point abréviatif appuyé à l''encre violette (petite goutte oblique), nettement séparé par du papier blanc de l''attaque gauche du tiret long « — » (légèrement plus bas), jumeau exact en forme, inclinaison et encre du point abréviatif de « = 88 fr. — » juste au-dessous à la l. 24.'

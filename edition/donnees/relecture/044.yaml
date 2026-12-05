@@ -151,3 +151,20 @@ collation_2026_11:
   avant: enormes
   apres: énormes
   justification: accent aigu tracé sur l'initiale de « énormes »
+collation_2026_12:
+- ligne: 1
+  avant: \sl{17 Dim.} \hfill \sl{Sept^{bre} 1916}
+  apres: \sl{17 Dim.} \hfill Sept^{bre} \sl{1916}
+  justification: Sur les zooms brut et rehaussé, le trait horizontal de soulignement ne débute qu'à droite de « Sept^{bre} » (sous l'intervalle blanc précédant « 1916 », en coupant le haut de « départ » l. 2) et ne couvre que le millésime « 1916 ». Conforme à la règle du guide paléographique (§ 3).
+- ligne: 4
+  avant: conduire wagon Champ de trefle rouge
+  apres: conduire wagon Champ où trefle rouge
+  justification: Sur les zooms brut et rehaussé, le mot entre « Champ » et « trefle » ne présente aucune haste de « d » (le jambage à sa gauche appartient clairement au « f » de « forage » l. 3, détaché dans le blanc ; tous les « d » de la page ont une haute haste rejetée en arrière). On lit distinctement un « o » étroit ouvert en tête + « u » en cuvette surmonté à droite d'une barre horizontale appuyée (accent grave déporté, excluant « de »), tracé rigoureusement superposable au « où » du cl. 045 l. 10.
+- ligne: 10
+  avant: chateau. Ombre fraiche & delicieuse.
+  apres: château. Ombre fraiche & delicieuse.
+  justification: 'Sur les zooms brut et rehaussé, « château. » (un seul « t », aucun « i ») porte deux traits supérieurs entièrement séparés : (1) un accent circonflexe incurvé au-dessus de « a » venant toucher le côté gauche de la haste du « t » sans la traverser, et (2) une barre horizontale droite de « t » totalement détachée à droite au-dessus de « -eau ». Tracé identique à 043 l. 5 et 047 l. 9.'
+- ligne: 19
+  avant: '\ind — Washing : 1 \inc{f} —'
+  apres: '\ind — Washing : 1^{\inc{f}} —'
+  justification: Sur les zooms brut et rehaussé, la ligne de base entre « 1 » et « — » est entièrement vierge ; la boucle pâle à l'encre sèche (même encre sèche gris-violet que le « 1 » et le tiret « — ») qui fonde « \inc{f} » commence au niveau du sommet du « 1 » et se déploie entièrement en position suscrit au-dessus et à droite du chiffre. Syntaxe « 1^{\inc{f}} » vérifiée valide dans balisage.py.

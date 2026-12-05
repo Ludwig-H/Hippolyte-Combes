@@ -202,3 +202,20 @@ collation_2026_11:
   avant: — Lunch 1^{f}90
   apres: '— Lunch : 1^{f} 50'
   justification: deux-points après « Lunch » et chiffre « 50 » (à tête plate de 5), non « 90 »
+collation_2026_12:
+- ligne: 1
+  avant: 13 \sl{Sam.} \hfill \sl{Janv. 17}
+  apres: \sl{13 Sam}. \hfill \sl{Janv. 17}
+  justification: 'Zooms HD brut et contrasté [0.00, 0.00, 0.38, 0.11] : le trait horizontal de soulignement démarre nettement sous le bord gauche du chiffre « 1 » de « 13 », court de façon continue sous « 13 Sam » et s''arrête nettement avant le gros point final « . » placé plus à droite. La restriction de collation_2026_11 à « Sam. » seul est réfutée.'
+- ligne: 8
+  avant: 14 D. – Neige tombée à gros flocons durant
+  apres: 14 D. Neige tombée à gros flocons durant
+  justification: 'Zooms HD brut et contrasté [0.00, 0.29, 0.38, 0.42] : après « 14 D » figure un unique point abréviatif appuyé « . », suivi d''un blanc totalement vierge jusqu''au N de « Neige » ; aucun tiret « – » n''existe (la barre horizontale plus bas appartient au t de « matinée » l. 9).'
+- ligne: 10
+  avant: blanche. Branches ext^{t} jolies avec \inc{ce} léger
+  apres: blanche. Branches ext^{t} jolies avec \inc{ce} leger
+  justification: 'Zooms HD brut et contrasté [0.74, 0.36, 1.00, 0.52] : toute la zone au-dessus de l-e-g-e-r (entre « couche » l. 9 et « leger » l. 10) est entièrement vierge d''encre ; aucun accent aigu n''est tracé ni sur le e ni déporté à droite. Normalisation erronée de collation_2026_11.'
+- ligne: 22
+  avant: '\equerre{2}— 2 douz. c^{tes} p^{les} : \inc{1^{f}} — \hfill — Lunch : 1^{f} 50'
+  apres: '\equerre{2}— 2 douz. c^{tes} p^{les} : \inc{1^{f}} — \hfill — Lunch : 1^{f} \inc{50}'
+  justification: 'Zooms HD [0.68, 0.84, 1.00, 0.99] et 4x ultra-serré [0.86, 0.88, 1.00, 0.96] + comparaisons avec « 15 » (123 l. 14) et « 19 » (122 l. 11) : sous la barre du f suscrit, le chiffre des dizaines montre une boucle supérieure fermée (avec œil blanc) prolongée par une haste verticale droite sans la panse ouverte vers la gauche des 5 usuels de Combes. L''ambiguïté entre « 50 » et « 90 » (voire « 40 ») est réelle et justifie la balise \inc{50} avec note d''apparat.'

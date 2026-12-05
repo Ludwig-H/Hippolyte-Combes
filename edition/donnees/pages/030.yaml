@@ -9,7 +9,7 @@ transcription: |
   \ind Aujd'hui encore, giboulées & eclairci —
   Cme au mois de mars
   Surtout matinée, très fortes ondées. Routes
-  detrempées, cloaques de boue. Impossible
+  détrempées, cloaques de boue. Impossible
   de faire longues promenades aux environs
   On ne sort que par necessite
   Matin & soir, dû aller champs pour \inc{green}
@@ -29,7 +29,7 @@ transcription: |
   \ind[2] Longues heures de mélancolie
   et d'ennui —
   Confirmations nouvelle (Roumanie déclare \inc{guerre}
-  comme \inc{soeur} neo-\inc{latine} \trait
+  \inc{comme soeur neo latine} \trait
 apparat:
 - ligne: 2
   lemme: Aujd'hui
@@ -44,7 +44,7 @@ apparat:
   type: lecture
   note: 'lecture d''après le sens ; autre lecture : g^{re}'
 - ligne: 24
-  lemme: comme \inc{soeur} neo-\inc{latine}
+  lemme: \inc{comme soeur neo latine}
   type: lecture
   note: 'lecture incertaine ; autre lecture : neo-lat.'
 historique: |

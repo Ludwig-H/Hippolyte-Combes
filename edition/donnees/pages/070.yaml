@@ -10,14 +10,14 @@ transcription: |
   couleur de plomb
   Après-midi, pénétré foret qui s'étend à 1
   faible distance de la route et parallel^{t} –
-  Sentiers encore boueux et jonché de feuilles \inc{rouillés}.
-  Feuillages epais & verts. Ds les taillis, enchevêtrt
+  Sentiers encore boueux et jonchés de feuilles \inc{roussies}.
+  Feuillages épais & verts. Ds les taillis, enchevêtrt
   d'arbustes & de lianes. Des troncs énormes
   \sur{\ill}{s'élèvent} très haut, arbres plusis fois
   séculaires. Resté lgs ds cet océan de
   verdure. Ecouté, ravi, le bruissement
   du vent à travers les branches
-  feuillues \trait
+  feuillues
   \ind Le soir, en revenant du mess,
   admiré ciel mervt eclairé par \add{pleine} lune.
   qq étoiles, cà et là Campagne curieuse
@@ -31,9 +31,9 @@ apparat:
   type: abreviation
   note: parallèlement
 - ligne: 6
-  lemme: \inc{rouillés}
+  lemme: \inc{roussies}
   type: lecture
-  note: 'lecture incertaine ; autres lectures : roussies, rousses'
+  note: 'lecture incertaine ; autres lectures : rouillées, rousses'
 - ligne: 7
   lemme: enchevêtrt
   type: abreviation

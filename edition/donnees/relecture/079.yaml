@@ -114,3 +114,8 @@ collation_2026_11:
   avant: gde artère
   apres: g^{de} artère
   justification: finale « de » suscrite
+collation_2026_12:
+- ligne: 7
+  avant: 'Albert, mission frse : 84 fr – —'
+  apres: '\ind[2] Albert, mission frse : 84 fr – —'
+  justification: 'Confirmé sur zoom HD pleine largeur [0.00 0.78 0.99 1.00] et gauche contrasté [0.00 0.80 0.45 1.00] : la l. 7 « Albert, mission frse : 84 fr – — » débute nettement en retrait à x ≈ 0,155, exactement alignée sous le « Albert » de la l. 6 à droite du trait vertical (x ≈ 0,14), laissant entièrement blanc l''espace sous « merc-18 ». Le retrait \ind[2] restitue fidèlement cet alignement.'

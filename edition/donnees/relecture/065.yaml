@@ -120,3 +120,8 @@ collation_2026_11:
   avant: '\add{Paris} Métro : 15c, 15 c'
   apres: '\add{Paris} Métro : 15c 15 c'
   justification: 'Papier entièrement vierge entre « 15c » et « 15 c » : aucune virgule n''est tracée sur le manuscrit (à la différence des virgules très nettes de la l. 8 juste au-dessous).'
+collation_2026_12:
+- ligne: 1
+  avant: Parti train 1^{H}15 s \inc{(} (espéré \add{il y \inc{en} 1} à 10^{H}5
+  apres: Parti train 1^{H}15 s \inc{(} (espere \add{il y \inc{en} 1} à 10^{H}5
+  justification: 'Zooms natif et contrasté : aucun accent aigu n''est tracé ni sur le premier « e » interne (papier totalement vierge au-dessus de « e-s-p-e-r ») ni sur le « e » final (l''espace supérieur est occupé par l''ajout « il y » dont le « y » descend entre « espere » et « à » ; le grain minuscule sous le « i » de « il » ne ressemble en rien aux accents nets de Combes). Les deux accents de « espéré » relèvent d''une normalisation sans appui sur l''image.'

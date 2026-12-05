@@ -6,7 +6,7 @@ lieux: Hérissart, Toutencourt, Buire-sur-l'Ancre, Albert, Millencourt, Contay, 
 titre: Canonnade vers Arras ; solde à Toutencourt ; moulin de Pierregot
 transcription: |
   21 \sl{Samedi}.
-  \ind Toute nuit, violente canonnade — \hfill \sl{Avril 1917} —
+  \ind Toute nuit, violente canonnade — \hfill Avril \sl{1917} —
   sud d'Arras.
   \ind Encore assz belle journée. Temps doux. ciel couvert
   matin, avant breakfast, venu à pied, en 40 m.,
@@ -16,7 +16,7 @@ transcription: |
   Contay. Cherché vainement paille à acheter \trait
   Après-midi, liberté entiere.
   \blanc{1}
-  \crochet{4}A Toutencourt : solde : 78^{f} 75 c
+  \crochet{4}A Toutencourt : solde : 78^{f} 75^{c}
   Fait porter d'Amiens, par B^{te} Denis :
   A. Martin : Promenade ds Amiens : 1^{f} 75
   et gde carte, \inc{avec} vue cath^{le} : 2 75 c
@@ -25,15 +25,15 @@ transcription: |
   \ind[3] Enfin, très belle journée. Soleil
   mais vent très froid.
   Matinée, course à Toutencourt, Molliens-au, Bois
-  et Pierregot. – Visité gd moulin, à vent route de Pierreg\inc{ot} \add{(très interessant)}
+  et Pierregot. – Visité gd moulin, à vent route de Pierreg\inc{ot} \add{(très interessant}
   Après-midi, liberte. Promenade agreable
-  sur la route d'\inc{Hessart}, anti-aircraft battery
-  Très pittoresques points de vue : lointains bleuatres,
+  sur la route d'\inc{Essart}, anti-aircraft battery
+  Très pittoresques points de vue : lointains bleuâtres,
   masses du bois rouilles –
   \blanc{1}
   Durant jour, et surtout tte la nuit, roulement
   ininterrompu violente canonnade vers le nord,
-  du coté d'Arras \trait
+  du côté d'Arras \trait
 apparat:
 - ligne: 5
   lemme: m.
@@ -68,9 +68,9 @@ apparat:
   type: lecture
   note: Pierregot ; fin du mot réduite à un trait
 - ligne: 21
-  lemme: d'\inc{Hessart}
+  lemme: d'\inc{Essart}
   type: lecture
-  note: lecture incertaine (Essart ? Esthart ?) ; Hérissart ?
+  note: lecture incertaine (Esthart ? Hessart ?) ; Hérissart ?
 - ligne: 21
   lemme: anti-aircraft battery
   type: emprunt
