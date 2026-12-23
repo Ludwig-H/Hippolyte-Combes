@@ -3,57 +3,68 @@ fichier: 20251126_103109.jpg
 date: Mardi 26 septembre 1916
 mois: Septembre 1916
 lieux: Le Bourget (Seine-Saint-Denis) ; Paris
-titre: Du Bourget à Orsay ; autorisation aux Invalides ; billet pour Toulouse
+titre: Du Bourget à la gare d'Orsay ; autorisation aux Invalides ; promenade dans Paris
 transcription: |
-  \sl{mardi 26} \hfill \sl{Sept^{r} 16}
+  \sl{Mardi 26} \hfill \sl{Sept^{re} /16}
   \ind Vers 6^{H} m., encore nuit, dû descendre gare
   du Bourget.
-  Suivi voies, \inc{j'que} bureau milit^{re}. Là
-  obtenu l'autorison de sortir et accompagne
+  \ind Suivi voies, j'aux bureau milit^{res}. Là
+  obtenu l'autoris^{n} de sortir et accompagné
   par un planton jà la porte
-  du Bourget, sortie de la rue de Flandre,
+  Au Bourget, ext^{té} de la rue de Flandre,
   pris tramway qui m'a conduit j-à gare
-  du Nord. De là, par métro, arrivé
-  à station Tuileries. \add{changé au Chatelet} Traversé jardin et
+  du Nord. De là, par métro, \add{changé au Châtelet} arrivé
+  à station Tuileries. Traversé jardin et
   Venu gare d'Orsay \trait
-  Me suis rendu à la place (hôtel.
-  des Invalides, pr demande autoris^{on} de
+  Me suis rendu à la place, hôtel
+  des Invalides, pr demander autoris^{n} de
   voyager à mes frais ds express Revenu
   gare et pu enfin prendre billet de 2e cl
   Toulouse \trait
   Puis descendu rue du Bac \trait
   Au Bon Marché
   Rue de Rennes
-  \ind Jardin du Luxemb \trait
+  \ind Jardin du Luxembg
   \ind Chz Colin
+lecture: |
+  = Mardi 26 septembre 1916
+  Vers 6 heures du matin, encore nuit, dû descendre à la gare du Bourget. Suivi les voies jusqu'aux bureaux militaires. Là, obtenu l'autorisation de sortir, et accompagné par un planton jusqu'à la porte.
+  Au Bourget, extrémité de la rue de Flandre, pris le tramway qui m'a conduit jusqu'à la gare du Nord. De là, par métro, changé au Châtelet, arrivé à la station Tuileries. Traversé le jardin et venu à la gare d'Orsay.
+  Me suis rendu à la Place, hôtel des Invalides, pour demander l'autorisation de voyager à mes frais dans l'express. Revenu à la gare et pu enfin prendre un billet de 2e classe pour Toulouse.
+  Puis descendu rue du Bac. Au Bon Marché. Rue de Rennes. Jardin du Luxembourg. Chez Colin.
 apparat:
 - ligne: 4
-  lemme: \inc{j'que}
-  type: lecture
-  note: 'jusque ; lecture incertaine ; autre lecture : j''ue'
-- ligne: 4
-  lemme: milit^{re}
-  type: abreviation
-  note: militaire
+  lemme: j'aux bureau milit^{res}
+  type: graphie
+  note: jusqu'aux bureaux militaires
 - ligne: 5
-  lemme: autorison
+  lemme: autoris^{n}
   type: abreviation
   note: autorisation
 - ligne: 6
-  lemme: jà
-  type: abreviation
-  note: jusqu'à
+  lemme: planton
+  type: autre
+  note: soldat de service
+- ligne: 7
+  lemme: ext^{té}
+  type: lecture
+  note: 'extrémité ; autre lecture : sortie'
+- ligne: 7
+  lemme: rue de Flandre
+  type: autre
+  note: sans doute la grand-rue du Bourget
+- ligne: 9
+  lemme: changé au Châtelet
+  type: ajout
+  note: ajouté sous la ligne ; début de « Châtelet » noirci par l'encre, non rayé
 - ligne: 15
-  lemme: 2e cl
-  type: abreviation
-  note: deuxième classe
-- ligne: 20
-  lemme: Luxemb
-  type: abreviation
-  note: Luxembourg
+  lemme: billet
+  type: autre
+  note: mot noirci par l'encre, non rayé
 historique: |
-  Le Bourget est l'une des deux gares régulatrices des armées françaises de la Somme (voir f.~26~r\textsuperscript{o}) : d'où le contrôle et le planton. Du Nord aux Tuileries, Hippolyte Combes prend les lignes~4 et~1 du métro. D'Orsay partent les trains de Toulouse par Limoges, Brive, Cahors et Montauban (Baedeker 1912, R.~39). La « place » est sans doute le commandement de la place de Paris, le gouvernement militaire siégeant aux Invalides (Baedeker 1913, p.~263--264). L'autorisation de voyager « à mes frais ds express » le dispensait vraisemblablement des trains de permissionnaires ; le règlement n'a pas été retrouvé. « Colin » est probablement la librairie Armand Colin, 103, boulevard Saint-Michel (Zyromski 1921, titre).
+  Le Bourget est, avec Creil, l'une des gares qui règlent les trains des armées françaises de la Somme (Lafon 1922, p.~99, 115) : d'où les bureaux militaires et le planton. De la gare d'Orsay partent les trains de Toulouse (Baedeker 1912, R.~39). « La place » est sans doute le commandement militaire de Paris, aux Invalides (Baedeker 1913, p.~263--264). L'express évitait vraisemblablement à Hippolyte le train de permissionnaires. « Colin » est probablement la librairie Armand Colin, boulevard Saint-Michel (Zyromski 1921, titre ; voir ses achats, f.~27~r\textsuperscript{o}).
 sources:
-- Baedeker, K., Paris and Environs, with Routes from London to Paris, 18e éd., Leipzig, Baedeker, 1913, p. 263-264.
+- Lafon, G., Les Chemins de fer français pendant la guerre, thèse de droit, Paris, A. Rousseau, 1922, p. 99, 115.
+- Baedeker, K., Paris and Environs, 18e éd., Leipzig, Baedeker, 1913, p. 263-264.
 - Baedeker, K., Le Sud-Ouest de la France, de la Loire à la frontière d'Espagne, Leipzig, Baedeker, 1912, route 39.
-- Zyromski, E., Maurice de Guérin, Paris, Librairie Armand Colin, 103, boulevard Saint-Michel, 1921, page de titre.
+- Zyromski, E., Maurice de Guérin, Paris, Armand Colin, 1921, page de titre.

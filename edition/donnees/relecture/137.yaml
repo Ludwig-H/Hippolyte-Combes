@@ -222,3 +222,49 @@ collation_2026_12:
   avant: conférence,
   apres: conference,
   justification: 'Ultra-zooms natif et contrasté (zoom HD) : l''examen précis des deux lignes montre que le mince trait vertical qui rejoint le sommet du « r » de « conference » prolonge vers le bas la queue du « s » long (« ſ ») de « Pfister » (l. 10), et ne ressemble en rien aux accents aigus obliques/en croissant de la page (cf. « archeveché » l. 11, « retrouvé » l. 6). Tout le reste de l''interligne au-dessus de « -erence » est vierge : aucun accent aigu n''est tracé.'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: 1^{er} \sl{Jeudi} \hfill \sl{Fevrier} 1917 –
+    apres: 1^{er} \sl{Jeudi} \hfill \sl{Février} 1917 –
+    preuve: 'passe finale du 23 décembre : Le premier jambage du v est surmonté d''un trait courbe qui dépasse nettement le e : accent soudé à la tête du v, distinct de la barre médiane du F.'
+  - ligne: 3
+    avant: brillant
+    apres: brûlant
+  - ligne: 4
+    avant: matin, longue visite à Mme de \add{2} Labarthe
+    apres: Matin, longue visite à Mme de \add{2} Labarthe
+  - ligne: 8
+    avant: après déjeuner, descendu ville et. av Henriette
+    apres: après déjeuner, descendu ville et. vu Henriette
+  - ligne: 9
+    avant: null
+    apres: \ind[2] gare, à propos panier fleurs
+  - ligne: 10
+    avant: vers 4^{H} \fr{1}{2}, à \add{gare, à propos panier fleurs} Nazareth, revu \inc{tte} ma famille
+    apres: Vers 4^{H}25, à Nazareth, rendz-vs avec famille
+    preuve: pied remontant à droite du 4, comme dans « 4 H ½ » (cl. 139)
+  - ligne: 12
+    avant: 'Chapelle archeveché : conference, pas eu lieu –'
+    apres: 'Chapelle archevêché : conférence, pas eu lieu –'
+    preuve: 'passe finale du 23 décembre : Un trait à pointe libre en haut à droite descend sur la tête du r, qui n''a pas normalement cette hauteur ; il touche le bas du mot de la ligne du dessus, d''où une réserve.'
+  - ligne: 13
+    avant: Rentré dîner à S^{te} Marie —
+    apres: Rentré tram à S^{te} Marie –
+  - ligne: 15
+    avant: \ind Ville silencieuse. Maisons \inc{bouclees}. Je me
+    apres: \ind Ville silencieuse. Maisons banales. Je me
+  - ligne: 16
+    avant: sens complet^{t} détaché de Toulouse. Partirai sans
+    apres: sens complèt^{t} détaché de Toulouse. Partirai sans
+    preuve: 'passe finale du 23 décembre : Un crochet recourbé, à pointe libre, est soudé à gauche de la tête du premier t, comme dans « détaché » sur la même ligne ; la barre visible à droite est celle du t suscrit.'
+  - ligne: 19
+    avant: 'Food (\inc{boulangeon}) : 25c'
+    apres: 'Food (boulangeon) : 25c'
+  - ligne: 20
+    avant: 'Remboursé à mes voisines : 3^{f} \inc{75}'
+    apres: 'Remboursé à mes voisines : 3^{f}25'
+  - ligne: 21
+    avant: (12 œufs, \fr{1}{2} beurre, 1 \inc{boulangeon})
+    apres: \ind (12 œufs, \fr{1}{4} beurre, 1 boulangeon)

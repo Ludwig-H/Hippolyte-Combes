@@ -1,0 +1,89 @@
+# Rangées de photographies de famille (src/album.py -> textes/album.tex ; appel : \LJalbum{id}).
+# Une rangée = des images à la même hauteur, qui remplissent ensemble la justification (hauteur plafonnée).
+# image : fichier de illustrations/ (sans extension) ; legende : texte imprimé sous l'image.
+rangees:
+- id: millau
+  plafond: 47
+  images:
+  - {image: francois_combes, legende: "François Combes (1789--1855), menuisier-ébéniste : portrait mortuaire."}
+  - {image: pere_avocat, legende: "Son fils Hippolyte (1825--1899), avocat."}
+  - {image: anais_alric, legende: "Anaïs Alric (1838--1907), sa femme, âgée."}
+  - {image: parents_et_hippolyte, legende: "Les parents et leur fils Hippolyte."}
+- id: maison
+  plafond: 56
+  images:
+  - {image: maison_millau, legende: "La maison Combes, rue Saint-Martin, aujourd'hui."}
+  - {image: armoire_combes, legende: "Armoire de François Combes."}
+- id: soeurs
+  plafond: 43
+  images:
+  - {image: trois_soeurs, legende: "Françoise, Joséphine et Maria."}
+  - {image: francoise_combes, legende: "Françoise."}
+  - {image: maria_combes, legende: "Maria."}
+  - {image: maria_missionnaire, legende: "Maria, religieuse missionnaire."}
+- id: jeunesse
+  plafond: 50
+  images:
+  - {image: hippolyte_1897, legende: "Hippolyte à vingt et un ans, 1897."}
+  - {image: hippolyte_bureau, legende: "Hippolyte Combes, avant la guerre."}
+  - {image: hippolyte_ovale, legende: "Hippolyte Combes, avant la guerre."}
+- id: calmels
+  plafond: 44
+  images:
+  - {image: gabriel_calmels, legende: "Gabriel Calmels (1852--1921), médecin."}
+  - {image: valentine_cartairade, legende: "Valentine Cartairade (1858--1943), sa femme."}
+  - {image: madeleine_calmels, legende: "Madeleine, l'aînée, M\\textsuperscript{me}~Vincens."}
+  - {image: mimi_calmels, legende: "Anne-Marie, « Mimi » (1888--1975)."}
+- id: marguerite
+  plafond: 48
+  images:
+  - {image: marguerite_1917, legende: "Marguerite en 1917."}
+  - {image: marguerite_profil, legende: "Marguerite Calmels."}
+  - {image: cousins_calmels, legende: "Cousins et cousines, vers 1912. Marguerite est assise dans l'herbe, à droite ; Mimi, debout, à gauche."}
+- id: uniforme
+  plafond: 47
+  images:
+  - {image: hippolyte_canonnier_1915, legende: "Canonnier au 10\\textsuperscript{e}~régiment d'artillerie à pied, printemps 1915."}
+  - {image: hippolyte_canonnier_pied_1915, legende: "Le même, en pied."}
+  - {image: hippolyte_interprete_1, legende: "Interprète, coiffé du képi."}
+  - {image: hippolyte_interprete_2, legende: "Interprète, tête nue."}
+- id: mariage
+  plafond: 50
+  images:
+  - {image: mariage_1917, legende: "Millau, 25~octobre 1917."}
+  - {image: marguerite_mariee, legende: "La mariée."}
+  - {image: menu_1917, legende: "Le menu."}
+  - {image: maison_calmels, legende: "La maison Calmels, 10, rue Alfred-Guibert, où l'on servit le repas."}
+- id: enfants
+  plafond: 48
+  images:
+  - {image: hippolyte_valentine, legende: "Hippolyte et Valentine, vers 1919."}
+  - {image: montauban_1922, legende: "Montauban, vers 1922 : François, Valentine, Joseph."}
+  - {image: montauban_1924, legende: "1924 : Valentine, François, Jean, Joseph."}
+  - {image: joseph_michel_1930, legende: "Joseph et Michel, 1930."}
+- id: fratrie
+  plafond: 62
+  images:
+  - {image: sept_enfants, legende: "Les sept enfants, vers 1935. Derrière : Jean, François, Joseph ; devant : Valentine, Pierre, Michel, Marie-Thérèse."}
+  - {image: marguerite_sept_enfants, legende: "Marguerite et ses sept enfants, Montauban, vers 1936."}
+- id: etes
+  plafond: 47
+  images:
+  - {image: lavalette_1931, legende: "Pont de La Valette, août 1931 : Hippolyte derrière Valentine ; à gauche, en soutane, l'abbé Jean Crouzet."}
+  - {image: saint_chely_1938, legende: "Saint-Chély-d'Apcher, septembre 1938, chez les Vincens (photographie prise et dédicacée par Hippolyte)."}
+- id: dernieres
+  plafond: 52
+  images:
+  - {image: hippolyte_angleterre, legende: "Dans les années 1930, photographié en Angleterre."}
+  - {image: caousou_1945, legende: "Les professeurs du Caousou, 1944--1945."}
+  - {image: saint_roch_1970, legende: "Saint-Roch, août 1970 : sans doute sa dernière photographie."}
+- id: guerre
+  plafond: 50
+  images:
+  - {image: toulon_artillerie_1915, legende: "Toulon, printemps 1915 : la batterie d'Hippolyte, le 10\\textsuperscript{e}~régiment d'artillerie à pied."}
+  - {image: andelys_ecole_militaire, legende: "Les Andelys, 1918--1919 : la carte postale où Hippolyte a écrit « Ma chambre »."}
+- id: vacances
+  plafond: 52
+  images:
+  - {image: pique_nique_1924, legende: "Pique-nique avec les Vincens, 13~septembre 1924. Au premier plan, Albert Vincens, barbu, et le petit François Combes."}
+  - {image: enfants_jeux, legende: "Les enfants au jardin, dans les années 1930."}

@@ -234,3 +234,58 @@ collation_2026_12:
   avant: après déjeun, venus av B. \inc{Mm} & Mte à
   apres: après dejeun, venus av B. \inc{Mm} & Mte à
   justification: 'Zooms natif et contrasté : au-dessus de « d-e-j-e-u-n » n''apparaît que le petit point rond du « j » (au-dessus de « j-e ») ; l''espace au-dessus de « d-e » est totalement vierge de tout accent aigu, conformément à « dejeuné » l. 5 et aux autres occurrences de « dejeun » (cl. 058 l. 6, cl. 059 l. 6).'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: null
+    apres: 3 \sl{Ma.} \hfill \sl{Octobre /16}
+  - ligne: 2
+    avant: 3 \sl{Ma} \hfill Temps mervt beau \hfill \sl{Octobre /16}
+    apres: \ind[2] Temps merv^{t} beau
+  - ligne: 3
+    avant: Matin à St-Etienne, messe annivre pour
+    apres: Matin, à St-Etienne, messe anniv^{re} pour
+    preuve: 'passe finale du 23 décembre : Un petit trait oblique d''encre violette, fin mais net, est posé près de la ligne entre « Matin » et « à » ; ce n''est ni une fibre ni un jambage de la ligne du dessus.'
+  - ligne: 4
+    avant: Mlle Calmels. A coté de Margte
+    apres: Mlle Calmels. A côté de Marg^{te}
+    preuve: 'passe finale du 23 décembre : Un trait épais au départ, posé au-dessus du o et à gauche du t qu''il touche à peine, a la forme d''un accent glissé et non celle de la barre du t, que l''auteur tire d''ordinaire vers la droite.'
+  - ligne: 5
+    avant: en sortant cath^{le}, parle av Mme \inc{Cl} & Margte
+    apres: En sortant cath^{le}, parlé av M^{me} C^{ls} & Marg^{te}
+  - ligne: 6
+    avant: rue Alsace et dejeuné à l'Automate
+    apres: rue Alsace et déjeuné à l'Automatic
+    preuve: 'passe finale du 23 décembre : Un trait courbe descend au-dessus du e jusqu''au sommet du j, emmêlé à la boucle de la ligne du dessus ; le même crochet, dégagé, se voit dans « déjeuner » à la ligne 10.'
+  - ligne: 8
+    avant: Separés devant magasins Capitole
+    apres: Séparés devant magasins Capitole
+    preuve: 'passe finale du 23 décembre : Crochet épais bien visible au-dessus et à gauche du p, soudé à sa tête, en plus du trait de l''accent final.'
+  - ligne: 9
+    avant: Rentré pr qq visites & arrangt appart^{t}
+    apres: Rentré pr qq visites & arrang^{t} appart^{t}
+  - ligne: 10
+    avant: après dejeun, venus av B. \inc{Mm} & Mte à
+    apres: après déjeun, venus av B.^{elle} M^{man} & M^{te} à
+  - ligne: 11
+    avant: \inc{Castanet}. Pris tram rue de St Joseph
+    apres: \inc{Cabatié}. Pris tram rue de St Joseph
+  - ligne: 14
+    avant: Presenté ma Fiancée —
+    apres: Présenté ma Fiancée —
+    preuve: 'passe finale du 23 décembre : Un court trait violet oblique est soudé au sommet du s, juste après le e ; il se distingue de la petite marque grise en v située à sa gauche.'
+  - ligne: 15
+    avant: Revenus à pied. Promenade très agreable
+    apres: Revenus à pied. Promenade très agréable
+    preuve: 'passe finale du 23 décembre : Un trait courbe à pointe fine s''élève au-dessus du a et se soude à son flanc gauche, plus haut que l''attaque normale d''un a : même tracé que l''accent soudé de « Légers » (cliché 136).'
+  - ligne: 17
+    avant: Mme \inc{Laudet} – – —
+    apres: M^{me} Lamolet . – —
+  - ligne: 18
+    avant: 'Trams : 20, 30 \hfill Marche V Hugo :'
+    apres: '\ind Trams : 20, 30 \hfill Marché V^{r} Hugo :'
+  - ligne: 19
+    avant: 'Automate : 30 + 20 c \hfill fruits : 80 c Gatx : \inc{6}'
+    apres: '\ind Automatic : 30 + 20 c \hfill fruits : 80 c Gat^{x} : 30'
+    preuve: 3 à cran médian, 0 ouvert en haut, serrés au bord

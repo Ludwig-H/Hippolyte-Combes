@@ -177,3 +177,18 @@ collation_2026_12:
   avant: rasseréné
   apres: rasséréné
   justification: 'Zooms natif et rehaussé : les TROIS accents aigus sont tous nettement et distinctement tracés à l''encre noire dans l''interligne dégagé au-dessus de « rasséréné » : 1° un crochet courbe « ( » bien détaché au-dessus de « e-r », 2° un trait oblique au-dessus de « e-n », 3° un trait horizontal au-dessus/à droite du « e » final. La suppression du premier accent par collation_2026_11 est fautive.'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: \sl{25 Lundi.} \hfill \sl{Dec^{b} 1916}
+    apres: \sl{25 Lundi.} \hfill \sl{Déc^{bre} 1916}
+  - ligne: 3
+    avant: \inc{Tjours} sous l'impression propos fâcheux de
+    apres: Tjours sous l'impression propos fâcheux de
+  - ligne: 5
+    avant: Dois je faire 1 rapport à Mission Fr^{se} ? \inc{?!}
+    apres: Dois je faire 1 rapport à Mission Fr^{se} ? ?!
+  - ligne: 18
+    avant: Vers 9^{H} s., quitté Cap. William & regagné
+    apres: Vers 9^{H} s., quitté Cap. Williams & regagné

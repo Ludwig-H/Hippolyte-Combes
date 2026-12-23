@@ -214,3 +214,54 @@ collation_2026_12:
   avant: \ind After dinner, devant poêle rouge, causé lgs
   apres: \ind After dinner, devant poêle rouge, causé \inc{long}
   justification: 'Aux zooms natif et contrasté (zoom HD) et par comparaison directe avec les vrais « lgs » de cl. 179 l. 5 (zoom HD) et cl. 082 (zoom HD) ainsi qu''avec « long » de cl. 082 (zoom HD) : le dernier mot de la l. 14 se compose d''un « l » bouclé suivi d''une petite boucle ovale (« o ») et d''un court tracé (« n » écrasé) sur la ligne de base, puis d''un « g » final à panse ouverte et grande boucle inférieure fermée traversant « pamphlets » (l. 15) ; aucun « s » final ne suit le « g » jusqu''au bord droit vierge du feuillet (contrairement aux vrais « lgs » où le « g » suit immédiatement le « l » et est suivi d''un « s » descendant net). La leçon actuelle « lgs » est donc indubitablement erronée ; le tracé répond à « long » (abréviation tronquée en bord de page pour « longtemps », cf. « causé longt » cl. 006) et justifie la balise « \inc{long} », qui doit impérativement recevoir une note d''apparat correspondante en ligne 14.'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: 6 \sl{Vendr.} — \hfill \sl{Avril 1917} —
+    apres: 6 \sl{Vendr.} – \hfill \sl{Avril 1917} —
+  - ligne: 2
+    avant: \ind Levé tot après breakfast,
+    apres: \ind Levé tôt après breakfast,
+    preuve: 'passe finale du 23 décembre : Un crochet se soude à gauche du haut du t, au-dessus du départ de la barre qui file en bas à droite ; les t de « breakfast » et « Toutencourt » n''ont qu''une barre droite.'
+  - ligne: 6
+    avant: \ind Temps très beau. Delicieux promener rues ensoleillées
+    apres: \ind Temps très beau. Délicieux promener rues ensoleillées
+    preuve: 'passe finale du 23 décembre : Un ressaut net épaissit le côté gauche du haut du l, absent du premier l de « ensoleillées » : c''est l''accent soudé à la lettre, bien qu''empâté.'
+  - ligne: 8
+    avant: depart H.Q. et troupes
+    apres: départ H.Q. et troupes
+    preuve: 'passe finale du 23 décembre : Un crochet fin et courbe, avec sa propre pointe, est soudé à gauche du sommet du p.'
+  - ligne: 9
+    avant: \ind Revenu en auto à Herissart. En reparti
+    apres: \ind Revenu en auto à Hérissart. En reparti
+    preuve: 'passe finale du 23 décembre : Un trait effilé s''élève bien au-dessus de la tête du r et s''y soude, distinct du point du i placé plus à droite.'
+  - ligne: 11
+    avant: ciel nuageux. Bientot bruine.
+    apres: ciel nuageux. Bientôt bruiné.
+    preuve: 'passe finale du 23 décembre : Deux traits se superposent à gauche du t, avec un petit blanc entre eux : l''accent en arc au-dessus, la barre au-dessous, qui ressort à droite.'
+  - ligne: 13
+    avant: \inc{courtes} discontinues
+    apres: sans discontinuer
+  - ligne: 14
+    avant: \ind After dinner, devant poêle rouge, causé \inc{long}
+    apres: \ind After dinner, devant poêle rouge, causé long
+  - ligne: 17
+    avant: \ind 7 \sl{Sam.} — Temps gr froid. ciel resté
+    apres: \ind 7 \sl{Sam.} – Temps tjs froid. ciel resté
+  - ligne: 19
+    avant: \ind matinée, courses à Contay. Acheux &
+    apres: \ind Matinée, courses à Contay, Acheux,
+  - ligne: 20
+    avant: retour par route Lealvillers–Toutencourt & Rubempre
+    apres: retour par route Lealvillers–Toutencourt & Rubempré
+    preuve: 'passe finale du 23 décembre : La finale remonte et se termine par une petite boucle haute, accent tracé sans lever la plume, comme dans « harassé » du cliché 14 ; « Rubempré » porte d''ailleurs un accent détaché à la ligne 10.'
+  - ligne: 22
+    avant: Promené seul route Contay. g^{ds} rafales
+    apres: Promené seul route Contay. g^{des} rafales
+  - ligne: 23
+    avant: vent froid m'ont fait rentrer tot
+    apres: vent froid m'ont fait rentrer + tot
+  - ligne: 24
+    avant: \ind admire paysage \trait
+    apres: \ind admiré paysage

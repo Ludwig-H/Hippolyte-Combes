@@ -177,3 +177,45 @@ collation_2026_12:
   avant: au 1^{er} etage. Y couché dès ce soir.
   apres: au 1^{er} etage. Y couché des ce soir.
   justification: 'Sur les zooms brut et contrasté, « d-e-s » ne porte aucun accent grave : l''interligne au-dessus de d, e, s jusqu''à « ce » est totalement vierge (le trait oblique penché / plus haut au-dessus du s est la virgule de la l. 13 après « Maur, »).'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: \sl{Lundi 7 –} \hfill Aout \sl{1916}
+    apres: \sl{Lundi 7 –} \hfill Août \sl{1916}
+    preuve: 'passe finale du 23 décembre : Deux traits distincts sur le t : un crochet courbe soudé à gauche du sommet (l''accent glissé), puis, plus bas, la vraie barre qui file à droite.'
+  - ligne: 3
+    avant: Toute matinee, avec cet idiot de C^{tis}, cherché
+    apres: Toute matinée, avec cet idiot de C^{tis}, cherché
+  - ligne: 5
+    avant: \addm{\ill} Libre avant midi – mais alors harasse
+    apres: \addm{\inc{Enfin}} Libre avant midi – mais alors harassé
+  - ligne: 8
+    avant: Coy partie. \inc{Barning} m'a appris que tte la Coy
+    apres: Coy partie. \inc{Berning} m'a appris que tte la Coy
+  - ligne: 9
+    avant: \ind shifté ce matin, à 9^{H} – Damn !
+    apres: \ind shifté ce matin, à \sur{7}{\inc{9}}^{H} – Damn !
+  - ligne: 10
+    avant: \inc{Trouvée} à l'autre extrêmité village –
+    apres: \addm{\inc{changé}} à l'autre extrêmité village –
+    preuve: c-h-a-n-g puis finale tassée ; « Dû aussi changer » suit
+  - ligne: 11
+    avant: \ind Dû aussi changer de Quartier Je
+    apres: \ind Dû aussi changer de quartier. Me
+  - ligne: 13
+    avant: route de Bac St Maur, avec g^{de} chambre
+    apres: route de Bac St Maur, assz g^{de} chambre
+  - ligne: 14
+    avant: au 1^{er} etage. Y couché des ce soir.
+    apres: au 1^{er} étage. Y couché dès ce soir.
+    preuve: 'passe finale du 23 décembre : Un accent net et détaché, identique à celui de « couché », suit immédiatement le sommet de « dès ».'
+  - ligne: 15
+    avant: \ind Terminé journée avec Maurin
+    apres: \ind Terminé journée avec Monin
+  - ligne: 16
+    avant: '\ind Payé à ma propre : cooking : 1^{f}'
+    apres: '\ind[2] Payé à ma proprié : cooking : 1 \fr{1}{2}'
+  - ligne: 17
+    avant: '\ind Oeufs & lait : 75 c \hfill (2 days)'
+    apres: '\ind[2] Œufs & lait : 75 c \hfill (2 days)'

@@ -2,47 +2,49 @@ cliche: 167
 fichier: 20251126_111251.jpg
 date: Dimanche 11 mars 1917 (fin) – lundi 12 mars 1917
 mois: Mars 1917
-lieux: Hérissart, Toutencourt, Contay, Beaucourt-sur-l'Hallue, Molliens-au-Bois, Puchevillers, Raincheval et Candas (Somme)
-titre: Nouvelle chambre au calme ; tournée en Wolseley de Toutencourt à Candas
+lieux: Hérissart, Toutencourt, Contay, Beaucourt-sur-l'Hallue, Molliens-au-Bois, Puchevillers et Raincheval (Somme)
+titre: Chambre calme et silencieuse ; courses en auto avec un chauffeur australien
 transcription: |
-  D\sl{im. 11 (}Fin) \hfill Mar\sl{s 191}7
-  2 fenêtres. Impressions de calme & silence, \inc{favorables}
-  à reverie & étude \trait
+  \sl{Dim. 11} (Fin) \hfill \sl{Mars 1917}
+  2 fenêtres. Impressions de calme & silence, \inc{fécondes}
+  à rêverie & études
   \ind matin, vrai printemps. Soleil très chaud.
-  après-midi, averses & brume \trait
+  après-midi, averses & brume
   \blanc{1}
-  [A Herissart, tommy \inc{aidé} \inc{porter} sacs : 50c
+  \crochet{1}A Hérissart, tommy aidé porter sacs : 50c
   \filet
-  L\sl{undi} 12 – Levé 7^{H} m. – très bonne nuit.
+  \sl{Lundi} 12 – Levé 7^{H} m. – très bonne nuit.
   Achevé de m'installer nouvelle maison. Y serai bien.
   \ind Tout le jour, temps brumeux & par moments,
   pluie fine
   \ind Matinée. courses à \add{Toutencourt,} Contay, Beaucourt &
-  Molliens-au-Bois. Auto \inc{Wolsey}, conduite par
+  Molliens-au-Bois. Auto Wolsey, conduite par
   1 australien, moins confortable que le Vauxhall
-  de \inc{Jessie}.
+  de Jessie.
   \ind Tout l'après-midi, à Puchevillers, puis
-  Raincheval Candas.
+  Raincheval Canteen.
   \blanc{8}
   \crochet{2}Toutencourt : Exp. F. Canteen : 2 tins of
-  Calvert's Tooth Powder : 1^{f} 75c
+  Calvert's Tooth Powder : 1^{f} 15c \hfill . . .
+lecture: |
+  + Deux fenêtres. Impressions de calme et de silence, fécondes (?) à rêverie et études.
+  Matin, vrai printemps. Soleil très chaud. Après-midi, averses et brume.
+  $ À Hérissart, tommy [qui m'a] aidé à porter les sacs : 50 c.
+  = Lundi 12 mars 1917
+  Levé à 7 heures du matin. Très bonne nuit. Achevé de m'installer dans la nouvelle maison. Y serai bien.
+  Tout le jour, temps brumeux et, par moments, pluie fine.
+  Matinée, courses à Toutencourt, Contay, Beaucourt et Molliens-au-Bois. Auto Wolseley, conduite par un Australien, moins confortable que la Vauxhall de Jessie.
+  Tout l'après-midi, à Puchevillers, puis à la cantine de Raincheval.
+  $ Toutencourt, cantine du corps expéditionnaire : 2 boîtes de poudre dentifrice Calvert : 1,15 F.
 apparat:
 - ligne: 2
-  lemme: \inc{favorables}
+  lemme: \inc{fécondes}
   type: lecture
-  note: 'lecture incertaine ; autre lecture : favorable'
-- ligne: 6
-  lemme: \inc{aidé} \inc{porter}
-  type: lecture
-  note: lecture incertaine ; comprendre « [m'a] aidé [à] porter »
+  note: 'mot empâté ; autre lecture : favorables'
 - ligne: 12
-  lemme: \inc{Wolsey}
-  type: lecture
-  note: lecture incertaine ; pour Wolseley (marque automobile)
-- ligne: 14
-  lemme: \inc{Jessie}
-  type: lecture
-  note: 'lecture incertaine ; autre lecture : Jellie'
+  lemme: Wolsey
+  type: graphie
+  note: pour Wolseley, marque d'automobiles
 - ligne: 17
   lemme: Exp. F. Canteen
   type: abreviation
@@ -55,11 +57,12 @@ apparat:
   lemme: Calvert's Tooth Powder
   type: emprunt
   note: poudre dentifrice Calvert
+- ligne: 18
+  lemme: 15c
+  type: lecture
+  note: le « 1 » touche la queue du f et ressemble à un 7
 historique: |
-  Candas est le point de départ de la voie normale Candas--Acheux, construite au printemps 1916 (OH~\mbox{1916-I}, p.~273), et le siège du dépôt n\textsuperscript{o}~2 d'aviation du R.F.C. (Jones 1928, p.~198--199). Le chauffeur australien s'explique par le passage du I Anzac Corps à la Fifth Army le 15~février (OH~\mbox{1917-I}, p.~74). La Vauxhall type D était la voiture d'état-major britannique courante (Tattersfield 2021) ; « Jessie » (lecture incertaine) n'est pas identifié. Les Expeditionary Force Canteens vendaient les marques britanniques presque au prix coûtant (Fernand-Laurent 1917, p.~82--83) ; la boîte de Calvert's, payée 60~c à Louvencourt le 2~janvier (voir f.~59~r\textsuperscript{o}), coûte ici près de 88~c.
+  La « nouvelle maison » est le billet~220, à Hérissart (voir f.~83~r\textsuperscript{o}). Jessie est sans doute le chauffeur habituel : son nom revient chaque fois à propos d'une auto (voir ff.~24~v\textsuperscript{o} et 56~r\textsuperscript{o}). La Vauxhall était la voiture courante des états-majors britanniques (Tattersfield 2021). Des troupes australiennes servent dans le secteur depuis février (voir f.~81~r\textsuperscript{o}). Les cantines du corps expéditionnaire vendaient presque au prix coûtant (Fernand-Laurent 1917, p.~82--83). Hippolyte avait payé la même poudre 60~c à Louvencourt (voir f.~59~r\textsuperscript{o}).
 sources:
-- Edmonds, J. E., Military Operations, France and Belgium, 1916, vol. I, Londres, Macmillan, 1932, p. 273.
-- Jones, H. A., The War in the Air, vol. II, Oxford, Clarendon Press, 1928, p. 198-199.
-- Falls, C., Military Operations, France and Belgium, 1917, vol. I, Londres, Macmillan, 1940, p. 74.
 - 'Tattersfield, D., « The workhorse of the staff : the Vauxhall D-Type staff car », Western Front Association, 9 janvier 2021 (westernfrontassociation.com).'
-- Fernand-Laurent, Chez nos alliés britanniques. Notes et souvenirs d'un interprète, Paris, Boivin, 1917, p. 82-83.
+- Fernand-Laurent, Chez nos alliés britanniques, préface de F. de Tessan, Paris, Boivin, 1917, p. 82-83.

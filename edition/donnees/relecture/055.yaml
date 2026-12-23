@@ -222,3 +222,47 @@ collation_2026_12:
   avant: 'Fruits (raisins & grenades) : 1 f — Varia : 10 c.'
   apres: 'Fruits (raisins & grenades) : 1 f – Varia : 10 c.'
   justification: 'Zooms natif et contrasté : le tiret entre « 1 f » et « Varia » est un tiret court fin « – », de même longueur que celui de la l. 21 (« 40 c. – ») et environ trois fois plus court que le tiret long appuyé « — » de la l. 23 (« 3^{f} — ») ; conforme aussi au guide § 7 (tiret court entre postes de comptes).'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: \sl{28 Jeudi.} \hfill \sl{Sept^{bre} /16}
+    apres: \sl{28 jeudi.} \hfill \sl{Sept^{bre} /16}
+  - ligne: 2
+    avant: Me suis attardé ds mon appart^{t} Pris un
+    apres: \ind Me suis attardé ds mon appart^{t} Pris un
+  - ligne: 7
+    avant: un très joli bouquet fleurs delicates
+    apres: un très joli bouquet fleurs délicates
+    preuve: 'passe finale du 23 décembre : Un crochet net est soudé à gauche du sommet du l, distinct de la boucle de cette lettre.'
+  - ligne: 10
+    avant: \ind Après dejeun, promenade en cie Mme \inc{C^{h}} et
+    apres: \ind Après déjeuner, promenade en cie Mes C^{ls} et
+  - ligne: 11
+    avant: M. C^{zt}. Descendu à pied côte vers S^{t} Joseph et
+    apres: M. Cr^{t}. Descendu à pied côte vers S^{t} Joseph et
+  - ligne: 12
+    avant: arrivé j-à la barrière St-Agne \inc{Là} pris tram
+    apres: arrivé j-à la barrière St-Agne Là pris tram
+  - ligne: 14
+    avant: j-au village de Pouvourville eglise –
+    apres: j-au village de Pouvourville Eglise –
+    preuve: 'passe finale du 23 décembre : L''initiale est un grand arc ouvert à crochet supérieur, plus haut que le corps des minuscules et sans la boucle du e ordinaire.'
+  - ligne: 15
+    avant: Puis, sur la hauteur, d'où vue superbe
+    apres: Puis, sur les hauteurs, d'où vue superbe
+  - ligne: 16
+    avant: suivi crête de Pech David – j-au carref
+    apres: suivi crêtes de Pech David – j-au carref^{r}
+  - ligne: 20
+    avant: Vers 9^{H} 30 s, redescendu à pied Cote Pavée
+    apres: Vers 9^{H} 20 s, redescendu à pied Cote Pavée
+  - ligne: 21
+    avant: 'Trams : 20c, 40, 40, 40 c. –'
+    apres: 'Trams : 20 c., 40, 40, 40 c. –'
+  - ligne: 22
+    avant: 'Fruits (raisins & grenades) : 1 f – Varia : 10 c.'
+    apres: 'Fruits (raisins & grenades) : 75 c – Varia : 10 c.'
+  - ligne: 23
+    avant: 'Bouquet (place Esquirol : 3^{f} —'
+    apres: 'Bouquet, place Esquirol : 3^{f} —'

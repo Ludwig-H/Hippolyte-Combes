@@ -125,3 +125,23 @@ collation_2026_12:
   avant: Parti train 1^{H}15 s \inc{(} (espéré \add{il y \inc{en} 1} à 10^{H}5
   apres: Parti train 1^{H}15 s \inc{(} (espere \add{il y \inc{en} 1} à 10^{H}5
   justification: 'Zooms natif et contrasté : aucun accent aigu n''est tracé ni sur le premier « e » interne (papier totalement vierge au-dessus de « e-s-p-e-r ») ni sur le « e » final (l''espace supérieur est occupé par l''ajout « il y » dont le « y » descend entre « espere » et « à » ; le grain minuscule sous le « i » de « il » ne ressemble en rien aux accents nets de Combes). Les deux accents de « espéré » relèvent d''une normalisation sans appui sur l''image.'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: Parti train 1^{H}15 s \inc{(} (espere \add{il y \inc{en} 1} à 10^{H}5
+    apres: Parti train 1^{H}15 s ? (\add{il y a 1} express à 10^{H}5
+    preuve: crochet en tête, longue courbe ouverte, pas de point
+  - ligne: 4
+    avant: Depart à 6^{H}30 s —
+    apres: Départ à 6^{H}30 s —
+    preuve: 'passe finale du 23 décembre : Un croissant net surmonte la tête du p, à droite du e : accent glissé et soudé.'
+  - ligne: 7
+    avant: '\add{Paris} Métro : 15c 15 c'
+    apres: '\add{\sl{Paris}} Métro : 15c, 15 c'
+  - ligne: 8
+    avant: 'Food ... : 25c, 25c, 50c , \hfill Drink : 10, c'
+    apres: '\ind Food ... : 25c, 25c, 50c , Drinks : 10c,'
+  - ligne: 9
+    avant: 'Consigne : 10c \trait'
+    apres: '\ind Consigne : 10c \trait'

@@ -227,3 +227,30 @@ collation_2026_12:
   avant: échappées
   apres: echappées
   justification: 'Confirmé aux zooms natif et contrasté ×2 : l''accent aigu sur « -ées » est sombre et net, mais tout l''interligne au-dessus du premier « e » et de « c-h » est entièrement vierge d''encre (seules de pâles rousseurs du papier y apparaissent).'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 4
+    avant: Après-midi, course à Acheux et Puchevillers \trait
+    apres: Après-midi, course à Acheux et Puchevillers.
+    preuve: 'passe finale du 23 décembre : Le s final se termine par un court délié ordinaire, suivi d''un petit signe détaché valant point (doublé d''une minuscule marque) ; aucun trait n''est tiré jusqu''au bout de la ligne.'
+  - ligne: 5
+    avant: Diner terminé, courte promenade s/ la route du
+    apres: Dinner terminé, courte promenade s/ la route du
+  - ligne: 10
+    avant: branches des arbres se detachent nettement
+    apres: branches des arbres se détachent nettement
+    preuve: 'passe finale du 23 décembre : Deux signes distincts sur le t : un crochet en haut à gauche de la hampe (l''accent) et, plus bas, la barre.'
+  - ligne: 15
+    avant: Diner pris, promenade route de Mirvaux
+    apres: Dinner pris, promenade route de Mirvaux
+  - ligne: 16
+    avant: chemin vicinal. magnifiques echappées sur \inc{Beaucourt}
+    apres: chemin vicinal. Magnifique échappée sur Beaucourt
+  - ligne: 17
+    avant: '& Montigny. Lointains bleuâtre. Horizons violets'
+    apres: '& Montigny. Lointains bleuâtres. Horizons violatres'
+    preuve: 'passe finale du 23 décembre : Rien n''est tracé au-dessus du a ni contre la tête du t : la hampe est nue et le papier est vierge à cet endroit ; l''encre voisine en haut à droite appartient à la fin de mot de la ligne du dessus.'
+  - ligne: 23
+    avant: Après-midi, à Pierregot. Lu chz Mme \inc{Miquel} \add{(et Louise)}
+    apres: Après-midi, à Pierregot. Lgs chz Mme Miquel \add{(et Denise)}

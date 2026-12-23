@@ -5,75 +5,75 @@ mois: Janvier 1917
 lieux: Acheux-en-Amiénois, Bouzincourt, Senlis-le-Sec, Rubempré, Hérissart, Toutencourt et Doullens (Somme) ; Auxi-le-Château (Pas-de-Calais)
 titre: Paille cherchée à Rubempré ; chez M. Renard à Auxi-le-Château ; neige puis dégel
 transcription: |
-  16 Mardi \hfill — \sl{Janvier 1917}
+  16 \sl{Mardi} \hfill — \sl{Janvier 1917}
   \ind Nuit, gelé très fort.
-  Durant journée, ciel nuageux. Temps froid, mais \inc{sec}
-  après-midi, course en auto (Sunbeam) à
+  Durant journée, ciel nuagex. Temps froid, mais sec –
+  Après-midi, courses en auto (Sunbeam) à
   Bouzincourt Senlis & Rubempré. Ds ce dernier village
   allé de ferme en ferme, pour trouver paille
   au retour, dévalé en vitesse \del{coteaux} pente
-  Herissart à Toutencourt. Coteaux et champs
-  encore couverts neige : gdes & mornes étendues
+  Hérissart à Toutencourt. Coteaux et champs
+  encore – couverts neige : gdes & mornes étendues
   blanches
-  \ind[2] — C^{tes} ples : 35 c.
+  \ind[2] – C^{tes} p^{les} : 35 c.
   \blanc{1}
   \filet
   17 \sl{Merc} Nuit neigé abond^{t}. Au réveil
   trouvé toits, jardins rues, tout blancs
   \ind Tout le jour, en course Venu jà
-  Auxi-le-Château, chz M. Renard. Jusq'à Doullens
+  Auxi-le-Château, chz Mr. Renard. Jsqà Doullens,
   plaines mornes. Au delà, région pittoresque,
   vergers, petits coteaux boisés
-  M. Renard ns a invités à déjeuner.
+  Mr Renard ns a invités à déjeuner.
   Ns a montré ses objets d'art précieux :
-  notam et surtout \inc{un} coffret en paille
+  notament 1 chef d'œuvre de coffret en paille
   acheté en 1858 au bagne de Toulon
-  Matinée entière, neige fine \sl{tourmente} \ill
+  Matinée entière, \sl{neige fine} \add{2} \sl{tourmente} \add{1} de
   oblique, sous les rafales \trait
   Soir, température s'est radoucie considt
   et dégel commencé —
+lecture: |
+  = Mardi 16 janvier 1917
+  Nuit, gelé très fort.
+  Durant la journée, ciel nuageux. Temps froid, mais sec.
+  Après-midi, courses en auto (Sunbeam) à Bouzincourt, Senlis et Rubempré. Dans ce dernier village, allé de ferme en ferme, pour trouver de la paille. Au retour, dévalé en vitesse la pente d'Hérissart à Toutencourt. Coteaux et champs encore couverts de neige : grandes et mornes étendues blanches.
+  $ Cartes postales : 35 c.
+  = Mercredi 17 janvier 1917
+  Nuit, neigé abondamment. Au réveil, trouvé toits, jardins, rues, tout blancs.
+  Tout le jour, en course. Venu jusqu'à Auxi-le-Château, chez M. Renard. Jusqu'à Doullens, plaines mornes. Au-delà, région pittoresque, vergers, petits coteaux boisés.
+  M. Renard nous a invités à déjeuner. Nous a montré ses objets d'art précieux : notamment un chef-d'œuvre de coffret en paille, acheté en 1858 au bagne de Toulon.
+  Matinée entière, tourmente de neige fine, oblique, sous les rafales.
+  Soir, température s'est radoucie considérablement et dégel commencé.
 apparat:
 - ligne: 3
-  lemme: \inc{sec}
-  type: lecture
-  note: lecture incertaine ; seul « se » lisible, au bord de la page
+  lemme: nuagex
+  type: abreviation
+  note: nuageux
 - ligne: 4
   lemme: Sunbeam
   type: emprunt
-  note: voiture de la marque britannique Sunbeam
+  note: voiture anglaise, de marque Sunbeam
+- ligne: 7
+  lemme: coteaux
+  type: rature
+  note: mot rayé, remplacé par « pente »
 - ligne: 12
   lemme: abond^{t}
   type: abreviation
   note: abondamment
-- ligne: 14
-  lemme: jà
-  type: abreviation
-  note: jusqu'à
-- ligne: 15
-  lemme: Jusq'à
-  type: abreviation
-  note: jusqu'à
 - ligne: 20
-  lemme: notam
-  type: abreviation
-  note: 'notamment ; autre lecture : notamt'
-- ligne: 20
-  lemme: \inc{un}
-  type: lecture
-  note: 'lecture incertaine ; autres lectures : 1, le'
+  lemme: notament
+  type: graphie
+  note: pour « notamment »
 - ligne: 22
-  lemme: \ill
-  type: lecture
-  note: mot coupé au bord de la page ; « de » ou « & » ?
+  lemme: tourmente
+  type: signe
+  note: 'les chiffres 2 et 1 inversent les mots : lire « tourmente de neige fine »'
 - ligne: 24
   lemme: considt
   type: abreviation
   note: considérablement
 historique: |
-  Le 16, la 18\textsuperscript{th} Division revient sur l'Ancre (Nichols 1922, p.~139) : le 7\textsuperscript{th} Bedfordshire a cantonné le 14 dans la « Rubempré Area » (JMO~7/Bedf, janv. 1917) et le 10\textsuperscript{th} Essex fait étape à Hérissart (Banks et Chell 1924, p.~172). La paille cherchée à Rubempré leur est sans doute destinée. Senlis-le-Sec abrite alors le QG du IV~Corps, auquel le II~Corps succède le 21~janvier (LLT). La Sunbeam est celle du major Levy (voir f.~58~r\textsuperscript{o}). M. Renard n'est pas identifié. Au bagne de Toulon (1748--1873), les forçats vendaient aux visiteurs des objets de paille, d'os, de bois (Wikipédia, « Bagne of Toulon »). Hippolyte Combes avait fait ses classes d'artilleur à Toulon du 21~mars au 3~mai 1915 : il les appelle « Six Semaines (de bagne) à Toulon » dans ses \textit{Feuillets de Route} (en annexe, p.~\pageref{annexe:doc6-ii}).
+  La Sunbeam doit être la voiture du major Levy (voir f.~58~r\textsuperscript{o}). M.~Renard n'est pas identifié ; c'est peut-être M.~Romart, vieux célibataire fortuné, vu à Auxi le 11~février (voir f.~76~r\textsuperscript{o}). Au bagne de Toulon, fermé en 1873, les forçats vendaient aux visiteurs des objets de paille, d'os ou de bois (Wikipédia). Hippolyte avait fait dans cette ville ses classes d'artilleur au printemps 1915 : « Six Semaines (de bagne) à Toulon », dit le plan de ses \textit{Feuillets de Route} (en annexe, p.~\pageref{annexe:doc6-ii}).
 sources:
-- Nichols, G. H. F., The 18th Division in the Great War, Édimbourg, Blackwood, 1922, p. 139.
-- Bedfordshire Archives, X550/8/1/1701, War Diary, 7th Bn Bedfordshire Regiment, janvier 1917.
-- Banks, T. M., et Chell, R. A., With the 10th Essex in France, 2e éd., Londres, Gay & Hancock, 1924, p. 172.
-- Baker, C., « The British IV Corps » et « The British II Corps in France and Flanders », The Long, Long Trail, https://www.longlongtrail.co.uk (copies Wayback de 2021 et 2024).
-- « Bagne of Toulon », Wikipedia, https://en.wikipedia.org/wiki/Bagne_of_Toulon (consulté le 18 oct. 2026).
+- Wikipédia (en anglais), « Bagne of Toulon ».

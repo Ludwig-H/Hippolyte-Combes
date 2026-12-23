@@ -5,50 +5,50 @@ mois: Décembre 1916
 lieux: Acheux-en-Amiénois, Senlis-le-Sec, Rubempré, Léalvillers, Beauquesne, Saint-Léger-lès-Authie, Authie, Louvencourt, Puchevillers et Toutencourt (Somme) ; Orville (Pas-de-Calais)
 titre: Dégel ; lettre de Marguerite ; « Bloody France » du capitaine Williams
 transcription: |
-  \sl{22 Ven.} \hfill Dec \sl{1916}
-  \ind Degel rapide. Routes, très
-  \inc{mauvaises}. Pluie fine matinée, à Senlis.
-  Après-midi, à Rubempré & Quesnoy —
-  Fait réparer lorgnon par horloger à
-  Lealvillers.
-  Soir Cap. allé diner à Beauquesne Rentré
-  \inc{+} tot billet.
-  \equerre{1}— Lorgnon : 20c.
-  Lettre de M^{te}, m'a bp déplu. Très affecte
+  \sl{22 Ven.} \hfill Déc. \sl{1916}
+  \ind Dégel rapide. Routes, très
+  mauvaises. Pluie fine matinée, à Senlis.
+  \ind Après-midi, à Rubempré + Quesnoy. –
+  Fait réparer lorgnon par horloger de
+  Léalvillers.
+  Soir, Cap. allé diner à Beauquesne Rentré
+  \ind[2] tôt billet..
+  \equerre{1}— Lorgnon : 20 c.
+  Lettre de M^{te}, m'a bp déplu. Très affecté
   Regrets pour le passé & appréhensions pour l'avenir
   \filet
   24 D \hfill Tjours même temps. Ciel couvert, averses
-  intermittentes et aussi très violentes rafale de vent
+  intermittentes et aussi très violentes rafales de vent
   Dehors tte la journée, en course Matinée
-  à St-Leger + Orville & Authie. Après-midi
+  à St-Léger + Orville & Authie. Après-midi
   à Louvencourt, Puchevillers etc — Toutencourt etc
   A Louvencourt, chz M^{me} Cuisinier, gaffe
   du cap. W^{m} : « Bloody France etc. ! » —
   Très affecté par ce propos & hésité à le reporter
   à French Mission ! — —
   \ind Depuis 2 jours, déprimé et très triste, à
-  la suite lettre de Mte du 17 ct — — velleités de
+  la suite lettre de Mte du 17 ct — — velléités de
   rupture — gdes appréhensions pour l'avenir
-  \equerre{1}— Authie : 2 oeufs s/plat : 70c. — Cartes p^{les} : 30c
+  \equerre{1}— Authie : 2 œufs s/plat : 70 c. — Cartes p^{les} : 30 c
+lecture: |
+  = Vendredi 22 décembre 1916
+  Dégel rapide. Routes très mauvaises. Pluie fine. Matinée, à Senlis. Après-midi, à Rubempré et au Quesnoy. Fait réparer mon lorgnon par l'horloger de Léalvillers.
+  Soir, le capitaine allé dîner à Beauquesne. Rentré tôt au billet.
+  $ Lorgnon : 20 c.
+  Lettre de Marguerite, m'a beaucoup déplu. Très affecté. Regrets pour le passé et appréhensions pour l'avenir.
+  = Dimanche 24 décembre 1916
+  Toujours même temps. Ciel couvert, averses intermittentes et aussi très violentes rafales de vent.
+  Dehors toute la journée, en course. Matinée, à Saint-Léger, Orville et Authie. Après-midi, à Louvencourt, Puchevillers, etc., Toutencourt, etc.
+  À Louvencourt, chez Mme Cuisinier, gaffe du capitaine Williams : « Maudite France, etc. ! » Très affecté par ce propos et hésité à le rapporter à la Mission française !
+  Depuis 2 jours, déprimé et très triste, à la suite de la lettre de Marguerite du 17 courant. Velléités de rupture. Grandes appréhensions pour l'avenir.
+  $ Authie : 2 œufs sur le plat : 70 c. Cartes postales : 30 c.
 apparat:
-- ligne: 3
-  lemme: \inc{mauvaises}
-  type: lecture
-  note: lecture incertaine, imposée par le sens
 - ligne: 7
   lemme: Cap.
   type: abreviation
   note: capitaine (Williams)
-- ligne: 8
-  lemme: \inc{+} tot
-  type: lecture
-  note: 'lecture incertaine (+ tot : plus tôt) ; autres lectures : y, &'
-- ligne: 10
-  lemme: M^{te}
-  type: abreviation
-  note: Marguerite (Calmels)
 - ligne: 15
-  lemme: St-Leger
+  lemme: St-Léger
   type: abreviation
   note: Saint-Léger(-lès-Authie)
 - ligne: 18
@@ -58,7 +58,11 @@ apparat:
 - ligne: 18
   lemme: Bloody France
   type: emprunt
-  note: maudite France
+  note: « maudite France », juron grossier
+- ligne: 19
+  lemme: reporter
+  type: emprunt
+  note: '\textit{to report} : signaler'
 - ligne: 20
   lemme: French Mission
   type: emprunt
@@ -66,14 +70,7 @@ apparat:
 - ligne: 22
   lemme: ct
   type: abreviation
-  note: courant
-- ligne: 24
-  lemme: s/plat
-  type: abreviation
-  note: sur le plat
+  note: courant (du mois en cours)
 critique: Rien n'est noté pour le 21 ni pour le 23.
 historique: |
-  La réparation du lorgnon ne tient pas : le 28, Hippolyte Combes l'envoie sans doute à l'opticien Imbert, à Paris (ff.~58~r\textsuperscript{o} et 61~r\textsuperscript{o}). M\textsuperscript{me} Cuisinier tient à Louvencourt une ferme où une machine endommagée sera expertisée le 2~janvier (f.~59~r\textsuperscript{o}). \textit{Bloody} est un juron grossier : le mot avait fait scandale à Londres dans \textit{Pygmalion}, le 11~avril 1914 (Wikipédia). Rapporter le mot du capitaine Williams au bureau de la Mission, c'était risquer ces « heurts désagréables » dont les interprètes « sont toujours les victimes » (Fernand-Laurent 1917, p.~232). Sur la lettre du 17, voir f.~57~r\textsuperscript{o} ; sur Senlis-le-Sec, le Quesnoy et Beauquesne, voir ff.~55~r\textsuperscript{o}, 55~v\textsuperscript{o} et 56~r\textsuperscript{o}.
-sources:
-- Wikipédia (en), « Pygmalion (play) », consulté le 18 oct. 2026.
-- Fernand-Laurent, Chez nos alliés britanniques. Notes et souvenirs d'un interprète, préface de F. de Tessan, Paris, Boivin, 1917, p. 225-234.
+  Le carnet ne dit pas ce que contenait la lettre de Marguerite, sa fiancée ; Hippolyte en est encore « hanté » à Noël (voir f.~57~r\textsuperscript{o}). M\textsuperscript{me}~Cuisinier a une ferme à Louvencourt (voir f.~59~r\textsuperscript{o}). La « French Mission » est la Mission française, dont Hippolyte dépend (voir f.~52~v\textsuperscript{o}) : il songe à se plaindre du capitaine Williams. Le lorgnon part sans doute le 28 chez un opticien de Paris (voir ff.~58~r\textsuperscript{o} et 61~r\textsuperscript{o}).

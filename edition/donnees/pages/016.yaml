@@ -5,60 +5,64 @@ mois: Août 1916
 lieux: La Croix-du-Bac (Steenwerck, Nord) ; Sailly-sur-la-Lys (Pas-de-Calais)
 titre: À pied à Sailly-sur-la-Lys, église incendiée ; causerie avec l'éclusier
 transcription: |
-  10 \sl{Jeudi.} \hfill Aout /16 –
-  \ind Enfin, matinée \del{et partie} soirée
+  10 \sl{Jeudi.} \hfill Août /16 –
+  \ind Enfin, matinée \del{et partie} soirée,
   pluie fine & intermittente — Très
   agréable de marcher le long routes
-  \inc{lgt} arrosées –
+  légt arrosées –
   \ind Après-midi, venu promener à
-  pied au village de \sur{Maur}{Sailly} s/ la Lys \trait
-  à 3 ou 4 \inc{kilom.} – Ne pas depassé pont
-  Remarqué eglise brûlée par les \inc{Boches}
+  pied au village de \sur{Maur}{Sailly} s/ la Lys –
+  à 3 ou 4 kilom^{t} – Ne pas dépassé pont
+  Remarqué église brûlée par les Boches
   Il ne reste que murs et haut clocher
   \ind Retour en longeant berges
   de la rivière.
-  \ind Arreté à ecluse et causé
-  lgs avec l'eclusier de notre genl
-  en chef, Maxse etc –
+  \ind Arrêté à l'écluse et causé
+  lgs avec l'éclusier de notre gen^{l}
+  en chef, Maxie etc –
   \ind Très beau coucher de
-  \inc{soleil} contemplé de ma fenêtre –
+  soleil, contemplé de ma fenêtre –
   vers Estaire & Hazebrouck
   \ind[2] Les Australiens
   \filet
-  \ind C^{tes} p^{les} : 1 fr — Lait : 50 c \trait
+  \ind[2] C^{tes} p^{les} : 15 c \hfill Lait : 50 c
+lecture: |
+  = Jeudi 10 août 1916
+  Enfin, matinée et soirée, pluie fine et intermittente. Très agréable de marcher le long des routes légèrement arrosées.
+  Après-midi, venu me promener à pied au village de Sailly-sur-la-Lys, à 3 ou 4 kilomètres. Pas dépassé le pont. Remarqué l'église brûlée par les Boches. Il ne reste que les murs et le haut clocher.
+  Retour en longeant les berges de la rivière. Arrêté à l'écluse et causé longtemps avec l'éclusier, de notre général en chef, Maxse, etc.
+  Très beau coucher de soleil, contemplé de ma fenêtre, vers Estaires et Hazebrouck.
+  Les Australiens.
+  $ Cartes postales : 15 c. Lait : 50 c.
 apparat:
+- ligne: 2
+  lemme: \del{et partie}
+  type: rature
+  note: rayé d'un long trait
 - ligne: 5
-  lemme: \inc{lgt}
-  type: lecture
-  note: lecture incertaine ; « légèrement » d'après le sens, ou « longtemps »
+  lemme: légt
+  type: abreviation
+  note: légèrement ; mot noirci par l'encre, non rayé
 - ligne: 7
   lemme: Sailly
   type: surcharge
-  note: écrit sur « Maur », non biffé
-- ligne: 8
-  lemme: \inc{kilom.}
-  type: lecture
-  note: 'lecture incertaine ; autre lecture : kilm. (kilomètres)'
-- ligne: 9
-  lemme: \inc{Boches}
-  type: lecture
-  note: 'lecture incertaine ; autre lecture : Boch.'
-- ligne: 14
-  lemme: genl
-  type: abreviation
-  note: général (« gal » possible)
-- ligne: 17
-  lemme: \inc{soleil}
-  type: lecture
-  note: 'lecture incertaine ; autre lecture : solei'
+  note: écrit au crayon sur « Maur », à l'encre et non biffé
+- ligne: 10
+  lemme: haut
+  type: autre
+  note: mot noirci par l'encre, non rayé
+- ligne: 15
+  lemme: Maxie
+  type: graphie
+  note: pour Maxse
 - ligne: 18
   lemme: Estaire
   type: graphie
   note: Estaires (Nord)
 historique: |
-  À Sailly-sur-la-Lys, à 2,5~km de La Croix-du-Bac, l'église « was burnt during the open fighting of October 1914 » (CWGC, Sailly-sur-la-Lys Churchyard). L'écluse est sans doute celle de Bac-Saint-Maur (voir f.~7~r\textsuperscript{o}). L'éclusier et lui parlent sans doute du général Ivor Maxse, qui commande la 18\textsuperscript{th} Division jusqu'au 15~janvier 1917 (Becke 1938, p.~79) et avait inspecté le 7\textsuperscript{th} Bedfordshire le 26~juillet (voir f.~1~v\textsuperscript{o}). « Les Australiens » sont ceux de la 5\textsuperscript{th} Australian Division, très éprouvée à Fromelles les 19--20~juillet (5~533 pertes : Miles 1938, p.~133, n.~2) ; une de ses brigades cantonne à Sailly, avec un « Empire Theatre » (Ellis [1920], p.~75, 117, 120--121).
+  Le général Ivor Maxse commande la 18\textsuperscript{e}~division, celle d'Hippolyte (Becke 1938, p.~79). Celui-ci le verra épingler des décorations, à Albert (voir f.~45~r\textsuperscript{o}). L'écluse est sans doute celle de Bac-Saint-Maur (voir f.~7~r\textsuperscript{o}). L'église de Sailly a brûlé pendant les combats d'octobre 1914 (CWGC). « Les Australiens » sont ceux de la 5\textsuperscript{e}~division australienne, très éprouvée à Fromelles les 19 et 20~juillet : 5~533 tués, blessés et disparus (Miles 1938, p.~133, n.~2). Une de ses brigades cantonne à Sailly (Ellis [1920], p.~75, 117, 120--121).
 sources:
-- CWGC, Sailly-sur-la-Lys Churchyard, historique du cimetière (fiche 18800), https://www.cwgc.org/visit-us/find-cemeteries-memorials/cemetery-details/18800/.
-- 'Becke, A. F., Order of Battle of Divisions, Part 3A : New Army Divisions (9-26), Londres, HMSO, 1938, p. 79.'
-- Miles, Wilfrid (comp.), Military Operations, France and Belgium, 1916, vol. II, Londres, Macmillan, 1938, p. 133, n. 2.
+- CWGC, notice « Sailly-sur-la-Lys Churchyard » (cwgc.org).
+- 'Becke, A. F., Order of Battle of Divisions, part 3A : New Army Divisions (9-26), Londres, HMSO, 1938, p. 79.'
+- Miles, W., Military Operations, France and Belgium, 1916, vol. II, Londres, Macmillan, 1938, p. 133, n. 2.
 - Ellis, A. D., The Story of the Fifth Australian Division, Londres, Hodder & Stoughton, [1920], p. 75, 117, 120-121.

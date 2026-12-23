@@ -3,41 +3,44 @@ fichier: 20251126_110549.jpg
 date: Mardi 6 février 1917
 mois: Février 1917
 lieux: Saint-Flour (Cantal) ; Brioude (Haute-Loire) ; Clermont-Ferrand (Puy-de-Dôme) ; Gannat (Allier) ; Gien et Montargis (Loiret)
-titre: Nuit glaciale en gare de Saint-Flour ; Brioude, puis express P.L.M. vers Paris
+titre: Nuit glaciale en gare de Saint-Flour ; Brioude, puis l'express de Paris
 transcription: |
-  \sl{– Mardi 6.} \hfill \sl{Fevrier 1917}
-  Nuit extt froide Temps très dur.
+  \sl{– Mardi 6.} \hfill \sl{Février 1917}
+  Nuit extt froide. Temps très clair.
   D'abord salle d'attente, allongé banquette, puis
-  compartiment 1^{ère} cl. train sur voie. Pieds gelés.
+  compartiment 1^{ère} cl. train 1^{ère} voie. Pieds gelés.
   \blanc{1}
   Partis enfin 5^{H}20. 15 m. de retard. En 2^{e} cl.
   voyagé av qq permiss^{res} et dames.
-  Champs couverte neige
-  A 7^{H} 30, à Brioude. Corresp^{ce}, gd retard.
+  Champs couverts neige
+  A 7^{H}30, à Brioude. Corresp^{ce}, gd retard.
   Voies, épaisse couche de neige
   quitté Brioude à 8^{H} 30. Enfin dans un
   grand train P.L.M., express.
   \ind Clermont, à 10^{H}.
   \ind Gannat, 11^{H}.
   \ind ciel bas & mat., se confondant à
-  l'horizon proche av campagne feutrée de
+  l'horizon proche avec campagne feutrée de
   blanc. Flocons serrés et menus tombent sans
   discontinuer, voilant l'atmosphère.
   Roulé tout le jour.
-  A Gien, 3^{H} 45. \hfill Montargis, 4^{H}20
+  A Gien, 3^{H}45. Montargis, 4^{H}20.
+lecture: |
+  = Mardi 6 février 1917
+  Nuit extrêmement froide. Temps très clair. D'abord salle d'attente, allongé sur banquette, puis compartiment de 1re classe, train sur 1re voie. Pieds gelés.
+  Partis enfin à 5 h 20, 15 minutes de retard. En 2e classe, voyagé avec quelques permissionnaires et dames. Champs couverts de neige.
+  À 7 h 30, à Brioude. Correspondance, grand retard. Voies : épaisse couche de neige. Quitté Brioude à 8 h 30. Enfin dans un grand train P.L.M., express.
+  Clermont, à 10 heures. Gannat, 11 heures. Ciel bas et mat, se confondant à l'horizon proche avec campagne feutrée de blanc. Flocons serrés et menus tombent sans discontinuer, voilant l'atmosphère.
+  Roulé tout le jour. À Gien, 3 h 45. Montargis, 4 h 20.
 apparat:
-- ligne: 4
-  lemme: 1^{ère} cl.
+- ligne: 2
+  lemme: extt
   type: abreviation
-  note: première classe
+  note: extrêmement
 - ligne: 5
   lemme: 15 m.
   type: abreviation
   note: 15 minutes
-- ligne: 5
-  lemme: 2^{e} cl.
-  type: abreviation
-  note: deuxième classe
 - ligne: 6
   lemme: permiss^{res}
   type: abreviation
@@ -51,8 +54,8 @@ apparat:
   type: abreviation
   note: Paris-Lyon-Méditerranée (compagnie de chemin de fer)
 historique: |
-  De Saint-Flour, Hippolyte Combes gagne directement Brioude (Haute-Loire) par la ligne de la Margeride, sans repasser par Neussargues : c'est l'itinéraire que le Baedeker indique de Clermont à Béziers (Baedeker 1914, p.~282). Concédée au P.L.M. en 1905, la ligne est ouverte en juin 1910 (Inventaire général Auvergne-Rhône-Alpes). À Brioude, sur la ligne de Nîmes à Clermont, il dépense 60~c au buffet (f.~72~v\textsuperscript{o}), puis prend l'express de Paris par la ligne du Bourbonnais : Clermont-Ferrand, Riom, Gannat, Saint-Germain-des-Fossés, Nevers (Baedeker 1914, p.~216--217), Gien et Montargis (Loiret). Le froid est très vif : −18,5~°C à Clermont-Ferrand le 30~janvier (Barbé 1917, p.~182 ; voir f.~71~r\textsuperscript{o}).
+  Hippolyte est arrivé à Saint-Flour à minuit et demi (voir f.~71~v\textsuperscript{o}) et y attend près de cinq heures. Il gagne ensuite Brioude (Haute-Loire) par la ligne de la Margeride, ouverte en 1910 (Inventaire général Auvergne-Rhône-Alpes). Il y dépense 60~c au buffet (voir f.~72~v\textsuperscript{o}), puis prend l'express de Paris par Clermont-Ferrand, Gannat, Nevers (Baedeker 1914, p.~216--217), Gien et Montargis. Le froid est très vif dans la région : −18,5~°C à Clermont-Ferrand le 30~janvier (Barbé 1917, p.~182).
 sources:
-- Baedeker, K., Southern France including Corsica. Handbook for Travellers, 6e éd., Leipzig, K. Baedeker, 1914, p. 216-217, 282.
+- Baedeker, K., Southern France, 6e éd., Leipzig, Baedeker, 1914, p. 216-217.
 - Inventaire général du patrimoine culturel, Région Auvergne-Rhône-Alpes, dossier « Ligne Brioude – Saint-Flour » (patrimoine.auvergnerhonealpes.fr).
-- Barbé, G., « L'hiver 1916-1917 », Journal d'agriculture pratique, n. s., t. 30, 1917, p. 181-182.
+- Barbé, G., « L'hiver 1916-1917 », Journal d'agriculture pratique, t. 30, 1917, p. 182.

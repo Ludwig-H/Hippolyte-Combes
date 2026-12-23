@@ -199,3 +199,43 @@ collation_2026_12:
   avant: lgt avec l'eclusier de notre genl
   apres: lgs avec l'eclusier de notre genl
   justification: 'Sur les zooms brut et contrasté, après le l bouclé et le g descendant, une liaison en arche mène à une troisième haste oblique raide qui ne dépasse pas la hauteur d''œil, ne porte aucune barre horizontale de t et plonge profondément sous la ligne de base (bien au-dessous d''« avec »). Ce tracé est rigoureusement identique au « lgs » de référence en 082 et aux s finaux plongeants de « murs » et « berges » sur cette même page (l. 10–11), et tout différent du t barré sur la ligne dans « \inc{lgt} » (l. 5). Abréviation usuelle déjà en table (20+ occurrences, dont 018) : aucune note d''apparat requise.'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: 10 \sl{Jeudi.} \hfill Aout /16 –
+    apres: 10 \sl{Jeudi.} \hfill Août /16 –
+    preuve: 'passe finale du 23 décembre : Un crochet relevé et épais part au-dessus de l''intervalle u-t, bien à gauche de la hampe, et se soude à la barre du t ; même tracé aux en-têtes des clichés 15, 17 et 19, alors que les « et » de la pag'
+  - ligne: 2
+    avant: \ind Enfin, matinée \del{et partie} soirée
+    apres: \ind Enfin, matinée \del{et partie} soirée,
+    preuve: long trait repassé, de l'avant de « et » jusqu'au blanc avant « soirée » ; le t a déjà sa barre
+  - ligne: 5
+    avant: \inc{lgt} arrosées –
+    apres: légt arrosées –
+  - ligne: 7
+    avant: pied au village de \sur{Maur}{Sailly} s/ la Lys \trait
+    apres: pied au village de \sur{Maur}{Sailly} s/ la Lys –
+  - ligne: 8
+    avant: à 3 ou 4 \inc{kilom.} – Ne pas depassé pont
+    apres: à 3 ou 4 kilom^{t} – Ne pas dépassé pont
+  - ligne: 9
+    avant: Remarqué eglise brûlée par les \inc{Boches}
+    apres: Remarqué église brûlée par les Boches
+  - ligne: 13
+    avant: \ind Arreté à ecluse et causé
+    apres: \ind Arrêté à l'écluse et causé
+  - ligne: 14
+    avant: lgs avec l'eclusier de notre genl
+    apres: lgs avec l'éclusier de notre gen^{l}
+    preuve: sondage du 23 décembre, confirmé par un second lecteur
+  - ligne: 15
+    avant: en chef, Maxse etc –
+    apres: en chef, Maxie etc –
+  - ligne: 17
+    avant: \inc{soleil} contemplé de ma fenêtre –
+    apres: soleil, contemplé de ma fenêtre –
+    preuve: sondage du 23 décembre, confirmé par un second lecteur
+  - ligne: 20
+    avant: '\ind C^{tes} p^{les} : 1 fr — Lait : 50 c \trait'
+    apres: '\ind[2] C^{tes} p^{les} : 15 c \hfill Lait : 50 c'

@@ -3,114 +3,71 @@ fichier: 20251126_103131.jpg
 date: Mardi 26 septembre 1916 (suite)
 mois: Septembre 1916
 lieux: Paris
-titre: 'Paris : Notre-Dame, tour Saint-Jacques ; départ d''Orsay ; comptes du séjour'
+titre: 'Paris : Notre-Dame et la tour Saint-Jacques ; départ de la gare d''Orsay'
 transcription: |
-  mardi – \sl{26} \hfill \sl{Sept /16}
-  Dejeun – B^{d} St-Germain
+  mardi \sl{26} \hfill \sl{Sept /16}
+  Déjeuné B^{d} St-Germain
   Reposé jardin Notre-Dame
   Magasins de l'Hotel-de-Ville
-  \inc{Lgs} assis banc ds le square de la
-  tour St-Jacques – grd mouvt rue de
+  Lgs assis banc ds le square de la
+  tour St-Jacques – grds mouvemts rue de
   Rivoli. Animation ordin^{re}. —
   \blanc{3}
-  Après diner, venu lentemt, par le
+  Après diner, venu lentem^{t}, par les
   quais à gare d'Orsay
-  Depart train vers 8^{H} s
+  \ind Départ train vers 8^{H} s
   \filet
-  Tramway : Bourget - gare du nord : 50 c
-  Metro : 1 f.   \inc{Envois} : 10 c, 1 f, 2 f, 2 f (\inc{Therese})
-  Billet 2e cl. Toulouse \fr{1}{4} place : 15^{f} \add{(Coupe chvx} 1 f
-  Christofle : 12^{f} 50, remise, une \ill : 10^{f}50
-  Zyromski : Lorgueil humain : 4^{f}. net : 3^{f}20
-  Maeterlink : Les Debris : 3^{f}50. – Cirage : 25 c
-  Dejeun : 1^{f}60. – Diner : 1^{f}60. – C^{tes} p^{les} : 15 c
-  Fleurs artif^{lles}, Hotel de Ville : 8^{f}50 & couronne \trait
-  Kepi (au Bon Marché : 8^{f}75. – Consigne : \inc{15 c}
-  Carte de Verdun : 50 c – \inc{Entretien} souliers : 30 c
-  Carte Roumanie : 30 c – \inc{Divers} : W.C : 15 c
+  Tramway : Bourget - gare du nord : 50 c. –
+  Métro : 15. – Food : 10 c, 15 c, 25 c, 20 c (bananes, \add{café, lait})
+  Billet 2^{e} cl. Toulouse \fr{1}{4} place : 15^{f} 15
+  Christus : 12^{f} 50, remise, cme univ^{re} : 10^{f} 50
+  Zyromski : Lorgueil humain : 4^{f}. net : 3^{f} 20
+  Maeterlink : Les Débris : 3^{f} 50. – Cirage : 25 c
+  Déjeuné : 1^{f} 60. – Diner : 1^{f} 60. – C^{tes} p^{les} : 15 c
+  Fleurs artif^{lles}, Hotel de Ville : 8^{f} 50 & mousse
+  Képi, au Bon Marché : 8^{f} 75. – Consigne : 15 c
+  Carte de Verdun : 50 c – Fait cirer souliers : 30 c
+  Cartes Roumanie : 30 c – Orsay : W.C : 15 c
+lecture: |
+  + Déjeuné boulevard Saint-Germain. Reposé au jardin de Notre-Dame. Magasins de l'Hôtel de Ville. Longtemps assis sur un banc dans le square de la tour Saint-Jacques. Grands mouvements rue de Rivoli. Animation ordinaire.
+  Après dîner, venu lentement, par les quais, à la gare d'Orsay. Départ du train vers 8 heures du soir.
+  $ Tramway, Le Bourget – gare du Nord : 50 c. Métro : 15 c. Nourriture : 10 c, 15 c, 25 c, 20 c (bananes, café, lait). Billet de 2e classe pour Toulouse, quart de place : 15,15 F.
+  $ Christus : 12,50 F ; avec la remise, comme universitaire : 10,50 F. Zyromski, L'Orgueil humain : 4 F, net 3,20 F. Maeterlinck, Les Débris : 3,50 F. Cirage : 25 c.
+  $ Déjeuner : 1,60 F. Dîner : 1,60 F. Cartes postales : 15 c. Fleurs artificielles et mousse, Hôtel de Ville : 8,50 F. Képi, au Bon Marché : 8,75 F. Consigne : 15 c. Carte de Verdun : 50 c. Fait cirer souliers : 30 c. Cartes de Roumanie : 30 c. Orsay, W.-C. : 15 c.
 apparat:
-- ligne: 2
-  lemme: Dejeun
-  type: abreviation
-  note: déjeuné
-- ligne: 2
-  lemme: B^{d} St-Germain
-  type: abreviation
-  note: boulevard Saint-Germain
 - ligne: 5
-  lemme: \inc{Lgs}
-  type: lecture
-  note: 'lecture incertaine ; autre lecture : 1 H (une heure)'
+  lemme: banc
+  type: autre
+  note: mot noirci par l'encre, non rayé
 - ligne: 6
-  lemme: grd mouvt
+  lemme: grds mouvemts
   type: abreviation
-  note: grand mouvement
-- ligne: 7
-  lemme: ordin^{re}
-  type: abreviation
-  note: ordinaire
-- ligne: 8
-  lemme: lentemt
-  type: abreviation
-  note: lentement
-- ligne: 8
-  lemme: par le
-  type: graphie
-  note: sic, pour « par les (quais) »
+  note: grands mouvements
 - ligne: 12
-  lemme: \inc{Envois}
-  type: lecture
-  note: 'autre lecture : Envoi'
-- ligne: 12
-  lemme: (\inc{Therese})
-  type: lecture
-  note: 'autres lectures : Germaine, Thomas'
-- ligne: 13
-  lemme: 2e cl.
-  type: abreviation
-  note: deuxième classe
+  lemme: \add{café, lait}
+  type: ajout
+  note: écrit au-dessous de « bananes », faute de place
 - ligne: 13
   lemme: \fr{1}{4} place
   type: abreviation
-  note: quart de place (tarif militaire)
-- ligne: 13
-  lemme: chvx
-  type: abreviation
-  note: cheveux
+  note: 'quart de place : tarif des militaires'
 - ligne: 14
-  lemme: \ill
-  type: lecture
-  note: mot illisible (montre ? mesure ?)
+  lemme: cme univ^{re}
+  type: abreviation
+  note: comme universitaire
+- ligne: 15
+  lemme: Lorgueil
+  type: graphie
+  note: pour « L'Orgueil »
 - ligne: 16
   lemme: Maeterlink
   type: graphie
-  note: Maurice Maeterlinck
-- ligne: 17
-  lemme: Dejeun
-  type: abreviation
-  note: déjeuner
-- ligne: 18
-  lemme: artif^{lles}
-  type: abreviation
-  note: artificielles
-- ligne: 19
-  lemme: \inc{15 c}
-  type: lecture
-  note: 'autres lectures : 10 c, 1 c'
-- ligne: 20
-  lemme: \inc{Entretien}
-  type: lecture
-  note: lecture proposée (mot contracté)
-- ligne: 21
-  lemme: \inc{Divers}
-  type: lecture
-  note: lecture proposée
+  note: pour « Maeterlinck », auteur des \textit{Débris de la guerre}
+critique: La journée du mardi 26 commence au f.~26~v\textsuperscript{o}.
 historique: |
-  Les « Magasins de l'Hotel-de-Ville » sont le Bazar de l'Hôtel de Ville (Baedeker 1913, p.~52). Le « ¼ place » est le tarif des militaires en permission (Lafon 1922, p.~37) ; le plein tarif Paris--Toulouse en 2\textsuperscript{e} classe est de 54,30~F (Baedeker 1912, R.~39). Ernest Zyromski (1862--1933), auteur de \textit{L'Orgueil humain} (1904), enseigne à la faculté des lettres de Toulouse (BnF) ; Hippolyte Combes suivra son cours le 30~janvier 1917 (voir f.~67~v\textsuperscript{o}). La Roumanie, entrée en guerre le 27~août (\textit{La Dépêche}, 29~août 1916, p.~1), subit dès ce jour la contre-offensive de Falkenhayn devant Hermannstadt (Wikipédia, « Battle of Nagyszeben »).
+  Hippolyte attend à Paris le train du soir. Les « Magasins de l'Hotel-de-Ville » sont le Bazar de l'Hôtel de Ville (Baedeker 1913, p.~52). Militaire, il ne paie que le quart du billet (Lafon 1922, p.~37) ; professeur, il a une remise sur ses achats. « Christus » est sans doute un livre. Ernest Zyromski enseigne à la faculté des lettres de Toulouse (BnF) ; Hippolyte ira l'écouter le 30~janvier 1917 (voir f.~67~v\textsuperscript{o}). Les cartes de Roumanie suivent sans doute l'actualité : le pays est entré en guerre le 27~août (\textit{La Dépêche}, 29~août 1916, p.~1).
 sources:
-- Baedeker, K., Paris and Environs, with Routes from London to Paris, 18e éd., Leipzig, Baedeker, 1913, p. 52.
-- Baedeker, K., Le Sud-Ouest de la France, de la Loire à la frontière d'Espagne, Leipzig, Baedeker, 1912, route 39.
+- Baedeker, K., Paris and Environs, 18e éd., Leipzig, Baedeker, 1913, p. 52.
 - Lafon, G., Les Chemins de fer français pendant la guerre, thèse de droit, Paris, A. Rousseau, 1922, p. 37.
 - BnF, notice d'autorité « Ernest Zyromski (1862-1933) », data.bnf.fr/12976861.
 - La Dépêche (Toulouse), 29 août 1916, p. 1.
-- Wikipédia (en), « Battle of Nagyszeben (1916) », consulté en oct. 2026.

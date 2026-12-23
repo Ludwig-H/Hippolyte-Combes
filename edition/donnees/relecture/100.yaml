@@ -187,3 +187,43 @@ collation_2026_12:
   avant: 'solde : 88 \inc{fr} – —'
   apres: 'solde : 88 \inc{+ 4f} – —'
   justification: 'Zoom ultra-serré natif et contrasté comparé à « = 88 fr. — » et « 4^{f} 75 » (cl. 098 l. 23) : entre « 88 » et les deux tirets « – — », on observe nettement trois tracés : (1) un signe « + » détaché en haut (distinct de « vraies » l. 24), (2) un « 4 » fermé (boucle à gauche, traverse vers la droite, jambage descendant), (3) un « f » cursif complet à boucle haute et longue haste descendante, sans aucun « r » final (contrairement au « r » très net du cl. 117). La leçon balisée « 88 \inc{+ 4f} » rend compte de chaque trait visible.'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 3
+    avant: fortt Sol, durci. Vitres, couvertes d'arabesques
+    apres: fort^{t} Sol, durci. Vitres, couvertes d'arabesques
+    preuve: sondage du 23 décembre, confirmé par un second lecteur
+  - ligne: 8
+    avant: Orville et Amplier – Sites assez \inc{j.}
+    apres: Orville et Amplier. – Sites assez \inc{cf}.
+  - ligne: 10
+    avant: A 6^{H} s, venu hut de Y.M-C-A- et entendu
+    apres: A 6^{H} 45, venu hut de Y.M.C.A. et entendu
+  - ligne: 12
+    avant: \ind Comme ts les soirs précédents, nuit noire
+    apres: \ind Come ts les soirs précédents, nuit noire
+  - ligne: 13
+    avant: bombardement très violent ds le lointain
+    apres: bombardement très violent ds le lointain –
+    preuve: sondage du 23 décembre, confirmé par un second lecteur
+  - ligne: 15
+    avant: \ind[2] aux 1^{ere} heures jour, très violente
+    apres: \ind[2] aux 1^{ères} heures jour, très violente
+  - ligne: 17
+    avant: vibrant sans arret Obus eclatent à coups
+    apres: vibrant sans arrêt Obus éclatent à coups
+    preuve: 'passe finale du 23 décembre : Un trait à attaque propre surmonte l''intervalle e-t, puis un second trait épais, décalé, barre le t : circonflexe et barre sont distincts.'
+  - ligne: 18
+    avant: 'de + en + précipités : on dirait enormes vagues'
+    apres: 'de + en + précipités : on dirait énormes vagues'
+  - ligne: 19
+    avant: deferlant s/ rochers av 1 bruit de tonnerre
+    apres: déferlant s/ roches avec 1 bruit de tonnerre
+  - ligne: 24
+    avant: Routes detrempées, vraies fondrières
+    apres: Routes détrempées, vraies fondrières
+    preuve: sondage du 23 décembre, confirmé par un second lecteur
+  - ligne: 25
+    avant: '\equerre{1}\equerred{1}— Albert : solde : 88 \inc{+ 4f} – — 3 Ctes ples : 30 c'
+    apres: '\crochet{1}— Albert : solde : 78^{f} 75. — 3 C^{tes} p^{les} : 30c'

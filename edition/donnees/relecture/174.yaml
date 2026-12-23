@@ -224,3 +224,23 @@ collation_2026_12:
   avant: troupes, paraît inhabité
   apres: troupes, parait inhabite
   justification: 'Aux zooms natif et contrasté (zoom HD) : (1) dans « parait », l''interligne au-dessus de « r-a-i » est vierge (seule la queue du « p » de « detrempées » l. 23 frôle le « i ») et le « t » final porte une unique barre horizontale simple à petite attaque crochue, sans aucun accent circonflexe ; (2) dans « inhabite », les deux points des « i » sont nets, le « t » n''est pas barré, et tout le papier au-dessus et à droite de « t-e » est entièrement vierge de tout accent aigu. Double sur-correction normalisatrice avérée de collation_2026_11.'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 6
+    avant: \ind Après-midi entière, liberté
+    apres: \ind Après-midi entière, liberté.
+  - ligne: 11
+    avant: un peu de neige, rafales violentes
+    apres: un peu de neige, rafales violentes.
+  - ligne: 12
+    avant: Routes, etat lamentable, creusées de sillons
+    apres: Routes, état lamentable, creusées de sillons
+    preuve: 'passe finale du 23 décembre : Un crochet est soudé à gauche du sommet du premier t, après l''e, tandis que la barre du t est un trait séparé qui part plus bas vers la droite.'
+  - ligne: 13
+    avant: profonds par gros camions & lourds véhicules
+    apres: profonds par gros canons & lourds véhicules
+  - ligne: 23
+    avant: visages – Routes, ext^{t} detrempées . – .
+    apres: visages – Routes, ext^{t} détrempées . – .
+    preuve: 'passe finale du 23 décembre : Un crochet courbe est soudé à gauche du haut du t, juste après l''e, distinct du trait qui part plus bas à droite vers le r : c''est l''accent glissé, comme dans « état » sur la même page.'

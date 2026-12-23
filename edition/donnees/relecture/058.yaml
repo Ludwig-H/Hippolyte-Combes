@@ -188,3 +188,23 @@ collation_2026_12:
   avant: Redescendus
   apres: Redescendu
   justification: 'Zooms natif et contrasté : après le second « d », « u » s''achève par un simple court délié horizontal identique à « Entendu », sans aucune trace du grand « s » final vertical net que Combes trace dans « repas », « pris », « trams » et « venus » à la l. 7. La fiche proposait aussi la suppression du point de « tram. », qui relève de batch_10_31 (jugé INCERTAIN) ; seul « Redescendus » -> « Redescendu » est donc confirmé.'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 2
+    avant: Matin, à St. Etienne Entendu
+    apres: Matin, à St. Étienne Entendu
+    preuve: 'passe finale du 23 décembre : Un crochet supplémentaire, épais et recourbé, surmonte la tête du E ; le E de « Entendu », sur la même ligne, n''a qu''une simple attaque sans ce crochet.'
+  - ligne: 3
+    avant: messe \inc{curé} – 8^{H} autel paroissial – M^{te}, à ma droite
+    apres: messe curé – 8^{H} autel paroissial – M^{te}, à ma droite
+  - ligne: 6
+    avant: monté dejeun à S^{te} Marie – \hfill Temps très beau
+    apres: Monté déjeun à S^{te} Marie – \hfill Temps très beau
+  - ligne: 8
+    avant: De l'eglise, continué à pied j-au pont du Touch
+    apres: De l'église, continué à pied j-au pont du Touch
+    preuve: 'passe finale du 23 décembre : Outre l''apostrophe, détachée plus à gauche, un trait fin à pointe haute descend à droite du e jusqu''à sa liaison, sans appartenir ni au e ni à la panse du g : accent glissé à droite.'
+  - ligne: 10
+    avant: '& Longue causerie intime av M^{te}. – Tjs'
+    apres: et longue causerie intime avec M^{te}. – Tjs

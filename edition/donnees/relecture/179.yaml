@@ -195,3 +195,37 @@ collation_2026_11:
   avant: et pluie menaçante \trait
   apres: et pluie menacante \trait
   justification: 'Aucune cédille n''est tracée sous le « c » de « menacante » dans le blanc interlinéaire au-dessus de « entière » (l. 22) : seules deux pâles mouchetures brunes de rousseur du papier y sont visibles, sans trait d''encre violette (vérifié au zoom ×5 dans /tmp/hc_bands/z_rem08_179_z4_bas.jpg, panneau médian).'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 6
+    avant: et abondamment. Routes, champs, toits, arbres etaient
+    apres: et abondamment. Routes, champs, toits, arbres ouatés de
+  - ligne: 7
+    avant: blancs
+    apres: blanc
+  - ligne: 8
+    avant: nuit, rafales très violentes \trait
+    apres: nuit, rafales très violentes
+  - ligne: 9
+    avant: '\crochet{3}A Doullens : ceinture cuir : 10^{f}50 + 14^{f} = 24^{f}50 – Boîte \add{(canteen)} de \inc{farine} : 1^{f}'
+    apres: '\crochet{3} A Doullens : ceinture cuir : 10^{f}50 \add{+ 14^{f} = 24^{f}50} – Boîte de Kiwi \add{(crême)} : 1^{f}'
+  - ligne: 10
+    avant: '2 Cahiers geog. (Somme) : 60.. — Cartes ples : 60 c. + 10^{c}'
+    apres: '2 Cahiers géog. (Somme) : 60.. — Cartes ples : 60 c. + 10^{c}'
+  - ligne: 11
+    avant: 'Varia : 1 f. — 2 semelles liège : 40 c. — T^{re} d''iode : 35'
+    apres: 'Varia : 15. — 2 semelles liège : 40 c. – T^{re} d''iode : 30 c'
+    preuve: 1 suivi du 5 à longue haste bouclée ; le f de franc est petit et suscrit sur la même page
+  - ligne: 12
+    avant: '2 Boîte de chlorate potasse : 1^{f}. – 1 Boîte pastilles menthe : 75'
+    apres: '2 Boîtes de chlorate potasse : 1^{f}. – 1 boîte pastilles menthe : 75 c'
+  - ligne: 15
+    avant: transformées en marécages boueux \trait
+    apres: transformées en marécages boueux
+  - ligne: 21
+    avant: et pluie menacante \trait
+    apres: et pluie menacante
+  - ligne: 24
+    avant: de Jersey, il est très instruit et poète \trait
+    apres: de Jersey, I. est très instruit et poète

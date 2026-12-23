@@ -3,59 +3,59 @@ fichier: 20251126_093018.jpg
 date: Mercredi 26 juillet 1916
 mois: Juillet 1916
 lieux: Lynde (Nord)
-titre: Cantonnement des Royal Fusiliers avec le lieutenant Michel ; départ prévu le 28
+titre: Trente-six chambres à trouver pour les Royal Fusiliers ; nouveau départ annoncé
 transcription: |
   \sl{26 mer} \hfill \sl{Juillet /16}
-  \ind De 9^{H} m. jà 2^{H} \fr{1}{2} s, occupé au cantonnement
+  \ind De 9^{H} m. j-à 2^{H} \fr{1}{2} s, occupé avec cantonnement
   des Royal Fusiliers. Accompagné Lt Michel, billeting
-  officer. d'1 extremité du village à l'autre et
+  officer, d'1 extrémité du village à l'autre et
   même ds les environs – – pour trouver 36 chambres
-  d'off \del{\ill} – Libre enfin vers 2^{H}, mais harasse
+  d'off etc etc – Libre enfin vers 2^{H}, mais harasse
   de fatigue et mourant de faim –
   \ind Tout l'après-midi, ds ma chambre et
   me suis bien reposé –
-  \ind Diner pris, vers 9^{H} resté lgs devant porte
-  cottage, à regarder alentours : eglise aux
-  briques rouges, grands potagers, à g. moutons
+  \ind Diner pris, vers 9^{H}, resté lgs devant porte
+  cottage, à regarder alentours : église aux
+  briques rouges, grands potagers, à g. maison
   – château de la brasserie – Ciel très bas et
   gris. Silence et solitude funèbre \trait
   \blanc{1}
-  \ind – appris avec regret que de nouveau changem
+  \ind – appris avec regret que de nouveau changement
   de cantonnement, le 28 ct –
   \blanc{2}
   \filet
   \ind[2] Food : 60c \hfill . — Washing : 1^{f} . –
+lecture: |
+  = Mercredi 26 juillet 1916
+  De 9 heures du matin jusqu'à 2 heures et demie du soir, occupé avec le cantonnement des Royal Fusiliers. Accompagné le lieutenant Michel, officier de cantonnement, d'une extrémité du village à l'autre, et même dans les environs, pour trouver 36 chambres d'officiers, etc., etc. Libre enfin vers 2 heures, mais harassé de fatigue et mourant de faim.
+  Tout l'après-midi, dans ma chambre, et me suis bien reposé.
+  Dîner pris, vers 9 heures, resté longtemps devant la porte du cottage, à regarder les alentours : église aux briques rouges, grands potagers, à gauche maison-château de la brasserie. Ciel très bas et gris. Silence et solitude funèbre.
+  Appris avec regret que de nouveau changement de cantonnement, le 28 courant.
+  $ Nourriture : 60 c. Blanchissage : 1 F.
 apparat:
-- ligne: 2
-  lemme: jà
-  type: abreviation
-  note: jusqu'à
-- ligne: 2
-  lemme: s,
-  type: abreviation
-  note: soir
-- ligne: 3
-  lemme: Royal Fusiliers
-  type: emprunt
-  note: '« fusiliers royaux » : régiment d''infanterie britannique'
 - ligne: 3
   lemme: billeting
   type: emprunt
-  note: 'billeting officer (l.~3--4) : officier de cantonnement, chargé du logement des troupes'
+  note: 'billeting officer (l.~3--4) : officier chargé du logement des troupes'
+- ligne: 6
+  lemme: etc etc
+  type: autre
+  note: mots noircis par l'encre, non rayés
 - ligne: 11
   lemme: cottage
   type: emprunt
   note: maisonnette
-- ligne: 15
-  lemme: changem
-  type: abreviation
-  note: changement
 - ligne: 16
   lemme: ct
   type: abreviation
   note: courant (le 28 du mois en cours)
+- ligne: 17
+  lemme: 60c
+  type: autre
+  note: cette somme et la suivante sont écrites au crayon
 historique: |
-  Les 36~officiers sont arrivés la veille (voir f.~1~r\textsuperscript{o}). Le cantonnement était « une des principales besognes de l'interprète » : un officier, l'interprète et deux caporaux précédaient l'unité ; l'habitant recevait 1~F par nuit et par lit d'officier (Fernand-Laurent 1917, p.~225--234). Le lieutenant Michel et le « château de la brasserie » ne sont pas identifiés. Le même jour, à Wallon-Cappel, Maxse félicite le 7\textsuperscript{th} Bedfordshire de la prise de la Pommiers Redoubt (1\textsuperscript{er}~juillet) (JMO~7/Bedf, 26~juill. 1916). Le départ du 28 est la marche de la 54\textsuperscript{th} Brigade vers Bailleul par Hazebrouck (ibid., 28~juill. 1916 ; voir f.~2~v\textsuperscript{o}).
+  Les 36~officiers, arrivés la veille (voir f.~1~r\textsuperscript{o}), sont très probablement ceux d'un bataillon que ravitaille la compagnie d'Hippolyte (Nichols 1922, p.~109). Loger la troupe était « une des principales besognes de l'interprète » ; l'habitant recevait 1~F par nuit et par lit d'officier (Fernand-Laurent 1917, p.~225--234). Le lieutenant Michel et le « château de la brasserie » ne sont pas identifiés. Le « cottage » est la maison où loge Hippolyte. Le 28, la brigade que sert sa compagnie marche vers Bailleul par Hazebrouck (JMO~7/Bedf, 28~juill. 1916 ; voir f.~2~v\textsuperscript{o}).
 sources:
-- Fernand-Laurent, Chez nos alliés britanniques (With our British Allies in the Field). Notes et souvenirs d'un interprète, préface de François de Tessan, Paris, Boivin, 1917, p. 225-234.
-- 'Bedfordshire Archives Service (Bedford), X550/8/1/1607 et 1607b : War Diary, 7th (Service) Battalion Bedfordshire Regiment, juillet 1916.'
+- Fernand-Laurent, Chez nos alliés britanniques, préface de F. de Tessan, Paris, Boivin, 1917, p. 225-234.
+- 'Bedfordshire Archives Service, X550/8/1/1607 et 1607b : War Diary, 7th (Service) Battalion, Bedfordshire Regiment, juillet 1916.'
+- Nichols, G. H. F., The 18th Division in the Great War, Édimbourg et Londres, Blackwood, 1922, p. 109.

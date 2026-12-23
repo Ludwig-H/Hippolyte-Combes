@@ -5,43 +5,50 @@ mois: Février 1917
 lieux: Millau (Aveyron) ; Saint-Flour (Cantal)
 titre: Dernier jour à Millau ; cimetière, adieux ; train de nuit jusqu'à Saint-Flour
 transcription: |
-  \sl{Lundi 5} \hfill \sl{Fev '17}
+  \sl{Lundi 5} \hfill \sl{Févr '17}
   Sur pied 6^{H} –
-  me suis complu rever g^{de} chambre
-  après dejeuner, sorti av M^{te} et ts 2
+  me suis complu rêver g^{de} chambre
+  Après déjeuner, sorti av M^{te}. et ts 2
   seuls venus cimetière – –
-  Pris renseignements gare. Decidé ne partir
+  Pris renseignements gare. Décidé ne partir
   qu'à 5^{H}33 soir.
-  Terminé journée, + douce intimite.
+  Terminé journée, + douce intimité.
   Quitté maison vers 5^{H} s. Adieux, déchirants
   Pierre m'attendait devant gare
-  Train venant Beziers, long retard.
-  Enfin, installé compartiment 2 Cl.
+  Train venant Béziers, long retard.
+  Enfin, installé compartiment 2^{e} cl.
   et départ 6^{H} 15. –
-  Arret à ttes les stations.
+  Arrêt à ttes les stations.
   neige partout –
   \blanc{1}
-  Arrivé Saint-Flour à minuit 30 s
+  Arrivé Saint-Flour à minuit 30 \inc{s}
   \blanc{1}
   \filet
-  \crochet{2}Remboursé à Mte cadeaux enfants \inc{Vincens} : 6^{f}
+  \crochet{2}Remboursé à Mte cadeaux enfants Vincens : 6^{f}
   Gift à la bonne de Mte : 3^{f} —
+lecture: |
+  = Lundi 5 février 1917
+  Sur pied à 6 heures. Me suis complu à rêver dans la grande chambre. Après déjeuner, sorti avec Marguerite et, tous deux seuls, venus au cimetière.
+  Pris renseignements à la gare. Décidé de ne partir qu'à 5 h 33 du soir. Terminé la journée dans la plus douce intimité.
+  Quitté la maison vers 5 heures du soir. Adieux déchirants. Pierre m'attendait devant la gare. Train venant de Béziers, long retard. Enfin, installé dans un compartiment de 2e classe, et départ à 6 h 15. Arrêt à toutes les stations. Neige partout.
+  Arrivé à Saint-Flour à minuit 30.
+  $ Remboursé à Marguerite les cadeaux pour les enfants Vincens : 6 F. Cadeau à la bonne de Marguerite : 3 F.
 apparat:
-- ligne: 12
-  lemme: 2 Cl.
+- ligne: 4
+  lemme: ts 2
   type: abreviation
-  note: deuxième classe
+  note: tous deux
 - ligne: 16
-  lemme: 30 s
+  lemme: \inc{s}
   type: lecture
-  note: s sans doute pour « soir », malgré « minuit »
-- ligne: 17
-  lemme: \inc{Vincens}
-  type: lecture
-  note: 'lecture incertaine, d''après la tradition familiale ; autre lecture : Vincès'
+  note: 'sans doute « soir », malgré « minuit » ; autre lecture : m (minutes)'
+- ligne: 18
+  lemme: Gift
+  type: emprunt
+  note: cadeau
 historique: |
-  Le cimetière de Millau abrite le caveau Combes, où reposent son père et sa sœur Joséphine, dont le corps y fut ramené de Nogent-le-Rotrou (\mbox{PC-Bio} ; voir f.~70~v\textsuperscript{o}). « Pierre » est sans doute Pierre Calmels, frère de Marguerite, qui l'avait déjà attendu à la gare le 3~février (f.~69~v\textsuperscript{o} ; PC-Annexe). Les « enfants Vincens » sont sans doute Germaine (voir f.~70~v\textsuperscript{o}) et Robert, enfants de Madeleine Calmels, sœur aînée de Marguerite, et du D\textsuperscript{r} Fernand Vincens, médecin à Saint-Chély-d'Apcher (Lozère) (PC-Annexe). Le train « venant Beziers » est celui de la ligne des Causses (Béziers--Neussargues, Compagnie du Midi), par Sévérac-le-Château, Marvejols, Saint-Chély-d'Apcher et le viaduc de Garabit (Baedeker 1914, p.~282--284).
+  Au cimetière de Millau se trouve le caveau des Combes, où reposent ses parents et sa sœur Joséphine (\mbox{PC-Bio} ; voir f.~70~v\textsuperscript{o}). Pierre, sans doute le frère de Marguerite, les attendait déjà à la gare le 3~février (voir f.~69~v\textsuperscript{o}). Les « enfants Vincens » sont sans doute ceux de Madeleine, sœur aînée de Marguerite, et du D\textsuperscript{r} Fernand Vincens, médecin à Saint-Chély-d'Apcher (PC-Annexe). Le train de Béziers suit la ligne des Causses, qui passe par Saint-Chély et le viaduc de Garabit (Baedeker 1914, p.~282--284).
 sources:
-- Combes, Pierre, livre familial dactylographié, annexe généalogique (PC-Annexe), archives familiales.
-- Baedeker, K., Southern France including Corsica. Handbook for Travellers, 6e éd., Leipzig, K. Baedeker, 1914, p. 282-284.
-- Combes, Pierre, « Mon grand-père Hippolyte Combes (et ses sœurs) », biographie familiale dactylographiée, s. d. (PC-Bio), archives familiales.
+- Combes, P., Une étude de la famille Combes de Castelnau-Pégayrols, annexe 2, « Les Calmels » (PC-Annexe ; archives familiales).
+- Baedeker, K., Southern France, 6e éd., Leipzig, Baedeker, 1914, p. 282-284.
+- Combes, P., « Mon grand-père Hippolyte Combes (et ses sœurs) », s. d. (PC-Bio ; archives familiales).

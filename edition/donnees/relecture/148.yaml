@@ -147,3 +147,31 @@ collation_2026_12:
   avant: après diner, retourné chambre vers 9^{H}
   apres: après diner, retourné chambre vers 9^{H} \inc{s}
   justification: 'Zooms HD natif et contrasté. L''hypothèse de relecture/148.yaml (seconde haste du « H » descendant jusqu''à la ligne de base) est formellement réfutée : le « H » suscrit s''arrête net en haut, séparé par une bande de papier blanc d''un caractère complet et autonome à l''encre violette posé sur la ligne de base du « 9 » au ras du bord droit. Sa partie principale (trait oblique montant « / » + haste verticale « | » à petit pied) reproduit le « s » (soir) en « 1 »/« ʌ » usuel de Combes (comparé à « 9^{H} s. » cl. 149 l. 14, « 6^{H} 30 s » cl. 145 l. 9), logé sous « ^{H} » faute de place ; le petit crochet courbe « ╰ » en tête du signe justifie la balise \inc{s}, qui impose l''ajout d''une note d''apparat à la l. 4.'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: \sl{merc– 7 (fin)} \hfill \sl{Février 1917}
+    apres: \sl{Merc– 7 (fin)} \hfill \sl{Février 1917}
+    preuve: 'passe finale du 23 décembre : L''initiale a un long délié d''attaque et des pointes anguleuses, et dépasse nettement les lettres e, r, c : c''est une majuscule.'
+  - ligne: 2
+    avant: notre bureau & mess, au no 104, mauvaise
+    apres: notre bureau & mess, au n^{o} 104, mauvaise
+  - ligne: 4
+    avant: après diner, retourné chambre vers 9^{H} \inc{s}
+    apres: après diner, retourné chambre vers 9^{H} s
+  - ligne: 6
+    avant: Froid extt rigoureux \trait
+    apres: Froid extt rigoureux
+  - ligne: 7
+    avant: '\crochet{6}Diner à Paris, metro : 15 c.'
+    apres: '\crochet{6} \ind Hier à Paris, métro : 15 c.'
+  - ligne: 9
+    avant: 'Touché solde Mission fr^{se}, Acheux : 78^{f}75'
+    apres: 'Touché solde Mission fr, \add{à} Acheux : 78^{f} 75'
+  - ligne: 11
+    avant: '\ind[3] mon lunch : 5 f.'
+    apres: '\ind[2] mon lunch : 5 fr.'
+  - ligne: 17
+    avant: Soleil \inc{sur} mes fenêtres
+    apres: Soleil sur mes fenêtres

@@ -99,3 +99,25 @@ collation_2026_12:
   avant: Aucun confort —
   apres: Aucun confort –
   justification: 'Confirmé sur zoom HD natif et contrasté [0.00 0.46 0.48 0.59] : le tiret détaché après « confort » est très court (~2 % de la largeur de page, de la largeur d''une seule lettre et plus bref que la barre du « t » de « confort »), exactement du calibre des tirets demi-cadratins « – » en fin de phrase dans cette même séquence (076 l. 11 « 10^{H} m – », 078 l. 4 « nuit très froide – ») et deux fois plus court que le vrai tiret cadratin de 078 l. 3 (« cooks. — Allongé »).'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: Dépassé Senlis. Campé ds 1 champ devasté, \fr{1}{2} route entre
+    apres: Dépassé Senlis. Campé ds 1 champ dévasté, \fr{1}{2} route entre
+    preuve: 'passe finale du 23 décembre : Un crochet est ajouté en haut à gauche de la tête du v ; le v de « avant », deux lignes plus bas, n''en porte pas.'
+  - ligne: 2
+    avant: Bouzincourt & Hedauville — Rien laissé par ceux qui
+    apres: Bouzincourt & Hédauville Rien laissé par ceux qui
+    preuve: 'passe finale du 23 décembre : Le trait prolonge sans rupture la finale du e, comme dans « toile » en fin de ligne 6 ; aucun tiret détaché n''est tracé avant « Rien ».'
+  - ligne: 3
+    avant: sejourné ici avant ns. Dû faire installations sommaires
+    apres: séjourné ici avant ns. Dû faire installations sommaires
+    preuve: 'passe finale du 23 décembre : Un crochet est soudé à gauche de la tête du j, distinct du point du j placé plus haut à droite ; l''accent final est net.'
+  - ligne: 7
+    avant: Tte la nuit, plu averse Froid pénétrant \trait
+    apres: Tte la nuit, plu à verse Froid pénétrant
+    preuve: 'passe finale du 23 décembre : Le long trait est la barre du t final, qui traverse la haste et se prolonge à droite sans interruption ; aucun tiret séparé.'
+  - ligne: 9
+    avant: \sl{17 mardi} \hfill \sl{oct 16}
+    apres: \sl{17 mardi} \hfill \sl{oct^{bre}/16}

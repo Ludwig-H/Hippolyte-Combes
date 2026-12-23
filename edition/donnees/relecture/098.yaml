@@ -283,3 +283,50 @@ collation_2026_12:
   avant: belle église, \inc{catéchumènes} & un \inc{camion} —
   apres: belle église, \inc{catéchismes} & un \inc{camion} —
   justification: 'Zoom ultra-serré natif et contrasté : après « c-a-t-é-c-h », un point rond d''« i » très net siège dans la zone diacritique de la l. 22 au-dessus des minimes (bien distinct du point en tiret de « passim » l. 21 situé beaucoup plus haut), ce qui exclut « catéchumènes » (dépourvu d''« i ») ; en outre, après les 5 minimes (« i-s-m »), on ne lit qu''une seule boucle d''« e » immédiatement suivie du « s » final plongeant (absence totale de séquence « -è-n-e-s »). Le rétablissement de « \inc{catéchismes} » est pleinement fondé.'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 2
+    avant: \ind assz belle journée. Matin & soir, brouillard
+    apres: \ind[2] assz belle journée. Matin & soir, brouillards
+  - ligne: 3
+    avant: Routes mauvaises. Sol mou, pétri & sillons
+    apres: Routes mauvaises. Sol mou, pétri \add{& liquide} sillons
+  - ligne: 4
+    avant: profonds par les innombrables vehicules \add{lourds} qui
+    apres: profonds par les innombrables véhicules qui
+  - ligne: 6
+    avant: \ind Matin, liberté complete –
+    apres: \ind Matin, liberté complète –
+    preuve: 'passe finale du 23 décembre : Le sommet du t porte à gauche un petit trait oblique qui forme un Y avec la hampe : c''est l''accent de l''e soudé au t.'
+  - ligne: 7
+    avant: \ind Après-midi, Course en auto à Beauq\lac
+    apres: \ind Après-midi, course en auto à Beaucourt,
+  - ligne: 9
+    avant: peu à peu. Paysage anglais. Arbre étriqués
+    apres: peu à peu. Paysage anglais. Arbres étiques
+  - ligne: 10
+    avant: Feuillages jaune marron semant la route
+    apres: Feuillages jaune marron semant les routes
+  - ligne: 11
+    avant: '\crochet{2}Journal semaine : 40 c'
+    apres: '\crochet{2}— Journal semaine : 40 c'
+    preuve: 'passe finale du 23 décembre : Un tiret long et net est tracé en tête de ligne, juste à gauche du crochet.'
+  - ligne: 15
+    avant: Coté de Beaumont Vu passer de x blessés
+    apres: Côté de Beaumont Vu passer de \inc{x} blessés
+  - ligne: 16
+    avant: transportés s/ fourgons, \del{\inc{autos}} & cars —
+    apres: transportés s/ fourgons, carts & cars —
+  - ligne: 18
+    avant: Partis 8^{H} \fr{1}{2} m., rentres 5^{H} soir.
+    apres: Partis 8^{H} \fr{1}{2} m., rentrés 5^{H} soir.
+  - ligne: 22
+    avant: ville assz coquette belle église, \inc{catéchismes} & un \inc{camion} —
+    apres: ville assz coquette – Entré église, catéchismes 1^{ère} commun. –
+  - ligne: 23
+    avant: '— Boutons simili cuir : 4^{f} 75 (10 \add{0.40} \inc{gd}, 3 \add{0.25} petit\lac'
+    apres: '— Boutons simili cuir : 4^{f} 75 (10 gros \add{0.40}, 3 petits \add{0.25^{c}}'
+  - ligne: 24
+    avant: '\crochet{2}Cartes ple : 40c. 1^{f} 50 et 10c'
+    apres: '\equerre{2}Cartes p^{les} : 40c. 1^{f} 50 et 10c'

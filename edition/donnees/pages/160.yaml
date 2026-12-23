@@ -5,33 +5,44 @@ mois: Février 1917
 lieux: Hérissart et Toutencourt (Somme)
 titre: Mal de dents du capitaine Williams ; fourrage à Toutencourt ; cavalerie indienne
 transcription: |
-  27 \sl{Ma}. Même temps, très couvert \hfill — \sl{Fevrier 1917}
-  Tout le jour ciel nuageux – Air asz doux
-  Cap^{t} W., tooth ache, au lit j-à 1^{H} après-midi.
-  D'où journée entière de liberte
+  27 \sl{Ma}. Même temps, très sombre — \hfill \sl{Février 1917}
+  Tout le jour, ciel nuageux – Air asz doux
+  Cap^{tn} W^{m}., tooth-ache, au lit j-à 1^{H} après-midi.
+  D'où journée entière de liberté
   après-midi courte promenade petite route
-  de Toutencourt. Champs couverts de reseaux de
-  barbed wire & creusés de tranchées –
+  de Toutencourt. Champs couverts de réseaux de
+  barbed wire & creusés de tranchées – –
   \blanc{3}
   \filet
   \sl{28 Merc.} – Temps 1 peu froid, mais très
   beau. C'est le commt du printemps
-  \ind matinée, liberte
+  \ind matinée, liberté
   après lunch, à Toutencourt, pour trouver
   fourrage & paille –
   \ind après tea, promenade environs.
   Matinée, plus. régiments de cavalerie
-  indienne, traversé village d'Herissart. Ces
-  \inc{hindoues}, très curieux à regarder. Beaux
-  chevaux. lances, à letrier. turbans etc.
-  — Mess, pour fevrier (depuis le 8) : 33^{f} –
+  indienne, traversé village d'Hérissart. Ces
+  hindoues, très curieux à regarder. Beaux
+  chevaux. lances, à l'étrier. Turbans etc.
+  — Mess, pour février (depuis le 8) : 33^{f} –
+lecture: |
+  = Mardi 27 février 1917
+  Même temps, très sombre. Tout le jour, ciel nuageux. Air assez doux.
+  Le capitaine Williams, mal de dents, au lit jusqu'à 1 heure de l'après-midi. D'où journée entière de liberté.
+  Après-midi, courte promenade, petite route de Toutencourt. Champs couverts de réseaux de fil de fer barbelé et creusés de tranchées.
+  = Mercredi 28 février 1917
+  Temps un peu froid, mais très beau. C'est le commencement du printemps.
+  Matinée, liberté. Après le déjeuner, à Toutencourt, pour trouver fourrage et paille.
+  Après le thé, promenade aux environs.
+  Matinée, plusieurs régiments de cavalerie indienne [ont] traversé le village d'Hérissart. Ces Hindous, très curieux à regarder. Beaux chevaux, lances à l'étrier, turbans, etc.
+  $ Mess, pour février (depuis le 8) : 33 F.
 apparat:
 - ligne: 3
-  lemme: Cap^{t} W.
+  lemme: W^{m}.
   type: abreviation
-  note: capitaine Williams
+  note: Williams
 - ligne: 3
-  lemme: tooth ache
+  lemme: tooth-ache
   type: emprunt
   note: mal de dents
 - ligne: 7
@@ -47,12 +58,11 @@ apparat:
   type: abreviation
   note: plusieurs
 - ligne: 16
-  lemme: \inc{hindoues}
-  type: lecture
-  note: 'lecture incertaine ; autre lecture : hindous'
+  lemme: hindoues
+  type: graphie
+  note: pour « hindous »
 historique: |
-  Toutencourt, à 3~km à l'est d'Hérissart, abrite le QG de la Fifth Army (voir f.~52~v\textsuperscript{o}). Les champs de \textit{barbed wire} et de tranchées sont peut-être des terrains d'exercice de 1916, où l'on avait copié les tranchées ennemies (OH~\mbox{1916-I}, p.~262, n.~1), ou des lignes de défense arrière. La cavalerie indienne est sans doute celle de la 4\textsuperscript{th} ou de la 5\textsuperscript{th} Cavalry Division, anciennes 1\textsuperscript{st} et 2\textsuperscript{nd} Indian Cavalry Divisions (LLT). Le Cavalry Corps avait hiverné près de la côte, entre la Canche et la Bresle (OH~\mbox{1917-I}, p.~64). La part de mess, 33~F pour les vingt et un jours passés à Hérissart depuis le 8, fait 1,57~F par jour, contre 79,10~F pour janvier (f.~63~v\textsuperscript{o}).
+  Les tranchées et les barbelés de ces champs, près de Toutencourt, sont peut-être des terrains d'exercice de 1916, où l'on avait copié les tranchées ennemies (OH~\mbox{1916-I}, p.~262, n.~1), ou des défenses de l'arrière. Les cavaliers indiens appartiennent sans doute à l'une des deux anciennes divisions de cavalerie indienne (LLT) ; Hippolyte en admirera encore le 21~mars (voir f.~85~v\textsuperscript{o}). Les 33~F de mess couvrent vingt et un jours ; janvier avait coûté 89~F (voir f.~63~v\textsuperscript{o}).
 sources:
-- 'Edmonds, J. E. (comp.), Military Operations, France and Belgium, 1916, vol. I, Sir Douglas Haig''s Command to the 1st July : Battle of the Somme, Londres, Macmillan, 1932, p. 262, n. 1.'
-- Falls, C., Military Operations, France and Belgium, 1917, vol. I, The German Retreat to the Hindenburg Line and the Battles of Arras, Londres, Macmillan, 1940, p. 64.
-- The Long, Long Trail (C. Baker), « 1st Indian Cavalry Division (later 4th Cavalry Division) », copie Wayback du 8 mai 2023, et « 2nd Indian Cavalry Division (later 5th Cavalry Division) », consulté le 18 oct. 2026.
+- Edmonds, J. E., Military Operations, France and Belgium, 1916, vol. I, Londres, Macmillan, 1932, p. 262, n. 1.
+- Baker, C., The Long, Long Trail, « 1st Indian Cavalry Division (later 4th Cavalry Division) » et « 2nd Indian Cavalry Division (later 5th Cavalry Division) » (longlongtrail.co.uk).

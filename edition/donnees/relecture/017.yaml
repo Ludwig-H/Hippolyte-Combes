@@ -137,3 +137,47 @@ collation_2026_12:
   avant: Après-midi, de 2 à 3, 40 ou 50 obus
   apres: Après-midi, de 2 a 3, 40 ou 50 obus
   justification: Sur les zooms brut et contrasté, le « a » entre « 2 » et « 3 » est entièrement nu ; tout l'interligne au-dessus du a est vierge de tout accent grave, et le trait horizontal à droite est la barre supérieure continue du chiffre 3.
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: \sl{11 Ven.} \hfill \sl{Aout /16}
+    apres: \sl{11 Ven.} \hfill \sl{Août /16}
+    preuve: 'passe finale du 23 décembre : Au zoom, le trait se décompose en deux : un arc venu de haut à gauche qui rejoint le haut du t, et une barre plus basse, au départ renflé visible, qui file à droite ; même dessin que « Août » du clich'
+  - ligne: 3
+    avant: Après-midi, de 2 a 3, 40 ou 50 obus
+    apres: Après-midi, de 2 à 3, 40 ou 50 obus
+    preuve: 'passe finale du 23 décembre : Un trait horizontal détaché de la tête propre du 3 vient buter contre elle : c''est l''accent plat glissé à droite, comme celui de « à 50 mètres » deux lignes plus bas.'
+  - ligne: 5
+    avant: Maison du coin, à 50 mètres 1
+    apres: Maison du coin, à 50 mètres, 1
+  - ligne: 6
+    avant: soldat, \del{\inc{décapité}}. \del{\inc{bras emportés}} \trait
+    apres: soldat, décapité. Vu cadavre
+  - ligne: 7
+    avant: \ind A la g^{de} blanchisserie
+    apres: \ind ds la gde blanchisserie
+  - ligne: 8
+    avant: Barbry bp de degâts. Obus
+    apres: Barbry bp de dégâts. Obus
+    preuve: sondage du 23 décembre, confirmé par un second lecteur
+  - ligne: 9
+    avant: non eclatés, encore s/ l'herbe –
+    apres: non éclatés, encore s/ l'herbe –
+  - ligne: 11
+    avant: bombard^{t}. Enervement et
+    apres: bombard^{t} – Enervement et pénible
+  - ligne: 12
+    avant: malaise – Insecurité \sur{\inc{relative}}{perpétuelle}
+    apres: malaise – Insécurité relative
+  - ligne: 13
+    avant: '\ind oeufs : 50 + 0.05. –'
+    apres: '\ind œufs : 50 + 0.05. –'
+  - ligne: 15
+    avant: gde chambre, haute fenetre, belle
+    apres: gde chambre, haute fenêtre, belle
+    preuve: sondage du 23 décembre, confirmé par un second lecteur
+  - ligne: 16
+    avant: vue campagne très etendue
+    apres: vue campagne très étendue
+    preuve: sondage du 23 décembre, confirmé par un second lecteur

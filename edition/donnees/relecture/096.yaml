@@ -165,3 +165,31 @@ collation_2026_12:
   avant: transformé en marécage — Alors, ciel
   apres: transforme en marécage — Alors, ciel
   justification: 'Zoom natif et contrasté : tout l''interligne au-dessus de « -me » et entre « transforme » et « en » est intégralement vierge d''accent aigu (en contraste flagrant avec l''accent appuyé de « Resté » l. 17 juste au-dessus). Le fin trait oblique qui effleure le sommet de la grande boucle du « e » final est la queue descendante continue du « 5 » de « 152 » à la l. 18.'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: null
+    apres: \ind \sl{8 me} \hfill \sl{Novbre 1916}
+  - ligne: 2
+    avant: \sl{8 me} matin course en \hfill \sl{Nov^{bre} 1916}
+    apres: \ind[2] matin course en
+  - ligne: 3
+    avant: auto à Forceville – avec major \inc{Hughs} & Curtis
+    apres: auto à Forceville – avec major Hughes & Curtis
+  - ligne: 7
+    avant: \ind Venu bureau mission fr^{se} et demander
+    apres: \ind Venu bureau mission fr^{se} et demandé
+  - ligne: 9
+    avant: Retourné s/ 1 lorry \trait
+    apres: Retour s/ 1 lorry
+  - ligne: 20
+    avant: transforme en marécage — Alors, ciel
+    apres: transformé en marécage — Alors, ciel
+  - ligne: 21
+    avant: eclairci, qq étoiles, pleine lune magnifique
+    apres: éclairci, qq étoiles, pleine lune magnifique
+    preuve: 'passe finale du 23 décembre : Un crochet courbe surmonte le c et se soude à sa tête, bien au-dessus du e.'
+  - ligne: 22
+    avant: \ind Bombardement commence sur Albert \trait
+    apres: \ind Bombardement commencé sur Albert \trait

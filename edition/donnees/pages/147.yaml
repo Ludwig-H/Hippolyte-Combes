@@ -3,30 +3,43 @@ fichier: 20251126_110628.jpg
 date: Mercredi 7 février 1917 (suite)
 mois: Février 1917
 lieux: Acheux-en-Amiénois, Raincheval, Puchevillers et Hérissart (Somme)
-titre: Le capitaine Williams parti pour Hérissart ; départ d'Acheux ; chambre au café
+titre: Williams parti pour Hérissart ; adieu à la maison d'Acheux ; chambre au café
 transcription: |
   merc. \sl{7 (suite)} \hfill \sl{Février 1917}
   \ind En me rendant à notre office,
-  Mme Delille, qui au guichet, m'a appelé et
+  Mme \inc{Delitte}, qui me suivait, m'a appelé et
   m'a appris que Cap. Williams, quitté Acheux
-  pour \del{\ill} Hérissart Venu aussitot Mission
-  française, où trouvé un mot du cap W^{m}
-  Lui ai telephoné du bureau mission pour lui
+  pour \del{\inc{Tout}} Hérissart. Venu aussitôt Mission
+  française, ai trouvé un mot du cap W^{m}.
+  Lui ai téléphoné du bureau mission pour lui
   annoncer mon arrivée.
-  Rentré chz les \inc{Carlumont}, auxquels annoncé m\lac
-  Atterres. \del{\ill} Fait en hâte mes paquets. Attendu
-  l'auto, qui arrivée vers \sur{\ill}{4}^{H} \fr{1}{2}
+  \ind Rentré chz les \inc{Carlumont}, auxquels annoncé nouvelle.
+  Atterré. reFait en hâte mes paquets. Attendu
+  l'auto, qui arrivée vers \sur{\ill}{5}^{H} \fr{1}{2}
   Quitté village d'Acheux et surtout maison
   avec 1 serrement de cœur – –
   \ind En auto à Hérissart, par Raincheval
   & Puchevillers
-  \ind Bise glaciale Froid intense
-  Town Major m'a donné petite chamb, no 7b,
-  1^{er} etage café \inc{Chatelain}, angle rue. De ma
-  fenetre, asz belle vue sur la place et eglise
-  \ind Pleine lune brillait entre gds arbres.
-  Changement plutot penible d'habitudes
+  \ind Bise glaciale Froid intense.
+  Town Major m'a donné petite chambre, n^{o} 74,
+  1^{er} étage café Chatellain, angle rue. De ma
+  fenêtre, assz belle vue sur la place et eglise
+  \ind Pleine lune brillait entre gds arbres..
+  Changement plutôt pénible d'habitudes
+lecture: |
+  + en me rendant à notre bureau, Mme Delitte (?), qui me suivait, m'a appelé et m'a appris que le capitaine Williams [avait] quitté Acheux pour Hérissart. Venu aussitôt à la Mission française, ai trouvé un mot du capitaine Williams. Lui ai téléphoné du bureau de la Mission pour lui annoncer mon arrivée.
+  Rentré chez les Carlumont, auxquels annoncé la nouvelle. Atterré. Refait en hâte mes paquets. Attendu l'auto, arrivée vers 5 heures et demie. Quitté le village d'Acheux, et surtout la maison, avec un serrement de cœur.
+  En auto à Hérissart, par Raincheval et Puchevillers. Bise glaciale. Froid intense.
+  Le Town Major m'a donné une petite chambre, au n° 74, premier étage du café Chatellain, à l'angle de la rue. De ma fenêtre, assez belle vue sur la place et l'église. La pleine lune brillait entre de grands arbres. Changement plutôt pénible d'habitudes.
 apparat:
+- ligne: 3
+  lemme: \inc{Delitte}
+  type: lecture
+  note: 'autre lecture : Delille'
+- ligne: 5
+  lemme: \del{\inc{Tout}}
+  type: rature
+  note: mot biffé, mal lisible ; sans doute le début de « Toutencourt »
 - ligne: 6
   lemme: cap W^{m}
   type: abreviation
@@ -34,26 +47,21 @@ apparat:
 - ligne: 9
   lemme: \inc{Carlumont}
   type: lecture
-  note: 'lecture incertaine ; autre lecture : Carlymont'
-- ligne: 9
-  lemme: m\lac
-  type: autre
-  note: fin de ligne sous un pâté ; sans doute « mon » (départ)
+  note: 'autre lecture : Carlmont'
+- ligne: 10
+  lemme: reFait
+  type: ajout
+  note: « re » ajouté devant « Fait »
+- ligne: 11
+  lemme: \sur{\ill}{5}
+  type: surcharge
+  note: 5 écrit sur un autre chiffre, illisible
 - ligne: 17
   lemme: Town Major
   type: emprunt
   note: major de la place (officier chargé du cantonnement)
-- ligne: 17
-  lemme: chamb
-  type: abreviation
-  note: chambre
-- ligne: 18
-  lemme: \inc{Chatelain}
-  type: lecture
-  note: 'lecture incertaine ; autre lecture : Chalelton'
 historique: |
-  Ni M\textsuperscript{me} Delille ni le capitaine Williams, venu le 2~décembre remplacer Curtis (f.~52~v\textsuperscript{o}), ne sont identifiés. Le bureau de la Mission française d'Acheux, celui du V~Corps depuis la mi-janvier (f.~61~v\textsuperscript{o}), sert de relais pour les messages et le téléphone. Hérissart (Somme), à une dizaine de kilomètres au sud-ouest d'Acheux, n'est qu'à 3~km de Toutencourt, QG de la Fifth Army jusqu'au 28~mars 1917 (OH~\mbox{1916-I}, p.~304 ; LLT). L'auto passe par Raincheval et par Puchevillers, qui a deux hôpitaux d'évacuation jusqu'en mars 1917 (LLT). Le café Chatelain (lecture incertaine) n'est pas identifié. L'église d'Hérissart est dédiée à saint Martin (Palissy PM80005288).
+  Pendant la permission d'Hippolyte, son chef, le capitaine Williams (voir f.~52~v\textsuperscript{o}), s'est installé à Hérissart. Le village est à une dizaine de kilomètres au sud-ouest d'Acheux, et à 3~km de Toutencourt, où siège l'état-major de la V\textsuperscript{e}~armée britannique (OH~\mbox{1916-I}, p.~304 ; LLT). La Mission française est le service dont dépendent les interprètes. Hippolyte quitte la maison des Carlumont, où il logeait sans doute depuis le 5~novembre (voir f.~47~r\textsuperscript{o}). Il gardera la chambre du café jusqu'au 19~février (voir f.~78~v\textsuperscript{o}).
 sources:
 - Edmonds, J. E., Military Operations, France and Belgium, 1916, vol. I, Londres, Macmillan, 1932, p. 304.
-- Baker, C., The Long, Long Trail, « The British Fifth or Reserve Army 1916-1918 » et « Locations of British Casualty Clearing Stations » (longlongtrail.co.uk, copies Wayback 2018 et 2024).
-- Ministère de la Culture, base Palissy, notice PM80005288 (statue de la Vierge à l'Enfant, église Saint-Martin, Hérissart).
+- Baker, C., The Long, Long Trail, « The British Fifth or Reserve Army 1916-1918 » (longlongtrail.co.uk).

@@ -3,50 +3,60 @@ fichier: 20251126_110616.jpg
 date: Mercredi 7 février 1917
 mois: Février 1917
 lieux: Amiens, Doullens, Louvencourt et Acheux-en-Amiénois (Somme)
-titre: Nuit en train ; Amiens à minuit et demi ; deux Taubes sur Louvencourt ; Acheux
+titre: Nuit en gare d'Amiens ; deux avions allemands au-dessus de Louvencourt ; retour à Acheux
 transcription: |
-  \sl{Merc. 7} – \hfill \sl{Fevrier 1917}
+  \sl{Merc. 7} – \hfill \sl{Février 1917}
   Voyagé compartiment surchauffé. Très serré.
   Impossible de fermer yeux. Froid de +
   en + vif. gelé très dur.
-  a minuit \add{30}, à Amiens.
+  A minuit \add{30}, à Amiens.
   Venu à Y.M.C.A. hut, où me suis reposé
   1 h. et mangé un peu.
-  Resté 2 h. salles d'attente gare, absol^{t} comble
-  Enfin parti train de Doullens 6^{H} 7m
-  Train, lenteur désespérante. Arrets
+  Resté 2 h. salles d'attente gare, absol^{t} combles
+  Enfin parti train de Doullens 6^{H} 7m.
+  Train, lenteur désespérante. Arrêts
   prolongés à toutes les stations.
   Peu à peu soleil se lève, très brillant
-  ciel \inc{d'1} bleu foncé, pâle à l'horizon.
+  ciel d'1 bleu foncé, porté à l'espoir.
   En gare de Louvencourt, 2 taubes,
-  plané, evolué ciel bleu, juste au-
+  plané, évolué ciel bleu, juste au-
   -dessus voie. Obus éclataient tout autour
-  de ces avions et taches blanches
+  de ces avions et tâches blanches
   Arrivé à Acheux, vers 1^{H} \fr{1}{2} s.
-  me suis rendu à pied ancien billet
-  M. & Mme \inc{Carlumont} m'ont offert déjeuner
+  me suis rendu à pied ancien billet.
+  M. & Mme Carlumont m'ont offert déjeuner
   sommaire.
-  Après m'etre rasé, lavé, brossé, sorti,
+  Après m'être rasé, lavé, brossé, sorti,
+lecture: |
+  = Mercredi 7 février 1917
+  Voyagé dans un compartiment surchauffé. Très serré. Impossible de fermer les yeux. Froid de plus en plus vif. Gelé très dur.
+  À minuit 30, à Amiens. Venu au foyer de la Y.M.C.A., où me suis reposé 1 heure et mangé un peu. Resté 2 heures dans les salles d'attente de la gare, absolument combles.
+  Enfin parti, train de Doullens, 6 h 7. Train, lenteur désespérante. Arrêts prolongés à toutes les stations. Peu à peu soleil se lève, très brillant ; ciel d'un bleu foncé. Porté à l'espoir.
+  En gare de Louvencourt, 2 taubes [ont] plané, évolué dans le ciel bleu, juste au-dessus de la voie. Obus éclataient tout autour de ces avions, et taches blanches.
+  Arrivé à Acheux vers 1 heure et demie du soir. Me suis rendu à pied à mon ancien billet. M. et Mme Carlumont m'ont offert déjeuner sommaire. Après m'être rasé, lavé, brossé, sorti,
 apparat:
+- ligne: 6
+  lemme: hut
+  type: emprunt
+  note: baraque servant de foyer aux soldats
 - ligne: 8
   lemme: absol^{t}
   type: abreviation
   note: absolument
 - ligne: 13
-  lemme: \inc{d'1}
+  lemme: porté à l'espoir
   type: lecture
-  note: 'lecture incertaine (d''un) ; autre lecture, sans sens : et 1'
+  note: 'accent incertain ; autre lecture : « porte à l''espoir »'
 - ligne: 14
   lemme: taubes
   type: autre
   note: avions allemands (all. \textit{Taube}, « colombe »)
-- ligne: 20
-  lemme: \inc{Carlumont}
-  type: lecture
-  note: 'lecture incertaine ; autres lectures : Corlumont, Carlymont'
+- ligne: 17
+  lemme: tâches
+  type: graphie
+  note: pour « taches »
 historique: |
-  Le voyage se fait en pleine vague de froid, du 16~janvier au 16~février (Barbé 1917, p.~181--182). Sur la Y.M.C.A. d'Amiens, voir f.~65~r\textsuperscript{o}. Le « train de Doullens » le ramène, sans doute par Gézaincourt, sur la voie métrique d'Albert à Doullens, qui dessert Louvencourt et Acheux-Varennes (OH~\mbox{1916-I}, p.~273 ; trajet inverse au f.~64~r\textsuperscript{o}). Les « taches blanches » sont les éclatements des obus antiaériens britanniques, l'\textit{Archie} (Fraser et Gibbons 1925, s.v.). Les Carlumont (forme incertaine), logeurs d'Hippolyte Combes (f.~47~r\textsuperscript{o}), ne sont pas identifiés. Le mari, tailleur (f.~51~r\textsuperscript{o}), avait annoncé le 1\textsuperscript{er}~janvier qu'il devrait quitter sa maison (f.~59~r\textsuperscript{o}).
+  La Y.M.C.A., association chrétienne (voir f.~50~r\textsuperscript{o}), tient un foyer à côté de la gare d'Amiens ; Hippolyte s'y était déjà arrêté à l'aller (voir f.~65~r\textsuperscript{o}). Il refait le même chemin en sens inverse : le train de Doullens, sans doute jusqu'à Gézaincourt, puis la petite ligne à voie étroite qui dessert Louvencourt et Acheux (OH~\mbox{1916-I}, p.~273 ; voir f.~64~r\textsuperscript{o}). Les taches blanches sont les éclatements des obus britanniques tirés contre les avions (Fraser et Gibbons 1925, s.v. « Archie »). M.~Carlumont, tailleur, est son logeur d'Acheux (voir f.~51~r\textsuperscript{o}).
 sources:
-- Barbé, G., « L'hiver 1916-1917 », Journal d'agriculture pratique, n. s., t. 30, Paris, Librairie agricole de la Maison rustique, 1917, p. 181-182.
 - Edmonds, J. E., Military Operations, France and Belgium, 1916, vol. I, Londres, Macmillan, 1932, p. 273.
 - Fraser, E., et Gibbons, J., Soldier and Sailor Words and Phrases, Londres, Routledge, 1925, s.v. « Archie », « Taube ».

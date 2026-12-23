@@ -3,70 +3,51 @@ fichier: 20251126_110135.jpg
 date: Samedi 27 janvier 1917 (suite)
 mois: Janvier 1917
 lieux: Neuilly-sur-Seine (Hauts-de-Seine) ; Paris
-titre: Déjeuner chez M\textsuperscript{me} Faure à Neuilly ; achats à Paris ; départ de la gare d'Orsay
+titre: Déjeuner à Neuilly chez M\textsuperscript{me} Faure ; achats à Paris ; départ pour Toulouse
 transcription: |
   \sl{Sam. 27} (suite) \hfill Janv 1917
   au 4^{e} ét., à g., appart^{t} de Mme Faure
-  y arrivé, vers midi \inc{30} —
+  y arrivé, vers midi 35 m
   accueil très affectueux
-  Dejeuné en famille Mlle Germaine & Marcel
-  presents. Les 2 autres fils, Henri, aspirant, et André,
-  préparant Poly^{te}, absents
+  Déjeuné en famille. Mlle Germaine & Marcel
+  présents. Les 2 autres fils, Henri, aspirant, et André,
+  préparant Poly, absents
   Causé longuement, après repas
   Vers 4^{H} s., pris congé.
-  Par métro, venu sur B^{d} St-Michel, chz Imbert.
-  mobilisé. Vu son remplacant
-  Magasins de l'Hotel de Ville, plusrs achats
-  Remonté rue de Rivoli. Diné restaurant &
-  A 7^{H} s., gare d Orsay
+  Par métro, venu au B^{d} St-Michel, chz Imbert.
+  mobilisé. Vu son remplaçant
+  Magasins de l'Hotel de Ville, plusirs achats
+  Rebroussé rue de Rivoli. Diné restaurant y
+  A 7^{H} s., gare d'Orsay
   Descendu quais. Installé compartt bien
   chauffé
   Départ train vers 7^{H} 50 s. Qq soldats .
   air très chaud.
   Peu à peu, me suis assoupi
   \blanc{6}
+lecture: |
+  + Au 4e étage, à gauche, appartement de Mme Faure. Y arrivé vers midi 35. Accueil très affectueux.
+  Déjeuné en famille. Mlle Germaine et Marcel présents. Les deux autres fils, Henri, aspirant, et André, préparant Polytechnique, absents. Causé longuement après le repas. Vers 4 heures du soir, pris congé.
+  Par le métro, venu au boulevard Saint-Michel, chez Imbert, mobilisé. Vu son remplaçant. Magasins de l'Hôtel de Ville : plusieurs achats. Rebroussé chemin rue de Rivoli. Y dîné au restaurant.
+  À 7 heures du soir, gare d'Orsay. Descendu sur les quais. Installé dans un compartiment bien chauffé. Départ du train vers 7 h 50 du soir. Quelques soldats. Air très chaud. Peu à peu, me suis assoupi.
 apparat:
-- ligne: 2
-  lemme: 4^{e} ét.
-  type: abreviation
-  note: quatrième étage
-- ligne: 3
-  lemme: midi \inc{30}
-  type: lecture
-  note: 'midi et demi ; autre lecture : midi 3/4'
-- ligne: 5
-  lemme: Mlle
-  type: abreviation
-  note: Mademoiselle
 - ligne: 7
-  lemme: Poly^{te}
+  lemme: Poly
   type: abreviation
-  note: Polytechnique (l'École)
-- ligne: 10
-  lemme: B^{d} St-Michel
-  type: abreviation
-  note: boulevard Saint-Michel
-- ligne: 11
-  lemme: remplacant
-  type: graphie
-  note: pour « remplaçant »
+  note: l'École polytechnique
 - ligne: 12
-  lemme: plusrs
+  lemme: plusirs
   type: abreviation
   note: plusieurs
-- ligne: 15
-  lemme: compartt
-  type: abreviation
-  note: compartiment
-- ligne: 17
-  lemme: 7^{H} 50 s.
-  type: abreviation
-  note: sept heures cinquante du soir
+- ligne: 13
+  lemme: y
+  type: syntaxe
+  note: dans cette rue
 critique: |
   Les comptes de la journée sont portés en tête du f.~66~r\textsuperscript{o}.
 historique: |
-  « Mme Faure » est sans doute Marguerite Barnerot (1874--1954), veuve de Camille Faure (1861--1910), polytechnicien et ingénieur des Ponts et Chaussées originaire de Marvejols ; elle est apparentée aux Calmels par les Fabry de Millau (P. Combes, étude familiale, p.~107). Marcel est sans doute Marcel Faure (1906--1999), futur compagnon de la Libération, élevé à Neuilly par sa mère après la mort de son père (Ordre de la Libération). Henri, né en 1895, serait mort à la guerre le 11~juin 1918 (tradition familiale) ; André (1898--1963) prépare l'École de son père. Imbert est l'opticien à qui Hippolyte Combes avait confié son pince-nez (voir ff.~58~r\textsuperscript{o} et 61~r\textsuperscript{o}). Les « Magasins de l'Hotel de Ville » sont le Bazar de l'Hôtel de Ville, rue de Rivoli (Baedeker 1913, p.~51--52).
+  M\textsuperscript{me} Faure est sans doute Marguerite Barnerot (1874--1954), cousine de la fiancée d'Hippolyte et veuve de Camille Faure, polytechnicien : André prépare donc l'École de son père (P. Combes, étude familiale, p.~106--107). Henri serait mort à la guerre le 11~juin 1918 (tradition familiale). Marcel est sans doute Marcel Faure (1906--1999), futur compagnon de la Libération (Ordre de la Libération). Imbert est l'opticien qui a réparé le pince-nez d'Hippolyte (voir f.~61~r\textsuperscript{o}). Les « Magasins de l'Hotel de Ville » sont le Bazar de l'Hôtel de Ville (Baedeker 1913, p.~51--52).
 sources:
-- Combes, Pierre, étude familiale (arbres Calmels et Fabry–Barnerot–Faure), dactylographie, 2020–2021, p. 106–107.
-- Ordre de la Libération, notice « Marcel Faure », https://www.ordredelaliberation.fr/fr/compagnons/marcel-faure.
-- Baedeker, K., Paris and Environs, with Routes from London to Paris, 18e éd., Leipzig, Baedeker, 1913, p. 51–52.
+- Combes, P., étude familiale illustrée, 2020-2021, p. 106-107 (PC-2020 ; archives familiales).
+- Ordre de la Libération, notice « Marcel Faure » (ordredelaliberation.fr).
+- Baedeker, K., Paris and Environs, 18e éd., Leipzig, Baedeker, 1913, p. 51-52.

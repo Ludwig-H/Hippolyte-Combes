@@ -3,94 +3,73 @@ fichier: 20251126_093922.jpg
 date: Dimanche 20 – lundi 21 août 1916
 mois: Août 1916
 lieux: La Croix-du-Bac (Steenwerck, Nord)
-titre: Fourrage vert avec Curtis ; café chez M. Barbry ; sac expédié à Nogent
+titre: Fourrage vert avec Curtis ; moral redevenu excellent ; sac expédié à Nogent
 transcription: |
   \sl{20 D} – \hfill \sl{Août 1916}
   \ind Tour à tour averses & sunshine \trait
-  Partie de l'après-midi, asz beau –
+  Partie de l'après-midi, assz beau –
   Avec cet idiot de C^{tis}, to the fields for
   green forage, puis café et rhum chz
-  le propre M. Barbry y C^{tis} amené
-  adjudants Lupin & Schumacher
+  le propri, M. Barbry y C^{tis} amené
+  adjudants Sapin & Schumacher.
   \ind Bien reposé chambre fin journée
-  Moral \inc{redevenu} excellent Réagi contre
-  depression des jours precedents – Me \inc{fich} \ill
-  \inc{Repare} deja départ semaine prochaine
-  de ma fenetre, haute & large, découvre
+  Moral redevenu excellent Réagi contre
+  dépression des jours précédents – Me f.s de tt. –
+  \ind Prépare déjà départ semaine prochaine
+  de ma fenêtre, haute & large, découvre
   gds horizons : prairies, champs, boqueteaux
   Paysage d'1 banalité & platitude extrême
   \filet
-  21 L. Journée very belle. Soleil, brille
+  21 \sl{L.} Journée assz belle. Soleil, brillé
   matin & soir. Ciel couvert pendant 1 c. temps
-  Fin jour trè belle merv^{x} sunset, que
-  j'ai admiré de ma fenetre. Lignes de
-  nuages, frangés d'or etincelant
-  \ind Allége mes bagages en
+  Fin jour très belle merv^{x} sunset, que
+  j'ai admiré de ma fenêtre. Lignes de
+  nuages, frangés d'or étincelant
+  \ind Allégé mes bagages en
   expédiant 1 sac à Nogent –
-  \ind Matin, venu à cheval à \inc{Steenwerk}
-  \crochet{2}— A Proprie : 5^{f} (cooking, washing & 2 eggs)
-  A mon groom : 2 — \hfill Varia : 10c —
+  \ind Matin, venu à cheval à Steenwerck
+  \crochet{2} — A Proprio : \sur{2}{5}^{f} (cooking, washing & 2 eggs)
+  A mon groom : 2^{f} — \hfill Varia : 10c —
+lecture: |
+  = Dimanche 20 août 1916
+  Tour à tour, averses et soleil. Partie de l'après-midi, assez beau.
+  Avec cet idiot de Curtis, aux champs pour chercher du fourrage vert, puis café et rhum chez le propriétaire, M. Barbry. Curtis y a amené les adjudants Sapin et Schumacher.
+  Bien reposé dans ma chambre en fin de journée. Moral redevenu excellent. Réagi contre la dépression des jours précédents. Me fous de tout.
+  Prépare déjà le départ de la semaine prochaine. De ma fenêtre, haute et large, découvre de grands horizons : prairies, champs, boqueteaux. Paysage d'une banalité et d'une platitude extrêmes.
+  = Lundi 21 août 1916
+  Journée assez belle. Soleil, brillé matin et soir. Ciel couvert pendant un certain temps. Fin du jour très belle : merveilleux coucher de soleil, que j'ai admiré de ma fenêtre. Lignes de nuages, frangés d'or étincelant.
+  Allégé mes bagages en expédiant un sac à Nogent. Matin, venu à cheval à Steenwerck.
+  $ Au propriétaire : 5 F (cuisine, blanchissage et 2 œufs). À mon groom : 2 F. Divers : 10 c.
 apparat:
 - ligne: 2
   lemme: sunshine
   type: emprunt
-  note: soleil, éclaircies
+  note: soleil
 - ligne: 4
   lemme: to the fields for
   type: emprunt
-  note: 'avec green forage (l.~5) : aux champs, chercher du fourrage vert'
+  note: 'avec « green forage » (l.~5) : aux champs, chercher du fourrage vert'
 - ligne: 6
-  lemme: propre
+  lemme: propri
   type: abreviation
   note: propriétaire
-- ligne: 9
-  lemme: \inc{redevenu}
-  type: lecture
-  note: 'lecture incertaine ; autre lecture : devenu'
 - ligne: 10
-  lemme: Me \inc{fich} \ill
-  type: lecture
-  note: lecture incertaine ; « Me fiche ! » ?
-- ligne: 11
-  lemme: \inc{Repare}
-  type: lecture
-  note: lecture incertaine ; pour Prépare ?
-- ligne: 15
-  lemme: very belle
-  type: emprunt
-  note: très belle (\textit{very}, très)
+  lemme: Me f.s de tt
+  type: abreviation
+  note: Me fous de tout
 - ligne: 16
   lemme: c.
   type: abreviation
   note: certain
 - ligne: 17
-  lemme: trè
-  type: lecture
-  note: pour très
-- ligne: 17
-  lemme: merv^{x}
-  type: abreviation
-  note: merveilleux
-- ligne: 22
-  lemme: \inc{Steenwerk}
-  type: lecture
-  note: lecture incertaine, sans c ; pour Steenwerck (Nord)
-- ligne: 23
-  lemme: Proprie
-  type: abreviation
-  note: propriétaire
-- ligne: 23
-  lemme: 2 eggs
+  lemme: merv^{x} sunset
   type: emprunt
-  note: deux œufs
-- ligne: 24
-  lemme: 2 —
-  type: compte
-  note: 2~francs
+  note: merveilleux coucher de soleil
+- ligne: 23
+  lemme: 5^{f}
+  type: surcharge
+  note: 5 écrit sur un 2
 historique: |
-  Sur le lieutenant Curtis, voir f.~11~r\textsuperscript{o}. M. Barbry, le « propre » (propriétaire, l.~6), n'est sans doute pas le logeur : Hippolyte Combes paie la cuisine et le blanchissage à sa « Proprie », une femme (« ma propri », f.~10~v\textsuperscript{o}), sans doute M\textsuperscript{me} Cliquennois (f.~13~v\textsuperscript{o}). Un lien avec la blanchisserie Barbry (f.~11~v\textsuperscript{o}) est possible. Les adjudants sont des interprètes de la Mission. Schumacher, encore « sergent » dans la lettre du 25~février 1916 (en annexe, p.~\pageref{annexe:doc1}), est sans doute le « Schuhmacher, the interpreter at Brigade H.Q. » de la 53\textsuperscript{rd} Brigade (Banks et Chell 1924, p.~310). Lupin, sans doute le « Lepin » du f.~43~r\textsuperscript{o} et le « Lépin » du f.~45~v\textsuperscript{o}, n'est pas identifié. Le départ a lieu le 25~août, en train de Bailleul vers Saint-Pol (JMO~7/Bedf, 23--25~août). Nogent est Nogent-le-Rotrou (Eure-et-Loir), où il enseignait au collège (lettre du 25~nov. 1918 ; voir f.~12~v\textsuperscript{o}).
+  M.~Barbry, « le propri », n'est sans doute pas son logeur : ailleurs, Hippolyte paie la cuisine à « ma propri », une femme (voir f.~10~v\textsuperscript{o}), sans doute M\textsuperscript{me}~Cliquennois (voir f.~13~v\textsuperscript{o}). M.~Barbry a peut-être un lien avec la blanchisserie Barbry, vue la veille (voir f.~11~v\textsuperscript{o}). Sapin et Schumacher sont adjudants à la Mission militaire française (voir f.~5~r\textsuperscript{o}). Le départ aura lieu le 25 (voir f.~14~r\textsuperscript{o}). À Nogent-le-Rotrou (Eure-et-Loir), Hippolyte habitait et enseignait avant la guerre (lettre du 25~nov. 1918).
 sources:
-- Banks, T. M., et Chell, R. A., With the 10th Essex in France, 2e éd., Londres, Gay & Hancock, 1924, p. 310.
-- 'Bedfordshire Archives Service, X550/8/1/1608 : War Diary, 7th (Service) Battalion Bedfordshire Regiment, août 1916 (ordre d''opérations n° 26 du 23 août ; 24-25 août).'
-- Lettre d'Hippolyte Combes à un capitaine, « Au front, le 25 février 1916 » (copie autographe, archives familiales ; en annexe).
 - Lettre d'Hippolyte Combes à sa femme, Paris, 25 novembre 1918 (archives familiales ; en annexe).

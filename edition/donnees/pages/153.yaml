@@ -3,44 +3,53 @@ fichier: 20251126_110804.jpg
 date: Lundi 12 février 1917
 mois: Février 1917
 lieux: Hérissart, Méaulte, Ville-sur-Ancre, Treux, Méricourt-l'Abbé et Ribemont-sur-Ancre (Somme)
-titre: 'Lundi 12 : minoterie de Méaulte, retour par la basse Ancre ; dégel à Hérissart'
+titre: Minoterie de Méaulte ; retour par des villages vides et tristes ; dégel
 transcription: |
   \sl{Lundi 12 —} \hfill Février \sl{1917}
   \ind gelé nuit, mais bp moins fort
   que jours précédents.
-  Course en auto. Venus à Méaulte. Visité entier^{t}
+  Course en auto. Venus à Méaulte. Visité entièr^{t}
   magnifique minoterie
   Retour par Ville, Treux & Méricourt – Ribemont
   Repassé avec plaisir ds région qui m'est si familière
-  Et ces villages m'ont paru bien vide & triste.
+  Et ces villages m'ont paru bien vides & tristes.
   ciel mort. Des champs \add{encore} couverts de neige, s'elevait
   buée grise.
-  \ind En approchant de Herissart, \inc{d.} nombreux
+  \ind En approchant de Hérissart, d. nombreux
   moulins à vent, détachant leurs ailes squelettiques
-  sur ciel gris
+  sur ciel gris.
   \ind après-midi, liberté.
   2h. dans ma chambrette. Achevé de m'installer
-  & rangé affaires ds mon sac.
+  & rangé affaires ds mes sacs.
   Dégel très rapide. Croutes de glace tombant
-  des toits.
+  des vitres.
   \ind Parcouru 1 peu village d'Hérissart. Semble
   inhabité. Rues en pente. Silence funèbre
   \blanc{1}
   \equerre{2}5 vues d'Amiens, cathle, achetées pour moi :
   \droite 2^{f}50
+lecture: |
+  = Lundi 12 février 1917
+  Gelé la nuit, mais beaucoup moins fort que les jours précédents.
+  Course en auto. Venus à Méaulte. Visité entièrement une magnifique minoterie. Retour par Ville, Treux et Méricourt, Ribemont. Repassé avec plaisir dans cette région qui m'est si familière. Et ces villages m'ont paru bien vides et tristes. Ciel mort. Des champs encore couverts de neige s'élevait une buée grise.
+  En approchant de Hérissart, de nombreux moulins à vent, détachant leurs ailes squelettiques sur le ciel gris.
+  Après-midi, liberté. 2 heures dans ma chambrette. Achevé de m'installer et rangé affaires dans mes sacs. Dégel très rapide. Croûtes de glace tombant des vitres.
+  Parcouru un peu le village d'Hérissart. Semble inhabité. Rues en pente. Silence funèbre.
+  $ 5 vues d'Amiens, cathédrale, achetées pour moi : 2,50 F.
 apparat:
 - ligne: 11
-  lemme: \inc{d.}
-  type: lecture
-  note: 'lecture incertaine (de ?) ; autre lecture : v. (vu)'
+  lemme: d.
+  type: abreviation
+  note: de
 - ligne: 21
   lemme: cathle
   type: abreviation
   note: cathédrale
+- ligne: 21
+  lemme: achetées
+  type: autre
+  note: mot noirci par l'encre, non rayé
 historique: |
-  Méaulte, au sud d'Albert, garde les trois quarts de ses habitants (CWGC) ; la minoterie n'est pas identifiée. La basse Ancre est le pays de la 18\textsuperscript{th} Division à l'automne et à l'hiver 1915--1916 (QG à Heilly dès le 19~août 1915 : Nichols 1922, p.~15--16 ; Ribemont en février 1916 : Becke 1938, p.~83, n.~14). Combes y servait depuis août 1915 (lettre du 25~févr. 1916). À Hérissart, siège du Purchase Board depuis le 7~février (voir f.~73~v\textsuperscript{o}), le dégel est passager (voir f.~77~v\textsuperscript{o}). Les cinq vues d'Amiens, à 50~c pièce, ont le prix des cinq gravures de la cathédrale achetées le 3~janvier (voir f.~59~v\textsuperscript{o}).
+  La minoterie (grand moulin à farine) de Méaulte, au sud d'Albert, n'est pas identifiée. La 18\textsuperscript{e}~division, où Hippolyte servait depuis l'été 1915, avait passé l'hiver suivant autour de Ribemont, dans la vallée de l'Ancre (Becke 1938, p.~83, n.~14) ; de là la région « si familière ». Il l'avait déjà revue avec plaisir le 1\textsuperscript{er}~décembre (voir f.~52~v\textsuperscript{o}). Le dégel ne dure pas : le 14, le froid est « de nouveau très vif » (voir f.~77~r\textsuperscript{o}). Le 3~janvier, cinq gravures de la cathédrale avaient coûté le même prix (voir f.~59~v\textsuperscript{o}).
 sources:
-- Commonwealth War Graves Commission, Meaulte Military Cemetery, notice historique (cwgc.org).
-- Nichols, G. H. F., The 18th Division in the Great War, Édimbourg et Londres, W. Blackwood & Sons, 1922, p. 15-16.
-- 'Becke, A. F., Order of Battle of Divisions, Part 3A : New Army Divisions (9-26), Londres, HMSO, 1938, p. 83, n. 14.'
-- Combes, H., lettre à un capitaine, 25 février 1916 (archives familiales ; annexe, doc. 1).
+- 'Becke, A. F., Order of Battle of Divisions, part 3A : New Army Divisions (9-26), Londres, HMSO, 1938, p. 83, n. 14.'

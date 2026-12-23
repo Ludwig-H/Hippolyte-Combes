@@ -6,88 +6,80 @@ lieux: Hérissart, Doullens et Toutencourt (Somme)
 titre: Officier australien et nouvel interprète ; Doullens ; démarche à la Mission
 transcription: |
   6 \sl{mardi} \hfill — \sl{Mars 1917} —
-  \ind tout le jour, soufflé
+  \ind Tout le jour, soufflé
   bise glaciale. Ciel resté nuageux.
-  matinée, entier^{t} libre Nouvel off. arrivé,
+  matinée, entièr^{t} libre Nouvel off. arrivé,
   australien, plutot vulgaire.
   \ind après-midi, venu à Doullens, avec cap. W^{m} —
   Nouvel interprète, arrivé, très sympathique
-  \ind Vers 6^{H} s allé à pied Toutencourt, Mission f^{se}.
+  \ind Vers 6^{H} s., allé à pied Toutencourt, Mission f^{se}.
   mar^{l} logis \inc{Spanger} m'a conduit chz le cap
-  \inc{Renouleau}, l. a demandé divers renseig^{ts}.
+  \inc{Renondeau}, l. a demandé divers renseig^{ts}.
   mar^{l} logis \inc{Spanger} m'a promis de me
   faire donner bon poste —.
-  \ind Fini journée au mess, en cie nouvel intpte
+  \ind Fini journée au mess, en c^{ie} nouvel interpte
   \blanc{2}
   \crochet{3}A Doullens : papeterie : 3^{f} + 1^{f} 50
-  Carte ple : 15 c. — 2 boîtes pastilles chlorate : 1^{f}
+  Cartes ples : 15 c. – 2 boîtes pastilles chlorate : 1^{f}
   \droite Quête pour Wounded : 50c
-  \droite (Hopital auxil^{re})
+  \droite (Hôpital auxil^{re})
   7 \sl{Mercredi}
-  \ind Matin & soir, inoccupé
-  Préparé lentement paquets & sacs
+  \ind Matin & soir, inoccupé.
+  Préparé lentement paquets & sacs.
   Ciel resté couvert. Bise glaciale. Après-midi,
   vent soufflé en violentes rafales et fait
-  bruit de tempête à travers branches \inc{des}
+  bruit de tempête à travers branches des
   arbres
   \ind Courte promenade vers 4^{H}, autour
   et ds les environs village. \hfill Visité cimetière
   \ind Temps funèbre
+lecture: |
+  = Mardi 6 mars 1917
+  Tout le jour, soufflé bise glaciale. Ciel resté nuageux.
+  Matinée, entièrement libre. Nouvel officier arrivé, australien, plutôt vulgaire.
+  Après-midi, venu à Doullens, avec capitaine Williams. Nouvel interprète, arrivé, très sympathique.
+  Vers 6 heures du soir, allé à pied à Toutencourt, Mission française. Maréchal des logis Spanger (?) m'a conduit chez le capitaine Renondeau (?), lequel a demandé divers renseignements. Maréchal des logis Spanger m'a promis de me faire donner bon poste.
+  Fini journée au mess, en compagnie du nouvel interprète.
+  $ À Doullens, papeterie : 3 F + 1,50 F. Cartes postales : 15 c. 2 boîtes de pastilles de chlorate : 1 F. Quête pour les blessés (hôpital auxiliaire) : 50 c.
+  = Mercredi 7 mars 1917
+  Matin et soir, inoccupé. Préparé lentement paquets et sacs.
+  Ciel resté couvert. Bise glaciale. Après-midi, vent soufflé en violentes rafales et fait bruit de tempête à travers branches des arbres.
+  Courte promenade vers 4 heures, autour et dans les environs du village. Visité cimetière.
+  Temps funèbre.
 apparat:
 - ligne: 4
-  lemme: entier^{t}
+  lemme: entièr^{t}
   type: abreviation
   note: entièrement
 - ligne: 6
   lemme: cap. W^{m}
   type: abreviation
   note: capitaine Williams
-- ligne: 8
-  lemme: f^{se}
-  type: abreviation
-  note: française
 - ligne: 9
-  lemme: mar^{l}
+  lemme: mar^{l} logis
   type: abreviation
-  note: maréchal (des logis)
+  note: maréchal des logis (sergent, dans les troupes à cheval)
 - ligne: 9
   lemme: \inc{Spanger}
   type: lecture
-  note: 'lecture incertaine ; autres lectures : Spauger, Spranger'
+  note: 'autres lectures : Spauger, Spranger'
 - ligne: 10
-  lemme: \inc{Renouleau}
+  lemme: \inc{Renondeau}
   type: lecture
-  note: 'lecture incertaine ; autres lectures : Raucoule, Rancouleau'
+  note: 'autre lecture : Renouleau'
 - ligne: 10
   lemme: l. a
   type: abreviation
-  note: lui a (ou lequel a)
-- ligne: 10
-  lemme: renseig^{ts}
-  type: abreviation
-  note: renseignements
+  note: lequel a
 - ligne: 11
   lemme: \inc{Spanger}
   type: lecture
   note: lecture incertaine, comme à la l.~9
-- ligne: 13
-  lemme: intpte
-  type: abreviation
-  note: interprète
 - ligne: 16
   lemme: Wounded
   type: emprunt
   note: blessés
-- ligne: 17
-  lemme: auxil^{re}
-  type: abreviation
-  note: auxiliaire
-- ligne: 23
-  lemme: \inc{des}
-  type: lecture
-  note: 'lecture incertaine ; autre lecture : du'
 historique: |
-  L'officier australien est peut-être le « Lt. Wentworth » nommé à partir du 17~mars (voir f.~84~v\textsuperscript{o}). Le nouvel interprète est soit Evar (?), qui revient le 8 avec Valet, interprète de la 2\textsuperscript{nd} Australian Division, soit Valet lui-même (voir f.~82~r\textsuperscript{o}). Relevé, Combes cherche une affectation auprès de la Mission française de la Fifth Army à Toutencourt (voir f.~75~r\textsuperscript{o}), qui tient les fiches et carnets de notes des interprètes (SHD, GR 17 N 447--448, 463--479). Le maréchal des logis « Spanger » et le capitaine « Renouleau », de lecture incertaine, ne sont pas identifiés. Doullens, à 15~km au nord-nord-ouest, avait des hôpitaux militaires français et britanniques (CWGC) ; l'hôpital auxiliaire n'est pas identifié. Sur les pastilles de chlorate de potasse, voir f.~69~r\textsuperscript{o}.
+  L'officier australien vient remplacer le capitaine Williams (voir f.~81~r\textsuperscript{o}). C'est peut-être le lieutenant Wentworth, avec qui Hippolyte se promène le 17~mars (voir f.~84~v\textsuperscript{o}). Remplacé lui aussi, il va sans doute chercher un autre poste à la Mission française. Le maréchal des logis et le capitaine qu'il y voit ne sont pas identifiés. Doullens, à 15~km au nord-nord-ouest d'Hérissart, avait des hôpitaux militaires (CWGC), d'où sans doute la quête. Les pastilles de chlorate se prenaient contre les maux de gorge ; il en avait acheté le 2~février (voir f.~69~r\textsuperscript{o}).
 sources:
-- Nicot, J., Schillinger, P., Ficat, J., Inventaire sommaire des archives de la guerre 1914-1918. Grand quartier général des armées alliées (15 N), GQG (16 N), Missions militaires françaises (17 N), Vincennes, Service historique de l'Armée, 1972, p. 263-269.
-- Commonwealth War Graves Commission, Doullens Communal Cemetery Extension No. 1, notice historique (cwgc.org).
+- CWGC, notice « Doullens Communal Cemetery Extension No. 1 » (cwgc.org).

@@ -192,3 +192,30 @@ collation_2026_12:
   avant: \ind Après-midi, Senlis & Albert très longuement
   apres: \ind Après-midi, Senlis & Albert Très longuement
   justification: Au zoom HD natif et contrasté (0.66-0.96, 0.77-0.92), l'initiale de « Très » présente la grande haste surmontée de la barre de tête recourbée en crochet caractéristique du « T » majuscule d'Hippolyte Combes, rigoureusement identique à « Toute » (l. 4), « Tout » (l. 8) et « Très » (cl. 169 l. 14), et nettement distincte du « t » minuscule droit sans barre de tête de « très » (l. 8).
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 2
+    avant: \ind Lieut 63^{rd} div, couché \inc{ds} lit
+    apres: \ind Lieut 63^{rd} divn, couché 2e lit
+  - ligne: 3
+    avant: une chambre. Parti avec son unité 8^{h} matin
+    apres: ma chambre. Parti avec son unité 8^{h} matin.
+  - ligne: 5
+    avant: Durant matinée, neige. tombé à gros flocons —
+    apres: Durant matinée, neige. tombé à gros flocons
+  - ligne: 6
+    avant: \ind Liberté entière, journée
+    apres: \ind Liberté entière, journée.
+    preuve: 'passe finale du 23 décembre : Point rond d''encre violette bien net sur la ligne de base à droite du mot, distinct des taches brunes.'
+  - ligne: 9
+    avant: pluie fine & neige, par intermittence —
+    apres: pluie fine & neige, par intermittences –
+  - ligne: 11
+    avant: Arqueves, Belle Eglise Farm, M. Houtteman —
+    apres: Arquèves, Belle Eglise Farm, M. \sl{Houtteman} —
+    preuve: 'passe finale du 23 décembre : Gros crochet oblique soudé à gauche du sommet du v, étranger au tracé de la lettre.'
+  - ligne: 15
+    avant: (Death or Glory Boys, 17^{th} Lancers)
+    apres: (Death or Glory Boys, 17^{th} lancers)
+    preuve: 'passe finale du 23 décembre : Initiale à simple boucle haute, sans la boucle ni le trait de base du L majuscule de « Liberté » sur la même page.'

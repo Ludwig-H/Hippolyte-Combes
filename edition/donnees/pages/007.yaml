@@ -3,7 +3,7 @@ fichier: 20251126_093219.jpg
 date: Dimanche 30 – lundi 31 juillet 1916
 mois: Juillet 1916
 lieux: Saint-Jans-Cappel et Bailleul (Nord)
-titre: Église comble à Saint-Jans-Cappel ; \textit{refilling point}, Bailleul et fourrage vert
+titre: Église comble à Saint-Jans-Cappel ; en auto à Bailleul ; fourrage vert
 transcription: |
   \sl{Dim – 30.} \hfill Juillet \sl{1916}
   \ind[2] Couché s/ une mauvaise paillasse tte
@@ -11,53 +11,55 @@ transcription: |
   tête et m'ont tenu éveillé partie nuit
   \ind Après breakfast, venu à pied à travers les
   houblonnières au village de St-Jans Cappel.
-  Eglise archi-comble Hoes à d. fem. à g.
-  Pretre en chaire. Assis s/ un petit pont ruisseau
-  presque en face et lu, ruminé à mon aise.
+  église archi-comble. Hommes à dr., femmes, à g.
+  Prêtre en chaire. Assis s/ un petit pont ruisseau
+  presque en face et là, ruminé à mon aise.
   \ind Resté grenier, presque tt l'après.midi, dormi,
-  lu et ecrit –
-  \ind D'une fenetre latérale, regardé \inc{les} campagne
-  – plaine fertile, entrecoupée de boqueteaux
+  lu et écrit –
+  \ind D'une fenêtre latérale, regardé lgs campagne
+  – plaines fertiles, entrecoupées de boqueteaux
   et de houblonnières. Ciel peu à peu
   estompé de rose – —
   \ind[2] – Tip à Hancock, headcook : 5^{f} –
   \ind[2] – A fermière, pour lait & bière : 75c
   \filet
-  \sl{Lundi 31.} Chaleur accablante – Air irrespirable
-  Matin, en auto avec mes off : au
+  Lundi \sl{31.} Chaleur accablante – Air irrespirable
+  \ind Matin, en auto avec mes offs. au
   refilling point, puis à Bailleul, enfin
-  chz fermier \inc{Terrier} – —
-  Après-midi, en plein soleil canicul^{re}
+  chz fermier \inc{Tersier} – —
+  Après-midi, en plein soleil canicul^{re},
   dû conduire 1 wagon to the fields
   for green forage. Chaleur extrême \trait
-  \ind Fin jour, promené et assis champs attenant
-  à ma ferme. – Sur crete boisée, moulins
+  \ind Fin jour, promené et assis champs attenants
+  à ma ferme. – Sur crête boisée, moulins
   \ind à vent, tournent sans cesse
+lecture: |
+  = Dimanche 30 juillet 1916
+  Couché sur une mauvaise paillasse toute crasseuse. Rats : sarabande au-dessus de ma tête, et m'ont tenu éveillé une partie de la nuit.
+  Après petit déjeuner, venu à pied à travers les houblonnières au village de Saint-Jans-Cappel. Église archi-comble. Hommes à droite, femmes à gauche. Prêtre en chaire. Assis sur un petit pont de ruisseau, presque en face, et là, ruminé à mon aise.
+  Resté grenier presque tout l'après-midi, dormi, lu et écrit. D'une fenêtre latérale, regardé longuement campagne : plaines fertiles, entrecoupées de boqueteaux et de houblonnières. Ciel peu à peu estompé de rose.
+  $ Pourboire à Hancock, chef cuisinier : 5 F. À fermière, pour lait et bière : 75 c.
+  = Lundi 31 juillet 1916
+  Chaleur accablante. Air irrespirable. Matin, en auto avec mes officiers au refilling point, puis à Bailleul, enfin chez le fermier Tersier (?).
+  Après-midi, en plein soleil caniculaire, dû conduire un chariot aux champs pour fourrage vert. Chaleur extrême.
+  Fin du jour, promené et assis dans champs attenants à ma ferme. Sur crête boisée, moulins à vent tournent sans cesse.
 apparat:
-- ligne: 7
-  lemme: Hoes
-  type: abreviation
-  note: hommes
-- ligne: 7
-  lemme: à d.
-  type: abreviation
-  note: à droite
-- ligne: 7
-  lemme: fem.
-  type: abreviation
-  note: femmes
-- ligne: 12
-  lemme: \inc{les}
-  type: lecture
-  note: 'lecture incertaine ; autre lecture : la'
+- ligne: 14
+  lemme: houblonnières
+  type: autre
+  note: mot noirci par l'encre, non rayé
+- ligne: 15
+  lemme: estompé
+  type: autre
+  note: mot noirci par l'encre, non rayé
 - ligne: 16
   lemme: headcook
   type: emprunt
   note: chef cuisinier
 - ligne: 21
-  lemme: \inc{Terrier}
+  lemme: \inc{Tersier}
   type: lecture
-  note: 'lecture incertaine ; autres lectures : Texier, Terrien'
+  note: 'autre lecture : Terrier'
 - ligne: 22
   lemme: canicul^{re}
   type: abreviation
@@ -65,14 +67,17 @@ apparat:
 - ligne: 23
   lemme: wagon
   type: emprunt
-  note: chariot (voiture de convoi)
+  note: chariot de la compagnie, non wagon de chemin de fer
 - ligne: 23
   lemme: to the fields
   type: emprunt
   note: aux champs
+- ligne: 24
+  lemme: for green forage
+  type: emprunt
+  note: pour du fourrage vert
 historique: |
-  La compagnie cantonne depuis le 28~juillet dans une ferme près de Saint-Jans-Cappel (voir f.~2~v\textsuperscript{o}) ; sur l'église, voir f.~3~r\textsuperscript{o}. Hancock, chef cuisinier du mess, n'est pas identifié ; son pourboire de 5~F approche une journée de solde et d'indemnité de l'interprète, peut-être 5,25~F (voir f.~2~r\textsuperscript{o}). Au \textit{refilling point}, la compagnie reçoit des camions de la \textit{supply column} les vivres de la brigade (FSPB 1914, « Definitions » ; Puckle 1917, p.~10). Ce 31~juillet, le général Plumer, chef de la Second Army, reçoit au QG de la brigade les chefs de bataillon (JMO~7/Bedf, 31~juill. 1916). La « crête boisée » est sans doute celle des monts de Flandre (Mont-Noir, Mont-Rouge), au nord du village.
+  Hippolyte loge au grenier d'une ferme, près de Saint-Jans-Cappel (voir f.~2~v\textsuperscript{o}). Les 5~F de pourboire à Hancock, le chef cuisinier, font presque une journée de solde, environ 5,25~F. Au \textit{refilling point}, des camions apportent les vivres de la brigade ; la compagnie les prend et les distribue avec ses chariots (FSPB 1914, « Definitions » ; Puckle 1917, p.~10). Le fermier chez qui l'on s'arrête n'est pas identifié. La « crête boisée » est sans doute celle des monts de Flandre (Mont-Noir, Mont-Rouge), au nord du village.
 sources:
-- 'Bedfordshire Archives Service, X550/8/1/1607 : War Diary, 7th (Service) Battalion, Bedfordshire Regiment, juillet 1916 (31 juill.).'
 - Field Service Pocket Book, 1914, Londres, HMSO, 1914, « Definitions ».
-- Puckle, F. K., The Army Service Corps of the British Army and the Organization of the Transport and Transportation at the Front in France, Washington, Government Printing Office, 1917, p. 10.
+- Puckle, F. K., The Army Service Corps of the British Army, Washington, Government Printing Office, 1917, p. 10.

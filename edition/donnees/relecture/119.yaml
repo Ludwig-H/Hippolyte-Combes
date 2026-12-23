@@ -208,3 +208,40 @@ collation_2026_12:
   avant: '12 C^{te} ple : 40c. — +10 C^{te} ple'
   apres: '12 Ctes ples : 40c. — +10 C^{tes} ples'
   justification: 'Confirmé sur zooms natifs 2× ultra-serrés (cl. 119 l. 20 : 0.36–0.57 et 0.65–0.95, 0.73–0.81) et comparaison directe avec le ductus pluriel attesté de Combes sur les clichés 13 (« C^{tes} ples »), 32 (« 12 ctes ples » et « Cartes ples » opposés au singulier « Carte ») et 115 l. 16 (« Cartes ples »), ainsi qu''avec les singuliers en « -e » du même cliché 119 l. 22–23 (« ocre », « cathedrale », « police ») : dans les deux « Ctes » / « C^{tes} », le « e » bouclé est suivi d''un pic net puis d''une coupe/crochet relevé identique trait pour trait au « -s » de « C^{tes} » (cl. 13) et « Cartes » (cl. 32) ; dans les deux « ples », le « e » bouclé est suivi de l''arche basse prolongée horizontalement identique au « -s » de « ples » (cl. 13, 32 et 115). Englobe batch_20_15.'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 4
+    avant: Temps +tot tiède & doux \trait
+    apres: Temps +tôt tiède & doux \trait
+    preuve: 'passe finale du 23 décembre : À gauche du sommet du t final, un crochet épais s''ajoute à la barre, qui part plus bas vers la droite : accent du o soudé au t.'
+  - ligne: 5
+    avant: Depart 9^{H} m. 2 \inc{offs}, venus avec nous \trait
+    apres: Départ 9^{H} m. 2 offs, venus avec nous \trait
+    preuve: 'passe finale du 23 décembre : Un crochet net surmonte la tête du p à gauche, avec sa propre attaque : accent du é glissé sur le p.'
+  - ligne: 7
+    avant: Chz M. Dubois Paul, maire – avec qui eu
+    apres: Chz Dr. Dubois Paul, maire – avec qui eu
+    preuve: 'D à haste, petit r et point : même signe qu’au cl. 161'
+  - ligne: 13
+    avant: Rencontré, Cap. \inc{Trefton} rue Sire Firmin Leroux
+    apres: \ind Rencontré ! Cap.. Fresson rue Sire Firmin Leroux –
+  - ligne: 15
+    avant: \ind Après dejeuner, visite à la cath^{le}, y
+    apres: \ind Après déjeuner, visite à la cath^{le}, y
+    preuve: 'passe finale du 23 décembre : Un crochet courbe est tracé à gauche de la tête du j, en plus du point rond du j placé plus haut à droite.'
+  - ligne: 19
+    avant: Repartis vers 4^{H} s. –
+    apres: Repartis vers 4^{H} s. . .
+    preuve: 'passe finale du 23 décembre : Trois points distincts et espacés suivent le s, le troisième plus loin et un peu plus haut ; aucun tiret.'
+  - ligne: 20
+    avant: '— \sl{Amiens} – 12 Ctes ples : 40c. — +10 C^{tes} ples : 20c'
+    apres: '— \sl{Amiens} – 12 Ctes ples : 40c. \add{+ 10 c} — C^{tes} ples : 20c'
+  - ligne: 21
+    avant: '3 boutons khaki – : 40c. — \hfill Dejeuner : 1^{f} \inc{75} c —'
+    apres: '3 boutons khaki – : 40c. — \hfill Déjeuner : 1^{f} 75 c —'
+    preuve: 'passe finale du 23 décembre, cas faible revu : Un seul signe surmonte le j, mais c''est un trait oblique épais et allongé, de la forme des accents, et non un point rond comme celui du j de « déjeuner » l. 15.'
+  - ligne: 22
+    avant: '5 gravures ocre cathedrale : 2^{f} 50. –'
+    apres: '5 gravures ocre cathédrale : 2^{f} 50. –'
+    preuve: 'passe finale du 23 décembre : Après le e, un crochet distinct de la barre du t se soude à gauche de la tête du d : accent glissé à droite.'

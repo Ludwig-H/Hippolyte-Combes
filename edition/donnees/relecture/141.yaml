@@ -209,3 +209,33 @@ collation_2026_12:
   avant: chambre. Rêvé
   apres: chambre. Reve
   justification: 'Zooms natif et contrasté (zoom HD) : dans « R-e-v-e », aucun accent circonflexe ne surplombe le premier « e » (le petit crochet courbe au sommet gauche du « v » est l''attaque habituelle continue du « v » de Combes, identique aux « v » de « Fevr »/« Fevrier » cl. 139–144, et « à » de la l. 20 est séparé au-dessus par un blanc net), et aucun accent aigu ne figure au-dessus ni à droite de la grande boucle finale du second « e » (papier totalement vierge). (Combiné avec batch_24_14 : « la messe alors monté chambre. Reve ».)'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: \sl{Dim. 4} \hfill \sl{Fevr '17}
+    apres: \sl{Dim. 4} \hfill \sl{Févr '17}
+  - ligne: 2
+    avant: \inc{Monté} \add{chambre} hier soir vers 11^{H} \fr{1}{4}
+    apres: Monté \add{chambre} hier soir vers 11^{H} \fr{1}{4}
+  - ligne: 3
+    avant: Avant d'eteindre bougie, ouvert volet de fer et
+    apres: Avant d'éteindre bougie, ouvert volet de fer et
+    preuve: 'passe finale du 23 décembre : Un crochet épais à pointe relevée, distinct de l''apostrophe, est soudé à gauche de la hampe du t, au-dessus et à droite du e.'
+  - ligne: 5
+    avant: haut, pleine lune vif eclat
+    apres: haut, pleine lune vif éclat
+    preuve: 'passe finale du 23 décembre : Crochet net et haut soudé à la tête du c, immédiatement à droite du e ; un c nu n''a pas ce crochet.'
+  - ligne: 6
+    avant: au ciel, qq etoiles
+    apres: au ciel, qq étoiles
+    preuve: 'passe finale du 23 décembre : Un grand crochet courbe part haut à gauche du t et rejoint sa hampe, tandis que la barre, droite et fine, repart à droite : accent lié au t, comme dans « éteindre » sur la même page.'
+  - ligne: 12
+    avant: sanglote
+    apres: sangloté
+  - ligne: 19
+    avant: Déjeuné av Margte
+    apres: Déjeuné av Marg^{te}
+  - ligne: 21
+    avant: la messe alors monté chambre. Reve
+    apres: la messe. alors monté chambre. Rêvé

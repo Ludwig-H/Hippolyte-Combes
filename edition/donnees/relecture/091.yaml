@@ -172,3 +172,23 @@ collation_2026_12:
   avant: '— Mission, Albert : 58^{f} 75 (30^{f} retenus pour'
   apres: '— Mission, Albert : 48^{f} 75 (30^{f} retenus pour'
   justification: 'Zoom natif ×3 et contrasté sur 091 et 093 : le premier chiffre est indubitablement un « 4 » ouvert (haste gauche, coude en base, grande diagonale montante puis descendante), strictement identique au « 4 » de « 47^{f} 70 » (l. 5 de la même page) et totalement différent de tous les « 5 » de la page (« 5^{f} » l. 4, « 15 c » l. 6, « 152 » l. 12, « 75 » l. 16). Confirmation arithmétique exacte : 48,75 F + 30 F retenus = 78,75 F (solde constante d''une quinzaine).'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: après le diner, \add{course} en auto à Raincheval.
+    apres: après le diner, \add{couru} en auto à Raincheval.
+  - ligne: 3
+    avant: nuit très noire. — Couché assz tard
+    apres: nuit très noire. – Couché assz tard
+  - ligne: 8
+    avant: \ind[2] l'apres-midi
+    apres: \ind[2] l'après-midi
+    preuve: 'passe finale du 23 décembre : Crochet net à gauche du sommet de l''s et soudé à lui : c''est l''accent glissé à droite.'
+  - ligne: 10
+    avant: et revenu seul s/ 1 lorry \trait Routes
+    apres: et revenu seul s/ 1 lorry \trait. Routes
+    preuve: 'passe finale du 23 décembre : Point foncé et épais au bout du trait effilé ; ce n''est pas l''accent de « véhicules », qui a son propre crochet plus bas contre l''h.'
+  - ligne: 15
+    avant: passé journée ds ma chambre. — au bureau
+    apres: passé – journée ds ma chambre. – au bureau

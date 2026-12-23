@@ -175,3 +175,45 @@ collation_2026_12:
   avant: faits pour partir demain 3^{H} 1/2
   apres: faits pour partir demain 3^{H} s
   justification: 'Confirmé sur zoom 2× natif et contrasté (zoom HD) et par comparaison directe avec « 10^{H}30. s. » (cl. 128 l. 24) : après « 3 », le « ^{H} » suscrit (haste gauche, traverse, haste droite) est traversé à droite par la longue boucle descendante du « g » d''« arrangements » (l. 18), prise à tort pour « / ». À droite figure un unique signe (délié montant vers une pointe aiguë, plein descendant, angle fermé et long pied horizontal, aspect « ∠_ »), jumeau exact du « s » (« soir ») de « 10^{H}30. s. » (128 l. 24), sans aucune tête ronde ni boucle basse de « 2 » bouclé, et sans point final (la minuscule moucheture grise visible au-dessus du pied n''est pas de l''encre). Concordance pleine avec le départ effectif du lendemain (128 l. 8 et 19 : « vers 2^{H} ... après 3^{H} s – »).'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: \sl{23 Ma} \hfill \sl{Janvier '17}
+    apres: \sl{23 Mar} \hfill Janvier \sl{'17}
+  - ligne: 2
+    avant: \ind soir, Y.M.C.A hut,
+    apres: \ind soir, Y.M.C.A. hut,
+  - ligne: 4
+    avant: 24 \sl{Mer-}
+    apres: 24 \sl{Mer.}
+  - ligne: 5
+    avant: \ind[2] Nuit ext^{t} froide gelé très
+    apres: \ind[2] Nuit ext^{t} froide. Gelé très
+  - ligne: 6
+    avant: fort Vitres couvertes d'1 épaisse couche –
+    apres: fort. Vitres couvertes d'1 épaisse couche –
+  - ligne: 8
+    avant: \ind au réveil, eau pot & seau \inc{gelés}
+    apres: \ind[2] au réveil, eau pot & encre gelées
+  - ligne: 9
+    avant: \fr{1}{2} jour soleil ardent
+    apres: \fr{1}{2} jour, soleil ardent
+  - ligne: 10
+    avant: \ind aujourdhui encore liberté complete
+    apres: \ind aujourd'hui encore, liberté complète
+  - ligne: 11
+    avant: Terminé ts preparatifs depart
+    apres: Terminé ts préparatifs départ
+  - ligne: 12
+    avant: \ind [ Washing — 70c
+    apres: \crochet{1}Washing — 70c
+  - ligne: 13
+    avant: 25 \sl{Jeudi} – gelé extr. + fort. Vitres
+    apres: 25 \sl{Jeudi} – Gelé extr.^{t} fort. Vitres
+  - ligne: 16
+    avant: fait etinceler neige durcie champs & cours
+    apres: fait étinceler neige durcie champs & cours
+  - ligne: 20
+    avant: \ind [ — Dépenses mess pour janvier = 79^{f} 10
+    apres: \crochet{1}— Dépenses mess pour janvier = 79^{f} + 10^{f}

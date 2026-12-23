@@ -163,3 +163,42 @@ collation_2026_12:
   avant: ecouter la pluie crépiter s/ vitre
   apres: ecouter la pluie crépiter s/ vitres
   justification: 'Sur le zoom serré 4×, après la haste barrée du « t » (précédée de v-i pointé), trois éléments nettement distincts se succèdent sur la ligne : un premier pic étroit et haut (« r »), une boucle/panse sombre plus large (« e »), puis un troisième pic suivi d''une cuvette remontante contre le bord droit du feuillet (« s »), conforme au -s final d''« Armentières » et distinct de « -re » dans « fenetre » (l. 16).'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: \sl{13 D –} \hfill \sl{Aout 1916}
+    apres: \sl{13 D –} \hfill \sl{Août 1916}
+    preuve: 'passe finale du 23 décembre : Un trait distinct, à attaque épaisse, flotte au-dessus de l''intervalle u-t, séparé de la barre du t qui commence plus bas et file vers 1916.'
+  - ligne: 3
+    avant: 'Deception pénible : attendu en vain un'
+    apres: 'Déception pénible : attendu en vain un'
+    preuve: 'passe finale du 23 décembre : La tête du c monte en pointe bien au-dessus des lettres voisines, avec un épaulement à droite : accent soudé au c.'
+  - ligne: 5
+    avant: \ind Tt le jour, pot-au-noir –
+    apres: \ind Tt le jour, porté au noir –
+  - ligne: 6
+    avant: Après-midi, venu retrouver Maurin
+    apres: Après-midi, venu retrouver Monin
+  - ligne: 11
+    avant: rafraichi l air – et mouille (colle
+    apres: rafraîchi l'air – et mouillé, collé
+    preuve: 'passe finale du 23 décembre, cas faible revu : Un petit trait fin supplémentaire double le sommet droit de la boucle du e, serré contre le second l ; accent soudé vraisemblable, mais empâté.'
+  - ligne: 14
+    avant: zebrer l air de raies obliques, à
+    apres: zébrer l'air de raies obliques, à
+    preuve: 'passe finale du 23 décembre : Entre le l et les deux traits du a se trouve un trait courbe de plus, touché par le délié du l : apostrophe descendue et soudée.'
+  - ligne: 15
+    avant: ecouter la pluie crépiter s/ vitres
+    apres: écouter la pluie crépiter s/ vitres
+    preuve: 'passe finale du 23 décembre : Un crochet courbe surmonte le c et se soude à sa tête, nettement au-dessus du corps des lettres.'
+  - ligne: 16
+    avant: de ma fenetre \trait
+    apres: de ma fenêtre \trait
+    preuve: 'passe finale du 23 décembre : Un crochet courbe bien formé s''attache à gauche du sommet du t, distinct de toute barre : accent glissé.'
+  - ligne: 18
+    avant: \inc{de} la direction d'Armentières –
+    apres: ds la direction d'Armentières –
+  - ligne: 20
+    avant: 'Lait : 15c + 0.05'
+    apres: '\ind Lait : 25c + 0.05'

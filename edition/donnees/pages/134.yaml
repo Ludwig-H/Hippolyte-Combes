@@ -6,54 +6,63 @@ lieux: Toulouse (Haute-Garonne)
 titre: Panier de fleurs de Nice retiré en gare ; cryptes de Saint-Sernin ; magasins
 transcription: |
   \sl{Lundi 29.} \hfill — Janvier \sl{1917} —
-  Levé 7^{H} \fr{1}{2}
+  Levé 7^{H} \fr{1}{2}.
   matin, temps 1 peu froid. Journée, soleil pâle
   Allumé gd feu cheminée chambre rue. Goûté
-  confort chambre retrouvée
+  confort chambre silencieuse –
   Venu gare. Me suis fait livrer, non
-  sans peine, panier fleurs Nice. Colis sans
-  étiquette, ouverture, et feuille postal disparues.
+  sans peine, panier fleurs Nice. Colis \del{non}
+  étiquette, arrachée, et feuille postal, disparues.
   Vers midi, enfin, de nouveau à S^{te} Marie.
   Après déjeuner, Marg. & Mad^{ne}, descendues
   en ville avec moi.
   Visité longuement basilique St-Sernin
   et surtout les cryptes. Toute ma jeunesse
-  reveillée, dans & autour de cette admirable
-  eglise romane \trait
+  réveillée, dans & autour de cette admirable
+  église romane \trait
   \ind Magasins du Capitole & Labit
   Remonté 1 peu Rue Alsace
-  \ind Enfin, allé prendre au Capitole
-  notre tram pr Côte Pavée.
+  \ind Enfin, allés prendre au Capitole
+  notre tram par Côte Pavée.
   \ind A 9^{H} s., quitté, hélas! S^{te} Marie
   \blanc{1}
   \crochet{4}— Trams : 10, 10, 10c, 60, 10c =
-  Mag. du Capitole : boîte de 3 savonnettes – 2^{f} \inc{90}
-  Brosse à dents p. Margte : 2^{f}25c – C^{tes} p^{les} : 30c
+  Mag. du Capitole : boîte de 3 savonnettes : 2^{f}10
+  Brosse à dents pr. Marg^{te} : 2^{f}25c — Ctes ples : 30c
   Cartes pour visiter cryptes de St-Sernin : 1^{f} —
+lecture: |
+  = Lundi 29 janvier 1917
+  Levé 7 heures et demie. Matin, temps un peu froid. Journée, soleil pâle. Allumé grand feu dans la cheminée de la chambre sur la rue. Goûté le confort de la chambre silencieuse.
+  Venu à la gare. Me suis fait livrer, non sans peine, le panier de fleurs de Nice. Colis : étiquette arrachée, et feuille postale disparue.
+  Vers midi, enfin, de nouveau à Sainte-Marie. Après déjeuner, Marguerite et Madeleine descendues en ville avec moi.
+  Visité longuement la basilique Saint-Sernin et surtout les cryptes. Toute ma jeunesse réveillée, dans et autour de cette admirable église romane.
+  Magasins du Capitole et Labit. Remonté un peu la rue d'Alsace. Enfin, allés prendre au Capitole notre tram par la Côte-Pavée.
+  À 9 heures du soir, quitté, hélas ! Sainte-Marie.
+  $ Trams : 10 c, 10 c, 10 c, 60 c, 10 c. Magasins du Capitole : boîte de 3 savonnettes, 2,10 F ; brosse à dents pour Marguerite, 2,25 F. Cartes postales : 30 c. Cartes pour visiter les cryptes de Saint-Sernin : 1 F.
 apparat:
-- ligne: 10
-  lemme: Marg.
-  type: abreviation
-  note: Marguerite
+- ligne: 4
+  lemme: chambre rue
+  type: syntaxe
+  note: la chambre qui donne sur la rue
+- ligne: 7
+  lemme: \del{non}
+  type: rature
+  note: « non », rayé
+- ligne: 8
+  lemme: postal
+  type: graphie
+  note: pour « postale »
 - ligne: 10
   lemme: Mad^{ne}
   type: abreviation
   note: Madeleine
 - ligne: 22
-  lemme: Mag.
-  type: abreviation
-  note: Magasins
-- ligne: 22
-  lemme: 2^{f} \inc{90}
+  lemme: 2^{f}10
   type: lecture
-  note: 'lecture incertaine ; autre lecture : 2,90 sans f'
-- ligne: 23
-  lemme: p.
-  type: abreviation
-  note: pour
+  note: 'chiffres serrés au bord du feuillet ; autre lecture : 2~f~90'
 historique: |
-  La « chambre rue » est celle de l'appartement de la rue de Languedoc (voir f.~31~r\textsuperscript{o}). Le panier de fleurs vient de Nice, sans doute de M\textsuperscript{me} Spagnol, non identifiée (télégramme le 31, f.~68~r\textsuperscript{o} ; mandat de 42~F le 21~février, f.~79~r\textsuperscript{o}). « Mad\textsuperscript{ne} » est sans doute Madeleine, sœur aînée de Marguerite (voir f.~66~v\textsuperscript{o}). L'entrée de la crypte de Saint-Sernin coûte 50~c (Baedeker 1912, p.~302) : le franc payé vaut sans doute deux entrées. En 1896, les parents de Combes habitaient 47, rue du Taur, entre le Capitole et Saint-Sernin (registre matricule, Toulouse, classe 1896). Labit est sans doute la « Maison universelle » d'Antoine Labit, rue d'Alsace-Lorraine (Mérimée PA31000123).
+  La « chambre rue » est dans l'appartement qu'Hippolyte a gardé rue de Languedoc (voir f.~27~v\textsuperscript{o}). Les fleurs viennent sans doute de M\textsuperscript{me} Spagnol, de Nice, non identifiée, à qui il télégraphie le 31 (voir f.~68~r\textsuperscript{o}). Saint-Sernin lui rappelle sa jeunesse : en 1896, ses parents habitaient tout près, 77, rue du Taur (registre matricule, Toulouse, classe 1896). Labit est sans doute le bazar d'Antoine Labit, la « Maison universelle », rue d'Alsace-Lorraine (base Mérimée ; PSS-Archi).
 sources:
-- Baedeker, K., Le Sud-Ouest de la France, de la Loire à la frontière d'Espagne. Manuel du voyageur, Leipzig, K. Baedeker, 1912, p. 302.
-- Archives départementales de la Haute-Garonne, registre matricule du recrutement de Toulouse, classe 1896, n° 911 (Combes, Marie Lucien Hippolyte).
-- Ministère de la Culture, base Mérimée, notice PA31000123 (musée Georges-Labit, Toulouse), consultée via monumentum.fr ; PSS-Archi, fiche FR-31555-9853 (ancien bazar Labit).
+- Registre matricule du recrutement de Toulouse, classe 1896, n° 911 (Archives départementales de la Haute-Garonne ; copie, archives familiales).
+- Ministère de la Culture, base Mérimée, notice PA31000123 (musée Georges-Labit, Toulouse).
+- PSS-Archi, fiche FR-31555-9853 (ancien bazar Labit, Toulouse).

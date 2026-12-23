@@ -3,67 +3,57 @@ fichier: 20251126_105017.jpg
 date: Mardi 5 – mercredi 6 décembre 1916
 mois: Décembre 1916
 lieux: Acheux-en-Amiénois, Authie, Bayencourt, Coigneux et Louvencourt (Somme)
-titre: Bayencourt, Coigneux (?) dévastés ; Curtis part ; capitaine Williams, 20~ans
+titre: Champs dévastés près d'Hébuterne ; départ de Curtis ; Williams, vingt ans
 transcription: |
-  5 \sl{Mardi.} \hfill Dec^{bre} \sl{1916}
-  Matinée, liberté complete \trait
+  5 \sl{Mardi.} \hfill Déc^{bre} \sl{1916}
+  Matinée, liberté complète \trait
   après-midi, course à Authie, puis à
-  Bayencourt, près \inc{d'}Hebuterne, à 3 kilometre
-  de Gommecourt (Boches). Depassé le village. Champs
-  devastés. obus non éclatés . – Village de \inc{Coigneux}
+  Bayencourt, près d'Hébuterne, à 3 kilomètres
+  de Gommecourt (Boches). Dépassé le village. Champs
+  dévastés. obus non éclatés . – Village de Coigneux
   bp de toits squelettiques, + de tuiles, à la
-  suite de bombardement
+  suite de bombardements
   \ind Brume épaisse et, par moments, pluie
   fine Après diner, adieux avec Lieut^{t}
   Curtis qui doit repartir, demain matin, pour
   rejoindre la 152 Coy A.S.C.
   \blanc{1}
-  \sl{6 merc} \hfill Levé 6^{H} m. \hfill – Lt Curtis, parti vers
-  7^{H} \inc{1/2} m — & sans laisser de regret – A brainless
+  \sl{6 merc.} \hfill Levé 6^{H} m. \hfill – L^{t} Curtis, parti vers
+  7^{H}15 m — & sans laisser de regret – A brainless
   ass — Matin, course à Louvencourt, Raincheval
   \droite etc
-  nouvel off., Cap. Williams, 20 ans ! apres
-  repas soir, s'est 1 peu raconté avant
-  la guerre., Etait office boy à 50 £ a year
+  \ind Nouvel off^{r}, Cap. Williams, 20 ans ! après
+  repas soir, s'est 1 peu raconté. Avant
+  la guerre, était office boy à 50 £ a year
   \blanc{4}
+lecture: |
+  = Mardi 5 décembre 1916
+  Matinée, liberté complète. Après-midi, course à Authie, puis à Bayencourt, près d'Hébuterne, à 3 kilomètres de Gommecourt (Boches). Dépassé le village. Champs dévastés, obus non éclatés. Village de Coigneux : beaucoup de toits squelettiques, plus de tuiles, à la suite de bombardements.
+  Brume épaisse et, par moments, pluie fine.
+  Après dîner, adieux avec le lieutenant Curtis, qui doit repartir demain matin pour rejoindre la 152e compagnie A.S.C.
+  = Mercredi 6 décembre 1916
+  Levé 6 heures du matin. Le lieutenant Curtis, parti vers 7 h 15 du matin, et sans laisser de regret. Un âne sans cervelle.
+  Matin, course à Louvencourt, Raincheval, etc.
+  Nouvel officier, capitaine Williams, 20 ans ! Après le repas du soir, s'est un peu raconté. Avant la guerre, était garçon de bureau à 50 livres par an.
 apparat:
-- ligne: 4
-  lemme: \inc{d'}
-  type: lecture
-  note: lecture incertaine ; aspect l'
-- ligne: 6
-  lemme: \inc{Coigneux}
-  type: lecture
-  note: lecture incertaine ; aspect Coigney
 - ligne: 12
   lemme: A.S.C.
   type: abreviation
-  note: Army Service Corps (train des équipages britannique)
-- ligne: 14
-  lemme: \inc{1/2}
-  type: lecture
-  note: 'lecture incertaine ; autre lecture : 1/'
+  note: '\textit{Army Service Corps} : transports et ravitaillement de l''armée britannique'
 - ligne: 14
   lemme: A brainless
   type: emprunt
-  note: un âne sans cervelle (avec ass, l.~15)
-- ligne: 15
-  lemme: ass
-  type: emprunt
-  note: âne
+  note: 'avec « ass », à la ligne suivante : un âne sans cervelle'
 - ligne: 19
   lemme: office boy
   type: emprunt
-  note: petit employé de bureau
+  note: garçon de bureau
 - ligne: 19
-  lemme: a year
+  lemme: 50 £ a year
   type: emprunt
-  note: par an (50 livres sterling par an)
+  note: 50 livres sterling par an
 historique: |
-  Bayencourt et Coigneux (lecture incertaine), dans la Somme, sont juste derrière le saillant de Gommecourt (Pas-de-Calais), tenu par les Allemands jusqu'au 27~février 1917 (CWGC, Gommecourt Wood New Cemetery) ; les « 3~kilometre » visent sans doute leurs premières lignes, la mairie de Gommecourt étant à 5,3~km (geo.api.gouv.fr). La 31\textsuperscript{st} Division tient alors le secteur d'Hébuterne (OH~\mbox{1917-I}, p.~66). Curtis, à Acheux depuis le 2~novembre (voir f.~45~v\textsuperscript{o}), rejoint la 152\textsuperscript{nd} Company, alors que la 18\textsuperscript{th} Division est au repos dans la région d'Abbeville (Nichols 1922, p.~136, 139). Les 50~£ par an du capitaine Williams (voir f.~52~v\textsuperscript{o}) font environ 1~260~F (March 1925, p.~141), moins de 3,50~F par jour.
+  Bayencourt et Coigneux sont juste derrière le front d'Hébuterne. En face, Gommecourt est aux Allemands jusqu'au 27~février 1917 (CWGC). Il est à plus de 5~km de Bayencourt : les « 3~kilomètres » visent sans doute leurs premières lignes. Curtis, installé avec Hippolyte à Acheux depuis le 2~novembre (voir f.~45~v\textsuperscript{o}), rejoint leur ancienne compagnie. Hippolyte l'avait déjà traité de crétin en août (voir f.~11~r\textsuperscript{o}). Les 50~livres par an de Williams font environ 1~260~F (March 1925, p.~141), moins de 3,50~F par jour ; la solde d'Hippolyte est de 5,25~F (voir f.~23~v\textsuperscript{o}).
 sources:
-- Commonwealth War Graves Commission, notice historique « Gommecourt Wood New Cemetery » (cwgc.org).
-- Falls, C., Military Operations, France and Belgium, 1917, vol. I, Londres, Macmillan, 1940, p. 66.
-- Nichols, G. H. F., The 18th Division in the Great War, Édimbourg et Londres, Blackwood, 1922, p. 136, 139.
-- March, Lucien, Mouvement des prix et des salaires pendant la guerre, Paris, PUF / New Haven, Yale University Press, 1925, p. 141.
-- geo.api.gouv.fr, coordonnées des mairies (distances à vol d'oiseau).
+- CWGC, notice « Gommecourt Wood New Cemetery » (cwgc.org).
+- March, L., Mouvement des prix et des salaires pendant la guerre, Paris, PUF, et New Haven, Yale University Press, 1925, p. 141.

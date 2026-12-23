@@ -3,34 +3,28 @@ fichier: 20251126_103455.jpg
 date: Mardi 3 octobre 1916 (suite)
 mois: Octobre 1916
 lieux: Toulouse (Haute-Garonne)
-titre: 'Comptes : tailleur, loyer à M\textsuperscript{lle} Guilhem ; visite chez M\textsuperscript{me} de Labarthe'
+titre: 'Comptes : tailleur, loyer à M\textsuperscript{lle} Guilhem ; la maison de M\textsuperscript{me} de Labarthe'
 transcription: |
-  \sl{3 Ma} \hfill \sl{Oct^{bre} 1916}
+  3 \sl{Ma} \hfill \sl{Oct^{re} 1916}
   \ind – Payé à Guiraud, pour façon
   & fournitures tunique — 38^{f}
-  – Semestre à Mlle Guilh : 90^{f} –
+  – Semestre à Mlle Guilhem : 90^{f} –
   \ind[2] (juillet \add{1916} – janvier 1917)
-  – Cie \inc{Française} : 20 cm doublure satin : 60c
+  – Cie Française : 20 cm doublure satin : 60 c
   – Fleurs : 1^{f} 10
   \filet
-  Délicieux ds la proprieté de Mme de Labarthe
+  Délicieux ds la propriété de Mme de Labarthe
   Elle ns a fait visiter maison.
   Simplicite & abandon charmants
   \blanc{12}
-apparat:
-- ligne: 4
-  lemme: Guilh
-  type: abreviation
-  note: Guilhem
-- ligne: 6
-  lemme: \inc{Française}
-  type: lecture
-  note: 'lecture probable ; autre lecture : Franç^{se}'
+lecture: |
+  $ Payé à Guiraud, pour façon et fournitures de la tunique : 38 F.
+  $ Semestre à Mlle Guilhem : 90 F (juillet 1916 – janvier 1917). Compagnie Française : 20 cm de doublure satin : 60 c. Fleurs : 1,10 F.
+  + Délicieux, dans la propriété de Mme de Labarthe. Elle nous a fait visiter la maison. Simplicité et abandon charmants.
+apparat: []
 critique: Les lignes sous le filet reviennent sur la visite chez M\textsuperscript{me} de Labarthe racontée f.~30~v\textsuperscript{o}.
 historique: |
-  La « tunique » est sans doute celle de la tenue d'interprète, kaki, avec une tête de sphinx au collet (Tessan, dans Fernand-Laurent 1917, p.~\textsc{xii}--\textsc{xiii} ; Whittem et Long 1917, p.~130). Guiraud et la « Cie Française » ne sont pas identifiés. Le « semestre » versé à M\textsuperscript{lle} Guilhem est le loyer de l'appartement du 24, rue de Languedoc, gardé pendant la guerre (lettre du 25~nov. 1918) : 15~F par mois, quand la pension complète d'un ouvrier célibataire coûtait une centaine de francs en Haute-Garonne (March 1925, p.~237--238). Sur M\textsuperscript{me} de Labarthe, voir f.~28~v\textsuperscript{o}.
+  Guiraud est un tailleur ; la tunique est sans doute celle de sa tenue d'interprète, kaki, à tête de sphinx au collet (Tessan, dans Fernand-Laurent 1917, p.~\textsc{xii}--\textsc{xiii}). Le « semestre » payé à M\textsuperscript{lle} Guilhem est le loyer de l'appartement du 24, rue de Languedoc, gardé pendant la guerre (voir f.~27~v\textsuperscript{o}) : 15~F par mois, quand un ouvrier célibataire payait une centaine de francs de pension complète en Haute-Garonne (March 1925, p.~237--238). La Compagnie Française doit être un magasin de tissus ; les fleurs sont sans doute pour Marguerite (voir f.~32~r\textsuperscript{o}).
 sources:
-- Fernand-Laurent, Chez nos alliés britanniques (With our British Allies in the Field). Notes et souvenirs d'un interprète, préface de François de Tessan, Paris, Boivin, 1917, p. XII-XIII.
-- Whittem, A. F., et Long, P. W., French for Soldiers, Cambridge (Mass.), Harvard University Press, 1917, p. 130.
-- March, L., Mouvement des prix et des salaires pendant la guerre, Paris, PUF / New Haven, Yale University Press, 1925, p. 237-238.
-- Lettre d'Hippolyte Combes à sa femme, Paris, 25 novembre 1918 (archives familiales ; en annexe).
+- Fernand-Laurent, Chez nos alliés britanniques, préface de F. de Tessan, Paris, Boivin, 1917, p. XII-XIII.
+- March, L., Mouvement des prix et des salaires pendant la guerre, Paris, PUF, et New Haven, Yale University Press, 1925, p. 237-238.

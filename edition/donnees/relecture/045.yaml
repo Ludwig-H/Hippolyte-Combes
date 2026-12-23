@@ -172,3 +172,44 @@ collation_2026_12:
   avant: et pas quitté Acheux — Le HQ^{rs} divi reste \inc{m}
   apres: et pas quitte Acheux — Le HQ^{rs} divi reste \inc{m}
   justification: 'Contre-vérification de collation_2026_11 sur les zooms brut et rehaussé : après « q-u-i » (point rond du « i » devant le premier « t »), les deux hastes parallèles de « tt » ne portent aucune barre à gauche ni en travers ; l''unique trait horizontal part au contact du flanc droit du second « t » et s''effile horizontalement au-dessus du « e » final (barre de « tt » déportée à droite, identique à « Quitte » en 048 l. 6). Le petit trait oblique plus haut au-dessus du « A » d''« Acheux » est la virgule de « Hédauville, » (l. 7). Aucun accent aigu n''est tracé sur « quitte ». Erreur avérée de collation_2026_11.'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 7
+    avant: A Hédauville, appris que \inc{xviiie} divi, \inc{contr^{t}}
+    apres: A Hédauville, appris que XVIII^{e} divn, contreman\lac
+  - ligne: 8
+    avant: et pas quitte Acheux — Le HQ^{rs} divi reste \inc{m}
+    apres: et pas quitté Acheux – La 49^{ie} divn resté
+  - ligne: 9
+    avant: où elle etait \trait
+    apres: où elle était
+    preuve: 'passe finale du 23 décembre : La tête du premier t porte à gauche un petit crochet en V, distinct de la hampe : accent du é glissé et soudé au t.'
+  - ligne: 10
+    avant: \sur{\ill}{\inc{Reparti}} par Forceville à Acheux — où
+    apres: \sur{\inc{Retour}}{\inc{Repassé}} par Forceville à Acheux – où
+  - ligne: 11
+    avant: enfin retrouvé mission fr de notre divi
+    apres: enfin retrouvé mission fr^{se} de notre divn
+  - ligne: 12
+    avant: Au retour, fait route en cie de \inc{Brammas}
+    apres: Au retour, fait route en c^{ie} de \inc{Brammar}
+  - ligne: 15
+    avant: En outre, derangt d'entrailles, depuis
+    apres: En outre, dérangt d'entrailles, depuis
+  - ligne: 16
+    avant: qq jours, par suite changemt de regime
+    apres: qq jours, par suite changemt de régime
+  - ligne: 17
+    avant: (mess d'offrs
+    apres: ', mess d''offrs'
+  - ligne: 18
+    avant: \ind Rentré chambre, mal a l'aise. Selles
+    apres: \ind Rentré chambre, mal à l'aise. Selles
+    preuve: 'passe finale du 23 décembre : Un trait à attaque épaisse part juste au-dessus à droite du a et rejoint la boucle du l ; le l de « mal » n''a pas cette attaque, c''est donc l''accent soudé au l.'
+  - ligne: 19
+    avant: frequentes. Rendu enfin \sur{\ill}{repas} de midi
+    apres: fréquentes. Rendu enfin repas de midi
+  - ligne: 21
+    avant: \ind Couché de b heure \trait
+    apres: \ind Couché de be heure \trait

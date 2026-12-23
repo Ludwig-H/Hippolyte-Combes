@@ -1,49 +1,50 @@
 cliche: 64
 fichier: 20251126_103554.jpg
-date: Mercredi 4 octobre 1916 (soir et nuit) ; comptes du 4 octobre, notés le 5
+date: Mercredi 4 octobre 1916 (soir et nuit)
 mois: Octobre 1916
 lieux: Toulouse (Haute-Garonne) ; Paris
-titre: Adieux à Marguerite, nuit en train vers Paris
+titre: Adieux à Marguerite ; nuit en train vers Paris
 transcription: |
-  Mt & moi, très \hfill \sl{Mer. 4} \hfill \sl{Oct 16}
-  émus. – .
+  M^{te} & moi, très \hfill \sl{Mer. 4} \hfill \sl{Oct^{bre} 16}
+  émus. . .
   Train, démarré vers 8^{H} s —
   Voyagé toute la nuit – n'ai pu
   m'assoupir 1 peu que sur le
   matin.
   \blanc{8}
   \filet
-  Hier 2 images de S^{te} Thérèse. — : 40 c
-  & Fleurs pour Mte : 1^{f} 10
+  Hier, 2 images de S^{r} Thérèse. — : 40 c
+  & Fleurs pour M^{te} : 1^{f} 10
   — Trams : 20, 10, 30 c
-  \ind Billet 3^{e} cl. p. Orsay : 11 75
-  \ind Bain, aux Thermes — : 90 + 10c
-  \ind Etrenne à Maria, bonne des
+  \ind Billet 3^{e} cl. pr. Orsay : 11^{f} 15
+  \ind Bain, aux Thermes — : 90 + 10 c
+  \ind Etrenne à Marie, bonne des
   \ind[2] Crouzet : 5^{f} —
+lecture: |
+  + Marguerite et moi, très émus…
+  Train démarré vers 8 heures du soir. Voyagé toute la nuit. N'ai pu m'assoupir un peu que sur le matin.
+  $ Hier, deux images de Sœur Thérèse : 40 c, et fleurs pour Marguerite : 1,10 F.
+  $ Trams : 20 c, 10 c, 30 c. Billet de 3e classe pour Orsay : 11,15 F. Bain, aux Thermes : 90 c + 10 c. Étrenne à Marie, bonne des Crouzet : 5 F.
 apparat:
-- ligne: 1
-  lemme: Mt
+- ligne: 7
+  lemme: S^{r}
   type: abreviation
-  note: Marguerite (Calmels)
-- ligne: 1
-  lemme: Mt &
-  type: lecture
-  note: 'autre lecture : Mte'
+  note: Sœur
 - ligne: 10
   lemme: 3^{e} cl.
   type: abreviation
   note: troisième classe
 - ligne: 10
-  lemme: p.
-  type: abreviation
-  note: pour
+  lemme: 11^{f} 15
+  type: lecture
+  note: 'autre lecture : 11~F~75'
 - ligne: 12
-  lemme: Maria
-  type: ajout
-  note: sans doute ajouté après coup, dans une place réservée
-critique: Les comptes, introduits par « Hier », portent sur le 4~octobre et ont été écrits le 5.
+  lemme: Marie
+  type: lecture
+  note: 'encre pâle, fin du mot repassée ; autre lecture : Maria'
+critique: 'Suite du f.~31~v\textsuperscript{o}. Dans les comptes, « Hier » peut désigner le 3~octobre plutôt que le 4 : des fleurs à 1,10~F figurent déjà dans ceux du 3 (voir f.~31~r\textsuperscript{o}).'
 historique: |
-  Le billet de 3\textsuperscript{e} classe pour Orsay coûte moins que celui de 2\textsuperscript{e} classe pris à l'aller, 15~F au quart de place (voir f.~27~r\textsuperscript{o}) : il est sans doute aussi au quart de place des permissionnaires (Lafon 1922, p.~37). Les « images de S\textsuperscript{te}~Thérèse » sont peut-être celles de Thérèse de l'Enfant-Jésus, carmélite de Lisieux, béatifiée seulement en 1923, dont les images circulent parmi les soldats (Archives du Carmel de Lisieux) ; ou celles de Thérèse d'Ávila, fêtée le 15~octobre. Les deux saintes renvoient au Carmel, où Françoise, sœur aînée d'Hippolyte Combes, est religieuse à Périgueux (tradition familiale).
+  Orsay est la gare parisienne des trains de Toulouse. En 3\textsuperscript{e} classe, le billet coûte 11,15~F, contre 15,15~F en 2\textsuperscript{e} à l'aller (voir f.~27~r\textsuperscript{o}) ; c'est sans doute aussi le quart du prix, tarif des permissionnaires (Lafon 1922, p.~37). « S\textsuperscript{r}~Thérèse » est très probablement Thérèse de l'Enfant-Jésus, carmélite de Lisieux, béatifiée seulement en 1923 ; ses images circulent déjà parmi les soldats (Archives du Carmel de Lisieux). Françoise, sœur aînée d'Hippolyte, est aussi carmélite, à Périgueux (tradition familiale).
 sources:
 - Lafon, G., Les Chemins de fer français pendant la guerre, thèse de droit, Paris, A. Rousseau, 1922, p. 37.
-- Archives du Carmel de Lisieux, « Supplique des soldats envoyée au pape pour la béatification de Thérèse », archives.carmeldelisieux.fr, consulté le 18 oct. 2026.
+- Archives du Carmel de Lisieux, « Supplique des soldats envoyée au pape pour la béatification de Thérèse » (archives.carmeldelisieux.fr).

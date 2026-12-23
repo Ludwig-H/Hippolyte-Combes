@@ -2,43 +2,68 @@ cliche: 175
 fichier: 20251126_111503.jpg
 date: Dimanche 1er – mardi 3 avril 1917
 mois: Avril 1917
-lieux: Hérissart, Belle-Église (Arquèves), Pierregot, Rainneville, Toutencourt et Rubempré (Somme)
-titre: Rameaux sous la neige ; notaire de Toutencourt ; dégel, routes en marécages
+lieux: Hérissart, Belle-Église (Arquèves), Pierregot, Rainneville, Toutencourt, Rubempré et Raincheval (Somme)
+titre: Rameaux sous la neige ; chez le notaire de Toutencourt ; dégel, routes en marécages
 transcription: |
   \sl{1^{er} Dim}. (Rameaux) \hfill Avril \sl{1917}
   \ind Temps mauvais & froid.
   Averses torrentielles et même, soirée, neige à
   gros flocons. Routes, état affreux
-  matin & soir, course en auto : Belle Eglise,
-  Pierregot, Rainneville
-  gde fatigue nerveuse \trait
-  \ind[2] [mess : du   au 31 mars : 27^{f}50]
-  2 \sl{Lundi}. Nuit froide. au reveil, trouvé
+  matin & soir, courses en auto : Belle-Eglise,
+  Pierregot, Raineville
+  gde fatigue nerveuse
+  \ind[2] [mess : du \hfill au 31 mars : 27^{f}50]
+  2 \sl{Lundi}. Nuit froide. Au réveil, trouvé
   \ind[2] sol durci. Fortement gelé.
-  Tout le jour, liberté complète \trait Resté matin
+  Tout le jour, liberté complète – Resté matin
   et soir, office, devant bon feu, à lire.
   après-midi, durant plus de 2 heures,
-  neige à gros flocons.
-  Fin soirée, degel et fonte neige. Rues
-  noyées boue liquide \trait
+  neigé à gros flocons.
+  Fin soirée, dégel et fonte neige. Rues
+  noyées boue liquide
   \blanc{1}
-  [Washing : 50c. . — Clous souliers : 60c
+  [Washing : 50 c. . — Clous souliers : 60 c
   \blanc{1}
-  \sl{3 mardi}. – Matin & soir, courses en auto
+  \sl{3 mardi}. – Matin & soir, courses en auto,
   \ind[2] Toutencourt (M^{e} Bien-aimé, notaire)
-  et Rubempré. \del{et Raincheval}
-  Surtout matin, en descendant côte de Herissart
+  et Rubempré. et Raincheval
+  Surtout matin, en descendant côte de Hérissart
   admiré champs tout blancs de neige.
-  \ind après-midi, degel rapide. Routes
-  changées en marecages
+  \ind après-midi, dégel rapide. Routes
+  changées en marécages
   \ind[2] Temps redevenu plus doux
+lecture: |
+  = Dimanche 1er avril 1917 (Rameaux)
+  Temps mauvais et froid. Averses torrentielles et même, en soirée, neige à gros flocons. Routes, état affreux.
+  Matin et soir, courses en auto : Belle-Église, Pierregot, Rainneville. Grande fatigue nerveuse.
+  $ Mess, du [date laissée en blanc] au 31 mars : 27,50 F.
+  = Lundi 2 avril 1917
+  Nuit froide. Au réveil, trouvé sol durci. Fortement gelé.
+  Tout le jour, liberté complète. Resté matin et soir au bureau, devant un bon feu, à lire. Après-midi, durant plus de 2 heures, neigé à gros flocons.
+  Fin de soirée, dégel et fonte de la neige. Rues noyées de boue liquide.
+  $ Blanchissage : 50 c. Clous pour souliers : 60 c.
+  = Mardi 3 avril 1917
+  Matin et soir, courses en auto, Toutencourt (Me Bienaimé, notaire), Rubempré et Raincheval.
+  Surtout le matin, en descendant la côte d'Hérissart, admiré champs tout blancs de neige. Après-midi, dégel rapide. Routes changées en marécages. Temps redevenu plus doux.
 apparat:
+- ligne: 6
+  lemme: Raineville
+  type: graphie
+  note: pour « Rainneville »
+- ligne: 8
+  lemme: du
+  type: autre
+  note: date laissée en blanc
 - ligne: 19
   lemme: M^{e}
   type: abreviation
   note: Maître (notaire)
+- ligne: 20
+  lemme: et Raincheval
+  type: autre
+  note: la barre du « t » touche le nom, qui n'est pas rayé
 historique: |
-  La neige du début d'avril « est rare en Picardie », note l'histoire officielle ; le 2, par ce temps, la Fifth Army enlève Doignies, Louverval, Noreuil, Longatte, Écoust et Croisilles, et la Third Army Hénin-sur-Cojeul, avant-postes de la ligne Hindenburg (OH~\mbox{1917-I}, p.~151, 161--167). Belle-Église est le hameau d'Arquèves dont Hippolyte Combes fréquente la ferme (voir f.~85~v\textsuperscript{o}). Le compte du mess, sans date de départ, court sans doute depuis le règlement du 9~mars (f.~82~r\textsuperscript{o}) : 27,50~F pour trois semaines environ, contre 79,10~F pour janvier (f.~63~v\textsuperscript{o}). Le notaire de Toutencourt est M\textsuperscript{e} Jules Bienaimé, titulaire de l'étude de 1906 à 1933 (AD Somme, Espel 2018, p.~3--4).
+  La neige d'avril « est rare en Picardie », note l'histoire officielle britannique (OH~\mbox{1917-I}, p.~161). Le compte du mess court sans doute depuis le 9~mars, jour du règlement précédent (voir f.~82~r\textsuperscript{o}) : 27,50~F pour trois semaines environ. Le notaire de Toutencourt est M\textsuperscript{e}~Jules Bienaimé, en charge de l'étude de 1906 à 1933 (AD~Somme, Espel 2018, p.~3--4). Hippolyte retourne chez lui le 8~avril, jour de Pâques (voir f.~89~r\textsuperscript{o}).
 sources:
-- Falls, C., Military Operations, France and Belgium, 1917, vol. I, The German Retreat to the Hindenburg Line and the Battles of Arras, Londres, Macmillan, 1940, p. 151, 161-167.
-- Archives départementales de la Somme, Fonds de l'Office notarial de Toutencourt, aujourd'hui Acheux-en-Amiénois (1729-1904). Répertoire méthodique détaillé, par A. Espel, sous la dir. d'A. Lejeune, Amiens, 2018, p. 3-4.
+- Falls, C., Military Operations, France and Belgium, 1917, vol. I, Londres, Macmillan, 1940, p. 161.
+- Espel, A., Fonds de l'Office notarial de Toutencourt, Amiens, Archives départementales de la Somme, 2018, p. 3-4.

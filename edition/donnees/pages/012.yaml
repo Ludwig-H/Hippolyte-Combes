@@ -5,35 +5,43 @@ mois: Août 1916
 lieux: Saint-Jans-Cappel, Bailleul et La Croix-du-Bac (Steenwerck, Nord)
 titre: Départ de Saint-Jans-Cappel par Bailleul ; installation à La Croix-du-Bac
 transcription: |
-  \sl{Sam. 5} \hfill Aout \sl{1916}
-  \ind Lev. vers 6^{H} –
-  Bientot, ts préparatifs terminés.
+  \sl{Sam. 5} \hfill Août \sl{1916}
+  \ind Up, vers 6^{H} –
+  Bientôt, ts préparatifs terminés.
   Porté moi-= en 3 voy., mes sacs à l'office
   et les vu charger s/ wagon no 5 –
   Ciel tjs couvert de gros nuages noirs.
   Souffle vent à peine perceptible.
   Ds le champ tt proche, les A.S.C. men
-  se preparent lentement
-  \ind Partis à 2^{H}. Soleil devenu brulant
-  Route poussiereuse
+  se préparent lentement
+  \ind Partis à 2^{H}. Soleil devenu brûlant
+  Routes poussiéreuses
   par Bailleul, parvenus à La Croix
   du Bac – vers 4^{H} \fr{1}{2} –
   Les Horse-lines, à l'entrée village, du
-  côté de \inc{Steenwercke}.
+  côté de Steenwercke.
   Cherché chambres pr. offs. Réussi à me
   loger maison en face de la Coy –
   \ind Fin journée vraiment superbe \trait
-  Lumière vive éclaire paysage plat
+  Lumière vive éclaire paysages plats
   \blanc{1}
   \filet
-  \ind A fermière de St Jans-Cappel (pour oeufs,
-  lait & bière : 1^{f} 60 et for washing : 3 —
-  \ind[2] Consommations : 60c (bière
-  A Connelly, mon groom : 1 f —
+  \ind A fermière de St Jans-Cappel, pour oeufs,
+  lait & bière : 1^{f} 60. et for cooking : 3^{f} –
+  \ind[2] Consommations : 60c (bière)
+  A Connelly, mon groom : 1^{f} —
+lecture: |
+  = Samedi 5 août 1916
+  Levé vers 6 heures. Bientôt, tous préparatifs terminés. Porté moi-même, en trois voyages, mes sacs au bureau, et les ai vu charger sur le chariot n° 5.
+  Ciel toujours couvert de gros nuages noirs. Souffle de vent à peine perceptible. Dans le champ tout proche, les hommes de l'Army Service Corps se préparent lentement.
+  Partis à 2 heures. Soleil devenu brûlant. Routes poussiéreuses. Par Bailleul, parvenus à La Croix-du-Bac vers 4 heures et demie. Les parcs à chevaux, à l'entrée du village, du côté de Steenwerck.
+  Cherché chambres pour les officiers. Réussi à me loger dans une maison en face de la compagnie.
+  Fin de journée vraiment superbe. Lumière vive éclaire paysages plats.
+  $ À la fermière de Saint-Jans-Cappel, pour œufs, lait et bière : 1,60 F ; et pour la cuisine : 3 F. Consommations (bière) : 60 c. À Connelly, mon groom : 1 F.
 apparat:
 - ligne: 2
-  lemme: Lev.
-  type: abreviation
+  lemme: Up
+  type: emprunt
   note: levé
 - ligne: 4
   lemme: moi-=
@@ -46,15 +54,21 @@ apparat:
 - ligne: 8
   lemme: A.S.C. men
   type: emprunt
-  note: hommes de l'Army Service Corps (train des équipages britannique)
+  note: hommes de l'Army Service Corps, le corps du ravitaillement
+- ligne: 14
+  lemme: Horse-lines
+  type: emprunt
+  note: lignes d'attache des chevaux
 - ligne: 15
-  lemme: \inc{Steenwercke}
-  type: lecture
-  note: 'lecture incertaine ; autre lecture : Steenwerke ; pour Steenwerck (Nord)'
+  lemme: Steenwercke
+  type: graphie
+  note: Steenwerck (Nord)
+- ligne: 21
+  lemme: for cooking
+  type: emprunt
+  note: pour la cuisine
 critique: Le verso de ce feuillet est resté blanc.
 historique: |
-  Le convoi suit la 54\textsuperscript{th} Brigade vers la Lys : le même jour, le 7\textsuperscript{th} Bedfordshire quitte le « Steam Mill », gagne Erquinghem par Bailleul et relève dans la nuit du 6 au 7 le 1\textsuperscript{st} Wellington néo-zélandais sur la route Armentières--Lille (JMO~7/Bedf, 5--7~août 1916). Un cimetière militaire britannique a été ouvert à La Croix-du-Bac en juillet 1916 (CWGC). Chercher des chambres pour les officiers est l'une des « principales besognes de l'interprète » (Fernand-Laurent 1917, p.~225--234). Connelly, payé de nouveau jusqu'au 15~octobre 1916 et non autrement identifié, est le \textit{groom} qui soigne le cheval d'Hippolyte Combes ; les officiers montés en ont un en plus de l'ordonnance (Fernand-Laurent 1917, p.~64).
+  La compagnie suit les bataillons d'infanterie qu'elle ravitaille, ceux de la 54\textsuperscript{e}~brigade. Celle-ci gagne le secteur d'Armentières, où un de ses bataillons relève des Néo-Zélandais dans la nuit du 6 au 7~août (JMO~7/Bedf). Hippolyte connaît déjà La Croix-du-Bac, où il a touché sa solde la veille (voir f.~5~r\textsuperscript{o}). Il cherche de nouveau des chambres pour les officiers, comme à Lynde (voir f.~1~v\textsuperscript{o}). Connelly, son \textit{groom}, reçoit d'autres pourboires (voir ff.~21~r\textsuperscript{o}, 23~r\textsuperscript{o} et 37~v\textsuperscript{o}).
 sources:
 - 'Bedfordshire Archives Service, X550/8/1/1608 : War Diary, 7th (Service) Battalion, Bedfordshire Regiment, août 1916 (5-7 août).'
-- CWGC, Croix-du-Bac British Cemetery, Steenwerck (fiche 28202), historique.
-- Fernand-Laurent, Chez nos alliés britanniques (With our British Allies in the Field). Notes et souvenirs d'un interprète, Paris, Boivin, 1917, p. 64, 225-234.

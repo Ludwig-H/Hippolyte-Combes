@@ -240,3 +240,49 @@ collation_2026_12:
   avant: \ind nuit, merv^{t} ciel étoilé, pleine lune — superbe!
   apres: \ind nuit, merv^{t} ciel etoilé, pleine lune — superbe!
   justification: Sur le zoom HD brut et contrasté (cl. 162 l. 27), l'espace blanc au-dessus du « e » initial de « etoilé, » (entre le jambage descendant du « p » de « remplacer. » l. 26 à gauche et la hampe du « t » à droite) est intégralement vierge d'accent aigu ; seuls figurent la barre horizontale du « t », le point du « i » sur « i-l » et l'accent aigu courbe déporté à droite du « é » final. Fausse correction de collation_2026_11.
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 5
+    avant: Puchevillers (paille ...etc. / & Town Major's office
+    apres: Puchevillers (Paille ... etc.) & Town Major's office
+  - ligne: 9
+    avant: \ind Fini journée ds notre office. Herissart. à lire
+    apres: \ind Fini journée ds notre office, Hérissart, à lire
+    preuve: 'passe finale du 23 décembre : Les deux signes sont allongés et courbes, donc des virgules, face au point rond de « froid. » ; un crochet net entre e et r, soudé à l''r, est l''accent de Hérissart.'
+  - ligne: 10
+    avant: \ind[2] ou à ecrire
+    apres: \ind[2] ou à écrire
+    preuve: 'passe finale du 23 décembre : Le sommet du c porte à gauche un crochet formant un v, accent glissé de l''e, distinct du point de l''i situé plus à droite.'
+  - ligne: 13
+    avant: 4 \sl{Dim.} Nuit, gelé un peu
+    apres: 4 \sl{Dim.} Nuit, gelé un peu.
+    preuve: 'passe finale du 23 décembre : Un point rond et net, de la même encre violette, se voit après « peu », un peu haut et écarté ; ce n''est ni une fibre ni un reste de la ligne du dessus.'
+  - ligne: 15
+    avant: journée, très beau temps, soleil \del{\ill} chaud.
+    apres: journée, très beau temps, soleil est chaud.
+  - ligne: 17
+    avant: Flixecourt. aussi, liberté entière.
+    apres: Flixécourt. aussi, liberté entière.
+    preuve: 'passe finale du 23 décembre : Un crochet épais et effilé vers la droite coiffe le sommet du c après l''e ; il est distinct du point de l''i, placé au-dessus de l''x.'
+  - ligne: 19
+    avant: 5 \sl{Lundi.} – au reveil, epaisse couche de
+    apres: 5 \sl{Lundi.} – au réveil, épaisse couche de
+    preuve: 'passe finale du 23 décembre : Un trait oblique épais puis effilé est soudé à gauche du sommet du p, juste après l''e : accent glissé, distinct du point de l''i.'
+  - ligne: 22
+    avant: \ind matin, course à Montigny & à Frechencourt
+    apres: \ind matin, course à Montigny & à Fréchencourt
+    preuve: 'passe finale du 23 décembre : Un haut crochet bien marqué surmonte le c, à droite de l''e : accent soudé, étranger à la forme normale du c.'
+  - ligne: 24
+    avant: retour, fait \inc{1500} m. à pied sur plateau —
+    apres: retour, fait 1500 m. à pied sur plateau —
+  - ligne: 25
+    avant: \ind Appris arrivée très prochaine off^{r} australien, au \ill
+    apres: \ind Appris arrivée très prochaine off^{r} australien, avec \inc{son}
+  - ligne: 26
+    avant: \inc{interprète}, pour ns remplacer. Très content de quitter le Cap
+    apres: interprète, pour ns remplacer. Très content de quitter le \inc{P. B.}
+  - ligne: 27
+    avant: \ind nuit, merv^{t} ciel etoilé, pleine lune — superbe!
+    apres: \ind nuit, merv^{t} ciel étoilé, pleine lune — superbe!
+    preuve: 'passe finale du 23 décembre : À gauche du sommet du t, un petit crochet courbe rejoint la haste, tandis que la barre fine du t part à droite : c''est l''accent du premier é ; celui de la finale est net.'

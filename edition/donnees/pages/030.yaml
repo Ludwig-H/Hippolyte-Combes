@@ -3,54 +3,67 @@ fichier: 20251126_094215.jpg
 date: Lundi 28 – mardi 29 août 1916
 mois: Août 1916
 lieux: Marquay (Pas-de-Calais)
-titre: Pluie et boue ; fourrage vert avec Curtis ; orage ; la Roumanie entre en guerre
+titre: Pluie et boue ; fourrage avec Curtis ; orage ; la Roumanie entre en guerre
 transcription: |
   28 Lundi. \hfill Août 1916
-  \ind Aujd'hui encore, giboulées & eclairci —
-  Cme au mois de mars
+  \ind Aujd'hui encore, giboulées & éclaircies \trait
+  Come au mois de mars
   Surtout matinée, très fortes ondées. Routes
   détrempées, cloaques de boue. Impossible
   de faire longues promenades aux environs
-  On ne sort que par necessite
-  Matin & soir, dû aller champs pour \inc{green}
-  fourrage \trait
+  On ne sort que par nécessité
+  Matin & soir, dû aller champs pour q^{on} de
+  fourrage
   \ind Fin après-midi, très beau soleil.
   Aucun confort. Jamais + mal logé
-  Vie vegetative déprimante & abrutissante
-  \ind[2] Diné tot. puis promené ds la campagne
-  Regardé paysans travailler champs – machine
+  Vie végétative déprimante & abrutissante
+  \ind[2] Diné tôt. puis promené ds la campagne
+  Regardé paysans travailler champs – machines
   moissonneuses-lieuses – j-aux dernières lueurs jour
   \filet
   29 \sl{Ma} Matin & soir, dû accompagner
-  cet idiot de Curt^{is} – à travers champs
+  cet idiot de Curt^{is} – \sur{d}{à} travers champs
   – malgré pluie & boue – fourrage —
   \ind Après-midi, très violent orage
   Cour de la ferme, transformée en mare
   \ind[2] Longues heures de mélancolie
   et d'ennui —
-  Confirmations nouvelle (Roumanie déclare \inc{guerre}
-  \inc{comme soeur neo latine} \trait
+  \ind Confirmation nouvelle (Roumanie déclaré guerre)
+  \ind[2] cause joie très vive \trait
+lecture: |
+  = Lundi 28 août 1916
+  Aujourd'hui encore, giboulées et éclaircies, comme au mois de mars. Surtout matinée, très fortes ondées. Routes détrempées, cloaques de boue. Impossible de faire longues promenades aux environs. On ne sort que par nécessité. Matin et soir, dû aller aux champs pour question de fourrage.
+  Fin après-midi, très beau soleil. Aucun confort. Jamais plus mal logé. Vie végétative, déprimante et abrutissante.
+  Dîné tôt, puis promené dans la campagne. Regardé paysans travailler aux champs – machines moissonneuses-lieuses – jusqu'aux dernières lueurs du jour.
+  = Mardi 29 août 1916
+  Matin et soir, dû accompagner cet idiot de Curtis à travers champs, malgré pluie et boue : fourrage.
+  Après-midi, très violent orage. Cour de la ferme transformée en mare. Longues heures de mélancolie et d'ennui.
+  Confirmation de la nouvelle (Roumanie a déclaré guerre) cause joie très vive.
 apparat:
 - ligne: 2
   lemme: Aujd'hui
   type: abreviation
   note: aujourd'hui
+- ligne: 3
+  lemme: Come
+  type: abreviation
+  note: comme
 - ligne: 8
-  lemme: \inc{green}
-  type: lecture
-  note: 'lecture incertaine, d''après le sens ; autre lecture : gr^{d}'
-- ligne: 23
-  lemme: \inc{guerre}
-  type: lecture
-  note: 'lecture d''après le sens ; autre lecture : g^{re}'
-- ligne: 24
-  lemme: \inc{comme soeur neo latine}
-  type: lecture
-  note: 'lecture incertaine ; autre lecture : neo-lat.'
+  lemme: q^{on}
+  type: abreviation
+  note: question
+- ligne: 15
+  lemme: moissonneuses-lieuses
+  type: autre
+  note: machines qui coupent le blé et lient les gerbes
+- ligne: 17
+  lemme: \sur{d}{à}
+  type: surcharge
+  note: « à » écrit sur un « d »
+critique: Le carnet ne dit rien du dimanche 27~août.
 historique: |
-  Le journal des Bedfords note le même temps : « \textit{Heavy showers at times} » le 28, « \textit{Heavy thunderstorm, men got very wet} » le 29 (JMO~7/Bedf). Le « green fourrage » est le fourrage vert des chevaux (voir f.~9~v\textsuperscript{o}). Le lieutenant Curtis, chargé du fourrage, n'est pas identifié (onze officiers de l'A.S.C. de ce nom : TNA, WO 339 ; voir f.~3~r\textsuperscript{o}). La Roumanie a déclaré la guerre à l'Autriche-Hongrie le 27~août ; l'Allemagne lui déclare la guerre le 28 (Falls 1933, p.~139). Les journaux anglais du soir l'annoncent dès le 28 (Henson, journal, 28~août 1916), d'où sans doute les « Confirmations » du 29.
+  Hippolyte accompagne Curtis au fourrage depuis juillet (voir f.~3~r\textsuperscript{o}) ; il l'appelait déjà « ce crétin » le 19~août (voir f.~11~r\textsuperscript{o}). Un bataillon que ravitaille sa compagnie note aussi le violent orage du 29 (JMO~7/Bedf). La Roumanie a déclaré la guerre à l'Autriche-Hongrie le 27~août (Falls 1933, p.~139) : c'est un allié de plus. Les journaux anglais du soir l'annoncent dès le 28 (Henson, 28~août 1916) ; d'où sans doute la « confirmation » du 29.
 sources:
-- 'Bedfordshire Archives Service, X550/8/1/1608 : War Diary, 7th (Service) Battalion Bedfordshire Regiment, août 1916 (transcription en ligne).'
-- 'The National Archives (Kew), WO 339 : dossiers d''officiers, recherche « Curtis » « Army Service Corps ».'
-- Falls, Cyril (comp.), Military Operations, Macedonia, vol. I, Londres, HMSO, 1933, p. 139.
-- Henson, Herbert Hensley, Journals, vol. 20, p. 424, 28 août 1916, Durham University (henson.durham.ac.uk/journals/16-08-28), consulté le 18 oct. 2026.
+- 'Bedfordshire Archives Service, X550/8/1/1608 : War Diary, 7th (Service) Battalion, Bedfordshire Regiment, août 1916.'
+- Falls, C., Military Operations, Macedonia, vol. I, Londres, HMSO, 1933, p. 139.
+- Henson, H. H., Journals, vol. 20, p. 424, 28 août 1916, Durham University (henson.durham.ac.uk/journals/16-08-28).

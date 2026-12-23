@@ -130,3 +130,16 @@ collation_2026_12:
   avant: le thé. Lu ds ma chambre \inc{&} puis resté
   apres: le thé. Lu ds ma chambre, puis resté
   justification: 'Confirmé sur zoom HD natif et contrasté [0.40 0.56 0.98 0.72] / [0.62 0.58 0.85 0.69] : aucune esperluette « & ». La boucle pointue à crochet sommital droit prise antérieurement pour un « & » est intégralement la boucle supérieure du « b » de « bas » à la l. 15 (strictement identique au « b » de « chambre » à gauche). Sur la l. 14 ne figure qu''une simple virgule oblique descendante « , » (identique à celles après « cuisinière, » et « en bas, » sur le même zoom) qui vient effleurer l''épaule supérieure gauche du « b ». Lecture indubitable, incertitude levée.'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: Same\sl{di 21} \hfill \sl{Oct^{b}/16}
+    apres: \sl{Samedi 21} \hfill \sl{Oct^{br}/16}
+  - ligne: 6
+    avant: obus. Venu à l'ordonnance, \inc{Aveluy}
+    apres: obus. Venu à l'Ordnance, Dados
+  - ligne: 7
+    avant: \ind Tout l'après-midi, ds ma chambre. achevé
+    apres: \ind Tout l'après-midi, ds ma chambre. Achevé
+    preuve: 'passe finale du 23 décembre : Après un point, l''initiale est un grand a à deux montants, nettement plus haut que le c voisin, du même type que l''A d''« Acheux » au cliché 106.'

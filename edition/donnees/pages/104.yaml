@@ -3,52 +3,56 @@ fichier: 20251126_104932.jpg
 date: Mardi 28 – jeudi 30 novembre 1916
 mois: Novembre 1916
 lieux: Acheux-en-Amiénois, Martinsart (Mesnil-Martinsart), Raincheval et Hérissart (Somme)
-titre: Thé au château de Martinsart ; course dans le brouillard ; dîner au nouveau mess
+titre: Thé au château de Martinsart ; brouillard ; dîner au nouveau mess
 transcription: |
-  28 \sl{Ma} \hfill \sl{Nov^{bre} 1916}
+  28 \sl{Ma.} \hfill \sl{Nov^{b} 1916}
   \ind[2] Tjours même temps : brouillard & pluie.
-  Routes, état \del{lamentable} matin, \inc{rendormi}
+  Routes, état lamentable \hfill Matin, Vers 20 obus
   après-midi, course en auto à Martinsart
-  Chateau, reçu aimablt par M. & M \inc{Vasse};
-  et pris thé av eux — Gros canons, tt
+  Chateau, reçu aimablt par M. & Mme Vasse ;
+  et pris thé av eux – \hfill Gros canon, tt
   proche, en action.
-  Traversé regions plates, terrains defonces \trait
-  Convois de ttes sortes.
-  au retour, nuit noire, eclairs bleuâtres
+  Traversé régions plates, terrains défoncés
+  Convois de ttes sortes –
+  au retour, nuit noire, éclairs bleuâtres
   à l'horizon - canonnade \trait
   \blanc{1}
   \sl{29 Me}
-  \ind Matin, très epais brouillard
-  apres-midi, longue course en auto : Raincheval
-  Puchevillers, Rubempré et Septenville & Pierregot
-  Brouillard se lève, de + en + dense et ensevelit
+  \ind Matin, très épais brouillard
+  après-midi, longue course en auto : Raincheval
+  Puchevillers, Rubempré et Septonville & Pierregot
+  Brouillard se lève, de + en + dense et enveloppe
   paysage. arbres, fantomatiques au \fr{1}{2} des champs —
   \droite Moulins à
   \ind[2] — Washing : 70 c — \hfill (vent)
-  \sl{30 J} — \hfill Temps couvert
+  \sl{30 J} – \hfill Temps couvert
   \ind[2] matinée, à Acheux - \hfill & brouillard
-  Après-midi, course en auto : Septenville
-  \addm{aller} Au retour. arret à Herissart. Y pris thé
+  Après-midi, course en auto : Septonville
+  \add{aller} & au retour. arrêt à Hérissart. Y pris thé
   Rentré Acheux vers 7^{H} s
-  Soir, diné 1^{re} fois au nouveau mess
-  49 C, chambre de L^{t} Curtis.
+  Soir, diné 1^{ère} fois au nouveau mess
+  \inc{HQ} C, chambre du L^{t} Curtis.
+lecture: |
+  = Mardi 28 novembre 1916
+  Toujours même temps : brouillard et pluie. Routes, état lamentable. Matin, environ 20 obus.
+  Après-midi, course en auto à Martinsart, au château. Reçu aimablement par M. et Mme Vasse, et pris le thé avec eux. Gros canon, tout proche, en action.
+  Traversé régions plates, terrains défoncés. Convois de toutes sortes. Au retour, nuit noire, éclairs bleuâtres à l'horizon. Canonnade.
+  = Mercredi 29 novembre 1916
+  Matin, très épais brouillard. Après-midi, longue course en auto : Raincheval, Puchevillers, Rubempré, Septenville et Pierregot. Brouillard se lève, de plus en plus dense, et enveloppe le paysage. Arbres fantomatiques au milieu des champs. Moulins à vent.
+  $ Blanchissage : 70 c.
+  = Jeudi 30 novembre 1916
+  Temps couvert et brouillard. Matinée à Acheux.
+  Après-midi, course en auto : Septenville. À l'aller et au retour, arrêt à Hérissart. Y pris le thé. Rentré à Acheux vers 7 heures du soir.
+  Soir, dîné pour la première fois au nouveau mess, quartier général C (?), chambre du lieutenant Curtis.
 apparat:
 - ligne: 3
-  lemme: \inc{rendormi}
-  type: lecture
-  note: 'autre lecture : endormi'
-- ligne: 5
-  lemme: aimablt
-  type: abreviation
-  note: aimablement
-- ligne: 5
-  lemme: '& M'
-  type: abreviation
-  note: et Madame
-- ligne: 5
-  lemme: \inc{Vasse}
-  type: lecture
-  note: 'autres lectures : Vali, Vahi ; probablement M. et M\textsuperscript{me}~Vasset (Chevy-Vasset)'
+  lemme: lamentable
+  type: autre
+  note: mot noirci par l'encre, non rayé
+- ligne: 15
+  lemme: Septonville
+  type: graphie
+  note: pour Septenville ; de même l.~22
 - ligne: 17
   lemme: au \fr{1}{2}
   type: abreviation
@@ -56,29 +60,15 @@ apparat:
 - ligne: 18
   lemme: Moulins à
   type: disposition
-  note: complété par « (vent) », l.~19
-- ligne: 23
-  lemme: \addm{aller}
-  type: ajout
-  note: complète la l.~22
-- ligne: 25
-  lemme: 1^{re}
-  type: abreviation
-  note: première
+  note: à lire avec « (vent) », à la ligne suivante
 - ligne: 26
-  lemme: 49 C
+  lemme: \inc{HQ} C
   type: lecture
-  note: 'autre lecture, moins probable : 79 C ; désignation d''un local'
-- ligne: 26
-  lemme: de
-  type: lecture
-  note: et non « du »
+  note: 'peut-être \textit{Headquarters}, l''état-major de la compagnie ; autre lecture : 49 C'
 critique: |
   Le lundi 27~novembre n'a pas d'entrée.
 historique: |
-  Martinsart, hameau de Mesnil-Martinsart à 4~km au nord d'Albert et 8~km au sud-est d'Acheux (geo.api.gouv.fr), était « proche de la ligne de front jusqu'en septembre 1916 » (CWGC). Les dossiers de dommages de guerre (AD Somme, 10~R~853, Mesnil-Martinsart) indiquent que le château de Martinsart appartenait à la famille Chevy-Vasset (avocat), ce qui rend probable l'identification de M. et M\textsuperscript{me}~Vasset ; Hippolyte Combes reviendra au château le 10~février 1917 (voir f.~75~r\textsuperscript{o}). La tournée du 29 mène à 12--15~km au sud-ouest d'Acheux, sur le plateau entre Puchevillers et l'Hallue, zone des achats de paille et de fourrage ; Septenville est un hameau de Rubempré. Le même jour, le QG du V~Corps quitte Acheux pour Doullens et celui du XIII~Corps le remplace (LLT). Le thé du 30 à Hérissart est peut-être pris chez le lieutenant Walsh, qui y réside (voir ff.~49~v\textsuperscript{o}, 51~v\textsuperscript{o}).
+  Martinsart est un hameau au nord d'Albert, proche du front jusqu'en septembre 1916 (CWGC). Son château appartenait à la famille Chevy-Vasset (AD Somme, 10~R~853) : les hôtes d'Hippolyte sont probablement ces Vasset. Il retournera chez eux le 10~février 1917 et écrira alors « Vassé » (voir f.~75~r\textsuperscript{o}). Septenville est un hameau de Rubempré. Le thé du 30 est peut-être pris chez le lieutenant Walsh, à Hérissart (voir f.~49~v\textsuperscript{o}).
 sources:
-- Commonwealth War Graves Commission, notice « Martinsart British Cemetery » (cwgc.org).
-- Baker, C., The Long, Long Trail, « The British V Corps in France and Flanders » et « The British XIII Corps in France and Flanders » (longlongtrail.co.uk, consultés le 18 oct. 2026).
-- geo.api.gouv.fr, coordonnées des mairies (distances à vol d'oiseau).
-- Archives départementales de la Somme, 10 R 853, Dommages de guerre 1914-1918, commune de Mesnil-Martinsart (château de Martinsart, famille Chevy-Vasset).
+- CWGC, notice « Martinsart British Cemetery » (cwgc.org).
+- Archives départementales de la Somme, 10 R 853, dommages de guerre, Mesnil-Martinsart (château de Martinsart).

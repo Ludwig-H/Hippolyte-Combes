@@ -3,66 +3,71 @@ fichier: 20251126_105046.jpg
 date: Jeudi 7 – vendredi 8 décembre 1916
 mois: Décembre 1916
 lieux: Acheux-en-Amiénois, Belle-Église (Arquèves), Englebelmer et Saint-Léger-lès-Authie (Somme)
-titre: Belle-Église ; Englebelmer désert sous le canon ; le 8, début du battage
+titre: Englebelmer désert, au bruit du canon ; à Arquèves, début du battage
 transcription: |
-  7 \sl{Jeudi}. \hfill — \sl{Dec^{bre} 1916} —
-  \ind[2] Matin & apres-midi en
-  auto. – Matin à Belle-Eglise, arqueves
+  7 \sl{Jeudi}. \hfill — \sl{Déc^{bre} 1916} —
+  \ind[2] Matin & après-midi, en
+  auto. – Matin à Belle-Eglise, arquèves
   où dû attendre lgs retour du cap. W^{m},
   qui allé j-à Raincheval. Amusé par les
-  enfants de la fermière belge, Mme \inc{Houtteman}
+  enfants de la fermière belge, Mme Houtteman
   \ind Après-midi, venus à Englebelmer, par
   Hédauville, Resté près d'1 h ds ce village
   à peu près désert. Plus d'habitants. Rien
   que des anglais, qui restent ds leurs cantonnts
   Attendu lgs en auto, devant ferme où le
-  Town Major et lu Daily Mail. a peu de
+  Town major et lu Daily mail. A peu de
   distance, Canons anglais ne cessaient point
-  de tonner : après coup, vibrations metalliques
-  repercutées à travers l'espace – cme gémisst
-  \ind Diné seul, off. allé à Herissart Rentré
-  tot ds ma chambre – Rue silencieuse
+  de tonner. après coup, vibrations métalliques
+  répercutées à travers l'espace. – cme 1 gémiss^{t}
+  \ind Diné seul, off. allé à Hérissart Rentré
+  tôt ds ma chambre – Rue silencieuse
   Canonnade, intermittente
   \ind Brume épaisse s'étend de + en +
   \sl{8 Ve}
   \ind[2] Tjs même temps. Ciel caché par
-  brouillard. Bruine intermittente – Routes, etat
+  brouillard. Bruine intermittente – Routes, état
   affreux,
-  \ind Matinée, course à St-Léger-le-Authie,
+  \ind Matinée, course à St-Léger-les-Authie,
   sous la pluie.
   \ind Après-midi, ferme de Belle-Eglise, puis
   arquèves : on a commencé à battre paille
+lecture: |
+  = Jeudi 7 décembre 1916
+  Matin et après-midi en auto. Matin, à Belle-Église, Arquèves, où dû attendre longtemps le retour du capitaine Williams, qui [était] allé jusqu'à Raincheval. Amusé par les enfants de la fermière belge, Mme Houtteman.
+  Après-midi, venus à Englebelmer, par Hédauville. Resté près d'une heure dans ce village à peu près désert. Plus d'habitants. Rien que des Anglais, qui restent dans leurs cantonnements. Attendu longtemps en auto, devant la ferme où [est] le Town Major, et lu le Daily Mail. À peu de distance, canons anglais ne cessaient point de tonner. Après coup, vibrations métalliques répercutées à travers l'espace, comme un gémissement.
+  Dîné seul, officier allé à Hérissart. Rentré tôt dans ma chambre. Rue silencieuse. Canonnade intermittente.
+  Brume épaisse s'étend de plus en plus.
+  = Vendredi 8 décembre 1916
+  Toujours même temps. Ciel caché par le brouillard. Bruine intermittente. Routes, état affreux.
+  Matinée, course à Saint-Léger-lès-Authie, sous la pluie.
+  Après-midi, ferme de Belle-Église, puis Arquèves : on a commencé à battre la paille.
 apparat:
 - ligne: 4
   lemme: cap. W^{m}
   type: abreviation
   note: capitaine Williams
-- ligne: 6
-  lemme: \inc{Houtteman}
-  type: lecture
-  note: 'lecture incertaine ; autre lecture : Houttemann'
 - ligne: 10
   lemme: cantonnts
   type: abreviation
   note: cantonnements
 - ligne: 12
-  lemme: Town Major
+  lemme: Town major
   type: emprunt
-  note: major de la place, officier chargé du cantonnement
+  note: officier chargé du cantonnement des troupes
 - ligne: 12
-  lemme: Daily Mail
+  lemme: Daily mail
   type: emprunt
   note: quotidien londonien
+- ligne: 13
+  lemme: distance
+  type: autre
+  note: barre du t prolongée ; mot non rayé
 - ligne: 15
-  lemme: gémisst
+  lemme: cme 1 gémiss^{t}
   type: abreviation
-  note: gémissement
-- ligne: 24
-  lemme: St-Léger-le-Authie
-  type: graphie
-  note: Saint-Léger-lès-Authie (Somme)
+  note: comme un gémissement
 historique: |
-  La ferme de Belle-Église (voir f.~53~r\textsuperscript{o}) est tenue par une fermière belge ; un « M. Houtteman » y est noté en mars 1917 (voir f.~85~v\textsuperscript{o}). Englebelmer, sur la route Hédauville--Martinsart (voir f.~50~v\textsuperscript{o}), est un poste d'ambulances (CWGC, Englebelmer Communal Cemetery Extension) ; ses habitants évacués se réuniront le 13~décembre à Toutencourt (voir f.~55~r\textsuperscript{o}). Le battage d'Arquèves relève du Purchase Board de l'armée, qui vise une réserve d'environ 3~000 tonnes de paille pressée (Puckle 1917, p.~28) ; une batteuse sera louée par contrat le 5~janvier 1917 (voir ff.~57~v\textsuperscript{o}, 60~r\textsuperscript{o}).
+  Hippolyte accompagne dans les fermes le capitaine Williams, son chef depuis le 2~décembre (voir f.~52~v\textsuperscript{o}). M.~Houtteman, le fermier de Belle-Église, est nommé en mars (voir f.~85~v\textsuperscript{o}). Englebelmer, à 5,5~km à l'est d'Acheux, a été évacué : des réfugiés du village se réuniront le 13 à Toutencourt (voir f.~55~r\textsuperscript{o}). La paille battue est pour le Purchase Board, le bureau d'achats de l'armée, qui doit en garder environ 3~000~tonnes en réserve (Puckle 1917, p.~28). Une batteuse sera louée le 5~janvier (voir f.~60~r\textsuperscript{o}).
 sources:
-- Commonwealth War Graves Commission, notice historique « Englebelmer Communal Cemetery Extension » (cwgc.org).
-- Puckle, F. K., The Army Service Corps of the British Army and the Organization of the Transport and Transportation at the Front in France, Washington, Government Printing Office, 1917, p. 28.
+- Puckle, F. K., The Army Service Corps of the British Army, Washington, Government Printing Office, 1917, p. 28.

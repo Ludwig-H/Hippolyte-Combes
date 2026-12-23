@@ -221,3 +221,53 @@ collation_2026_12:
   avant: 'Food : Bailleul : 75c. – St-Pol : 1^{f} \trait'
   apres: 'Food : Bailleul : 75c. – St-Pol : 1 fc'
   justification: 'CONFIRME au zoom 3× brut et contrasté : après « St-Pol : 1 », on lit un grand « f » bouclé à la ligne (sa haste descend sous la base du « 1 », nullement suscrit) suivi d''un croissant « c » courbe ouvert à droite terminé par un court délié final horizontal (identique au « c » de « 50 c » en 026 l. 16 et s''arrêtant bien avant le bord droit, non un \trait). Rigoureusement identique aux deux occurrences de « 1 fc » en 026 l. 14 (= 1 franc).'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: \sl{Ven. 25} (suite) \hfill Aout \sl{1916}
+    apres: \sl{Ven. 25} (suite) \hfill Août \sl{1916}
+    preuve: 'passe finale du 23 décembre : Le dernier jambage du u remonte bien au-dessus de la ligne, forme une boucle puis file vers la tête du t : circonflexe tracé en liaison, sans quoi cette boucle n''a pas d''emploi.'
+  - ligne: 2
+    avant: En gare de Bailleul, vers 1^{H}, – ds le
+    apres: \ind En gare de Bailleul, vers 1^{H} s – ds le
+  - ligne: 3
+    avant: train, \inc{jouée} par tommies, musique
+    apres: train, jouée par tommies, musique
+  - ligne: 4
+    avant: d'\inc{harmonique}, monotone & banal
+    apres: d'harmonica, monotone & banale
+  - ligne: 5
+    avant: sous le ciel pommelé de nuees grises & blanchatres
+    apres: sous le ciel pommelé de nuées grises & blanchâtres
+    preuve: 'passe finale du 23 décembre : Un trait brisé court au-dessus du a, entre la hampe du h et la tête du t, distinct de la barre du t placée plus bas à droite.'
+  - ligne: 6
+    avant: Reflexions amères. L'Etat pt bien mobiliser nos
+    apres: Réflexions amères. L'Etat pt bien mobiliser nos
+    preuve: 'passe finale du 23 décembre : Un petit croissant isolé est tracé au-dessus et à droite du e, contre la hampe du f.'
+  - ligne: 7
+    avant: corps, il n'aura j. notre intellige, notre
+    apres: corps, il n'aura j. notre intellig^{c}, notre
+  - ligne: 9
+    avant: \ind[2] Ciel de + en + bas & nuag \trait
+    apres: \ind[2] Ciel de + en + bas & nuagx
+  - ligne: 10
+    avant: orage menaçant. 1 legère brise souffle
+    apres: orage menaçant. 1 légère brise souffle
+    preuve: 'passe finale du 23 décembre : Un trait courbe détaché se voit entre le premier e et la tête du g, en plus de l''accent posé haut sur le second e.'
+  - ligne: 14
+    avant: \ind Pluie nous a trempé j-à la peau \trait
+    apres: \ind Pluie averse a trempé j.-à la peau
+  - ligne: 19
+    avant: celui du \inc{vx} \inc{g} d'office
+    apres: celui du vx gd-père
+  - ligne: 20
+    avant: \sl{Invité} à diner par off^{rs} \sl{mess} \trait
+    apres: \ind \sl{Invité} à diner par off à \sl{mess}
+  - ligne: 21
+    avant: '\ind Tip au groom : \inc{1}'
+    apres: '\ind[2] Tip au groom : 1f'
+  - ligne: 22
+    avant: 'Food : Bailleul : 75c. – St-Pol : 1 fc'
+    apres: 'Food : Bailleul : 75c. – St-Pol : 15c'
+    preuve: même 5 à longue haste que dans 75c

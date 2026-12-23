@@ -1,4 +1,4 @@
-# Balisage de la transcription diplomatique (spécification v1)
+# Balisage de la transcription diplomatique (spécification v1.1, décembre 2026)
 
 But : restituer le plus fidèlement possible chaque page du *Livre-Journal* (lignes, soulignements, lettres suscrites,
 traits, crochets et accolades couvrant plusieurs lignes, ratures, ajouts, blancs), de façon à ce que LaTeX
@@ -64,6 +64,7 @@ Placer la balise **au début de la première ligne concernée** ; `n` = nombre d
 | `\accoladeg{n}` | accolade ouvrante `{` à gauche |
 | `\barre{n}` | trait vertical en marge gauche sur n lignes |
 | `\equerre{n}` | équerre ouvrante ⌜ (trait horizontal en tête puis trait vertical à gauche) sur n lignes, devant les comptes |
+| `\equerreb{n}` | équerre basse ⌞ (trait vertical puis trait horizontal au-dessus de la ligne), devant un nouvel alinéa |
 | `\equerred{n}` | équerre fermante ⌝ à droite sur n lignes |
 
 Si un crochet ouvrant `[` ne couvre qu'une ligne, l'écrire simplement dans le texte.
@@ -88,3 +89,21 @@ Varia : 75 c
 - Mots anglais : tels qu'écrits ; le vocabulaire courant figure dans le glossaire en annexe, et seules les expressions rares ou contextuelles sont glosées dans l'apparat.
 - Chiffres et montants : exactement comme écrits (`1 f 75`, `0.50 c`, `2^{f}`).
 - Lorsqu'un mot reste douteux, `\inc{…}` + entrée d'apparat donnant l'analyse lettre à lettre et les autres lectures possibles.
+
+## 7. Les autres champs d'une page (`donnees/pages/NNN.yaml`)
+
+| Champ | Contenu |
+|---|---|
+| `date`, `mois`, `lieux`, `titre` | en-tête de la page de gauche ; le titre dit en quelques mots ce que la page raconte |
+| `lecture` | la page en français courant, reprise dans l'annexe « Le carnet en lecture suivie » |
+| `apparat` | notes de marge : `ligne`, `lemme` (les mots de la ligne, tels quels), `type`, `note` ; une note est obligatoire pour chaque `\inc{}` |
+| `critique` | remarque, seulement quand la photographie ne suffit pas (verso blanc, journée qui continue) |
+| `historique` | commentaire, de 40 à 90 mots |
+| `sources` | références complètes de ce que le commentaire cite |
+
+Dans `lecture`, le premier signe de la ligne dit ce qu'elle est, suivi d'une espace : `=` ouvre une journée (`= Mardi 25 juillet
+1916`) ; `+` continue la phrase ou la journée de la page précédente ; `$` donne les dépenses ; sans signe, un paragraphe. Un mot
+ajouté pour lier la phrase est entre crochets ; `(?)` suit un mot de lecture incertaine ; `[…]` remplace un mot illisible.
+
+Deux règles pour les ratures : `\del{}` seulement quand un trait a été tiré exprès sur le mot. Un mot noirci par une bavure, une
+plume trop chargée ou l'humidité se transcrit normalement ; une note le signale (« mot noirci par l'encre, non rayé »).

@@ -1,11 +1,14 @@
-% Introduction générale
+% Introduction générale (bas de page libres : rangées de photographies, schémas et tableaux)
+\raggedbottom
 \LJpageimpaire
 \renewcommand{\LJmois}{Introduction}\renewcommand{\LJfolio}{\rightmark}
 \chapter*{Introduction}\addcontentsline{toc}{chapter}{Introduction}
-\renewcommand{\LJcourant}{Hippolyte Combes (1876--1970)}\input{textes/intro_biographie.tex}
+\renewcommand{\LJcourant}{Une vie, neuf mois de carnet}\input{textes/chronologie.tex}
+\clearpage\renewcommand{\LJcourant}{Hippolyte Combes et les siens}\input{textes/intro_famille.tex}
 \input{textes/arbres.tex}
-\renewcommand{\LJcourant}{Un interprète dans l'armée britannique}\input{textes/intro_interprete.tex}
-\renewcommand{\LJcourant}{Description du carnet}\input{textes/intro_description.tex}
-\renewcommand{\LJcourant}{L'écriture et la langue du carnet}\input{textes/intro_ecriture.tex}
-\renewcommand{\LJcourant}{Principes de l'édition}\input{textes/intro_principes.tex}
-\renewcommand{\LJcourant}{Cartes}\input{textes/intro_cartes.tex}
+\clearpage\renewcommand{\LJcourant}{Qui est qui dans le carnet}\input{textes/qui_est_qui.tex}
+\clearpage\renewcommand{\LJcourant}{Un interprète dans l'armée britannique}\input{textes/intro_interprete.tex}
+\clearpage\renewcommand{\LJcourant}{Le carnet et son édition}\input{textes/intro_carnet.tex}
+\input{textes/planche_paleographique.tex}
+\clearpage\renewcommand{\LJcourant}{Les cartes}\input{textes/intro_cartes.tex}
+\flushbottom

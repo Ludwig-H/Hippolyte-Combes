@@ -2,82 +2,75 @@ cliche: 60
 fichier: 20251126_103335.jpg
 date: Mardi 3 octobre 1916
 mois: Octobre 1916
-lieux: Toulouse et Castanet-Tolosan ? (Haute-Garonne)
-titre: Messe pour M\textsuperscript{lle} Calmels ; marché Victor-Hugo ; visite à M\textsuperscript{me} de Labarthe
+lieux: Toulouse (Haute-Garonne)
+titre: Messe pour M\textsuperscript{lle} Calmels ; Marguerite présentée à M\textsuperscript{me} de Labarthe
 transcription: |
-  3 \sl{Ma} \hfill Temps mervt beau \hfill \sl{Octobre /16}
-  Matin à St-Etienne, messe annivre pour
-  Mlle Calmels. A coté de Margte
-  en sortant cath^{le}, parle av Mme \inc{Cl} & Margte
-  rue Alsace et dejeuné à l'Automate
+  3 \sl{Ma.} \hfill \sl{Octobre /16}
+  \ind[2] Temps merv^{t} beau
+  Matin, à St-Etienne, messe anniv^{re} pour
+  Mlle Calmels. A côté de Marg^{te}
+  En sortant cath^{le}, parlé av M^{me} C^{ls} & Marg^{te}
+  rue Alsace et déjeuné à l'Automatic
   Fait ensemble marché à Victor. Hugo
-  Separés devant magasins Capitole
-  Rentré pr qq visites & arrangt appart^{t}
-  après dejeun, venus av B. \inc{Mm} & Mte à
-  \inc{Castanet}. Pris tram rue de St Joseph
+  Séparés devant magasins Capitole
+  Rentré pr qq visites & arrang^{t} appart^{t}
+  après déjeun, venus av B.^{elle} M^{man} & M^{te} à
+  \inc{Cabatié}. Pris tram rue de St Joseph
   et descendus à terminus. Continué route à
   pied. Mme de Labarthe, charmante
-  Presenté ma Fiancée —
-  Revenus à pied. Promenade très agreable
+  Présenté ma Fiancée —
+  Revenus à pied. Promenade très agréable
   Soir, vers 8^{H}, pris tram & venu voir
-  Mme \inc{Laudet} – – —
+  M^{me} Lamolet . – —
   \blanc{2}
   \filet
-  Trams : 20, 30 \hfill Marche V Hugo :
-  Automate : 30 + 20 c \hfill fruits : 80 c Gatx : \inc{6}
+  \ind Trams : 20, 30 \hfill Marché V^{r} Hugo :
+  \ind Automatic : 30 + 20 c \hfill fruits : 80 c Gat^{x} : 30
+lecture: |
+  = Mardi 3 octobre 1916
+  Temps merveilleusement beau. Matin, à Saint-Étienne, messe anniversaire pour Mlle Calmels. À côté de Marguerite. En sortant de la cathédrale, parlé avec Mme Calmels et Marguerite rue Alsace, et déjeuné à l'Automatic. Fait ensemble le marché à Victor-Hugo. Séparés devant les magasins du Capitole. Rentré pour quelques visites et arrangement de l'appartement.
+  Après déjeuner, venus avec Belle-Maman et Marguerite à Cabatié (?). Pris tram rue de Saint-Joseph et descendus au terminus. Continué route à pied. Mme de Labarthe, charmante. Présenté ma fiancée. Revenus à pied. Promenade très agréable.
+  Soir, vers 8 heures, pris tram et venu voir Mme Lamolet…
+  $ Trams : 20 c, 30 c. Automatic : 30 c + 20 c. Marché Victor-Hugo : fruits, 80 c ; gâteaux, 30 c.
 apparat:
 - ligne: 2
-  lemme: annivre
+  lemme: merv^{t}
+  type: abreviation
+  note: merveilleusement
+- ligne: 3
+  lemme: anniv^{re}
   type: abreviation
   note: anniversaire
-- ligne: 3
-  lemme: Mlle
-  type: abreviation
-  note: Mademoiselle
-- ligne: 4
+- ligne: 5
   lemme: cath^{le}
   type: abreviation
   note: cathédrale
-- ligne: 4
-  lemme: \inc{Cl}
-  type: lecture
-  note: 'sans doute Calmels abrégé ; autre lecture : C.'
-- ligne: 8
-  lemme: arrangt
+- ligne: 5
+  lemme: C^{ls}
+  type: abreviation
+  note: Calmels
+- ligne: 6
+  lemme: déjeuné
+  type: autre
+  note: 'sans doute le petit déjeuner : le repas de midi vient plus bas'
+- ligne: 9
+  lemme: arrang^{t}
   type: abreviation
   note: arrangement
-- ligne: 9
-  lemme: dejeun
-  type: abreviation
-  note: déjeuner
-- ligne: 9
-  lemme: B. \inc{Mm}
-  type: lecture
-  note: 'sans doute Bonne-Maman ; autre lecture : B. Mme'
 - ligne: 10
-  lemme: \inc{Castanet}
-  type: lecture
-  note: 'lecture probable ; autres lectures : Cabatel, Cobattel'
-- ligne: 16
-  lemme: \inc{Laudet}
-  type: lecture
-  note: 'lecture incertaine ; autre lecture : Lamolet'
-- ligne: 17
-  lemme: V
+  lemme: B.^{elle} M^{man}
   type: abreviation
-  note: Victor (marché Victor-Hugo)
-- ligne: 18
-  lemme: Gatx
+  note: Belle-Maman
+- ligne: 11
+  lemme: \inc{Cabatié}
+  type: lecture
+  note: 'nom de lieu incertain ; autre lecture : Calatié'
+- ligne: 19
+  lemme: Gat^{x}
   type: abreviation
   note: gâteaux
-- ligne: 18
-  lemme: \inc{6}
-  type: lecture
-  note: 'lecture incertaine ; autres lectures : 3, 8'
 historique: |
-  La « Mlle Calmels » n'est pas une sœur de Marguerite (PC-Annexe) ; ce pourrait être Anne Calmels, sœur du D\textsuperscript{r} Gabriel Calmels, « célibataire, esprit religieux » (PC-2020, p.~106). Le marché couvert Victor-Hugo est une halle métallique de Joseph Galinier (1890--1892) (Office de tourisme de Toulouse). Les « magasins Capitole » sont les grands magasins « Au Capitole » (\textit{La Dépêche}, 8~août 1917, p.~3) ; l'Automate, sans doute rue d'Alsace-Lorraine, n'est pas identifié. Si la lecture « Castanet » est juste, il s'agit de la ligne Esquirol--Saint-Agne--Castanet (Wikipédia, « Ancien tramway de Toulouse »). Sur M\textsuperscript{me} de Labarthe, voir f.~28~v\textsuperscript{o} ; M\textsuperscript{me} « Laudet » (?) n'est pas identifiée. « B. Mm » (Bonne-Maman ?) est peut-être M\textsuperscript{me} Calmels, la « Mme Cl » du matin.
+  La messe anniversaire est dite pour une défunte, peut-être Anne Calmels, sœur célibataire du père de Marguerite (PC-2020, p.~106). « Belle-Maman » est M\textsuperscript{me} Calmels, la mère de Marguerite (voir f.~30~r\textsuperscript{o}). Les « magasins Capitole » sont les grands magasins « Au Capitole » (\textit{La Dépêche}, 8~août 1917, p.~3). M\textsuperscript{me} de Labarthe est une amie toulousaine d'Hippolyte (voir f.~28~v\textsuperscript{o}) ; elle les reçoit dans sa propriété (voir f.~31~r\textsuperscript{o}), sans doute à « Cabatié », lieu non identifié. L'Automatic, sans doute un restaurant, et M\textsuperscript{me} Lamolet ne sont pas identifiés non plus.
 sources:
-- Combes, P., étude familiale « Famille Combes » (2020-2021), p. 106 ; livre familial dactylographié, annexe généalogique (PC-Annexe), archives familiales.
-- Office de tourisme de Toulouse, notice « Marché couvert Victor Hugo », toulouse-tourisme.com, consultée le 18 oct. 2026.
-- La Dépêche, 8 août 1917, p. 3, Rosalis, Bibliothèque de Toulouse.
-- Wikipédia, « Ancien tramway de Toulouse » (d'après C. Lacombe et P. Malterre, Omnibus, tramways et autobus de Toulouse, éd. du Cabri, 1983), consulté le 18 oct. 2026.
+- Combes, P., étude familiale illustrée, 2020-2021, p. 106 (PC-2020 ; archives familiales).
+- La Dépêche (Toulouse), 8 août 1917, p. 3.

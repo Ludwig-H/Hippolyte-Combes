@@ -202,3 +202,50 @@ collation_2026_12:
   avant: Quitte village d'Acheux et surtout maison
   apres: Quitté village d'Acheux et surtout maison
   justification: Zooms natif/contrasté et micro-zoom ×4, comparés à « quitté » l. 4 et aux « v » initiaux de « vers » l. 11, « vue » l. 19 et « ville » cl. 142 l. 14. Un net accent aigu appuyé en croissant « ╰— » flotte à droite du « e » final de « Quitté » (identique à ceux de « quitté » l. 4 et « arrivée » l. 11) et s'arrête devant le « v » initial de « village », qui est une haste droite simple sans crochet d'attaque comme tous les « v » initiaux de Combes.
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 3
+    avant: Mme Delille, qui au guichet, m'a appelé et
+    apres: Mme \inc{Delitte}, qui me suivait, m'a appelé et
+  - ligne: 5
+    avant: pour \del{\ill} Hérissart Venu aussitot Mission
+    apres: pour \del{\inc{Tout}} Hérissart. Venu aussitôt Mission
+  - ligne: 6
+    avant: française, où trouvé un mot du cap W^{m}
+    apres: française, ai trouvé un mot du cap W^{m}.
+  - ligne: 7
+    avant: Lui ai telephoné du bureau mission pour lui
+    apres: Lui ai téléphoné du bureau mission pour lui
+    preuve: 'passe finale du 23 décembre : Un crochet épais est soudé à gauche de la tête de l''l, un autre à gauche de la tête du p, et le troisième accent est isolé sur la finale.'
+  - ligne: 9
+    avant: Rentré chz les \inc{Carlumont}, auxquels annoncé m\lac
+    apres: \ind Rentré chz les \inc{Carlumont}, auxquels annoncé nouvelle.
+  - ligne: 10
+    avant: Atterres. \del{\ill} Fait en hâte mes paquets. Attendu
+    apres: Atterré. reFait en hâte mes paquets. Attendu
+  - ligne: 11
+    avant: l'auto, qui arrivée vers \sur{\ill}{4}^{H} \fr{1}{2}
+    apres: l'auto, qui arrivée vers \sur{\ill}{5}^{H} \fr{1}{2}
+  - ligne: 16
+    avant: \ind Bise glaciale Froid intense
+    apres: \ind Bise glaciale Froid intense.
+    preuve: 'passe finale du 23 décembre : Le délié final de « intense » aboutit à un point épais et appuyé, d''une encre bien plus dense que le délié.'
+  - ligne: 17
+    avant: Town Major m'a donné petite chamb, no 7b,
+    apres: Town Major m'a donné petite chambre, n^{o} 74,
+  - ligne: 18
+    avant: 1^{er} etage café \inc{Chatelain}, angle rue. De ma
+    apres: 1^{er} étage café Chatellain, angle rue. De ma
+    preuve: 'passe finale du 23 décembre : Un crochet est soudé à gauche du sommet du t, alors que la longue barre du t est tracée plus bas et à droite.'
+  - ligne: 19
+    avant: fenetre, asz belle vue sur la place et eglise
+    apres: fenêtre, assz belle vue sur la place et eglise
+  - ligne: 20
+    avant: \ind Pleine lune brillait entre gds arbres.
+    apres: \ind Pleine lune brillait entre gds arbres..
+    preuve: 'passe finale du 23 décembre : Un point rond d''encre violette, bien isolé, se voit à droite de la finale de « arbres ».'
+  - ligne: 21
+    avant: Changement plutot penible d'habitudes
+    apres: Changement plutôt pénible d'habitudes
+    preuve: 'passe finale du 23 décembre : Un trait courbe monte à gauche du sommet de l''n et s''y soude en V, bien plus haut qu''un jambage normal : accent glissé.'

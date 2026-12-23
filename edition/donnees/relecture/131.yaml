@@ -236,3 +236,37 @@ collation_2026_12:
   avant: Descendu quais. Installé compart^{t} bien
   apres: Descendu quais. Installé compartt bien
   justification: 'Confirmé sur zoom 2× et ultra-zoom 3× natif et contrasté (zoom HD et u_131_compartt15_raw) : le second « t » de « compartt » est de plein module (même hauteur que le premier « t ») et son pied repose exactement sur la ligne de base de « c-o-m-p-a-r-t-t » et de « bien », sans aucune surélévation ni réduction de corps (en contraste total avec les vraies suscriptions flottantes d''« appart^{t} » 131 l. 2 et « compart^{t} » 128 l. 16). Collation_2026_11 avait introduit une suscription abusive contraire au guide § 7.'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 3
+    avant: y arrivé, vers midi \inc{30} —
+    apres: y arrivé, vers midi 35 m
+  - ligne: 5
+    avant: Dejeuné en famille Mlle Germaine & Marcel
+    apres: Déjeuné en famille. Mlle Germaine & Marcel
+    preuve: 'passe finale du 23 décembre : Un crochet concave est soudé à gauche de la tête du j, en plus du point du j, visible séparément au-dessus.'
+  - ligne: 6
+    avant: presents. Les 2 autres fils, Henri, aspirant, et André,
+    apres: présents. Les 2 autres fils, Henri, aspirant, et André,
+    preuve: sondage du 23 décembre, confirmé par un second lecteur
+  - ligne: 7
+    avant: préparant Poly^{te}, absents
+    apres: préparant Poly, absents
+  - ligne: 10
+    avant: Par métro, venu sur B^{d} St-Michel, chz Imbert.
+    apres: Par métro, venu au B^{d} St-Michel, chz Imbert.
+  - ligne: 11
+    avant: mobilisé. Vu son remplacant
+    apres: mobilisé. Vu son remplaçant
+    preuve: 'passe finale du 23 décembre : Un croissant d''encre isolé se trouve juste sous le c, dans l''interligne ; il n''appartient ni à « de » ni au V de « Ville » à la ligne suivante : c''est la cédille détachée.'
+  - ligne: 12
+    avant: Magasins de l'Hotel de Ville, plusrs achats
+    apres: Magasins de l'Hotel de Ville, plusirs achats
+  - ligne: 13
+    avant: Remonté rue de Rivoli. Diné restaurant &
+    apres: Rebroussé rue de Rivoli. Diné restaurant y
+  - ligne: 14
+    avant: A 7^{H} s., gare d Orsay
+    apres: A 7^{H} s., gare d'Orsay
+    preuve: 'passe finale du 23 décembre : Un long trait courbe descend devant l''O et s''y soude : c''est l''apostrophe, tracée de la même façon dans « gare d''Orsay » au cliché 132, ligne 3.'

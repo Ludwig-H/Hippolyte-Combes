@@ -10,15 +10,15 @@ transcription: |
   ondées torrentielles.
   Matinée, courses en auto : Puchevillers &
   Rubempré. Averses très fortes –
-  \ind Après-midi entière, liberté
+  \ind Après-midi entière, liberté.
   Village paraît abandonné. Plus de troupes.
   Rues désertes. Calme délicieux —
   \blanc{2}
   \sl{30 Ven.}
   Encore aujd'hui, giboulées saison. Averses très fortes,
-  un peu de neige, rafales violentes
-  Routes, etat lamentable, creusées de sillons
-  profonds par gros camions & lourds véhicules
+  un peu de neige, rafales violentes.
+  Routes, état lamentable, creusées de sillons
+  profonds par gros canons & lourds véhicules
   Matinée, courses à Pierregot & Molliens-au-B
   Après-midi, liberté complète
   merv^{x} ciel étoilé, croissant lune brillant,
@@ -29,14 +29,23 @@ transcription: |
   Raineville – – acheté paille
   Temps très mauvais. Surpris en route par
   fortes averses, grèle – grelons, frappé nos
-  visages – Routes, ext^{t} detrempées . – .
+  visages – Routes, ext^{t} détrempées . – .
   village tjours sans troupes, parait inhabite
   \ind J'aime ce calme & ce silence
+lecture: |
+  = Jeudi 29 mars 1917
+  Temps moins froid. Mais, presque tout le jour, ondées torrentielles.
+  Matinée, courses en auto : Puchevillers et Rubempré. Averses très fortes. Après-midi entière, liberté.
+  Village paraît abandonné. Plus de troupes. Rues désertes. Calme délicieux.
+  = Vendredi 30 mars 1917
+  Encore aujourd'hui, giboulées de saison. Averses très fortes, un peu de neige, rafales violentes. Routes, état lamentable, creusées de sillons profonds par gros canons et lourds véhicules.
+  Matinée, courses à Pierregot et Molliens-au-Bois. Après-midi, liberté complète.
+  Merveilleux ciel étoilé, croissant de lune brillant, nuages très rapides. État lyrique.
+  = Samedi 31 mars 1917
+  En course, matin et soir. Rubempré, par Toutencourt et Puchevillers, Pierregot et Rainneville. Acheté paille.
+  Temps très mauvais. Surpris en route par fortes averses, grêle ; grêlons [ont] frappé nos visages. Routes extrêmement détrempées.
+  Village, toujours sans troupes, paraît inhabité. J'aime ce calme et ce silence.
 apparat:
-- ligne: 10
-  lemme: aujd'hui
-  type: abreviation
-  note: aujourd'hui
 - ligne: 14
   lemme: Molliens-au-B
   type: abreviation
@@ -45,7 +54,15 @@ apparat:
   lemme: merv^{x}
   type: abreviation
   note: merveilleux
+- ligne: 20
+  lemme: Raineville
+  type: graphie
+  note: pour « Rainneville » ; première lettre noircie par l'encre
+- ligne: 23
+  lemme: ext^{t}
+  type: abreviation
+  note: extrêmement
 historique: |
-  Le village « abandonné » est Hérissart, que les troupes ont quitté le 27 (voir f.~86~v\textsuperscript{o}). Le 30 et le 31, les tournées du Purchase Board vont vers le sud-ouest, sur le plateau entre Hérissart et Villers-Bocage : Pierregot, Molliens-au-Bois et Rainneville, à 4--8~km (calcul de l'éditeur). La paille achetée le 31 sert la préparation de l'offensive d'Arras : on comptait « vider rapidement les granges en aidant les fermiers à battre leur grain et en achetant la paille pour l'armée » (OH~\mbox{1917-I}, p.~190). Avec le dégel de mars, les routes à l'empierrement mince étaient défoncées, au point que « même les voitures légères » les crevaient (OH~\mbox{1917-I}, p.~103).
+  Le village « abandonné » est Hérissart, que les troupes ont quitté le 27 (voir f.~86~v\textsuperscript{o}). Pierregot, Molliens-au-Bois et Rainneville sont au sud-ouest, à une distance de 4 à 8~km. Hippolyte y achète de la paille, son travail depuis novembre (voir f.~47~v\textsuperscript{o}). Pour l'offensive d'Arras, l'armée compte aider les fermiers à battre leur grain, afin d'acheter plus vite la paille (OH~\mbox{1917-I}, p.~190). Avec le dégel, les routes, à l'empierrement trop mince, cèdent même sous les voitures légères (OH~\mbox{1917-I}, p.~103).
 sources:
-- Falls, C., Military Operations, France and Belgium, 1917, vol. I, The German Retreat to the Hindenburg Line and the Battles of Arras, Londres, Macmillan, 1940, p. 103, 190.
+- Falls, C., Military Operations, France and Belgium, 1917, vol. I, Londres, Macmillan, 1940, p. 103, 190.

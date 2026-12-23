@@ -6,15 +6,15 @@ lieux: Toulouse (Haute-Garonne)
 titre: Messe à Saint-Étienne ; promenade à Lardenne et au Touch avec Marguerite
 transcription: |
   \sl{1er D.} \hfill \sl{\sur{Sept}{Oct}obre /16}
-  Matin, à St. Etienne Entendu
-  messe \inc{curé} – 8^{H} autel paroissial – M^{te}, à ma droite
+  Matin, à St. Étienne Entendu
+  messe curé – 8^{H} autel paroissial – M^{te}, à ma droite
   Matinée, ds mon appart^{t}, à ranger mes choses
   Joui du calme & silence \trait
-  monté dejeun à S^{te} Marie – \hfill Temps très beau
+  Monté déjeun à S^{te} Marie – \hfill Temps très beau
   Après repas, pris trams et venus à Lardenne
-  De l'eglise, continué à pied j-au pont du Touch
+  De l'église, continué à pied j-au pont du Touch
   Assis s/ l'herbe prairie longeant rivière –
-  & Longue causerie intime av M^{te}. – Tjs
+  et longue causerie intime avec M^{te}. – Tjs
   charmante, simple & affectueuse \trait
   \blanc{3}
   Au retour, trouvé Jean maison.
@@ -23,30 +23,23 @@ transcription: |
   \filet
   \ind Trams : 20c. 40c, 80, 80c
   \ind Sweets : 20c
+lecture: |
+  = Dimanche 1er octobre 1916
+  Matin, à Saint-Étienne. Entendu messe du curé, à 8 heures, à l'autel paroissial, Marguerite à ma droite.
+  Matinée dans mon appartement, à ranger mes choses. Joui du calme et du silence.
+  Monté déjeuner à Sainte-Marie. Temps très beau.
+  Après repas, pris trams et venus à Lardenne. De l'église, continué à pied jusqu'au pont du Touch. Assis sur l'herbe d'une prairie longeant la rivière, et longue causerie intime avec Marguerite. Toujours charmante, simple et affectueuse.
+  Au retour, trouvé Jean à la maison.
+  Redescendu à 9 h 30 avec Jean, en tram.
+  $ Trams : 20 c, 40 c, 80 c, 80 c. Bonbons : 20 c.
 apparat:
-- ligne: 3
-  lemme: \inc{curé}
-  type: lecture
-  note: 'lecture incertaine (« messe du curé » ?) ; autre lecture : cuné'
-- ligne: 6
-  lemme: dejeun
-  type: abreviation
-  note: déjeuner
-- ligne: 7
-  lemme: venus
-  type: lecture
-  note: s final réduit à un trait ; pluriel (avec Marguerite)
 - ligne: 15
   lemme: Sweets
   type: emprunt
-  note: confiseries
+  note: bonbons
 historique: |
-  La messe de 8~h est dite à l'autel paroissial de la cathédrale Saint-Étienne (Mérimée PA00094498), proche de l'appartement de la rue de Languedoc (lettre à Marguerite, 25~nov. 1918). Sur Sainte-Marie, maison de l'oncle Émile Crouzet, voir f.~27~v\textsuperscript{o}. Le tram de la place Esquirol mène à Lardenne, à l'ouest, près du Touch (Baedeker 1912, p.~298). « Jean » est sans doute l'abbé Jean Crouzet (v.~1880--1932), vraisemblablement fils d'Émile et cousin germain de Marguerite (\textit{L'Express du Midi}, 23~déc. 1926, p.~5 ; 27~août 1932, p.~4) ; un « abbé Crouzet » est vicaire à la cathédrale pendant la guerre (\textit{Le Télégramme}, 5~févr. 1915, p.~2). Ce jour, la 55\textsuperscript{th} Brigade de la 18\textsuperscript{th} Division dispute encore la Schwaben Redoubt, que la division tient jusqu'à sa relève, le 5~octobre (Becke 1938, p.~84 ; OH~\mbox{1916-II}, p.~453).
+  La cathédrale Saint-Étienne est proche de l'appartement d'Hippolyte, rue de Languedoc (voir f.~27~v\textsuperscript{o}). Sainte-Marie est sans doute la maison des Crouzet. Un tram mène de la place Esquirol à Lardenne, à l'ouest de Toulouse, près d'une rivière, le Touch (Baedeker 1912, p.~298). « Jean » est sans doute l'abbé Jean Crouzet, vraisemblablement leur fils, donc un cousin de Marguerite (\textit{L'Express du Midi}, 23~déc. 1926, p.~5 ; 27~août 1932, p.~4). Un « abbé Crouzet » est vicaire à la cathédrale pendant la guerre (\textit{Le Télégramme}, 5~févr. 1915, p.~2).
 sources:
-- Ministère de la Culture, base Mérimée, notice PA00094498 (cathédrale Saint-Étienne, Toulouse), consultée via monumentum.fr.
-- Baedeker, K., Le Sud-Ouest de la France, de la Loire à la frontière d'Espagne, Leipzig, K. Baedeker, 1912, p. 298.
-- Lettre d'Hippolyte Combes à sa femme, Paris, 25 novembre 1918 (archives familiales ; en annexe).
-- L'Express du Midi, 23 décembre 1926, p. 5 (faire-part d'Émile Crouzet) ; 27 et 28 août 1932, p. 4-5 (obsèques de l'abbé Jean Crouzet), Rosalis, Bibliothèque de Toulouse.
-- Le Télégramme, 5 février 1915, p. 2 (ark:/12148/bd6t53865791z), Rosalis, Bibliothèque de Toulouse.
-- 'Becke, A. F., Order of Battle of Divisions, part 3A : New Army Divisions (9-26), Londres, HMSO, 1938, p. 84.'
-- Miles, W., Military Operations, France and Belgium, 1916, vol. II, Londres, Macmillan, 1938, p. 453.
+- Baedeker, K., Le Sud-Ouest de la France, de la Loire à la frontière d'Espagne, Leipzig, Baedeker, 1912, p. 298.
+- L'Express du Midi (Toulouse), 23 décembre 1926, p. 5 (faire-part d'Émile Crouzet) ; 27 et 28 août 1932, p. 4-5 (obsèques de l'abbé Jean Crouzet).
+- Le Télégramme (Toulouse), 5 février 1915, p. 2.

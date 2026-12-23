@@ -7,50 +7,65 @@ titre: Gel ; Authie, Orville, Amplier ; conférence sur la Russie ; canonnade et
 transcription: |
   \sl{17 Ven.} \hfill \sl{Nov^{bre} –16}
   \ind[2] Nuit gelé très
-  fortt Sol, durci. Vitres, couvertes d'arabesques
+  fort^{t} Sol, durci. Vitres, couvertes d'arabesques
   \fr{1}{2} jour, soleil brillé, mais bise glaciale
   soufflé et soulevé routes nuages de poussière
   \ind Toute matinée, roulé en auto. Authie,
   coquet bourg au fond d'1 vallon –
-  Orville et Amplier – Sites assez \inc{j.}
+  Orville et Amplier. – Sites assez \inc{cf}.
   Après-midi, liberté complète
-  A 6^{H} s, venu hut de Y.M-C-A- et entendu
+  A 6^{H} 45, venu hut de Y.M.C.A. et entendu
   conférence s/ Russie – – .
-  \ind Comme ts les soirs précédents, nuit noire
-  bombardement très violent ds le lointain
+  \ind Come ts les soirs précédents, nuit noire
+  bombardement très violent ds le lointain –
   \filet
   \sl{18 Sam.} Durant tte nuit & + fort^{t} encore
-  \ind[2] aux 1^{ere} heures jour, très violente
+  \ind[2] aux 1^{ères} heures jour, très violente
   canonnade, ds le lointain. Fenêtres & portes,
-  vibrant sans arret Obus eclatent à coups
-  de + en + précipités : on dirait enormes vagues
-  deferlant s/ rochers av 1 bruit de tonnerre
+  vibrant sans arrêt Obus éclatent à coups
+  de + en + précipités : on dirait énormes vagues
+  déferlant s/ roches avec 1 bruit de tonnerre
   \ind[2] Matinée, venu à Albert. aller &
   retour, sur 1 lorry – –
   \ind Neige tombé matin — 1^{ère} neige,
   mais peu à peu, fondue sous pluie fine
-  Routes detrempées, vraies fondrières
-  \equerre{1}\equerred{1}— Albert : solde : 88 \inc{+ 4f} – — 3 Ctes ples : 30 c
+  Routes détrempées, vraies fondrières
+  \crochet{1}— Albert : solde : 78^{f} 75. — 3 C^{tes} p^{les} : 30c
+lecture: |
+  = Vendredi 17 novembre 1916
+  Nuit, gelé très fortement. Sol durci. Vitres couvertes d'arabesques. À la mi-journée, soleil brillé, mais bise glaciale [a] soufflé et soulevé [sur les] routes des nuages de poussière.
+  Toute la matinée, roulé en auto. Authie, coquet bourg au fond d'un vallon. Orville et Amplier. Sites assez […].
+  Après-midi, liberté complète. À 6 h 45, venu à la baraque de la Y.M.C.A. et entendu une conférence sur la Russie.
+  Comme tous les soirs précédents, nuit noire, bombardement très violent dans le lointain.
+  = Samedi 18 novembre 1916
+  Durant toute la nuit, et plus fortement encore aux premières heures du jour, très violente canonnade dans le lointain. Fenêtres et portes vibrant sans arrêt. Obus éclatent à coups de plus en plus précipités : on dirait d'énormes vagues déferlant sur des roches avec un bruit de tonnerre.
+  Matinée, venu à Albert, aller et retour, sur un lorry.
+  Neige tombée le matin : première neige, mais peu à peu fondue sous une pluie fine. Routes détrempées, vraies fondrières.
+  $ Albert : solde : 78,75 F. 3 cartes postales : 30 c.
 apparat:
 - ligne: 3
-  lemme: fortt
+  lemme: fort^{t}
   type: abreviation
   note: fortement
+- ligne: 4
+  lemme: \fr{1}{2} jour
+  type: abreviation
+  note: au milieu du jour
 - ligne: 8
-  lemme: \inc{j.}
+  lemme: \inc{cf}.
   type: lecture
-  note: jolis ? ; « ef. » possible
+  note: 'abréviation non comprise ; autre lecture : ef.'
+- ligne: 10
+  lemme: hut
+  type: emprunt
+  note: baraque
 - ligne: 14
   lemme: '& + fort^{t}'
   type: abreviation
   note: et plus fortement
-- ligne: 25
-  lemme: 88 \inc{+ 4f}
-  type: lecture
-  note: 'lecture incertaine ; autres lectures : « 88 fr », « 88 f »'
 historique: |
-  Le 17 est « une autre journée claire et froide » ; la première neige tombe la nuit, et l'assaut final des II et V~Corps part le 18 à 6~h~10 « dans un tourbillon de grésil qui se changea ensuite en pluie » (OH~\mbox{1916-II}, p.~513--514). La 55\textsuperscript{th} Brigade de la 18\textsuperscript{th} Division, ancienne division d'Hippolyte Combes, attaque Desire Trench ; deux compagnies des 7\textsuperscript{th} Queen's et 7\textsuperscript{th} Buffs y sont anéanties (Nichols 1922, p.~133--136). Le 18 marque la fin officielle des batailles de la Somme (OH~\mbox{1916-II}, p.~\textsc{xliv}). La Y.M.C.A. ne faisait pas payer ses conférences (Yapp 1918, chap.~\textsc{iv}). Les 88~F de solde (ou « 88 + 4f », de lecture incertaine) ne sont pas un multiple des 5,25~F par jour habituels (voir f.~40~r\textsuperscript{o}).
+  La canonnade du 18 accompagne le dernier assaut de la bataille de l'Ancre. Il part à 6~h~10, « dans un tourbillon de grésil qui se changea ensuite en pluie » (OH~\mbox{1916-II}, p.~513--514). La 18\textsuperscript{e}~division, dont Hippolyte a été détaché le 2~novembre, y prend part (Nichols 1922, p.~133--136). La Y.M.C.A. (\textit{Young Men's Christian Association}) est une association chrétienne qui offre aux soldats foyers, concerts et conférences (Yapp 1918, chap.~\textsc{iv}). Les 78,75~F sont la solde de quinze jours, à 5,25~F par jour (voir f.~23~v\textsuperscript{o}).
 sources:
-- Miles, W., Military Operations, France and Belgium, 1916, vol. II, Londres, Macmillan, 1938, p. xliv, 513-519.
-- Nichols, G. H. F., The 18th Division in the Great War, Édimbourg, Blackwood, 1922, p. 133-136.
-- Yapp, A. K., The Romance of the Red Triangle, Londres, Hodder and Stoughton, 1918, chap. IV.
+- Miles, W., Military Operations, France and Belgium, 1916, vol. II, Londres, Macmillan, 1938, p. 513-514.
+- Nichols, G. H. F., The 18th Division in the Great War, Édimbourg et Londres, Blackwood, 1922, p. 133-136.
+- Yapp, A. K., The Romance of the Red Triangle, Londres, Hodder & Stoughton, 1918, chap. IV.

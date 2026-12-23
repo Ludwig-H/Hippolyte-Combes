@@ -155,3 +155,30 @@ collation_2026_12:
   avant: '\ind[2] — A Bailleul : ctes ples : 20c. – Chemise : \inc{1^{f} 75c}'
   apres: '\ind[2] — A Bailleul : ctes ples : 20c. – Chemise : \inc{1^{f} 25c}'
   justification: 'Zooms 4x-5x natif et contrasté comparés à « 20c » (même ligne), « 35c » (l. 12) et « 75c » (007 l. 17) (zoom HD, zoom HD) : à droite du deux-points « : », les centimes se lisent indubitablement « 25c » et non « 75c » — un « 2 » à petite boucle bas-gauche et pied horizontal rigoureusement identique au « 2 » de « 20c » (sans la tête ni la traverse médiane du « 7 » visible en 007 l. 17), suivi d''un « 5 » à haute boucle montante droite et longue diagonale plongeante gauche identique au « 5 » de « 35c » juste au-dessous, puis d''un « c » ouvert. La partie supérieure tassée au-dessus du deux-points restant incertaine (1^{f} ou 2^{f} ?), le maintien de `\inc{}` autour de `1^{f} 25c` est pleinement justifié.'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: 2 Me – Encore très b. journee. \hfill \sl{Aout /16}
+    apres: 2 Me – Encore très b. journée. \hfill \sl{Août /16}
+    preuve: 'passe finale du 23 décembre : Un trait épais descend vers la droite depuis le sommet du premier e et rejoint l''e final en fermant l''espace entre eux : accent soudé aux lettres.'
+  - ligne: 7
+    avant: égl. St-Vaast. Place – et hotel de ville
+    apres: égl. St-Vaast. \add{gde} Place – et hôtel de ville
+  - ligne: 9
+    avant: travaillant rue devant maisons. Très intéressé
+    apres: travaillant rue devant maisons. Très intéresse
+    preuve: 'passe finale du 23 décembre : Aucun signe au-dessus ni à droite de l''e final ; les traits voisins appartiennent à la fin de la ligne du dessus.'
+  - ligne: 10
+    avant: et émerveillé par leur ouvrage \del{\ill}
+    apres: et émerveillé par leur ouvrage \del{\inc{délicat}}
+  - ligne: 11
+    avant: '\ind[2] — A Bailleul : ctes ples : 20c. – Chemise : \inc{1^{f} 25c}'
+    apres: '\ind[2] – A Bailleul : C^{tes} ples : 20c. – C^{tes} mil^{res} : 25c'
+  - ligne: 16
+    avant: les coins d'ombre le long des champs d'avoine
+    apres: les oasis d'ombre le long des champs d'avoine
+  - ligne: 20
+    avant: de Lille. etc
+    apres: de Lille, etc
+    preuve: 'passe finale du 23 décembre : Le signe est un petit trait oblique allongé, plus haut que large, de même forme que la virgule qui suit « Ypres » à la ligne précédente, et non un point rond.'

@@ -244,3 +244,50 @@ collation_2026_12:
   avant: coté
   apres: côté
   justification: 'Confirmé au zoom natif ×2 : un accent circonflexe triangulaire en petit toit (« ▲ » / « ^ ») très net surplombe directement le « o », strictement à gauche de la hampe du « t » (interligne propre au-dessus, aucun jambage de la l. 25), entièrement distinct du trait recourbé à droite du « t » au-dessus du « e ». collation_2026_11 a eu tort de le supprimer.'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: 21 \sl{Samedi}.
+    apres: 21 \sl{Samedi}. \hfill — Avril \sl{1917} —
+  - ligne: 2
+    avant: \ind Toute nuit, violente canonnade — \hfill Avril \sl{1917} —
+    apres: \ind Toute nuit, violente canonnade
+  - ligne: 4
+    avant: \ind Encore assz belle journée. Temps doux. ciel couvert
+    apres: \ind Encore assz belle journée. Temps doux. Ciel couvert
+    preuve: 'passe finale du 23 décembre : Le C est nettement plus haut que le i, le e et le c de couvert qui suit, après un point net.'
+  - ligne: 9
+    avant: Contay. Cherché vainement paille à acheter \trait
+    apres: Contay. Cherché vainement paille à acheter
+  - ligne: 10
+    avant: Après-midi, liberté entiere.
+    apres: Après-midi, liberté entière.
+    preuve: 'passe finale du 23 décembre : Un trait à attaque en bec part du sommet du e et couvre r-e, loin à droite du t ; une barre de t décalée reste possible, mais l''attaque est celle d''un accent.'
+  - ligne: 14
+    avant: 'et gde carte, \inc{avec} vue cath^{le} : 2 75 c'
+    apres: 'et gdes cartes pr \inc{écrire} vues cath^{le} : 2^{f} 75 c'
+  - ligne: 15
+    avant: \sl{22 Dimanche}–
+    apres: 22 \sl{Dimanche} –
+    preuve: la date est seule à sa hauteur ; « Enfin » est écrit un interligne plus bas (départage D8)
+  - ligne: 18
+    avant: Matinée, course à Toutencourt, Molliens-au, Bois
+    apres: Matinée, course à Toutencourt, Molliens-au-Bois
+    preuve: 'passe finale du 23 décembre : Un crochet courbe s''élève à gauche de la tête du r, juste après le e bouclé, et s''y soude : accent glissé.'
+  - ligne: 19
+    avant: et Pierregot. – Visité gd moulin, à vent route de Pierreg\inc{ot} \add{(très interessant}
+    apres: et Pierregot. – Visité gd moulin à vent route de Pierregot \add{(très intéressant}
+    preuve: 'passe finale du 23 décembre : Un trait épais oblique descend du sommet du e vers la tête du a, qu''il rejoint, fermant l''espace entre les deux lettres : accent soudé.'
+  - ligne: 20
+    avant: Après-midi, liberte. Promenade agreable
+    apres: Après-midi, liberté. Promenade agréable
+  - ligne: 21
+    avant: sur la route d'\inc{Essart}, anti-aircraft battery
+    apres: sur la route d'Esbart, anti-aircraft battery
+  - ligne: 23
+    avant: masses du bois rouilles –
+    apres: masses des bois rouillés —
+  - ligne: 26
+    avant: du côté d'Arras \trait
+    apres: du côté d'Arras

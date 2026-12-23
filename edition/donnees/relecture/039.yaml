@@ -181,3 +181,45 @@ collation_2026_12:
   avant: Cantonnés ds g^{de} ferme , à l'\inc{extr^{te}} du
   apres: Cantonnés ds g^{de} ferme , à l'\inc{ext^{te}} du
   justification: 'Zooms 2x/3x natifs et contrastés comparés à « exc^{te} » (042 l. 2) et au doublet d''« extrémité » en 042 l. 20 : après l'', e (boucle serrée) et x, deux hautes hastes parallèles de t se succèdent immédiatement sans aucun r intercalaire entre elles (la barre du premier t traverse directement le mince espace jusqu''à la seconde haste surélevée ^{t} suivie de la boucle ronde de ^{e}, exactement comme ^{te} dans « exc^{te} » 042 l. 2 et le doublet de 042 l. 20). Le r ajouté par collation_2026_11 ne correspond à aucun tracé sur le scan ; le balisage \inc{} reste maintenu.'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: \sl{Sam} – 9. \hfill \sl{Sept /16}
+    apres: \sl{Sam}. 9. \hfill \sl{Sept^{re} /16}
+  - ligne: 2
+    avant: Quitté Marquay vers 9^{H} \fr{1}{2} matin
+    apres: Quitté Marquay vers 9^{H} \fr{1}{2} matin.
+  - ligne: 3
+    avant: 3 brigades division defilé avant ns
+    apres: 3 brigades division défilé avant ns
+    preuve: 'passe finale du 23 décembre : Petit crochet recourbé bien visible à gauche du sommet du f, soudé à la hampe : accent du premier e, distinct du point du i et de l''accent final.'
+  - ligne: 4
+    avant: Très lente chevauchée , arrêts frequents
+    apres: Très lente chevauchée , arrêts fréquents
+    preuve: 'passe finale du 23 décembre : Un trait part au-dessus du e et descend se souder à la tête du q, ce qui donne au e un aspect de d ; ce trait n''appartient ni à la boucle du e ni au q.'
+  - ligne: 6
+    avant: Passé par Ligny - St-Flochel
+    apres: Passé par Ligny - St-\inc{Locher}
+  - ligne: 11
+    avant: \inc{Lots} de poussière route
+    apres: Pas de poussière route
+  - ligne: 12
+    avant: \ind Vers 1^{H} s., terminé 1^{ère} etape , au
+    apres: \ind Vers 1^{H} s., terminé 1^{ère} étape , au
+    preuve: 'passe finale du 23 décembre : Un petit trait courbe est posé à gauche du sommet du t, détaché de la barre (placée à droite) et de l''accent de « ère ».'
+  - ligne: 14
+    avant: Cantonnés ds g^{de} ferme , à l'\inc{ext^{te}} du
+    apres: Cantonnés ds g^{de} ferme , à l'ext^{té} du
+  - ligne: 20
+    avant: et le soir.
+    apres: tt le jour.
+  - ligne: 21
+    avant: Dormi sur 2 bancs de jardin ds la \inc{laiterie}
+    apres: Dormi sur 2 bancs de jardins ds la laiterie
+  - ligne: 23
+    avant: — donné 3 f à M. \inc{Dupuich} à Marquay —
+    apres: — donné 3^{f} à M. Dupuis à Marquay —
+  - ligne: 24
+    avant: '& 1 tip au \inc{chevaux} —'
+    apres: \ind[2] & 1 tip aux grooms —

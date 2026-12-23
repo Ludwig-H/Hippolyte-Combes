@@ -239,3 +239,42 @@ collation_2026_11:
   avant: avec son interp^{te}. Fort apprécié ce dernier
   apres: avec son interp^{te}. Fort apprecié ce dernier
   justification: 'Sous « Walsh » (l. 19, sans aucun jambage descendant), le papier est parfaitement vierge au-dessus de « a-p-p-r-e-c- » : seuls le point de l''i et l''accent aigu sur le « -é » final sont présents.'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: \sl{15 Ma} Toute la nuit, encore \hfill Nov^{bre} \sl{1916}
+    apres: \sl{15 Mer} Toute la nuit, encore \hfill Nov^{bre} \sl{1916}
+  - ligne: 2
+    avant: et durant journée, principt à l'aube très
+    apres: et durant journée, principt à l'aube, très
+  - ligne: 3
+    avant: violente canonnade vers Beaumont s/ Ancre \trait
+    apres: violente canonnade vers Beaucourt s/-Ancre —
+  - ligne: 4
+    avant: \ind Très belle journée ensoleillee.
+    apres: \ind Très belle journée ensoleillée.
+    preuve: sondage du 23 décembre, confirmé par un second lecteur
+  - ligne: 10
+    avant: '\crochet{2}Cartes ples : Acheux : 35c. — Journaux . 40c'
+    apres: '\crochet{2}— Cartes p^{les} : Acheux : 35c. — Journaux. 20c'
+    preuve: 'passe finale du 23 décembre : Un tiret épais et net est tracé devant « Cartes » ; il se trouve en réalité à gauche du crochet, à l''extérieur, position que le balisage ne rend qu''approximativement.'
+  - ligne: 17
+    avant: \ind Matin & après-midi, en auto
+    apres: \ind Matin & après-midi, en auto.
+    preuve: 'passe finale du 23 décembre : La barre du t s''amincit en délié puis aboutit à un point noir épais et bien formé, qu''une simple fin de trait n''expliquerait pas.'
+  - ligne: 18
+    avant: Raincheval Louvencourt, Toutencourt etc.
+    apres: Raincheval, Louvencourt, Toutencourt etc.
+    preuve: sondage du 23 décembre, confirmé par un second lecteur
+  - ligne: 19
+    avant: Dejeuné à Herissart chz Lt Walsh et
+    apres: Déjeuné à Hérissart chz Lt Walsh et
+    preuve: sondage du 23 décembre, confirmé par un second lecteur
+  - ligne: 20
+    avant: avec son interp^{te}. Fort apprecié ce dernier
+    apres: avec son interp^{te}. Fort apprécié ce dernier
+    preuve: 'passe finale du 23 décembre : Outre l''accent final bien détaché, un petit crochet est soudé à gauche du sommet du c, comme dans « Déc » au cliché 108 : accent du premier é.'
+  - ligne: 22
+    avant: (\inc{Wiss}) près Paris. Intelligent & distingué
+    apres: (Weiss) près Paris. Intelligent & distingué

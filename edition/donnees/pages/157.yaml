@@ -3,22 +3,22 @@ fichier: 20251126_110943.jpg
 date: Lundi 19 – mardi 20 février 1917
 mois: Février 1917
 lieux: Hérissart, Fréchencourt, Bavelincourt et Pierregot (Somme)
-titre: Paille et foin dans l'Hallue et à Pierregot ; chambre humide ; logeuse malade
+titre: Paille et foin de ferme en ferme ; logeuse malade ; chambre froide et humide
 transcription: |
-  19 \sl{Lundi}. ( En caisse: 225^{f}95) \hfill \sl{Fevrier 1917}
+  19 \sl{Lundi}. (En \sl{caisse} : 225^{f}95) \hfill Février \sl{1917}
   \ind Tout le jour, temps couvert
   Petites ondées intermittentes
-  Matinee, malgré pluie & routes boueuses,
+  Matinée, malgré pluie & routes boueuses,
   exploré villages de Fréchencourt & Bavelincourt,
   pour trouver paille et foin.
   Après-midi, repos. Mais au thé, appris par
-  cap^{e} \inc{Leonard} nouveaux arrangements pour billets
-  \ind Le soir même, vers 7^{H}, déménagé du 7b
-  à la chambre qu'occupait cap Williams, à
-  coté office. Pièce très froide et surtout humide,
+  corp^{l} Leonard nouveaux arrangements pour billets
+  \ind Le soir même, vers 7^{H}, déménagé du 74
+  à la chambre qu'occupait capt Williams, à
+  côté office. Pièce très froide et surtout humide,
   murs & briques du floor ruissellent d'eau
-  \ind Vers 9^{H} \fr{1}{2}, prop^{re} du no 104, malade : me
-  suis devoué pour elle. Allé chercher curé et M.O ?
+  \ind Vers 9^{H}1/2, prop^{re} du no 104, malade : me
+  suis dévoué pour elle. Allé chercher curé et M. O ? – –
   20 \sl{Mardi}. \hfill [ Hair cut : net. 30c
   \ind assez bien dormi nouvelle chambre Mais
   constaté avec regret combien elle est humide et
@@ -26,28 +26,30 @@ transcription: |
   journée. obligé rester du matin au soir
   dans notre office
   \ind matin, à Pierregot, de ferme en ferme
-  pour trouver paille & foin. Route abst
-  boueuses & impraticable
+  pour trouver paille & foin. Routes abst
+  boueuses & impraticables
   \ind Après-midi, liberte
-  \crochet{2}A Albertine ( à Herissart : 1 70 blanchissage
-  \ind et pour service chambre ; en tout : 2 fr
+  \crochet{2} A Albertine, à Hérissart : 1^{f}70, blanchissage
+  \ind[2] et pour service chambre ; en tout : 2 fr
+lecture: |
+  = Lundi 19 février 1917
+  Tout le jour, temps couvert. Petites ondées intermittentes.
+  Matinée, malgré pluie et routes boueuses, exploré les villages de Fréchencourt et Bavelincourt, pour trouver paille et foin.
+  Après-midi, repos. Mais au thé, appris par le caporal (?) Leonard de nouveaux arrangements pour les billets.
+  Le soir même, vers 7 heures, déménagé du 74 à la chambre qu'occupait le capitaine Williams, à côté du bureau. Pièce très froide et surtout humide ; murs et briques du sol ruissellent d'eau.
+  Vers 9 heures et demie, la propriétaire du n° 104, malade : me suis dévoué pour elle. Allé chercher le curé et le médecin militaire (?).
+  $ En caisse : 225,95 F.
+  = Mardi 20 février 1917
+  Assez bien dormi dans ma nouvelle chambre, mais constaté avec regret combien elle est humide et froide. Impossible de m'y tenir dans la journée. Obligé de rester du matin au soir dans notre bureau.
+  Matin, à Pierregot, de ferme en ferme, pour trouver paille et foin. Routes absolument boueuses et impraticables.
+  Après-midi, liberté.
+  $ À Albertine, à Hérissart : 1,70 F, blanchissage, et pour le service de la chambre ; en tout : 2 F.
+  $ Coupe de cheveux : net, 30 c.
 apparat:
-- ligne: 1
-  lemme: 225^{f}95
-  type: compte
-  note: 225,95~F (solde de caisse)
 - ligne: 8
-  lemme: cap^{e}
-  type: abreviation
-  note: capitaine
-- ligne: 8
-  lemme: \inc{Leonard}
+  lemme: corp^{l}
   type: lecture
-  note: 'lecture incertaine ; autre lecture : Lemard'
-- ligne: 9
-  lemme: 7b
-  type: autre
-  note: sans doute 7 bis (numéro du logement quitté)
+  note: 'sans doute caporal ; autre lecture : cap^{e} (capitaine)'
 - ligne: 12
   lemme: floor
   type: emprunt
@@ -55,21 +57,24 @@ apparat:
 - ligne: 13
   lemme: prop^{re}
   type: abreviation
-  note: propriétaire (la logeuse du n\textsuperscript{o}~104)
+  note: propriétaire (la logeuse)
 - ligne: 14
-  lemme: M.O ?
+  lemme: M. O ?
   type: abreviation
-  note: 'Medical Officer : médecin militaire'
+  note: 'sans doute \textit{Medical Officer} : médecin militaire ; le « ? » est d''Hippolyte'
+- ligne: 15
+  lemme: Hair cut
+  type: emprunt
+  note: coupe de cheveux
 - ligne: 22
   lemme: abst
   type: abreviation
   note: absolument
 - ligne: 25
-  lemme: 1 70
-  type: compte
-  note: 1,70~F, sans signe monétaire
+  lemme: 1^{f}70
+  type: lecture
+  note: 'autre lecture : 1~F~10'
 historique: |
-  Fréchencourt et Bavelincourt sont sur l'Hallue (voir f.~77~v\textsuperscript{o}) ; Fréchencourt était tête de ligne des vivres de la Fourth Army le 1\textsuperscript{er}~juillet 1916 (OH~\mbox{1916-I}, p.~274). Le « cap\textsuperscript{e} Leonard » n'est pas identifié. Les \textit{billets} relèvent du \textit{Town Major}, qui tient la liste des logements numérotés (Fernand-Laurent 1917, p.~227 ; voir f.~73~v\textsuperscript{o}). Le capitaine Williams (voir f.~52~v\textsuperscript{o}) ne partira définitivement que le 10~mars (voir f.~82~v\textsuperscript{o}). Albertine, blanchisseuse d'Hérissart, est inconnue ; ses 1,70~F dépassent les notes de blanchissage de l'hiver, souvent de 60 à 80~c (relevé de l'éditeur).
+  Les \textit{billets} sont les logements chez l'habitant ; le \textit{Town Major}, l'officier chargé du cantonnement, en tient la liste numérotée (Fernand-Laurent 1917, p.~227). Hippolyte quitte le n\textsuperscript{o}~74, sa petite chambre au-dessus du café (voir f.~73~v\textsuperscript{o}). Le bureau et le mess sont au n\textsuperscript{o}~104, chez la logeuse qui tombe malade (voir f.~74~r\textsuperscript{o}). Leonard, sans doute caporal, et Albertine, la blanchisseuse, ne paraissent que sur cette page.
 sources:
-- Edmonds, J. E., Military Operations, France and Belgium, 1916, vol. I, Londres, Macmillan, 1932, p. 274.
-- Fernand-Laurent, Chez nos alliés britanniques. Notes et souvenirs d'un interprète, préface de François de Tessan, Paris, Boivin, 1917, p. 227.
+- Fernand-Laurent, Chez nos alliés britanniques, préface de F. de Tessan, Paris, Boivin, 1917, p. 227.

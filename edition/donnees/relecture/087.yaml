@@ -233,3 +233,40 @@ collation_2026_12:
   avant: \ind[2] après midi, durant 3 h. pluie
   apres: \ind[2] apres midi, durant 3 h. pluie
   justification: 'Zooms 2× natif et contrasté sur les l. 16–18 : sur-correction avérée de collation_2026_11. Le trait horizontal court et épais visible au-dessus d''« apres » est sans équivoque le tiret « – » de la l. 16 (« 30 L – Matin »), exactement aligné sur la ligne de base de la l. 16 à mi-chemin entre « L » et « Matin » (et déjà transcrit à la l. 16). L''espace sous ce tiret, au-dessus de « a-p-r-e-s », est intégralement blanc — à l''opposé de « j-après » juste au-dessous à la l. 18, qui porte un vrai trait d''accent grave au-dessus du « s ». Graphie exacte : « apres midi ».'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 3
+    avant: 'nuages chargés de pluie. Averses intermitt:'
+    apres: nuages chargés de pluie. Averses intermittes.
+  - ligne: 5
+    avant: enfonce \ill –
+    apres: enfonce désagr^{t} –
+  - ligne: 6
+    avant: \ind apres-midi, course en auto à Acheux
+    apres: \ind après-midi, course en auto à Acheux
+    preuve: 'passe finale du 23 décembre : Un trait oblique distinct, plus haut que le e, coiffe la tête du s et redescend vers la droite : accent grave soudé au s.'
+  - ligne: 9
+    avant: \ind Fils ainé de M. Duchateau, ma^{l} logis
+    apres: \ind Fils ainé de M. Duchâteau, mar^{l} logis
+  - ligne: 11
+    avant: beau j. homme, blond, énergique & simple,
+    apres: beau j. home, blond, énergique & simple,
+  - ligne: 12
+    avant: ext^{t} sympathique. \inc{Écouté} avec interet récit
+    apres: ext^{t} sympathique. \sur{Parlé}{Ecouté} avec intérêt récits
+  - ligne: 14
+    avant: '\crochet{2}Cartes ples eglise d''Albert : 50c'
+    apres: '\crochet{2}Cartes ples église d''Albert : 50c'
+    preuve: 'passe finale du 23 décembre : Un long trait courbe se dresse entre le e et la panse du g, nettement au-dessus du corps des lettres : accent glissé contre le g.'
+  - ligne: 17
+    avant: \ind[2] apres midi, durant 3 h. pluie
+    apres: \ind[2] après midi, durant 3 h. pluie
+    preuve: 'passe finale du 23 décembre : Un petit trait épais, presque horizontal, commence à gauche du sommet du s et s''y soude en angle (aspect z) : accent glissé à droite du e.'
+  - ligne: 21
+    avant: 'Coucher de soleil : lueurs très vives, jaune \inc{vif}'
+    apres: 'Coucher de soleil : lueurs très vives, jaune vif'
+  - ligne: 23
+    avant: \ind Terrain detrempé, énormes flaques d'eau.
+    apres: \ind Terrain détrempé, énormes flaques d'eau.
+    preuve: 'passe finale du 23 décembre : Crochet recourbé soudé en haut à gauche de la hampe du t, bien au-dessus de l''amorce de barre plus basse : l''accent est distinct de la barre.'

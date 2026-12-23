@@ -205,3 +205,51 @@ collation_2026_12:
   avant: entoure église très
   apres: entoure eglise très
   justification: 'Zooms 3x-4x natif et contrasté (zoom HD) : le « e » initial et la panse en « u » du « g » sont tracés à plume presque sèche (comme la fin d''« entoure » juste avant), puis Combes retrempe sa plume sur le trait descendant du « g » pour écrire « glise » à l''encre pleine. Le fin trait pâle montant entre « e » et la hampe encrée du « g » est la paroi droite continue de la panse à sec du « g », nullement un accent aigu détaché (toujours incliné en « \ » chez Combes). L''interligne au-dessus de « e-g » est vierge.'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 2
+    avant: \ind[3] Levé \inc{dès} 8^{H} m \hfill Bien repose
+    apres: \ind[3] Levé dès 8^{H} m \hfill Bien repose
+  - ligne: 7
+    avant: d'avoine et de blé – Epis très hauts & serrés
+    apres: d'avoine et de blé – Épis très hauts & \inc{ondoyants}
+    preuve: o ouvert, n, d à haste rejetée, o, y plongeant, finale tassée en long crochet (sans doute « ondoyts ») ; « serrés » et « nuages » n'emploient pas tous les traits
+  - ligne: 8
+    avant: Melancolie éparse à travers atmosphère
+    apres: Mélancolie éparse à travers atmosphère
+    preuve: 'passe finale du 23 décembre : Un crochet épais est nettement tracé entre le e et le l et se soude à la haste du l, sans appartenir à aucune des deux lettres.'
+  - ligne: 9
+    avant: Matin, venu à pied, avec fantastique
+    apres: Matin, venu à pied, avec fantasque
+  - ligne: 10
+    avant: lieut^{t} Curtis au village de \inc{Sercus}, où notre
+    apres: lieut^{t} Curtis au village de Sercus, où notre
+  - ligne: 11
+    avant: rassemblement se fait devant cimetière qui
+    apres: ravitaillement se fait devant cimetière qui
+  - ligne: 12
+    avant: entoure eglise très curieuse \trait
+    apres: entoure église très curieuse \trait
+    preuve: 'passe finale du 23 décembre : Entre le e et la panse du g se dresse un croissant mince supplémentaire ; le g a déjà sa propre panse (pâle) et sa haste, ce trait en surplus est donc l''accent soudé au g.'
+  - ligne: 13
+    avant: \ind Apres-midi, bien reposé chambre – quand
+    apres: \ind Après-midi, bien reposé chambre – quand
+    preuve: 'passe finale du 23 décembre : Un petit trait oblique à crochet est posé au-dessus de l''intervalle entre le e et le s et vient couper le sommet du s final.'
+  - ligne: 15
+    avant: cause de l'arrivée 36 off. du R. Fus^{rs} –
+    apres: cause de l'arrivée 36 off. des R. Fus^{rs} –
+  - ligne: 16
+    avant: '\ind Visité longuement église village : remarqu\inc{é}'
+    apres: '\ind Visité longuement église village : remarqué'
+  - ligne: 19
+    avant: \ind[2] Vers 7^{H} \fr{1}{2} s., visite des dames du chateau
+    apres: \ind[2] Vers 7^{H} \fr{1}{2} s., visite des dames du château
+    preuve: 'passe finale du 23 décembre : Deux traits distincts : l''un, au-dessus du a, à gauche du t et butant contre sa haste (circonflexe), l''autre, long, sur « eau » (barre du t rejetée à droite).'
+  - ligne: 21
+    avant: 'A Mme \inc{Backer}, pour repas d''hier & 4 oeufs : 1 \inc{f 75}'
+    apres: 'A Mme Backer, pour repas d''hier & 4 œufs : 1^{f} 50'
+    preuve: haste longue de 5 puis 0 épais, comme au cl. 4
+  - ligne: 22
+    avant: 'Varia : 75 c'
+    apres: 'Varia : 15 c'

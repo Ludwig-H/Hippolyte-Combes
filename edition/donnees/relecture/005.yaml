@@ -237,3 +237,40 @@ collation_2026_12:
   avant: blé. aux épis très beaux
   apres: blé. aux epis très beaux
   justification: 'Zoom natif et contrasté (zoom HD) : l''interligne au-dessus de « e-p » est entièrement vierge jusqu''à la pointe inférieure du « q » de « chaque » (l. 10), qui s''arrête nettement au-dessus du « p » sans aucun trait d''accent ; l''unique signe diacritique du mot est le point rond du « i », par contraste avec les accents très nets de « coté » (l. 10), « très » (l. 11) et « Contourné » (l. 12).'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 4
+    avant: Nuit agitée. enervé par ts ces départs successifs
+    apres: Nuit agitée. Enervé par ts ces départs successifs
+    preuve: sondage du 23 décembre, confirmé par un second lecteur
+  - ligne: 6
+    avant: fond en petites gouttelettes. – Journée de mouv^{t}. –
+    apres: fond en petites gouttelettes. – Journée de marche. –
+  - ligne: 7
+    avant: Partis à 8^{H} 1/2 Fait route à cheval, en tete
+    apres: \ind Partis à 8^{H} 1/4 – Fait route à cheval \add{fin}, en tête
+  - ligne: 9
+    avant: Lente chevauchée le long de routes sablonneuses
+    apres: \ind Lente chevauchée le long de routes sablonneuses
+  - ligne: 10
+    avant: bordées de chaque coté par champs d'avoine ou de
+    apres: bordées de chaque côté par champs d'avoine ou de
+    preuve: sondage du 23 décembre, confirmé par un second lecteur
+  - ligne: 11
+    avant: blé. aux epis très beaux & très hauts –
+    apres: blé. aux épis très beaux & très hauts –
+    preuve: sondage du 23 décembre, confirmé par un second lecteur
+  - ligne: 16
+    avant: g^{de} prairie autour d'1 ferme – Impossible \inc{trouver}
+    apres: \ind g^{des} prairies autour d'1 ferme – Impossible trouver
+  - ligne: 18
+    avant: \ind Harassé de fatigue, \inc{enfermé} de chaleur
+    apres: \ind Harassé de fatigue, enfiévré de chaleur
+  - ligne: 20
+    avant: Laissé à M^{me} \inc{Donse}, de Lind, pour cuisine 2^{f} –
+    apres: Laissé à M^{me} Boucher, de Lind, pour cuisine 2^{f} –
+  - ligne: 22
+    avant: '\ind Food (extra) : 10c, 1f, 1f, 60c. – \hfill Cartes ples : 10c'
+    apres: '\ind Food (extra) : 10c, 15, 15, 60c. – \hfill Cartes ples : 10c'
+    preuve: 1 suivi d’un 5 à longue haste bouclée ; le f de franc est petit et suscrit

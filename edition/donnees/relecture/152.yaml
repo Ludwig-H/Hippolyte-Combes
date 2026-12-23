@@ -180,3 +180,34 @@ collation_2026_12:
   avant: 'Chocolat : 60c — Biscuits Petit Beurre : 50c'
   apres: 'Chocolat : 60c. — Biscuits Petit Beurre : 50c'
   justification: Sur le zoom HD natif, un point abréviatif net à l'encre violette est nettement visible entre « 60c » et le tiret « — ».
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: \sl{Dim. 11} — Tout le jour, \hfill — \sl{Février 1917} —
+    apres: \sl{Dim. 11} — \hfill — \sl{Février 1917} —
+  - ligne: 2
+    avant: null
+    apres: \ind[2] Tout le jour,
+  - ligne: 5
+    avant: Dejeuné à Doullens, où arret de 3 h
+    apres: Déjeuné à Doullens, où arrêt de 3 h
+  - ligne: 9
+    avant: Continué, 3^{H} s., jusqu'à Auxi-le-Chateau
+    apres: Continué, 3^{H}. s., jusqu'à Auxi-le-Château.
+    preuve: 'passe finale du 23 décembre : Un point rond et net est posé juste sous la fin du mot, qui plonge le long du bord ; il est détaché du t d''« excellent » et aucun i voisin ne l''explique.'
+  - ligne: 10
+    avant: Vu M. \inc{Romert}. Ma offert café et excellent
+    apres: Vu M. Romart. Ns a offert café et excellent
+  - ligne: 11
+    avant: rhum (1870) et kirsch Forêt Noire. Causé de
+    apres: rhum (1850) et kirsch Forêt Noire. Causé de
+  - ligne: 15
+    avant: glacé. Commence à geler très durement
+    apres: glacé. Commença à geler très durement
+  - ligne: 16
+    avant: Nuit obscure, ciel etoilé (mais sans lune
+    apres: Nuit obscure, ciel étoilé, mais sans lune
+  - ligne: 20
+    avant: 'Cartes p^{les} : 45'
+    apres: '\ind Cartes p^{les} : 75'

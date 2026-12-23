@@ -253,3 +253,45 @@ collation_2026_12:
   avant: Capt. Williams (charmant et de + en + sympathique
   apres: Capt. Williams (Charmant et de + en + sympathique
   justification: Aux zooms couleur et contrasté (c106_l26_charmant) comparés à « courses » l. 22 (c106_l22_cmp_c), l'initiale après la parenthèse ouvrante est un grand « C » majuscule montant à pleine hauteur de hampe, identique en module et courbure au « C » de « Capt. » au début de la même ligne (double du « c » minuscule de « courses »).
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 2
+    avant: \ind Nuit très froide Gelé 1 peu moins que nuit
+    apres: \ind Nuit très froide. Gelé 1 peu moins que nuit
+    preuve: 'passe finale du 23 décembre : Le délié final de l''e aboutit à une pastille d''encre ronde et plus foncée, un point soudé au délié, suivie d''un G majuscule.'
+  - ligne: 7
+    avant: Septenville et Herissart. Déjeuné chz Lieut^{t} Walsh
+    apres: Septenville et Hérissart. Déjeuné chz Lieut^{t} Walsh
+  - ligne: 9
+    avant: à Corbie et Villers-Bretonneux
+    apres: à Corbie et Villers-Bretonneux –
+    preuve: 'passe finale du 23 décembre : Tiret net et détaché au bout de la ligne ; le t de « court » au-dessous a déjà sa propre barre, oblique et plus basse.'
+  - ligne: 10
+    avant: Retour par Warfusée-\inc{Ablincourt}.
+    apres: Retour par Warfusée-Abbincourt.
+  - ligne: 15
+    avant: '\crochet{3}\ind – A Herissart, 2 bocks : 30 c'
+    apres: '\crochet{3}\ind – A Hérissart, 2 bocks : 30 c'
+    preuve: 'passe finale du 23 décembre : Trait courbe à gauche de la tête du r et soudé à elle, distinct du point de l''i ; même tracé à la ligne 7.'
+  - ligne: 18
+    avant: 4 \sl{L} Matinée, dégelé rapidt et
+    apres: 4 \sl{L} Matinée,, dégelé rapid^{t} et
+    preuve: 'passe finale du 23 décembre : Petit trait oblique pâle mais bien à l''encre, sur la ligne de base entre « Matinée » et « dégelé », sans jambage au-dessus qui l''explique.'
+  - ligne: 20
+    avant: Tout le matin, ds la \inc{grange} de Mme Guerle
+    apres: Tout le matin, ds les champs de Mme \inc{Guerley}
+  - ligne: 23
+    avant: ferme de Belle Eglise (Arqueves) et à Louvencourt
+    apres: ferme de Belle Eglise (Arquèves) et à Louvencourt
+    preuve: 'passe finale du 23 décembre : Petit crochet au sommet gauche du v, après l''e empâté, qui dépasse de la lettre : accent soudé.'
+  - ligne: 24
+    avant: \ind Rentré pour le thé et des lors liberté
+    apres: \ind Rentré pour le thé et dès lors liberté
+    preuve: 'passe finale du 23 décembre : Accent épais et détaché au-dessus de la fin de « dès », sans lien avec la ligne supérieure.'
+  - ligne: 25
+    avant: Lt Walsh & un interprète, invités à diner
+    apres: Lt Walsh & son interprète, invités à diner
+  - ligne: 26
+    avant: Capt. Williams (Charmant et de + en + sympathique
+    apres: Capt. Williams, Charmant et de + en + sympathique

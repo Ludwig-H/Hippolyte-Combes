@@ -228,3 +228,41 @@ collation_2026_12:
   avant: étoiles tr brillantes.
   apres: étoiles très brillantes.
   justification: 'Zooms natif et rehaussé : même ductus cursif constant « t-r-e-s » (aspect « hu ») surmonté d''un accent grave noir épais et nettement détaché juste au-dessus de « e-s ». Indubitablement « très ».'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: 19 \sl{Ma} \hfill — \sl{Dec^{bre} 1916} —
+    apres: 19 \sl{Ma.} \hfill = \sl{Déc^{bre} 1916} –
+  - ligne: 2
+    avant: \ind[2] Matinée, course à Belle. eglise,
+    apres: \ind[2] Matinée, course à Belle. Eglise,
+    preuve: 'passe finale du 23 décembre : Initiale en grand ε à tête bouclée, nettement plus haute que les lettres suivantes : E majuscule arrondi.'
+  - ligne: 4
+    avant: Army P. Board. village \add{tres} calme \inc{& désert. Froid} ds auto –
+    apres: Army P. Board. Village \inc{abst} désert \add{très cahoté ds l'auto.}
+  - ligne: 7
+    avant: \ind Cme d'habitude, passé soirée au
+    apres: \ind Come d'habitude, passé soirée au
+  - ligne: 8
+    avant: rez-de-ch., avec mes \inc{propriét^{res}}.
+    apres: rez-de-ch., avec mes propriét^{res}.
+  - ligne: 10
+    avant: 'Solde etc — : 84 fr'
+    apres: 'solde etc — : 84 fr'
+    preuve: 'passe finale du 23 décembre : Initiale faite d''un simple trait montant accroché au crochet marginal, sans la grande boucle du S de « Sol » et « Soleil » sur la même page.'
+  - ligne: 12
+    avant: \sl{20 Merc.} Nuit, gelé tres fort^{t}. Sol durci.
+    apres: \sl{20 Merc.} Nuit, gelé très fort^{t}. Sol durci.
+    preuve: 'passe finale du 23 décembre : Trait horizontal à attaque crochue posé sur le e de « très », loin de la hampe du t : c''est l''accent, distinct de celui de « gelé ».'
+  - ligne: 14
+    avant: Apres-midi, en auto. Soleil pâle. Air
+    apres: Après-midi, en auto. Soleil pâle. Air
+    preuve: 'passe finale du 23 décembre : Court trait oblique épais soudé au sommet du s final, distinct du corps de la lettre.'
+  - ligne: 15
+    avant: glacial. Assis in front, moins \inc{jetté} et
+    apres: glacial. Assis in front, near Jessie et
+  - ligne: 19
+    avant: Gelé à pierre fendre
+    apres: Gelé à pierre fendre –
+    preuve: 'passe finale du 23 décembre : Petit trait d''encre détaché après le mot, à mi-hauteur et plus large que haut, semblable au tiret court qui suit « l''arrière ».'

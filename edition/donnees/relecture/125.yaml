@@ -161,3 +161,36 @@ collation_2026_12:
   avant: Froid pénétrant. Il gèle déjà très fort
   apres: Froid pénetrant. Il gèle dejà très fort
   justification: 'Zooms HD brut et contrasté [0.08, 0.62, 0.48, 0.75] et [0.42, 0.62, 0.90, 0.75] : l''accent grave de « gèle » est bien tracé (trait oblique recoupant la boucle du l), mais (1) dans « pénetrant » seul le 1er é porte un accent (au-dessus du n), la barre diagonale traversant la haste du 1er t étant identique à celle du t final et l''interligne au-dessus du 2e e et de t-r étant vierge ; (2) dans « dejà » l''interligne au-dessus de d-e-j est totalement vierge, seul l''accent grave sur « à » étant tracé. Sur-normalisations de collation_2026_11 réfutées.'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: 18 \sl{Jeudi} Matin (Canonnade — \hfill \sl{Janvier '17}
+    apres: 18 \sl{Jeudi} Matin, canonnade – \hfill \sl{Janvier '17}
+  - ligne: 4
+    avant: Matin, course en auto à Belle-église,
+    apres: Matin, course en auto à Belle-Eglise,
+    preuve: 'passe finale du 23 décembre : Le signe ondulé au-dessus de la courbe initiale est la partie haute d''un E majuscule en deux temps, comme dans « Enfin » et « Et » au cliché 51 ; aucun accent distinct n''est visible.'
+  - ligne: 5
+    avant: Raincheval & Puchevillers. Plaines blanches
+    apres: Raincheval & Puchevillers. Plaines blanches,
+  - ligne: 6
+    avant: se confondent à l'horizon rapproché avec ciel
+    apres: se confondant à l'horizon rapproché avec ciel
+  - ligne: 10
+    avant: \ind ciel mat & bas. Tempér^{re}, pas froide
+    apres: \ind ciel mat & bas. Tempé^{re}, pas froide
+  - ligne: 13
+    avant: \ind Après-midi, course à Puchevillers. par
+    apres: \ind Après-midi, course à Puchevillers, par
+  - ligne: 15
+    avant: – ds les champs, Buée grise s'élève à l'horizon
+    apres: – ds les champs. Buée grise s'élève à l'horizon
+    preuve: 'passe finale du 23 décembre : Un point épais est posé sur la ligne après « champs », accolé à la boucle du g de « Neige » qui descend de la ligne du dessus ; il n''a pas de queue de virgule et une majuscule suit.'
+  - ligne: 16
+    avant: Froid pénetrant. Il gèle dejà très fort
+    apres: Froid pénétrant. Il gèle dejà très fort
+    preuve: 'passe finale du 23 décembre : Le premier accent est net au-dessus du n ; pour le second, un crochet à double bosse est soudé à gauche du t et se distingue de la barre qui descend à droite.'
+  - ligne: 18
+    avant: 'Ve corps, solde : 84 fr —'
+    apres: 'V^{e} corps, solde : 84 fr —'

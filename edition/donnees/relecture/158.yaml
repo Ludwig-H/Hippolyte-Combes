@@ -257,3 +257,73 @@ collation_2026_12:
   avant: \sl{23 Vendredi}
   apres: 23 \sl{Vendredi}
   justification: Sur le zoom HD brut (cl. 158 l. 22), confronté à « 21 \sl{Merc.} » (l. 1) et « 22 \sl{Jeudi} » (l. 17) sur la même page, le soulignement démarre en pointe fine au bord droit du « 3 » (à l'aplomb oblique de l'attaque du « V ») et couvre uniquement « Vendredi », laissant « 2 » et le corps du « 3 » hors soulignement — alignement strictement identique aux deux autres quantièmes de la page.
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: 21 \sl{Merc.} Temps nuageux \hfill \sl{Février 1917}
+    apres: 21 \sl{Merc.} \hfill \sl{Février 1917}
+  - ligne: 2
+    avant: null
+    apres: \ind[2] Temps nuageux
+  - ligne: 3
+    avant: Brume penetrante Bruine
+    apres: Brume pénétrante Bruine
+    preuve: 'passe finale du 23 décembre : Un trait descendant va du haut du premier e à la tête du n (accent soudé), et un crochet distinct touche à gauche le haut du t (second accent).'
+  - ligne: 4
+    avant: intermittente. Degel, transformé
+    apres: intermittente. Dégel, transformé
+    preuve: 'passe finale du 23 décembre : Un crochet effilé et courbe se détache en haut à gauche de la tête empâtée du g, comme les autres accents glissés de la page.'
+  - ligne: 5
+    avant: routes en fondrières veritables Très profondes ornières
+    apres: routes en fondrières véritables Très profondes ornières
+    preuve: 'passe finale du 23 décembre : Un grand crochet courbe surmonte la tête du r, bien distinct du point de l''i plus à droite.'
+  - ligne: 6
+    avant: \ind Matin, course à Auxi-le-Chateau. Audelà
+    apres: \ind Matin, course à Auxi-le-Château. Au-delà
+    preuve: 'passe finale du 23 décembre : Entre u et d, le délié remonte à mi-hauteur en un petit trait horizontal épaissi qui touche la panse du d : tiret soudé, et non simple liaison basse.'
+  - ligne: 7
+    avant: de Doullens, campagne asz pittoresque mais
+    apres: de Doullens, campagne assz pittoresque mais
+  - ligne: 8
+    avant: brouillard et pluie, \inc{rendent} paysages banals
+    apres: brouillard et pluie, rendu paysages banals
+  - ligne: 9
+    avant: \ind Arret à Doullens, à 1^{H} \fr{1}{2} pour lunch
+    apres: \ind Arrêt à Doullens, à 1^{H} \fr{1}{2} pour lunch
+    preuve: 'passe finale du 23 décembre : Un crochet net est soudé à gauche du sommet du t, distinct de la barre qui part plus bas à droite.'
+  - ligne: 10
+    avant: Retour par Puchevillers routes \inc{abomibles}
+    apres: Retour par Puchevillers, routes abominables
+  - ligne: 11
+    avant: Impressions de solitude & detresse morale
+    apres: Impressions de solitude & détresse morale
+    preuve: 'passe finale du 23 décembre : Un crochet courbe rejoint par la gauche le sommet du t, alors que la barre du t file séparément à droite, plus bas.'
+  - ligne: 15
+    avant: '\ind[3] de semelles liège : 0^{f}80'
+    apres: '\ind[2] " 4 semelles liège : 0^{f}80'
+  - ligne: 16
+    avant: Après-midi, à Herissart Village à peu
+    apres: Après-midi, à Hérissart Village à peu
+    preuve: 'passe finale du 23 décembre : Un trait courbe et haut est soudé à la tête du r, distinct du point de l''i placé plus à droite.'
+  - ligne: 17
+    avant: près désert, presque funebre
+    apres: près désert, presque funèbre
+    preuve: 'passe finale du 23 décembre : Un crochet net part au-dessus de l''e et vient se souder à gauche de la haste du b, où aucune barre n''est attendue.'
+  - ligne: 18
+    avant: 22 \sl{Jeudi} – Journée d'1 monotonie \inc{extre}
+    apres: 22 \sl{Jeudi} – Journée d'1 monotonie extrême
+  - ligne: 22
+    avant: avec proprios, à lire, causer etc —
+    apres: avec proprios, à lire, causer etc –
+  - ligne: 24
+    avant: \ind matinee, à Molliens-au-Bois, pour trouver
+    apres: \ind matinée, à Molliens-au-Bois, pour trouver
+    preuve: 'passe finale du 23 décembre : Un trait horizontal net coiffe l''e final et le déborde à droite, distinct du point de l''i et de la barre du t.'
+  - ligne: 26
+    avant: à côt de Montigny
+    apres: à l'est de Montigny
+  - ligne: 27
+    avant: \ind Après-midi liberté. Resté office et
+    apres: \ind Après-midi, liberté. Resté office et
+    preuve: 'passe finale du 23 décembre : Un petit trait oblique isolé se voit au pied de la ligne après « midi », distinct du jambage du g de Montigny (plus haut) et du mot « paquets » (dessous).'

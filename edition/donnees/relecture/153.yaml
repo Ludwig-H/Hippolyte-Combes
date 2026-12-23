@@ -233,3 +233,27 @@ collation_2026_12:
   avant: Dégel très rapide. Croûtes de glace tombant
   apres: Dégel très rapide. Croutes de glace tombant
   justification: 'Sur le zoom ultra-serré natif, seule la suppression du circonflexe est confirmée : (1) l''interligne au-dessus de « r-o-u » est entièrement vierge et l''unique trait supérieur, amorcé en crochet à droite de la hampe du « t », est la barre horizontale déportée du « t » ; (2) en revanche, la suppression du « -s » final est RÉFUTÉE : après la hampe du « t », deux lettres distinctes se détachent clairement sous la barre du « t » — une coupe de « e » suivie d''un second jambage descendant net terminé par un petit crochet remontant (« s »), groupe « -es » deux fois plus large que le « -e » final de « triste » (l. 8) ou « rapide » (l. 17). La lecture exacte est donc « Croutes ».'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 4
+    avant: Course en auto. Venus à Méaulte. Visité entier^{t}
+    apres: Course en auto. Venus à Méaulte. Visité entièr^{t}
+    preuve: 'passe finale du 23 décembre : Deux signes distincts surmontent la fin du mot : un trait long couvrant le e, soudé à la tête de l''i (accent), et plus à droite le point allongé de l''i contre le t suscrit.'
+  - ligne: 8
+    avant: Et ces villages m'ont paru bien vide & triste.
+    apres: Et ces villages m'ont paru bien vides & tristes.
+  - ligne: 11
+    avant: \ind En approchant de Herissart, \inc{d.} nombreux
+    apres: \ind En approchant de Hérissart, d. nombreux
+    preuve: 'passe finale du 23 décembre : Un haut crochet courbe monte à gauche de la tête du r, bien au-dessus du corps des lettres : accent soudé au r.'
+  - ligne: 13
+    avant: sur ciel gris
+    apres: sur ciel gris.
+    preuve: 'passe finale du 23 décembre : Point d''encre violette net et isolé à droite de « gris », distinct du point de l''i ; aucune lettre voisine ne l''explique.'
+  - ligne: 16
+    avant: '& rangé affaires ds mon sac.'
+    apres: '& rangé affaires ds mes sacs.'
+  - ligne: 18
+    avant: des toits.
+    apres: des vitres.

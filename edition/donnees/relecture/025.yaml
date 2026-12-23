@@ -176,3 +176,40 @@ collation_2026_12:
   avant: '\crochet{2}\ind[2] C^{tes} ples à Estaires : 35c'
   apres: '\crochet{2}\ind[2] C^{tes} ples, à Estaires : 35c'
   justification: 'CONFIRME au zoom 3× brut et contrasté : entre « ples » et « à », un trait vertical court et appuyé de même encre brun-noir est nettement tracé sur la ligne de base (identique à la virgule de « ville, » l. 7), parfaitement distinct de l''accent grave oblique posé au-dessus et à droite du « a » de « à ». Ni l''esperluette de la l. 19 (séparée par du blanc au-dessus) ni la l. 21 (« bonbons chocolat », sans « i ») ne peuvent expliquer ce signe.'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 3
+    avant: fin journée – dès 6^{H} \inc{\fr{1}{2}}, cme 1 legere
+    apres: fin journée – Dès 6^{H} s, cme 1 légère
+  - ligne: 5
+    avant: \ind Apres-midi, promenade à cheval
+    apres: \ind Après-midi, promenade à cheval
+    preuve: 'passe finale du 23 décembre : La tête de l''s porte un trait supplémentaire épais à gauche et effilé vers la droite, soudé au sommet : c''est l''accent glissé, absent d''un s final ordinaire (routes).'
+  - ligne: 7
+    avant: cette petite ville, très animée x magasins
+    apres: cette petite ville, très animée + magasins
+  - ligne: 8
+    avant: Très belle eglise (chœur, stalles ogivales
+    apres: Très belle église – Chœur, stalles ajourées
+  - ligne: 9
+    avant: \ind et très artistiques statuettes en bois (S. Ambroise etc.)
+    apres: \ind \add{et très artistiques statuettes en bois (S. Ambroise, etc.)}
+  - ligne: 10
+    avant: Remarqué hotel de ville – ecusson \add{armoiries}
+    apres: Remarqué hôtel de ville – ecusson \add{armoiries}
+    preuve: 'passe finale du 23 décembre : À gauche du t, au-dessus de l''o, un signe courbe à crochet d''attaque (même forme que l''accent de « arrivé ») rejoint la haste ; la barre du t part ensuite à droite, comme ailleurs sur la page.'
+  - ligne: 13
+    avant: Poussière routes dessechées –
+    apres: Poussière routes desséchées –
+    preuve: 'passe finale du 23 décembre : Le c porte à gauche de son sommet un crochet net formant un v, accent du premier é soudé à la lettre ; l''accent de la finale est tracé séparément.'
+  - ligne: 17
+    avant: Depense d'activité & fatigues physique
+    apres: Dépense d'activité & fatigues physiques
+  - ligne: 18
+    avant: \ind bp de bien à mon moral
+    apres: \ind bp de bien à mon moral –
+  - ligne: 19
+    avant: Sensation d'equilibre & \inc{santé} parfaite
+    apres: Sensation d'équilibre & santé parfaite
+    preuve: 'passe finale du 23 décembre : Un petit trait courbe indépendant se dresse entre l''e et la tête du q et vient toucher le q : accent glissé à droite, étranger au ductus des deux lettres.'

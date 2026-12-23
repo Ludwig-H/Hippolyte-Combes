@@ -235,3 +235,32 @@ collation_2026_12:
   avant: M. Lefèvre
   apres: M. Lefevre
   justification: Sur les zooms HD natif et contrasté, aucun accent grave n'est tracé au-dessus du deuxième « e » ni de « v-r-e » de « Lefevre » (papier entièrement vierge ; la virgule plus haut à droite appartient à « tea, » l. 20). Sur-correction de collation_2026_11 confirmée.
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 5
+    avant: Matinée, degel commencé, asz rapide
+    apres: Matinée, dégel commencé, assez rapide
+  - ligne: 7
+    avant: hauteurs de P.^{v}, bise glaciale, paupières,
+    apres: hauteurs de P.^{rs}, bise glaciale, paupières,
+  - ligne: 8
+    avant: ruisselantes
+    apres: ruisselantes.
+    preuve: 'passe finale du 23 décembre : Petit point d''encre violette isolé à droite du mot, de la même encre que le texte et sans rapport avec la ligne du dessous.'
+  - ligne: 9
+    avant: \ind après-midi, liberté entière
+    apres: \ind après-midi, liberté entière –
+    preuve: 'passe finale du 23 décembre : Court trait horizontal détaché après « entière », à hauteur de la ligne 9 ; l''i de « froid », au-dessous, a déjà son propre point.'
+  - ligne: 10
+    avant: Nuit, ext^{t} noire. Moins froid.
+    apres: Nuit, ent^{t} noire. Moins froid.
+  - ligne: 14
+    avant: Journée, beau soleil fait en plusrs endroits
+    apres: Journée, beau soleil fait en plusirs endroits
+  - ligne: 17
+    avant: \inc{Couin} et Acheux, où pris repas au café
+    apres: Gouin et Acheux, où pris repas au café
+  - ligne: 19
+    avant: \ind Au retour, arret à Toutencourt. Y revenus
+    apres: \ind Au retour, arrêt à Toutencourt. Y revenus

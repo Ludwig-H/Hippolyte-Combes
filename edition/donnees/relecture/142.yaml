@@ -209,3 +209,28 @@ collation_2026_12:
   avant: \droite (Cf. Journal,
   apres: \droite (Cf. Journal,)
   justification: Zooms natif/contrasté et micro-zoom ×4. À droite de la virgule verticale après « Journal » figure indubitablement une grande parenthèse fermante « ) » d'environ 1 cm, symétrique à la parenthèse ouvrante « ( » de « (Cf. », amorcée par un petit crochet supérieur au niveau du sommet du « l » de « Journal » et descendant à travers le « s » minuscule de « spéciale » sans appartenir à ce « s ». L'ajout ultérieur en marge basse de la l. 16 (« \sl{feuille} spéciale) ») avec insertion d'une virgule et d'une seconde parenthèse explique ce double tracé.
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: \sl{Dim. 4 (Suite)} \hfill \sl{Fev. '17}
+    apres: \sl{Dim. 4 (Suite)} \hfill \sl{Fév. '17}
+  - ligne: 2
+    avant: plus clair & plus \inc{beau}
+    apres: plus clair & plus beau
+  - ligne: 3
+    avant: Tout l'après-midi, av M^{te}. Elle m'a
+    apres: – Tout l'après-midi, av M^{te}. Elle m'a
+  - ligne: 6
+    avant: visite à l'oncle & \inc{tantes} Therèse (Layral)
+    apres: visite à l'oncle & tantes \sur{L}{T}herèse (Layral).
+    preuve: 'passe finale du 23 décembre : Un point d''encre violette net et isolé est posé juste sous l''extrémité de la parenthèse fermante, dans la ligne descendante du mot serré au bord.'
+  - ligne: 9
+    avant: 11^{H}30 – av Mimi, arrivée train 6^{H} –
+    apres: 11^{H}30 – av Mimi, arrivé train 6^{H} –
+  - ligne: 10
+    avant: Ds ma chambre, à 11^{H} \inc{40}.
+    apres: Ds ma chambre, à 11^{H} 40.
+  - ligne: 12
+    avant: – Ce Matin, en m'eveillant, charmé
+    apres: – \add{Ce} Matin, en m'éveillant, charmé

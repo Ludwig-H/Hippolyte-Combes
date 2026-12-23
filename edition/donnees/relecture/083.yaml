@@ -124,3 +124,26 @@ collation_2026_12:
   avant: \ind Ce soir, exceptt, calme absolu
   apres: \ind Ce soir, except^{t}, calme absolu
   justification: 'Zooms 2× natif et contrasté avec grille de mesure sur la l. 18 : après « e-x-c-e-p-t » posés sur la ligne de base (y≈215–230, pied du premier « t » à y=250, œil≈60 px), le trait de liaison remonte obliquement vers un second « t » barré haut dont le pied s''arrête à y=198 (~0,45 œil au-dessus de la ligne de base de « except » et « calme », +52 px au-dessus du pied du premier « t ») et dont la tête dépasse nettement le premier « t » (y=90 vs 107, +17 px). Surélévation identique au critère déjà validé par l''audit sur « absol^{t} » (cl. 086 l. 4 : pied à ~0,49 œil, tête plus haute) ainsi qu''à « ent^{t} » (cl. 086 l. 20) et « ext^{t} » (cl. 087 l. 12). Suscription confirmée.'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: \sl{Dimanche 22.} \hfill \sl{Oct^{b}/16}
+    apres: \sl{Dimanche 22.} \hfill \sl{Oct^{bre}/16}
+  - ligne: 5
+    avant: 'Après lunch, promené ville : resté lgs arrête'
+    apres: 'Après lunch, promené ville : resté lgs arrêté'
+    preuve: 'passe finale du 23 décembre : Outre le signe placé à gauche de la tête du t, un trait épais en coin, distinct du délié, coiffe le e final : l''accent du é est tracé.'
+  - ligne: 6
+    avant: devant église. Murs de brique rouges, façade
+    apres: devant église. Murs de briques rouges, façade
+  - ligne: 7
+    avant: \inc{si} artistique, et haute tour, atteinte par
+    apres: à mosaïque, et haute tour, atteinte par
+  - ligne: 11
+    avant: appris que les 2/3 des interprètes, jeunes R.A.T.
+    apres: appris que les 2/3 des interprètes, j aux R.A.T.
+  - ligne: 13
+    avant: Canons se sont tus fin jour
+    apres: Canons se sont tus fin jour.
+    preuve: 'passe finale du 23 décembre : Point d''encre violette net, isolé, à droite de « jour » près de la ligne de base, distinct de la tête du t de « lost » située dessous.'

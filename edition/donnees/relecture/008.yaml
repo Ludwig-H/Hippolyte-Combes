@@ -149,3 +149,26 @@ collation_2026_12:
   avant: 'Payé à fermière : lait et bière . hier : 20c'
   apres: 'Payé à fermière : lait et bière : hier : 20c'
   justification: 'Zooms large et serré natif/contrasté (zoom HD) : entre « bière » et « hier », deux points noirs bien encrés et superposés verticalement sont parfaitement visibles — le point supérieur, juste sous le filet mais nettement séparé de lui par un filet de papier blanc, forme avec le point inférieur un deux-points « : » identique en écartement et en calibre aux deux-points après « fermière : » et « hier : ».'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 2
+    avant: \ind Tjours même tempér^{re} asphyxiante. Eté
+    apres: \ind Tjours même tempér^{re} enfiévrante. Eté
+  - ligne: 6
+    avant: garret, où menagé installation sommaire
+    apres: garret, où ménagé installation sommaire.
+  - ligne: 10
+    avant: '& de Bethune Parcouru rues principales et'
+    apres: '& de Béthune Parcouru rues principales et'
+    preuve: 'passe finale du 23 décembre : Crochet courbe soudé à gauche de la tête du t, au-dessus de la barre et distinct d''elle ; il descend sous la ligne de base de « ville » et n''appartient donc pas à ce mot.'
+  - ligne: 11
+    avant: regardé longuement eglise & hotel de ville \ill
+    apres: regardé longuement église & hôtel de ville etc
+  - ligne: 15
+    avant: 'A Bailleul : cartes ples . 50c ., 60c ., 0.10 varia'
+    apres: 'A Bailleul : cartes ples : 50c., 60c., 0.10 varia'
+    preuve: mot lisible en entier au bord
+  - ligne: 16
+    avant: '\ind " : 4 \inc{pattes} cuivre M. \inc{guetin} : 1^{f} 20c'
+    apres: '\ind[2] " : 4 pattes cuivre pr. guêtres : 1^{f} 20c'

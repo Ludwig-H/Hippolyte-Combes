@@ -168,3 +168,43 @@ collation_2026_12:
   avant: '\ind — Washing : 1 \inc{f} —'
   apres: '\ind — Washing : 1^{\inc{f}} —'
   justification: Sur les zooms brut et rehaussé, la ligne de base entre « 1 » et « — » est entièrement vierge ; la boucle pâle à l'encre sèche (même encre sèche gris-violet que le « 1 » et le tiret « — ») qui fonde « \inc{f} » commence au niveau du sommet du « 1 » et se déploie entièrement en position suscrit au-dessus et à droite du chiffre. Syntaxe « 1^{\inc{f}} » vérifiée valide dans balisage.py.
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 2
+    avant: \ind[2] Tjs ds l'attente notre départ
+    apres: \ind[2] Tjrs ds l'attente ordre départ
+  - ligne: 3
+    avant: Cme occupations , green forage. Dois
+    apres: Come occupations, green forage. Dois
+  - ligne: 4
+    avant: conduire wagon Champ où trefle rouge
+    apres: conduire wagon champ où trèfle coupé
+  - ligne: 9
+    avant: de nos horse-lines, derrière le mur du
+    apres: de mes horse-lines, derrière le mur du
+  - ligne: 10
+    avant: château. Ombre fraiche & delicieuse.
+    apres: château. Ombre fraiche & délicieuse.
+    preuve: 'passe finale du 23 décembre, cas faible revu : Le e n''a pas de boucle fermée : un petit trait horizontal part de son sommet et se soude à la hampe du l, en plus de la liaison normale du bas ; c''est vraisemblablement l''accent, m'
+  - ligne: 11
+    avant: g^{ds} arbres seculaires – Chênes très droits
+    apres: g^{ds} arbres séculaires – Chênes très droits
+    preuve: 'passe finale du 23 décembre : Crochet net, montant bien au-dessus du corps des lettres, soudé à la tête du c juste après le e.'
+  - ligne: 12
+    avant: \inc{aux} troncs énormes
+    apres: vx troncs énormes
+  - ligne: 13
+    avant: Matin, rencontré int^{te} à la sortie eglise
+    apres: Matin, rencontré int^{te} à la sortie église
+  - ligne: 15
+    avant: possède des collections très belles de faïences
+    apres: possède des collections très belles de faïences,
+    preuve: 'passe finale du 23 décembre : Après le délié du s final, un trait oblique distinct descend sous la ligne, de même forme que la virgule de « mieux, » à la ligne précédente ; aucun jambage du dessus ne l''explique.'
+  - ligne: 16
+    avant: pierres, medailles etc etc
+    apres: pierres, médailles etc etc
+    preuve: 'passe finale du 23 décembre : Un crochet à pointe effilée se dresse au-dessus de la panse du d, à gauche de sa haste : accent glissé à droite et soudé au d.'
+  - ligne: 19
+    avant: '\ind — Washing : 1^{\inc{f}} —'
+    apres: '\ind — Washing : 1^{f} —'

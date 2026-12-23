@@ -6,32 +6,34 @@ lieux: Corbeil-Essonnes (Essonne) ; Paris
 titre: Arrivée à Paris par le gel ; métro jusqu'à la gare du Nord ; train de nuit
 transcription: |
   \sl{mardi 6} (suite) \hfill \sl{Févr. '17}
-  A mesure que ns remontons vers Paris bp
-  moins de neige. Sol durci par fortes gelees.
-  Après-midi, soleil brille un peu. Rayons de +
+  A mesure que ns remontons vers Paris, bp
+  moins de neige. Sol durci par fortes gelées.
+  Après-midi, soleil brillé un peu. Rayons de +
   en + faibles.
   Nuit s'annonce très froide
   Corbeil-Essonne, 5^{H} 50 s. L'obscurité va
   augmentant très vite
   A Paris, vers 6^{H} 30 s –
-  Pris metro gare Lyon, changé à Bastille,
+  Pris métro gare Lyon, changé à Bastille,
   et arrivé gare nord assez à temps pour
-  prendre train 7^{H} 19. En 1^{e} cl., av bp de
+  prendre train 7^{H}19. En 3^{e} cl., avec bp de
   soldats, fort curieux à observer & à
-  ecouter.
+  écouter.
   Roulé toute la nuit
   \blanc{4}
-  — Brioude, buffet, varia : 60c
+  \ind — Brioude, buffet, varia : 60 c
+lecture: |
+  + À mesure que nous remontons vers Paris, beaucoup moins de neige. Sol durci par fortes gelées. Après-midi, soleil a brillé un peu. Rayons de plus en plus faibles. Nuit s'annonce très froide.
+  Corbeil-Essonnes, 5 h 50 du soir. L'obscurité va augmentant très vite.
+  À Paris, vers 6 h 30 du soir. Pris métro gare de Lyon, changé à Bastille, et arrivé gare du Nord assez à temps pour prendre le train de 7 h 19. En 3e classe, avec beaucoup de soldats, fort curieux à observer et à écouter. Roulé toute la nuit.
+  $ Brioude, buffet, divers : 60 c.
 apparat:
-- ligne: 12
-  lemme: 1^{e} cl.
-  type: abreviation
-  note: première classe
+- ligne: 16
+  lemme: varia
+  type: autre
+  note: 'mot latin : divers'
 historique: |
-  Le passage à Corbeil à 5~h~50, une heure et demie après Montargis, suggère que l'express a pris la ligne P.L.M. de Montargis à Corbeil par Malesherbes, ouverte en 1865--1867, plutôt que par Moret et Melun (Wikipédia, « Ligne de Villeneuve-Saint-Georges à Montargis »). Corbeil et Essonnes sont alors deux communes de Seine-et-Oise, réunies en 1951 (Wikipédia, « Corbeil-Essonnes »). À Paris, il prend la ligne~1 du métro jusqu'à la Bastille, puis la ligne~5, qui relie depuis 1907 la Bastille à la gare du Nord (Wikipédia, « Ligne 5 du métro de Paris ») ; le billet de 2\textsuperscript{e} classe coûte 15~c (Baedeker 1913, p.~28 ; voir f.~66~r\textsuperscript{o}). Depuis le 29~janvier, la Seine charrie des glaçons (\textit{La Dépêche}, 30~janv. 1917, p.~3). Le train de 7~h~19 arrive à Amiens à minuit et demi (f.~73~r\textsuperscript{o}).
+  Corbeil et Essonnes sont alors deux communes de Seine-et-Oise, réunies en 1951 (Wikipédia, « Corbeil-Essonnes »). À Paris, il faut changer de gare : l'express arrive à la gare de Lyon, le train d'Amiens part de la gare du Nord. La ligne~1 du métro le mène à la Bastille, la ligne~5 à la gare du Nord (Wikipédia, « Ligne 5 du métro de Paris ») ; il notera le lendemain les 15~c du billet (voir f.~74~r\textsuperscript{o}). Il sera à Amiens à minuit et demi (voir f.~73~r\textsuperscript{o}).
 sources:
-- Wikipédia, « Ligne de Villeneuve-Saint-Georges à Montargis », consulté le 18 oct. 2026.
-- Wikipédia, « Ligne 5 du métro de Paris », consulté le 18 oct. 2026.
-- Wikipédia, « Corbeil-Essonnes », consulté le 18 oct. 2026.
-- La Dépêche (Toulouse), 30 janvier 1917, p. 3.
-- Baedeker, K., Paris and Environs, with Routes from London to Paris, 18e éd., Leipzig, K. Baedeker, 1913, p. 28.
+- Wikipédia, « Ligne 5 du métro de Paris ».
+- Wikipédia, « Corbeil-Essonnes ».

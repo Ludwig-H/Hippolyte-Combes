@@ -5,59 +5,49 @@ mois: Septembre 1916
 lieux: Oppy (Beaudricourt, Pas-de-Calais) ; Lucheux, Thièvres et Raincheval (Somme)
 titre: D'Oppy à Raincheval par Lucheux et Thièvres ; logé chez de pauvres gens
 transcription: |
-  \sl{Lundi 11 —} Sur pied, \inc{dès} 5^{H} — \hfill \sl{Sept^{bre} /16}
-  \ind[2] Derangé sur matin
+  \sl{Lundi 11 —} Sur pied, dès 5^{H} — \hfill \sl{Sept^{bre}/16}
+  \ind[2] Dérangé sur matin
   Quitté Oppy 7^{H}. Ciel couvert
   Chevauché matinée entière – Après 3^{H} soir,
   seulement, arrivés à Raincheval
   aujd'hui souffert poussière.
-  \inc{At} 11^{H} m., soleil perce nuages – et
+  Dès 11^{H} m., soleil perce nuages – et
   très ardent
-  Traversé regions pittoresques : coteaux
-  boisés, petite vallée verdoyante,
+  Traversé régions pittoresques : coteaux
+  boisés, petites vallées verdoyantes,
   \blanc{1}
-  Arrêt a Lucheux : Edit de \inc{Ls} XI, \add{des postes} 1464
-  \ind Raincheval, très gros village ( aux
+  Arrêt à Lucheux : Edit \add{des postes} de Ls XI, 1464
+  \ind Raincheval, très gros village, aux
   maisons mal entretenues – fourmillant
   de tommies. Très nombreuses troupes, y
   cantonnées.
   \ind Trouvé chambrette famille de pauvres
   , mais braves gens. Fille ainée, prête à accoucher
-  mangé tjs au mes offs \trait
+  mangé tjs avec mes offs \trait
   \blanc{2}
   \crochet{3}— Tip au groom Connelly : 1^{f}. —
-  Oeufs : 3 à Thièvres : 50c. — 4 à Raincheval : 70c
+  Œufs : 3 à Thièvres : 50 c. — 4 à Raincheval : 70 c
   6 cartes ples de Raincheval : 30 c \trait
   1 litre bière : 50 + 10 c –
+lecture: |
+  = Lundi 11 septembre 1916
+  Sur pied dès 5 heures. Dérangé sur le matin.
+  Quitté Oppy à 7 heures. Ciel couvert. Chevauché la matinée entière. Après 3 heures du soir seulement, arrivés à Raincheval. Aujourd'hui, souffert de la poussière. Dès 11 heures du matin, soleil perce les nuages, et très ardent.
+  Traversé régions pittoresques : coteaux boisés, petites vallées verdoyantes.
+  Arrêt à Lucheux : édit des postes de Louis XI, 1464.
+  Raincheval, très gros village, aux maisons mal entretenues, fourmillant de tommies. Très nombreuses troupes y cantonnées.
+  Trouvé chambrette dans une famille de pauvres, mais braves gens. Fille aînée prête à accoucher. Mangé toujours avec mes officiers.
+  $ Pourboire au groom Connelly : 1 F. Œufs : 3 à Thièvres, 50 c ; 4 à Raincheval, 70 c. 6 cartes postales de Raincheval : 30 c. 1 litre de bière : 50 c + 10 c.
 apparat:
-- ligne: 1
-  lemme: \inc{dès}
-  type: lecture
-  note: 'lecture incertaine ; autre lecture : « du »'
-- ligne: 6
-  lemme: aujd'hui
-  type: abreviation
-  note: aujourd'hui
-- ligne: 7
-  lemme: \inc{At}
-  type: lecture
-  note: 'lecture incertaine (angl. at, « à ») ; autre lecture : « A »'
 - ligne: 11
-  lemme: \inc{Ls}
+  lemme: Ls
   type: abreviation
-  note: 'Louis ; lecture incertaine ; autre lecture : Li'
-- ligne: 18
-  lemme: mes offs
-  type: emprunt
-  note: mess des officiers
-- ligne: 19
-  lemme: Connelly
-  type: graphie
-  note: tracé proche de « Crunelly » ; nom assuré par les autres mentions
+  note: Louis
+- ligne: 11
+  lemme: des postes
+  type: ajout
+  note: ajouté sous la ligne, de la même encre
 historique: |
-  D'Oppy, la colonne passe du Pas-de-Calais dans la Somme par Lucheux, à 6,6~km (OSM). Lucheux garde son château, son beffroi et son église, protégés (Mérimée PA00116194, PA00116193, PA00116195). L'« Edit de Ls XI » est l'édit de Luxies (19~juin 1464), longtemps tenu pour l'acte fondateur de la poste royale, mais contesté depuis 1937 (Zeller 1946, p.~338, n.~3). Thièvres est coupé par l'Authie entre deux communes homonymes, du Pas-de-Calais et de la Somme (OSM). L'infanterie de la brigade va en autobus du Souich à Halloy, puis à pied par Thièvres et Marieux ; le 7\textsuperscript{th} Bedfordshire arrive à Raincheval à 14~h~15 (JMO~7/Bedf, 11~sept. 1916). La bière coûte 50~c le litre, contre 30~c en Flandre (voir f.~7~v\textsuperscript{o}) ; les 10~c ajoutés sont peut-être la consigne.
+  La compagnie quitte le Pas-de-Calais pour la Somme. Elle restera à Raincheval jusqu'au 23~septembre (voir f.~24~v\textsuperscript{o}). À Lucheux, Hippolyte pense à l'édit donné par Louis~XI le 19~juin 1464, longtemps tenu pour l'acte fondateur de la poste royale, mais contesté depuis 1937 (Zeller 1946, p.~338, n.~3). La bière coûte 50~c le litre, contre 30~c en Flandre (voir f.~7~v\textsuperscript{o}) ; les 10~c ajoutés sont peut-être la consigne.
 sources:
-- Ministère de la Culture, base Mérimée, notices PA00116194 (château), PA00116193 (beffroi) et PA00116195 (église Saint-Léger) de Lucheux.
-- Zeller, Gaston, « Procès à reviser ? Louis XI, la noblesse et la marchandise », Annales. Économies, Sociétés, Civilisations, 1, n° 4, 1946, p. 331-341 (p. 338, n. 3).
-- 'Bedfordshire Archives Service, X550/8/1/1609 : War Diary, 7th (Service) Battalion Bedfordshire Regiment, septembre 1916, ordre d''opérations n° 31 (transcription en ligne).'
-- OpenStreetMap / Nominatim (Thièvres ; distances à vol d'oiseau).
+- Zeller, G., « Procès à reviser ? Louis XI, la noblesse et la marchandise », Annales. Économies, Sociétés, Civilisations, 1, n° 4, 1946, p. 331-341 (p. 338, n. 3).

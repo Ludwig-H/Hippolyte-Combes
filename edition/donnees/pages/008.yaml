@@ -6,48 +6,51 @@ lieux: Saint-Jans-Cappel et Bailleul (Nord)
 titre: Chaleur torride ; installation au grenier ; promenade à Bailleul et menus achats
 transcription: |
   \sl{Mar 1^{er}} \hfill \sl{Août 1916 –}
-  \ind Tjours même tempér^{re} asphyxiante. Eté
+  \ind Tjours même tempér^{re} enfiévrante. Eté
   torride \fr{1}{2} jour, impossible s'aventurer sur
   les routes
   Liberté entière tt le jour. Resté ds mon
-  garret, où menagé installation sommaire
+  garret, où ménagé installation sommaire.
   \ind Après-midi, promenade à Bailleul.
   Parti à 4^{H}. Mis 30 m. pour parcourir distance
   Petite ville. Place assez semblable à celle d'Hazebrouck
-  & de Bethune Parcouru rues principales et
-  regardé longuement eglise & hotel de ville \ill
+  & de Béthune Parcouru rues principales et
+  regardé longuement église & hôtel de ville etc
   \ind Retour vers 6^{H} – – Chaleur accablante \trait
   \blanc{2}
   \filet
   Payé à fermière : lait et bière : hier : 20c
   \ind et aujourd hui . 20 c. +10c – +10c
-  A Bailleul : cartes ples . 50c ., 60c ., 0.10 varia
-  \ind " : 4 \inc{pattes} cuivre M. \inc{guetin} : 1^{f} 20c
+  A Bailleul : cartes ples : 50c., 60c., 0.10 varia
+  \ind[2] " : 4 pattes cuivre pr. guêtres : 1^{f} 20c
   \filet
   \blanc{8}
+lecture: |
+  = Mardi 1er août 1916
+  Toujours même température enfiévrante. Été torride. La moitié du jour, impossible de s'aventurer sur les routes.
+  Liberté entière tout le jour. Resté dans ma mansarde, où ménagé installation sommaire.
+  Après-midi, promenade à Bailleul. Parti à 4 heures. Mis 30 minutes pour parcourir la distance. Petite ville. Place assez semblable à celles d'Hazebrouck et de Béthune. Parcouru rues principales et regardé longuement église et hôtel de ville, etc. Retour vers 6 heures. Chaleur accablante.
+  $ Payé à la fermière, lait et bière : hier, 20 c ; et aujourd'hui, 20 c + 10 c + 10 c.
+  $ À Bailleul : cartes postales, 50 c et 60 c ; divers, 10 c ; 4 pattes de cuivre pour guêtres, 1,20 F.
 apparat:
+- ligne: 2
+  lemme: Tjours
+  type: autre
+  note: mot noirci par l'encre, non rayé
+- ligne: 6
+  lemme: garret
+  type: emprunt
+  note: mansarde, grenier
 - ligne: 8
   lemme: 30 m.
   type: abreviation
   note: trente minutes
-- ligne: 11
-  lemme: \ill
-  type: lecture
-  note: mot non résolu ; « la » ou « là » ?
 - ligne: 16
   lemme: '"'
   type: abreviation
   note: idem (A Bailleul)
-- ligne: 16
-  lemme: \inc{pattes}
-  type: lecture
-  note: lecture incertaine ; peut-être patères
-- ligne: 16
-  lemme: \inc{guetin}
-  type: lecture
-  note: 'lecture incertaine ; autre lecture : Guethin'
 historique: |
-  Hippolyte Combes va à pied à Bailleul (Nord), à 3~km environ de son cantonnement. Occupée par les Britanniques le 14~octobre 1914, la ville est en 1916 un centre ferroviaire, aérien et hospitalier et le siège d'un QG de corps d'armée ; elle tombe le 15~avril 1918, pendant la bataille de la Lys (CWGC, Bailleul Communal Cemetery Extension). Rasée à 98~\% en 1918, elle reconstruit son hôtel de ville en 1929 (Mérimée PA00107358, PA59000232). Sur l'église Saint-Vaast, voir f.~4~v\textsuperscript{o}. Hippolyte Combes avait connu Béthune (voir f.~46~v\textsuperscript{o}) ; la tradition familiale le place en mai 1915 auprès du 1\textsuperscript{st} Battalion, Irish Guards, alors dans ce secteur. Les « pattes cuivre » achetées chez M.~Guetin (deux lectures incertaines), commerçant non identifié, sont peut-être des patères pour le « garret ».
+  Bailleul est à 3~km environ de la ferme où loge Hippolyte. Tenue par les Britanniques depuis octobre 1914, la ville est alors un centre ferroviaire et hospitalier de l'arrière (CWGC). Elle est détruite à 98~\% en 1918 ; l'hôtel de ville qu'il regarde n'est rebâti qu'en 1929 (base Mérimée). Hippolyte connaissait déjà Béthune : il y avait rencontré l'interprète Cordonnier (voir f.~46~v\textsuperscript{o}). La tradition familiale le place dans ce secteur en mai 1915, auprès des Irish Guards, un régiment britannique.
 sources:
-- Commonwealth War Graves Commission, Bailleul Communal Cemetery Extension (Nord), historique du cimetière, fiche 2000048.
-- Ministère de la Culture, base Mérimée (POP), notices PA00107358 (beffroi et hôtel de ville de Bailleul) et PA59000232 (monument aux morts de Bailleul).
+- CWGC, notice « Bailleul Communal Cemetery Extension » (cwgc.org).
+- Ministère de la Culture, base Mérimée, notices PA00107358 (beffroi et hôtel de ville de Bailleul) et PA59000232 (monument aux morts de Bailleul).

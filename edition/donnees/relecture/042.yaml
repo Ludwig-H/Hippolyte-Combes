@@ -183,3 +183,43 @@ collation_2026_12:
   avant: angle droit – Echappées de ciel à l'extré
   apres: angle droit – Echappées de ciel à l'ext^{té}
   justification: Sur les zooms bruts et rehaussés, après « l' » + « e » ovale + « x », on observe une première grande haste de « t » (dont le pied descend légèrement sous la ligne de base, exactement comme dans « ext^{t} » 043 l. 12 et « l'extr^{te} » 039 l. 14) traversée par une barre transversale rejoignant une seconde très haute haste droite de « t » (plus haute que le « l », totalement incompatible avec le « r » minuscule à hauteur d'œil de Combes). La base de ce second « t » et du « e » qui le suit remonte nettement au-dessus de la ligne de base de « l'ex », et un trait d'accent aigu horizontal à petit crochet initial (identique à celui de « à » immédiatement à gauche) est nettement détaché à droite du sommet du « e » final (contrairement aux contractions non accentuées « exc^{te} » 042 l. 2 et « extr^{te} » 039 l. 14). Lecture « l'ext^{té} » indubitable.
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 2
+    avant: \ind Après exc^{te} nuit, les fatigues oubliees.
+    apres: \ind Après exc^{te}. nuit, ttes fatigues oubliées.
+    preuve: 'passe finale du 23 décembre : Un point d''encre foncée, rond et isolé, est posé après le « te » suscrit, sous l''extrémité de son délié et avant le n de nuit.'
+  - ligne: 3
+    avant: Dejeuné midi ds ma chambre
+    apres: Déjeuné midi ds ma chambre
+    preuve: 'passe finale du 23 décembre : Un crochet épais part à gauche du sommet du j et s''y soude, distinct du point du j placé plus haut à droite : accent glissé du premier é ; l''accent final est détaché à droite du mot.'
+  - ligne: 5
+    avant: \inc{le} mess d'1 manière permanente — et,
+    apres: leur mess d'1 manière permanente – et,
+  - ligne: 8
+    avant: titre definitif
+    apres: titre définitif
+    preuve: 'passe finale du 23 décembre : Crochet net, épais, à gauche de la hampe du f et soudé à elle, juste à droite du e : accent tracé, distinct des points des i.'
+  - ligne: 9
+    avant: \ind Cuisine quelconque — mais grands avantages.
+    apres: \ind Cuisine quelconque mais grands avantages.
+    preuve: 'passe finale du 23 décembre : Le trait horizontal prolonge sans lever de plume le délié final de « quelconque » ; aucun tiret détaché dans l''espace avant « mais ».'
+  - ligne: 10
+    avant: \inc{convers^{n}} anglais & sorte de club où me
+    apres: convers^{on} anglaise & sorte de Club où me
+  - ligne: 13
+    avant: \droite sur les hauteurs fo
+    apres: \droite sur les hauteurs for
+  - ligne: 16
+    avant: averses de courte durée
+    apres: averses de courte durée.
+    preuve: 'passe finale du 23 décembre : Point rond, net et isolé sur la ligne, à droite de « durée », sans rapport avec un jambage voisin.'
+  - ligne: 17
+    avant: A g. du chateau, forêt magnifique
+    apres: A g. du château, forêt magnifique
+    preuve: 'passe finale du 23 décembre : Un crochet profond et épais, au-dessus du a, rejoint le t en plus de sa barre tirée à droite ; la barre du t de « plateau », au bas de la même page, n''a pas ce crochet à gauche.'
+  - ligne: 19
+    avant: Arbres seculaires – routes & sentiers à
+    apres: Arbres séculaires – routes & sentiers à
+    preuve: 'passe finale du 23 décembre : Un crochet haut et bien marqué coiffe le c et se soude à sa tête, juste après le e.'

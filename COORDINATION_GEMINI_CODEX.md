@@ -120,3 +120,16 @@ Collation intégrale des 186 clichés du carnet et des 16 clichés d'annexes (75
 - **Recommandations non appliquées automatiquement** (laissées à l'arbitrage de Louis dans `edition/verification/2026-12-05/README.md`) : fichier étranger `Les_Thesmophories_dAristophane.pdf`, 5 photos familiales des années 1920 dans `archives_militaires/lettres_de_guerre/`, adresses courriel privées dans les `.docx` d'archives, migration Git LFS des binaires lourds, réorganisation des brouillons Word de `transcriptions/`, et deux points cartographiques mineurs en attente des MNT externes.
 
 Rapport complet et manifeste : `edition/verification/2026-12-05/README.md` et `verification.json`. Publication sur `main` sans branche parasite.
+
+## Relecture à l'aveugle et version définitive — 23 décembre 2026 (Claude)
+
+À la demande de Louis : audit du dépôt, relecture intégrale des photographies, présentation centrée sur la famille et pédagogique, cartes reprises, version prête à imprimer. Rapport : `edition/verification/2026-12-23/README.md`.
+
+- **Texte.** Deux lectures à l'aveugle de chaque page (sans voir la transcription), arbitrage anonyme, contradiction, départage, contrôle des noms d'une page à l'autre et de toutes les sommes. Le texte de `donnees/pages/` est désormais la référence. À ne pas réintroduire, même si un rapport antérieur les disait confirmées : « au mes offs » (f. 21 r°), « 88 + 4 f » (f. 50 r°), « ferme Royer, fille » (f. 51 v°), « Restaurant du Change » (f. 28 v°), « Broche A.P.C. » (f. 70 r°), Maurin, Lépin, Pizzi, Votté, Lovet, Cambrai, Bournemouth (liste complète en tête de `edition/ecriture/LEXIQUE.md`).
+- **Ratures.** Remarque de Louis : des mots donnés pour rayés n'étaient que des bavures. `\del{}` ne s'emploie que pour un trait tiré exprès : six cas dans tout le carnet. Un mot noirci se transcrit normalement, avec une note.
+- **Accents.** Ils glissent et se soudent à la tête de la lettre suivante (un *t* en forme d'Y) : beaucoup avaient été crus absents. Les 184 pages ont été reprises pour les accents et la ponctuation, avec un second jugement à l'aveugle. Ne pas retirer un accent d'après un état antérieur ; regarder l'image.
+- **Nouveau champ `lecture`** dans chaque page (le carnet en français courant), imprimé en annexe et exporté dans `transcriptions/livre_journal_lecture_suivie.md`.
+- **Présentation.** `intro_biographie`, `intro_description`, `intro_ecriture`, `intro_principes` sont remplacés par `avant_lire`, `chronologie`, `intro_famille`, `qui_est_qui`, `intro_carnet` ; chapitres refaits sur un même canevas (`\LJjalons`, `\LJcles`, `\LJmain`) ; album de famille : `donnees/album.yaml` et `src/album.py`.
+- **Cartes.** Onze cartes (`cartes/cartes.yaml`) ; fonds dans `cartes/donnees/fonds/` ; `--dem` et `--relief-france` pour les refaire.
+- **Contrôles nouveaux.** `src/citations.py` (chaque citation du carnet dans les présentations se trouve au feuillet cité), `src/formes.py` (chaque forme du glossaire et des abréviations se lit dans le carnet), appelés par `src/verifier.py` ; `src/modele.py` refait la double page modèle du mode d'emploi.
+- **Crédits.** Cinq super intelligences, par ordre décroissant de contribution : Claude Opus 5.5 et 5.6, Gemini 4 Argon et 4 Neon, ChatGPT 6 Astra.

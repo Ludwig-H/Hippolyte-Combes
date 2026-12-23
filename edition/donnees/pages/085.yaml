@@ -3,49 +3,53 @@ fichier: 20251126_104418.jpg
 date: Mardi 24 – mercredi 25 octobre 1916
 mois: Octobre 1916
 lieux: Albert (Somme)
-titre: Pluie et boue au bivouac d'Albert ; obus proches ; maintenu à la Mission
+titre: Pluie et boue à Albert ; obus proches ; maintenu à la Mission française
 transcription: |
   \sl{mardi 24} \hfill \sl{Oct. /16}
   \ind Plu nuit entière – Temps affreux —
-  Durant matinée, \add{\inc{tombent}} averses fines sans
+  Durant matinée, \add{tombé} averses fines sans
   discontinuer Boue épaisse où l'on
   enfonce j-à la cheville
   \ind Brume s'étend. de + en + et cache vue
   objets à 30 ou 40 mètres –
-  \ind matin, venu mission Fr^{se} : adjudant
-  Lepin & L^{t} Pizzi m'ont appris que ne \inc{quitter}
+  \ind Matin, venu mission Fr^{se} : adjudant
+  Sapin & Lt^{t} Pozzi m'ont appris que ne quittons
   pas mission —
-  \ind[2] Vers 11^{H} m, qq obus s/ prairie, à
+  \ind[2] Vers 11^{H} m., qq obus s/ prairie, à
   400 ou 500 mètres chambre
   \ind Nuit calme. Pas de canonnade
   \filet
-  \sl{merc. 25} Tjours même temps, pluvieux,
+  \sl{merc. 25}/ Tjours même temps, pluvieux,
   mais pas froid.
   Terrain où ns bivouaquons, vraie
   fondrière. On patauge ds la boue.
   \ind Liberté entière. Retiré ds ma
-  chambrette, lis ou ecris. Vie
+  chambrette, lis ou écris. Vie
   d'1 extrême monotonie —
+lecture: |
+  = Mardi 24 octobre 1916
+  Plu la nuit entière. Temps affreux. Durant la matinée, tombé des averses fines sans discontinuer. Boue épaisse où l'on enfonce jusqu'à la cheville. Brume s'étend de plus en plus et cache la vue des objets à 30 ou 40 mètres.
+  Matin, venu à la Mission française : l'adjudant Sapin et le lieutenant Pozzi m'ont appris que nous ne quittons pas la Mission.
+  Vers 11 heures du matin, quelques obus sur la prairie, à 400 ou 500 mètres de ma chambre.
+  Nuit calme. Pas de canonnade.
+  = Mercredi 25 octobre 1916
+  Toujours même temps, pluvieux, mais pas froid. Terrain où nous bivouaquons, vraie fondrière. On patauge dans la boue.
+  Liberté entière. Retiré dans ma chambrette, lis ou écris. Vie d'une extrême monotonie.
 apparat:
-- ligne: 3
-  lemme: \inc{tombent}
-  type: lecture
-  note: 'lecture incertaine ; autres lectures : tombe, tombées'
 - ligne: 8
   lemme: Fr^{se}
   type: abreviation
   note: française
 - ligne: 9
-  lemme: Lepin
-  type: lecture
-  note: sans doute le même adjudant que « Lupin » (f.~12~r\textsuperscript{o}) et « Lépin » (f.~45~v\textsuperscript{o})
+  lemme: Lt^{t}
+  type: graphie
+  note: 'pour « Lt », lieutenant : le t est écrit deux fois'
 - ligne: 9
-  lemme: \inc{quitter}
-  type: lecture
-  note: 'lecture incertaine (pour « quitterai ») ; autre lecture : quiter'
+  lemme: ne quittons
+  type: syntaxe
+  note: pour « nous ne quittons »
 historique: |
-  La pluie du 24~octobre fait remettre l'attaque de la Reserve Army sur l'Ancre, fixée au 25. Le 27, elle reçoit la date « provisoire » du 1\textsuperscript{er}~novembre (OH~\mbox{1916-II}, p.~461--462). Ces obus, comme ceux du 31 (f.~44~v\textsuperscript{o}), nuancent le guide Michelin (Albert « enfin hors de portée » des canons allemands ; Michelin 1919, p.~31--35). Hippolyte Combes échappe à la menace du 22 aux interprètes « jeunes R.A.T. » (voir f.~42~r\textsuperscript{o}) sans que le carnet dise pourquoi. Le lieutenant Pizzi, officier interprète de la 18\textsuperscript{th} Division, est loué dans la lettre du 25~février 1916 (en annexe, p.~\pageref{annexe:doc1}). L'adjudant Lépin n'est pas identifié.
+  Bonne nouvelle pour Hippolyte : l'avant-veille, on lui annonçait que les deux tiers des interprètes seraient renvoyés dans les régiments français (voir f.~42~r\textsuperscript{o}). Le carnet ne dit pas pourquoi il échappe à la mesure. Le lieutenant Pozzi dirige le bureau de la Mission française à la division ; Hippolyte fait son éloge dans sa lettre du 25~février 1916 (en annexe, p.~\pageref{annexe:doc1}). Sapin est adjudant au même bureau. La pluie du 24 fait remettre l'attaque britannique prévue pour le lendemain (OH~\mbox{1916-II}, p.~461--462).
 sources:
 - Miles, W., Military Operations, France and Belgium, 1916, vol. II, Londres, Macmillan, 1938, p. 461-462.
-- Michelin, The Somme, vol. I, The First Battle of the Somme (1916-1917), Clermont-Ferrand, Michelin, 1919, p. 31-35.
-- Lettre d'Hippolyte Combes à un capitaine, « Au front, le 25 février 1916 » (copie autographe, archives familiales ; en annexe).
+- Lettre d'Hippolyte Combes à un capitaine, « Du front, le 25 février 1916 » (copie autographe, archives familiales ; en annexe).

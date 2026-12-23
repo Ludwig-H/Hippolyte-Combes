@@ -7,65 +7,73 @@ titre: Grand gel ; visite à M\textsuperscript{me} Cuisinier à Louvencourt ; pr
 transcription: |
   20 \sl{Sam.} \hfill — \sl{Janvier 1917} –
   \ind[3] Repos tout le jour.
-  Chambre ou office : lu \inc{à} toilette.
+  Chambre ou office : lu, à satiété.
   Neige ne fond pas. Champs & toits
   encore tout blancs
   \ind Froid sec. Gelé très fortement
   Sol resté durci. —
   \filet
-  21 \sl{Dim.} Nuit, gelé très fort. Froid sec –
+  21 \sl{Dim.}
+  \ind[2] Nuit, gelé très fort. Froid sec –
   Matinée, en auto j-à Louvencourt, où
-  vu Mme Cuis^{r}. Sur ma demande, retour
-  à pied. Sol durci. Route excellente. 2 \inc{kil'g.}
+  vu Mme Cuis^{ir}. Sur ma demande, retour
+  à pied. Sol durci. Route excellente. 2 Kil^{s} 9.
   Champs tout blancs. Neige durcie ne
   fond pas.
-  \ind[2] [— Canteen : Wren's Dubbin : 3 tins : 30c
+  \crochet{1}— Canteen : Wren's Dubbin : 3 tins : 30c
   après-midi, liberté. Commencé préparatifs
   départ
   \filet
-  \sl{23 Mardi} [ Hier & aujdhui, liberté entière
-  \ind[3] Hier, Cap^{ne} W, à Amiens — seul.
-  Temper^{re} très basse, nuit & matinée : gelé très
-  fort. Vitres, complèt^{t} mates de glace
+  \sl{23 Mardi} / Hier & aujd'hui, liberté entière
+  \ind[3] Hier, Cap^{ne} W^{m}, à Amiens – seul.
+  Tempér^{re} très basse, nuit & matinée. Gelé très
+  fort. Vitres, complèt^{t} mates p^{r} glace
   Neige ne fond pas. \fr{1}{2} jour, très beau
-  soleil. Neige etincelle sous ses rayons
+  soleil. Neige étincelle sous ses rayons
+lecture: |
+  = Samedi 20 janvier 1917
+  Repos tout le jour. Chambre ou bureau : lu, à satiété. Neige ne fond pas. Champs et toits encore tout blancs.
+  Froid sec. Gelé très fortement. Sol resté durci.
+  = Dimanche 21 janvier 1917
+  Nuit, gelé très fort. Froid sec.
+  Matinée, en auto jusqu'à Louvencourt, où vu Mme Cuisinier. Sur ma demande, retour à pied. Sol durci. Route excellente. 2,9 kilomètres. Champs tout blancs. Neige durcie ne fond pas.
+  $ Cantine : graisse à chaussures Wren's Dubbin, 3 boîtes : 30 c.
+  Après-midi, liberté. Commencé les préparatifs de départ.
+  = Mardi 23 janvier 1917
+  Hier et aujourd'hui, liberté entière. Hier, capitaine Williams à Amiens, seul.
+  Température très basse, nuit et matinée. Gelé très fort. Vitres complètement mates par la glace. Neige ne fond pas. Au milieu du jour, très beau soleil. Neige étincelle sous ses rayons.
 apparat:
-- ligne: 3
-  lemme: \inc{à}
-  type: lecture
-  note: lecture incertaine ; tracé de « à » (cf. « à Amiens », l.~18), probablement lapsus pour « & » ou « et »
-- ligne: 10
-  lemme: Cuis^{r}
+- ligne: 11
+  lemme: Cuis^{ir}
   type: abreviation
   note: Cuisinier
-- ligne: 11
-  lemme: \inc{kil'g.}
-  type: lecture
-  note: 'lecture incertaine (kilomètres) ; autres lectures : kilog., kil 9 (2,9~km, cf. f.~17~r\textsuperscript{o})'
-- ligne: 14
+- ligne: 12
+  lemme: 2 Kil^{s} 9
+  type: abreviation
+  note: 2,9 kilomètres
+- ligne: 15
   lemme: Wren's Dubbin
   type: emprunt
   note: graisse pour cuir de la marque Wren's
-- ligne: 14
+- ligne: 15
   lemme: 3 tins
   type: emprunt
   note: trois boîtes
-- ligne: 17
-  lemme: aujdhui
-  type: abreviation
-  note: aujourd'hui
-- ligne: 18
-  lemme: Cap^{ne} W
+- ligne: 19
+  lemme: Cap^{ne} W^{m}
   type: abreviation
   note: capitaine Williams
-- ligne: 20
-  lemme: complèt^{t}
+- ligne: 21
+  lemme: p^{r}
   type: abreviation
-  note: complètement
+  note: 'ici : par'
+- ligne: 22
+  lemme: \fr{1}{2} jour
+  type: abreviation
+  note: milieu du jour
 critique: |
-  Le lundi 22 n'a pas d'entrée propre : il n'est évoqué que par « Hier » sous la date du 23. La journée du 23 se poursuit au verso.
+  Le lundi 22 n'a pas d'entrée propre : il n'est évoqué que par « Hier », sous la date du 23. La journée du 23 continue au verso.
 historique: |
-  Louvencourt est à 3,4~km au nord-ouest d'Acheux à vol d'oiseau (mairies, geo.api.gouv.fr) ; les « 2 kil'g. » du retour sous-estiment sans doute la distance. Le capitaine Williams y a lancé son « Bloody France » chez M\textsuperscript{me} Cuisinier le 24~décembre (ff.~56~v\textsuperscript{o}, 59~r\textsuperscript{o}). Le gel rend la route « excellente », mais il va ruiner les routes mal empierrées de l'arrière (OH~\mbox{1917-I}, p.~69). Les trois boîtes de \textit{Wren's Dubbin} coûtent 10~c pièce, le tiers du prix du 11~décembre (f.~54~v\textsuperscript{o}) : sans doute de petites boîtes. Les préparatifs sont ceux de la permission fixée au 26~janvier (f.~61~v\textsuperscript{o}).
+  M\textsuperscript{me} Cuisinier tient une ferme à Louvencourt. C'est chez elle que le capitaine Williams, chef d'Hippolyte, a lancé son « Bloody France » le 24~décembre (voir f.~56~v\textsuperscript{o}). Louvencourt est à 3,4~km d'Acheux à vol d'oiseau, de mairie à mairie (geo.api.gouv.fr) : les 2,9~km du retour sont sans doute comptés un peu court. Les trois boîtes de graisse coûtent ensemble autant qu'une seule le 11~décembre (voir f.~54~v\textsuperscript{o}) : ce sont sans doute de petites boîtes. Les préparatifs sont ceux de la permission, fixée au 26~janvier (voir f.~61~v\textsuperscript{o}).
 sources:
-- Falls, C., Military Operations, France and Belgium, 1917, vol. I, Londres, Macmillan, 1940, p. 69.
-- Base adresse nationale, coordonnées des mairies d'Acheux-en-Amiénois et de Louvencourt (geo.api.gouv.fr).
+- geo.api.gouv.fr, coordonnées des mairies (distances à vol d'oiseau).

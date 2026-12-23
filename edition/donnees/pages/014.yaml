@@ -3,28 +3,35 @@ fichier: 20251126_093426.jpg
 date: Lundi 7 août 1916
 mois: Août 1916
 lieux: La Croix-du-Bac (Steenwerck, Nord)
-titre: \textit{Billets} avec Curtis ; la compagnie a déménagé ; chambre au-dessus de la poste
+titre: Logements à chercher avec Curtis ; la compagnie a déménagé ; chambre au-dessus de la poste
 transcription: |
-  \sl{Lundi 7 –} \hfill Aout \sl{1916}
+  \sl{Lundi 7 –} \hfill Août \sl{1916}
   \ind Chaleur accablante
-  Toute matinee, avec cet idiot de C^{tis}, cherché
+  Toute matinée, avec cet idiot de C^{tis}, cherché
   nouvx billets et messroom pour mes offs
-  \addm{\ill} Libre avant midi – mais alors harasse
+  \addm{\inc{Enfin}} Libre avant midi – mais alors harassé
   de fatigue –
   \ind Quand venu prendre mes rations, trouvé
-  Coy partie. \inc{Barning} m'a appris que tte la Coy
-  \ind shifté ce matin, à 9^{H} – Damn !
-  \inc{Trouvée} à l'autre extrêmité village –
-  \ind Dû aussi changer de Quartier Je
+  Coy partie. \inc{Berning} m'a appris que tte la Coy
+  \ind shifté ce matin, à \sur{7}{\inc{9}}^{H} – Damn !
+  \addm{\inc{changé}} à l'autre extrêmité village –
+  \ind Dû aussi changer de quartier. Me
   suis installé maison au dessus Postoffice
-  route de Bac St Maur, avec g^{de} chambre
-  au 1^{er} etage. Y couché des ce soir.
-  \ind Terminé journée avec Maurin
+  route de Bac St Maur, assz g^{de} chambre
+  au 1^{er} étage. Y couché dès ce soir.
+  \ind Terminé journée avec Monin
   \blanc{3}
   \filet
-  \ind Payé à ma propre : cooking : 1^{f}
-  \ind Oeufs & lait : 75 c \hfill (2 days)
+  \ind[2] Payé à ma proprié : cooking : 1 \fr{1}{2}
+  \ind[2] Œufs & lait : 75 c \hfill (2 days)
   \ind 1 litre bière : 30c
+lecture: |
+  = Lundi 7 août 1916
+  Chaleur accablante. Toute la matinée, avec cet idiot de Curtis, cherché nouveaux billets et salle de mess pour mes officiers. Enfin (?) libre avant midi, mais alors harassé de fatigue.
+  Quand venu prendre mes rations, trouvé la compagnie partie. Berning (?) m'a appris que toute la compagnie avait déménagé ce matin, à 9 heures (?). Bon sang ! Changé (?) à l'autre extrémité du village.
+  Dû aussi changer de quartier. Me suis installé dans la maison au-dessus du bureau de poste, route de Bac-Saint-Maur : assez grande chambre au premier étage. Y ai couché dès ce soir.
+  Terminé la journée avec Monin.
+  $ Payé à ma propriétaire, pour la cuisine (2 jours) : 1,50 F. Œufs et lait : 75 c. Un litre de bière : 30 c.
 apparat:
 - ligne: 4
   lemme: nouvx
@@ -33,40 +40,39 @@ apparat:
 - ligne: 4
   lemme: messroom
   type: emprunt
-  note: salle du mess (popote des officiers)
+  note: salle du mess, la table des officiers
 - ligne: 5
-  lemme: \addm{\ill}
+  lemme: \inc{Enfin}
   type: lecture
-  note: signe illisible ajouté en marge ; peut-être « tr. » (très), ou pâté
+  note: 'ajouté en marge, empâté ; autre lecture : Suis'
 - ligne: 8
-  lemme: \inc{Barning}
+  lemme: \inc{Berning}
   type: lecture
-  note: 'lecture incertaine ; autres lectures : Banning, Bonning'
+  note: 'nom empâté ; autre lecture : Boning'
 - ligne: 9
   lemme: shifté
   type: emprunt
-  note: changé de cantonnement (\textit{to shift}) ; sans auxiliaire
+  note: changé de cantonnement (\textit{to shift})
+- ligne: 9
+  lemme: \inc{9}
+  type: lecture
+  note: 'écrit sur un 7 ; autre lecture : 4'
 - ligne: 9
   lemme: Damn !
   type: emprunt
   note: 'juron : « Bon sang ! »'
 - ligne: 10
-  lemme: \inc{Trouvée}
+  lemme: \inc{changé}
   type: lecture
-  note: 'lecture probable ; autre lecture : Trouvé'
+  note: 'ajouté en marge ; autre lecture : champs'
 - ligne: 12
   lemme: Postoffice
   type: emprunt
   note: bureau de poste
-- ligne: 16
-  lemme: propre
-  type: abreviation
-  note: propriétaire
 - ligne: 17
   lemme: (2 days)
   type: emprunt
-  note: pour deux jours
+  note: pour deux jours ; mot noirci par l'encre, non rayé
 historique: |
-  La compagnie change de cantonnement le matin qui suit la relève des Néo-Zélandais par la 54\textsuperscript{th} Brigade, dans la nuit du 6 au 7~août (voir f.~6~r\textsuperscript{o}). Trouver des \textit{billets} et un \textit{messroom} est la tâche ordinaire de l'interprète : le détachement de cantonnement se compose « d'un officier, de l'interprète et de deux caporaux », et l'habitant reçoit, d'après le décret de 1877, 1~F par nuit et par lit d'officier (Fernand-Laurent 1917, p.~225--234). « Barning » n'est pas identifié. Le « Postoffice » peut être la poste civile ou un bureau de poste militaire britannique. Le « cooking » payé à la propriétaire est sans doute la cuisson des rations touchées à la compagnie.
-sources:
-- Fernand-Laurent, Chez nos alliés britanniques (With our British Allies in the Field). Notes et souvenirs d'un interprète, préface de François de Tessan, Paris, Boivin, 1917, p. 225-234.
+  Les \textit{billets} sont les logements chez l'habitant ; l'interprète les cherche avec un officier (voir f.~1~v\textsuperscript{o}). Hippolyte n'est admis au mess qu'en septembre (voir f.~21~v\textsuperscript{o}) : le \textit{cooking} payé à sa logeuse est sans doute la cuisson de ses rations. Berning (lecture incertaine) est peut-être celui pour qui il achète un chapelet à Toulouse, le 2~octobre (voir f.~30~r\textsuperscript{o}).
+sources: []

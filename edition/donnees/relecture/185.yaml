@@ -194,3 +194,28 @@ collation_2026_12:
   avant: agreable
   apres: agréable
   justification: 'Confirmé aux zooms natif et contrasté ×2 et par comparaison directe : immédiatement après le « e » (s''élevant du haut gauche du « a » jusqu''à deux fois la hauteur d''œil dans une zone entièrement vierge sous la l. 8), une haute lame courbe montante vers la droite (« / ») reproduit à l''identique le ductus de l''accent aigu lié de « Hénencourt » aux cl. 181 l. 9 et l. 17 (tous deux validés par collation_2026_11) et au cl. 186 l. 5, tandis que ce trait fait totalement défaut dans les occurrences non accentuées « agreable » des cl. 172 l. 24, 182 l. 20 et 184 l. 5.'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 3
+    avant: Fin matin et tout le jour, très beau soleil.
+    apres: Fin matinée et tout le jour, très beau soleil.
+  - ligne: 4
+    avant: \inc{Vers} 5^{H} 1/4, sortis en auto, course à Pierregot
+    apres: Vers 5^{H} 1/4, sortis en auto, course à Pierregot
+  - ligne: 5
+    avant: off., retour de \inc{Bournmth}, m'a appris que
+    apres: off., retour de Bernaville, m'a appris que
+  - ligne: 6
+    avant: bientot ns quitterons le village et ns irons à
+    apres: bientôt ns quitterons le village et ns irons à
+  - ligne: 7
+    avant: Cambrai. Regretterai bp les points de vue
+    apres: Candas. Regretterai bp les points de vue
+  - ligne: 8
+    avant: et panoramas circulaires des environs d'\inc{Hér^{t}}
+    apres: et panoramas circulaires des environs d'Hérissart
+  - ligne: 16
+    avant: Herissart, d'abord à pied, puis \inc{1} lift sur 1
+    apres: Hérissart, d'abord à pied, puis \inc{1} lift sur 1
+    preuve: trait d'accent au-dessus du r, distinct du point de l'i

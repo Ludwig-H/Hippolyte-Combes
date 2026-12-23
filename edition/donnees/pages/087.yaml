@@ -3,64 +3,70 @@ fichier: 20251126_104459.jpg
 date: Dimanche 29 – lundi 30 octobre 1916
 mois: Octobre 1916
 lieux: Albert, Acheux-en-Amiénois et Senlis-le-Sec (Somme)
-titre: Enquête sur paille et foin à Acheux et Senlis ; un artilleur belge ; tempête
+titre: Enquête sur la paille et le foin ; les récits d'un artilleur belge ; tempête
 transcription: |
   \sl{29 D.} \hfill \sl{Octbre /16}
   \ind[2] Durant tt le jour, au ciel, gros
-  nuages chargés de pluie. Averses intermitt:
+  nuages chargés de pluie. Averses intermittes.
   Et Tjours, boue liquide où l'on
-  enfonce \ill –
-  \ind apres-midi, course en auto à Acheux
+  enfonce désagr^{t} –
+  \ind après-midi, course en auto à Acheux
   Senlis – – enquête au sujet de straw & hay
   disponibles – —
-  \ind Fils ainé de M. Duchateau, ma^{l} logis
+  \ind Fils ainé de M. Duchâteau, mar^{l} logis
   artrie armée belge, en permission. G^{d} &
-  beau j. homme, blond, énergique & simple,
-  ext^{t} sympathique. \inc{Écouté} avec interet récit
+  beau j. home, blond, énergique & simple,
+  ext^{t} sympathique. \sur{Parlé}{Ecouté} avec intérêt récits
   des divers combats auxquels il a pris part
   \blanc{1}
-  \crochet{2}Cartes ples eglise d'Albert : 50c
+  \crochet{2}Cartes ples église d'Albert : 50c
   Acheux, 2 cafés : 40c
   \filet
   30 L – Matin, temps couvert & menaçant
-  \ind[2] apres midi, durant 3 h. pluie
+  \ind[2] après midi, durant 3 h. pluie
   torrentielle. Dû rester j-après le thé ds
   la cabane qui ns. sert de mess-room.
   \ind Rafales d'1 violence extrême
-  Coucher de soleil : lueurs très vives, jaune \inc{vif}
+  Coucher de soleil : lueurs très vives, jaune vif
   à l'horizon. –
-  \ind Terrain detrempé, énormes flaques d'eau.
+  \ind Terrain détrempé, énormes flaques d'eau.
   Toute la nuit, encore vent de tempête
   et très fortes averses \trait
+lecture: |
+  = Dimanche 29 octobre 1916
+  Durant tout le jour, au ciel, gros nuages chargés de pluie. Averses intermittentes. Et toujours boue liquide où l'on enfonce désagréablement.
+  Après-midi, course en auto à Acheux, Senlis : enquête au sujet de la paille et du foin disponibles.
+  Fils aîné de M. Duchâteau, maréchal des logis d'artillerie dans l'armée belge, en permission. Grand et beau jeune homme, blond, énergique et simple, extrêmement sympathique. Écouté avec intérêt les récits des divers combats auxquels il a pris part.
+  $ Cartes postales, église d'Albert : 50 c. À Acheux, 2 cafés : 40 c.
+  = Lundi 30 octobre 1916
+  Matin, temps couvert et menaçant. Après-midi, durant 3 heures, pluie torrentielle. Dû rester jusqu'après le thé dans la cabane qui nous sert de salle de mess. Rafales d'une violence extrême.
+  Coucher de soleil : lueurs très vives, jaune vif à l'horizon. Terrain détrempé, énormes flaques d'eau.
+  Toute la nuit, encore vent de tempête et très fortes averses.
 apparat:
-- ligne: 3
-  lemme: 'intermitt:'
-  type: abreviation
-  note: intermittentes
 - ligne: 5
-  lemme: \ill
-  type: lecture
-  note: mot non résolu (peut-être « désespérément » abrégé ?)
+  lemme: désagr^{t}
+  type: abreviation
+  note: désagréablement
 - ligne: 7
   lemme: straw & hay
   type: emprunt
   note: paille et foin
 - ligne: 9
-  lemme: ma^{l} logis
+  lemme: mar^{l} logis
   type: abreviation
-  note: maréchal des logis
+  note: maréchal des logis (sous-officier)
 - ligne: 10
   lemme: artrie
   type: abreviation
   note: artillerie
 - ligne: 11
-  lemme: j.
+  lemme: j. home
   type: abreviation
-  note: jeune
+  note: jeune homme
 - ligne: 12
-  lemme: \inc{Écouté}
-  type: lecture
-  note: lecture incertaine, mais probable
+  lemme: Ecouté
+  type: surcharge
+  note: écrit sur un autre mot, sans doute « Parlé »
 - ligne: 18
   lemme: j-après
   type: abreviation
@@ -68,15 +74,8 @@ apparat:
 - ligne: 19
   lemme: mess-room
   type: emprunt
-  note: salle du mess (repas des officiers)
-- ligne: 21
-  lemme: \inc{vif}
-  type: lecture
-  note: 'lecture incertaine ; autres lectures : or, &'
+  note: salle du mess
 historique: |
-  Senlis-le-Sec, à 6~km environ à l'ouest-nord-ouest d'Albert, abrite le QG du II~Corps, dont relève la 18\textsuperscript{th} Division. Acheux-en-Amiénois, à 12~km environ au nord-ouest, abrite celui du V~Corps du 2~octobre au 29~novembre 1916 (LLT). L'enquête est la première trace du service où Hippolyte Combes sera détaché le 2~novembre, avec le lieutenant Curtis, à Acheux (f.~45~r\textsuperscript{o}--v\textsuperscript{o}). Ces achats locaux passent par des Purchase Boards (Puckle 1917, p.~8). Le fils aîné de M. Duchâteau serait le frère d'Abel ; la famille loge sans doute Hippolyte Combes (voir f.~41~v\textsuperscript{o}). Le 30~octobre, la Reserve Army de Gough devient la Fifth Army (LLT ; Becke 1938, p.~84).
+  Acheux est à 12~km environ au nord-ouest d'Albert, Senlis à 6~km. L'armée achète sur place une partie de son foin et de sa paille, par des bureaux d'achat, les \textit{Purchase Boards} (Puckle 1917, p.~8). Ce sera le travail d'Hippolyte à Acheux, dès le 2~novembre (voir f.~45~v\textsuperscript{o}). Les Duchâteau sont sans doute la famille qui le loge à Albert. L'artilleur serait donc le frère aîné d'Abel (voir f.~41~v\textsuperscript{o}), et peut-être le Victor Duchâteau à qui Hippolyte donne 5~F (voir f.~46~r\textsuperscript{o}).
 sources:
-- Baker, C., The Long, Long Trail, « The British II Corps in France and Flanders » (copie Wayback Machine du 6 novembre 2024).
-- Baker, C., The Long, Long Trail, « The British V Corps in France and Flanders » et « The British Fifth or Reserve Army 1916-1918 » (copies Wayback Machine, 2024).
-- Puckle, F. K., The Army Service Corps of the British Army and the Organization of the Transport and Transportation at the Front in France, Washington, Government Printing Office, 1917, p. 8.
-- 'Becke, A. F., Order of Battle of Divisions, Part 3A : New Army Divisions (9-26), Londres, HMSO, 1938, p. 84.'
+- Puckle, F. K., The Army Service Corps of the British Army, Washington, Government Printing Office, 1917, p. 8.

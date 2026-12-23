@@ -2,8 +2,8 @@
 """Prépare les fac-similés de l'édition à partir des photographies en haute définition.
 
 Chaque cliché est redressé (inclinaison mesurée sur les bords du feuillet, là où la table est visible),
-débarrassé des bandes de table le long des bords, réduit à 1 400 pixels sur son grand côté (environ 170 dpi à
-la taille d’impression) et enregistré en JPEG progressif. Pour que les pages se suivent sans saut de ton,
+débarrassé des bandes de table le long des bords, réduit à 2 000 pixels sur son grand côté (environ 250 points par
+pouce à la taille d'impression) et enregistré en JPEG progressif. Pour que les pages se suivent sans saut de ton,
 l'éclairage est égalisé (division par le fond du papier très lissé : seules les variations à grande échelle,
 reflets et dégradés de la prise de vue, sont corrigées ; l'encre et les taches ne le sont pas), puis un gain par
 canal ramène le ton du papier (médiane des pixels clairs du centre de la page) à une valeur commune. L'écriture
@@ -25,11 +25,11 @@ RACINE = Path(__file__).resolve().parents[2]
 SRC = RACINE / "scans_haute_qualite"
 DST = RACINE / "edition" / "fac-similes"
 CODICO = RACINE / "edition" / "donnees" / "codicologie.yaml"
-COTE = 1400
-QUALITE = 66
+COTE = 2000
+QUALITE = 60
 PAPIER = np.array([222.0, 218.0, 206.0])  # ton commun du papier (R, V, B)
-MARQUE = b"fac-simile LJ : redresse, rogne sans toucher l'encre, eclairage et ton harmonises (v4)"
-MARQUE_COUV = b"fac-simile LJ : couverture reduite sans retouche (v4)"
+MARQUE = b"fac-simile LJ : redresse, rogne sans toucher l'encre, eclairage et ton harmonises (v6)"
+MARQUE_COUV = b"fac-simile LJ : couverture reduite sans retouche (v6)"
 
 
 def masque_table(a: np.ndarray) -> np.ndarray:
@@ -169,7 +169,7 @@ def main():
             obs = DST / f"{c['cliche']:03d}.jpg"
             if obs.exists():
                 obs.unlink()
-    with ProcessPoolExecutor(max_workers=os.cpu_count()) as ex:
+    with ProcessPoolExecutor(max_workers=int(os.environ.get("LJ_PROCESSUS", os.cpu_count()))) as ex:
         faits = sum(1 for _, f in ex.map(traiter, actifs) if f)
     print(f"{faits} fac-similés préparés dans {DST} ({len(actifs)} actifs)")
 

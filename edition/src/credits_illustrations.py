@@ -1,8 +1,7 @@
 #!/usr/bin/env python3
-"""Annexe « Sources des illustrations » : relève les images citées par l'édition (ouvertures de chapitre,
-textes) et écrit textes/annexe_illustrations.tex à partir des catalogues :
-  illustrations/epoque/catalogue.yaml  images d'époque (auteur, source, licence)
-  illustrations/famille.yaml           archives familiales
+"""Annexe « Sources des illustrations » : relève les images d'époque citées par l'édition et écrit
+textes/annexe_illustrations.tex à partir de illustrations/epoque/catalogue.yaml (auteur, source, licence).
+Les photographies de famille sont créditées ensemble ; leur provenance est dans illustrations/famille.yaml.
 """
 from __future__ import annotations
 
@@ -65,10 +64,7 @@ def _majuscule(s: str) -> str:
 
 
 def images_citees() -> list[str]:
-    """Images citées par l'édition, dans l'ordre du livre : liminaires, introduction (ordre des \\input de
-    textes/introduction.tex), chapitres (photographies d'ouverture, texte, puis illustration de fin de chaque chapitre), annexes
-    (ordre de textes/annexes.tex) ; les autres textes ensuite, par sécurité."""
-    vus: list[str] = []
+    """Images d'époque citées par l'édition, dans l'ordre du livre : introduction, photographies des chapitres, annexes."""
     T = EDITION / "textes"
     chap = yaml.safe_load((EDITION / "donnees" / "chapitres.yaml").read_text(encoding="utf-8"))["chapitres"]
 
@@ -76,22 +72,15 @@ def images_citees() -> list[str]:
         txt = (T / fichier).read_text(encoding="utf-8")
         return [T / m.group(1).split("/", 1)[1] for m in re.finditer(r"\\input\{(textes/[^}]+)\}", txt)]
 
-    ordre = [T / "liminaires.tex"] + entrees("introduction.tex") + [T / "titre_journal.tex"]
-    sources = [p.read_text(encoding="utf-8") for p in ordre if p.exists()]
-    for c in chap:  # ordre de src/generer.py : ouverture, texte du chapitre, illustration de fin
-        sources += [i["fichier"] for i in c.get("illustrations", []) if i.get("fichier")]
+    sources = [p.read_text(encoding="utf-8") for p in entrees("introduction.tex") if p.exists()]
+    for c in chap:
         f = T / "chapitres" / f"{c['numero']}.tex"
-        if f.exists():
-            sources.append(f.read_text(encoding="utf-8"))
-            ordre.append(f)
-        if (c.get("illustration_fin") or {}).get("fichier"):
-            sources.append(c["illustration_fin"]["fichier"])
-    annexes = entrees("annexes.tex")
-    sources += [p.read_text(encoding="utf-8") for p in annexes if p.exists()]
-    deja = set(ordre) | set(annexes)
-    sources += [t.read_text(encoding="utf-8") for t in sorted(T.rglob("*.tex")) if t not in deja]
+        sources += [f.read_text(encoding="utf-8")] if f.exists() else []
+        sources += [(c.get("photographie") or {}).get("fichier", "")]
+    sources += [p.read_text(encoding="utf-8") for p in entrees("annexes.tex") if p.exists() and p.name != "annexe_illustrations.tex"]
+    vus: list[str] = []
     for s in sources:
-        for m in re.finditer(r"illustrations/((?:epoque/)?[A-Za-z0-9_\-]+\.(?:jpe?g|png))", s):
+        for m in re.finditer(r"illustrations/epoque/([A-Za-z0-9_\-]+\.(?:jpe?g|png))", s):
             if m.group(1) not in vus:
                 vus.append(m.group(1))
     return vus
@@ -99,49 +88,27 @@ def images_citees() -> list[str]:
 
 def main() -> None:
     epoque = yaml.safe_load((EDITION / "illustrations" / "epoque" / "catalogue.yaml").read_text(encoding="utf-8")) or {}
-    famille = yaml.safe_load((EDITION / "illustrations" / "famille.yaml").read_text(encoding="utf-8")) or {}
-    chap = yaml.safe_load((EDITION / "donnees" / "chapitres.yaml").read_text(encoding="utf-8"))["chapitres"]
-    # illustrations de fin : imprimées seulement si une page impaire reste à remplir (\LJfinintro)
-    fins = {Path(c["illustration_fin"]["fichier"]).name for c in chap if (c.get("illustration_fin") or {}).get("fichier")}
     lignes = []
-    for img in images_citees():
-        nom = img.split("/")[-1]
-        ligne = None
-        if img.startswith("epoque/") and nom in epoque:
-            e = epoque[nom]
-            leg = e.get("lieu", "")
-            date = e.get("date", "")
-            credit = "%s Source : %s ; licence : %s" % (_tex(e.get("auteur", "")), _tex(e.get("source", "")), _tex(e.get("licence", "")))
-            image = r"\textit{%s} — %s" % (_tex(leg).rstrip("."), _tex(str(date)).rstrip("."))
-            ligne = r"%s & %s\\" % (_majuscule(_typo(image)), _majuscule(_typo(credit)))
-        elif nom in famille:
-            e = famille[nom]
-            image = _tex(e.get("legende", "")).rstrip(".")  # colonne Image : sans point final
-            credit = "Archives familiales (%s)." % _tex(e.get("origine", ""))
-            ligne = r"%s & %s\\" % (_majuscule(_typo(image)), _majuscule(_typo(credit)))
-        if ligne and nom in fins:  # illustration de fin : ligne gardée si elle a été imprimée (\LJsiimprimee, .aux)
-            ligne = r"\LJsiimprimee{%s}{%s}" % (Path(nom).stem, ligne)
-        if ligne:
-            lignes.append(ligne)
+    for nom in images_citees():
+        e = epoque[nom]
+        credit = e.get("credit") or "%s, %s. %s. Source : %s" % (e.get("lieu", ""), e.get("date", ""), e.get("auteur", ""), e.get("source", ""))
+        lignes.append(r"\item " + _majuscule(_typo(_tex(credit))))
     tex = r"""\section{Sources des illustrations}\label{annexe-illustrations}
 
-{\footnotesize Les fac-similés reproduisent les photographies du carnet prises le 26~novembre 2025, redressées et recadrées au bord du feuillet, l'éclairage et le ton du papier égalisés d'une page à l'autre (l'écriture n'est pas retouchée), et les numérisations des pièces annexes, redressées et recadrées au bord du papier ; les cartes ont été dessinées pour la présente édition (sources indiquées sous chacune d'elles). Les photographies, lettres de guerre, notes et feuillets autographes (\textit{Feuillets de Route}) appartiennent aux archives familiales des descendants d'Hippolyte Combes, communiquées par Pierre Combes et Pierre-Alain Hauseux ; les photographies militaires, conservées à Toulouse chez François Combes, ont été transmises comme le carnet par Maurice Combes à Pierre Combes. Les images d'époque, toutes dans le domaine public ou sous licence libre, sont reproduites avec les mentions demandées par les institutions qui les conservent.\par}
+{\small \textbf{Le carnet et les lettres.} Les fac-similés du carnet reproduisent les photographies prises le 26~novembre 2025, redressées et recadrées au bord du feuillet ; l'éclairage et le ton du papier sont égalisés d'une page à l'autre, l'écriture n'est pas retouchée. Ceux des lettres et des \textit{Feuillets de Route} reproduisent les images communiquées par la famille, les dernières en octobre 2026.
 
-\needspace{8\baselineskip}
-{\footnotesize
-\setlength{\tabcolsep}{3pt}
-\renewcommand{\arraystretch}{1.12}
-\begin{longtable}{@{}>{\raggedright\arraybackslash}p{50mm}>{\raggedright\arraybackslash}p{88mm}@{}}
-\toprule
-\textbf{Image} & \textbf{Auteur, source et licence}\\
-\midrule\endhead
-\bottomrule\endfoot
+\textbf{La famille.} Les photographies de famille viennent des albums et des études de Pierre Combes ; les portraits militaires, conservés à Toulouse chez François Combes, ont été transmis comme le carnet par Maurice Combes. Pierre-Alain Hauseux les a rassemblées. Elles ont été redressées, recadrées et ramenées à un même ton. Les personnes ont été identifiées d'après les légendes de Pierre Combes.
+
+\textbf{Les cartes} ont été dessinées pour cette édition : relief d'après Copernicus DEM GLO-30 (© DLR e.V. 2010--2014 et © Airbus Defence and Space GmbH 2014--2018, programme Copernicus) et Natural Earth (domaine public) ; routes, villages, bois, rues, cours d'eau : IGN, BD~CARTO et BD~TOPO (Licence Ouverte~2.0). Le fond est actuel, sans les autoroutes.
+
+\textbf{Les autres images :}
+\begin{itemize}[nosep,leftmargin=1.2em]
 """ + "\n".join(lignes) + r"""
-\end{longtable}}
+\end{itemize}}
 """
     tex = re.sub(r"«[ \t]+", "«~", re.sub(r"[ \t]+»", "~»", tex))  # guillemets insécables
     (EDITION / "textes" / "annexe_illustrations.tex").write_text(tex, encoding="utf-8")
-    print(f"{len(lignes)} illustrations -> textes/annexe_illustrations.tex")
+    print(f"{len(lignes)} images d'époque -> textes/annexe_illustrations.tex")
 
 
 if __name__ == "__main__":

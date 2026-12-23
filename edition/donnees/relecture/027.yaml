@@ -198,3 +198,24 @@ collation_2026_12:
   avant: en meules, on ne croirait pas etre
   apres: en meules, on ne croirait pas être
   justification: 'CONFIRME au zoom 3× brut et contrasté après contre-épreuve systématique sur 49 « t » non précédés de voyelle accentuée ni de « i » dans les clichés 25, 27, 28, 30, 31 (0/49 ne présente cette fourche) : le sommet gauche de la haste du « t » porte un crochet courbe descendant vers la droite (« \ ») formant une fourche en Y, alors que la barre horizontale du « t » est tracée séparément plus bas à droite. Même collision exacte d''un accent déporté de 0,5 lettre à droite avec la haste du « t » que dans « arrêt » (027 l. 8), « côte » (028 l. 18), « détrempées » (030 l. 5) et à comparer avec le même crochet d''accent détaché juste devant le « t » dans « l''été » juste dessous (027 l. 19).'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 3
+    avant: levé peu à peu – devenu brulant
+    apres: levé peu à peu – devenu brûlant
+    preuve: 'passe finale du 23 décembre : Un crochet net part de la gauche et se soude à la hampe du l, juste après le u : c''est l''accent glissé, distinct de la barre du t final.'
+  - ligne: 5
+    avant: Embarquement \inc{chevx} & wagons, terminé
+    apres: Embarquement chevx & wagons, terminé
+  - ligne: 7
+    avant: Train demarré vers 1^{H}\fr{1}{2}
+    apres: Train démarré vers 1^{H}\fr{1}{2}
+    preuve: 'passe finale du 23 décembre : La tête du premier jambage du m porte un petit trait oblique supplémentaire, plus haut que les autres jambages, soudé à elle : accent du premier é ; l''accent final est détaché.'
+  - ligne: 15
+    avant: Région très boisée. Verdures fraiches,
+    apres: Région très boisée. Verdures fraîches,
+    preuve: 'passe finale du 23 décembre : Un signe en crochet, plus large qu''un simple point d''i, est tracé au-dessus du i et soudé à la tête du c ; la virgule est bien présente, pâle, après le mot.'
+  - ligne: 16
+    avant: cme au printemps. Si champs \inc{n'était}
+    apres: cme au printemps. Si champs n'étaient

@@ -7,14 +7,14 @@ titre: Giboulées ; solde de 84~F ; chevauchée avec Curtis derrière le front
 transcription: |
   \sl{18 Ve.} \hfill – \sl{Août /16} –
   \ind[2] Depuis 2 ou 3 jours, vraies giboulées,
-  cme en mars – Averses prolongées, puis eclaircies
-  et soleil reparait
+  cme en mars – Averses prolongées, puis éclaircies
+  et soleil reparaît
   Hier après-midi, au refilling point et ds 1
-  champ de trefle, surpris par la pluie et
-  mouillé j-à la peau –
-  Fin journée, asz belle. Venu retrouver Maurin,
-  promené ensemble et assis, pour causer
-  sur l herbe seche, près des lignes de ma
+  champ de trèfle, surpris par la pluie et
+  mouillés j-à la peau –
+  \ind Fin journée, assz belle. Venu retrouver Monin,
+  promené ensemble et assis, pour causer,
+  sur l'herbe sèche, près des lignes de ma
   Coy. \hfill Vers 7^{H} 1/2 orage
   \crochet{2}\ind[2] – Solde & indemnité de fonctions :
   \droite 84 fr.
@@ -22,15 +22,32 @@ transcription: |
   \filet
   19 S. – Plu tte nuit –
   Dès 8^{H} matin, pluie torrentielle. Routes
-  détrempées. Température rafraichie délic.^{t} \trait
-  Toute matinée et \inc{commt} après-midi,
+  détrempées. Température rafraîchie délic.^{t} \trait
+  \ind Toute matinée et commenc^{t} après-midi,
   averses très fortes – comme grêle.
-  \ind Vers 2^{H} 30, ce crétin de Curtis venu
+  \ind Vers 2^{H} 20, ce crétin de Curtis venu
   me prendre : dû l'accompagner
-  à cheval, \inc{&} cette fois sur mon pony.
-  \ind Longue chevauchée zone \trait
+  à cheval, mais cette fois sur mon pony –
+  \ind Longues chevauchées zone
   exposée, derrière ligne de feu
+lecture: |
+  = Vendredi 18 août 1916
+  Depuis 2 ou 3 jours, vraies giboulées, comme en mars. Averses prolongées, puis éclaircies et soleil reparaît.
+  Hier après-midi, au refilling point et dans un champ de trèfle, surpris par la pluie et mouillés jusqu'à la peau.
+  Fin de journée, assez belle. Venu retrouver Monin, promené ensemble et assis, pour causer, sur l'herbe sèche, près des lignes [du campement] de ma compagnie. Vers 7 heures et demie, orage.
+  $ Solde et indemnité de fonctions : 84 F.
+  = Samedi 19 août 1916
+  Plu toute la nuit. Dès 8 heures du matin, pluie torrentielle. Routes détrempées. Température rafraîchie délicieusement. Toute la matinée et au commencement de l'après-midi, averses très fortes, comme grêle.
+  Vers 2 h 20, ce crétin de Curtis venu me prendre : dû l'accompagner à cheval, mais cette fois sur mon poney. Longues chevauchées en zone exposée, derrière la ligne de feu.
 apparat:
+- ligne: 7
+  lemme: mouillés
+  type: autre
+  note: mot noirci par l'encre, non rayé
+- ligne: 10
+  lemme: lignes
+  type: autre
+  note: 'au sens anglais (\textit{lines}) : le campement de la compagnie, non le front'
 - ligne: 14
   lemme: S.
   type: abreviation
@@ -40,19 +57,10 @@ apparat:
   type: abreviation
   note: délicieusement
 - ligne: 17
-  lemme: \inc{commt}
-  type: lecture
-  note: 'commencement (de l''après-midi) ; autre lecture : commct'
-- ligne: 21
-  lemme: \inc{&}
-  type: lecture
-  note: et ; signe peu net
-- ligne: 21
-  lemme: pony
-  type: emprunt
-  note: poney
+  lemme: commenc^{t}
+  type: abreviation
+  note: commencement ; milieu du mot effacé
 critique: Les 16 et 17~août n'ont pas d'entrée ; le 18 revient sur la veille (« Hier après-midi »). La chevauchée du 19 se poursuit au f.~11~v\textsuperscript{o}.
 historique: |
-  Le \textit{refilling point} est sans doute toujours celui du bord de la Lys, près de l'écluse de Bac-Saint-Maur (voir f.~7~r\textsuperscript{o}). Les 84~F, même somme que le 27~juillet (voir f.~2~r\textsuperscript{o}), suivent le rythme des paies de quinzaine ; l'indemnité est encore nommée avec la solde le 5~septembre et le 8~octobre (voir ff.~18~v\textsuperscript{o} et 35~r\textsuperscript{o}). Le 18, la 54\textsuperscript{th} Brigade s'exerce au combat sous bois au camp de La Motte, en forêt de Nieppe ; son journal note de fortes pluies la nuit (JMO~7/Bedf, 18--21~août 1916). La « zone exposée » du 19 est la bande de 2 à 4~km qui sépare la Lys du front de Bois-Grenier ; Hippolyte Combes y traverse Fleurbaix (voir f.~11~v\textsuperscript{o}). Le lieutenant Curtis n'est pas identifié.
-sources:
-- Bedfordshire Archives Service, X550/8/1/1608, War Diary, 7th (Service) Battalion Bedfordshire Regiment, août 1916 (JMO 7/Bedf).
+  Le \textit{refilling point} est sans doute toujours au bord de la Lys, près de l'écluse de Bac-Saint-Maur (voir f.~7~r\textsuperscript{o}). Les 84~F de solde sont la même somme que le 27~juillet (voir f.~2~r\textsuperscript{o}). La « zone exposée » est la bande de terrain, large de 2 à 4~km, qui sépare la Lys du front de Bois-Grenier. Hippolyte et le lieutenant Curtis la traversent par Fleurbaix (voir f.~11~v\textsuperscript{o}).
+sources: []

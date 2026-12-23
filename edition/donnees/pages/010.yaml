@@ -5,70 +5,58 @@ mois: Août 1916
 lieux: Saint-Jans-Cappel, Bailleul, Steenwerck et La Croix-du-Bac (Nord)
 titre: À cheval à La Croix-du-Bac par Bailleul et Steenwerck ; solde à la Mission
 transcription: |
-  \sl{4 Ve.} Après qq hesitation, decidé \hfill Août \sl{1916}
-  me rendre ce matin à La Croix du Bac, où \inc{bureau}
-  mission f^{se}. Parti à cheval \inc{par} 10^{H} – mis pres
+  4 \sl{Ve.} Après qq hésitations, décidé \hfill Août \sl{1916}
+  me rendre ce matin à La Croix du Bac, où \inc{mangé}
+  mission fr^{se}. Parti à cheval vers 10^{H} – mis près
   d'1 h. \fr{1}{2} pour parcourir distance 15 K^{ils}
-  environ. Passé par Bailleul et Steenwerke
-  Cette dernière localité, gros village – — autour
-  eglise très gde —
+  environ. Passé par Bailleul et Steenberke
+  Cette dernière localité, gros village . — autour
+  église très gde —
   \ind Ciel d'abord menaçant. qq gouttes de pluie
-  au retour. Puis vent dissipe nuages et soleil
-  ardent des jours precedents
-  \ind Tout laprès-midi et fin journee, reposé garret.
+  au retour. Puis vent dissipé nuages et soleil
+  ardent des jours précédents
+  \ind Tout l'après-midi et fin journée, reposé garret.
   \blanc{2}
   \equerre{1}\ind — Touché au bureau mission, à
-  La Croix du Bac : 80^{f} \inc{30} c (y compris 8^{f} /
-  supplément 1 \inc{de} juillet / —
+  La Croix du Bac : 80^{f} 20 c (y compris 1^{f} 45
+  supplément 14 juillet / –
   \blanc{2}
-  \equerre{1}\ind Ferme autour de l. notre Coy est cantonnée
+  \equerreb{1}\ind Ferme autour de l. notre Coy est cantonnée
   isolée en rase campagne. Y g^{d} calme et ,
   silence
+lecture: |
+  = Vendredi 4 août 1916
+  Après quelques hésitations, décidé de me rendre ce matin à La Croix-du-Bac, où mangé (?) à la Mission française. Parti à cheval vers 10 heures. Mis près d'une heure et demie pour parcourir la distance, 15 kilomètres environ. Passé par Bailleul et Steenwerck. Cette dernière localité, gros village autour d'une très grande église.
+  Ciel d'abord menaçant. Quelques gouttes de pluie au retour. Puis vent a dissipé nuages, et soleil ardent des jours précédents.
+  Tout l'après-midi et la fin de la journée, reposé dans ma mansarde.
+  $ Touché au bureau de la Mission, à La Croix-du-Bac : 80,20 F (y compris 1,45 F de supplément du 14 juillet).
+  Ferme autour de laquelle notre compagnie est cantonnée, isolée en rase campagne. Il y a grand calme et silence.
 apparat:
 - ligne: 2
-  lemme: \inc{bureau}
+  lemme: \inc{mangé}
   type: lecture
-  note: 'lecture incertaine ; autre lecture : bureaux'
+  note: 'mot serré au bord ; autre lecture : bureaux'
 - ligne: 3
-  lemme: f^{se}
-  type: abreviation
-  note: française
-- ligne: 3
-  lemme: \inc{par}
-  type: lecture
-  note: 'lecture incertaine ; autre lecture : vers'
-- ligne: 4
-  lemme: d'1 h.
-  type: abreviation
-  note: d'une heure
-- ligne: 4
-  lemme: K^{ils}
-  type: abreviation
-  note: kilomètres
+  lemme: mis
+  type: autre
+  note: mot noirci par l'encre, non rayé
 - ligne: 5
-  lemme: Steenwerke
+  lemme: Steenberke
   type: graphie
   note: pour Steenwerck (Nord)
-- ligne: 13
-  lemme: \inc{30}
-  type: lecture
-  note: 'lecture incertaine ; autre lecture : 50'
-- ligne: 14
-  lemme: 1 \inc{de}
-  type: lecture
-  note: lecture incertaine
+- ligne: 15
+  lemme: de l.
+  type: abreviation
+  note: de laquelle
+- ligne: 15
+  lemme: Coy
+  type: abreviation
+  note: Company, la compagnie
 - ligne: 16
   lemme: Y
   type: abreviation
   note: il y a
-- ligne: 16
-  lemme: g^{d}
-  type: abreviation
-  note: grand
 historique: |
-  La Croix-du-Bac, hameau de Steenwerck à 6,5~km d'Armentières, accueille souvent un état-major de division : la 34\textsuperscript{th} Division en février 1916 (Shakespear 1921, p.~15), la 5\textsuperscript{th} Australian Division en juillet (Ellis [1920], p.~74). La 18\textsuperscript{th} Division ne relève le secteur que dans la nuit du 6 au 7~août (voir f.~6~r\textsuperscript{o}) : le bureau de la Mission est sans doute déjà le sien, sans preuve. L'église de Steenwerck disparaît dans les combats de 1918 (village pris le 10~avril : CWGC) ; elle est reconstruite en 1928 (Mérimée PA59000231). Les 80,30~F, huit jours après les 84~F d'Hazebrouck (voir f.~2~r\textsuperscript{o}), restent inexpliqués, comme le supplément de 8~F.
+  La « mission » est la Mission militaire française : son bureau auprès de la division verse leur solde aux interprètes. La Croix-du-Bac est un hameau de Steenwerck ; la compagnie s'y installe dès le lendemain (voir f.~6~r\textsuperscript{o}). La « très grande » église de Steenwerck a été détruite en 1918, puis reconstruite en 1928 (base Mérimée). Les 80,20~F font sans doute quinze jours à 5,25~F, soit 78,75~F, et 1,45~F de supplément pour la fête nationale (calcul de l'éditeur).
 sources:
-- Shakespear, J., The Thirty-Fourth Division, 1915–1919. The Story of its Career from Ripon to the Rhine, Londres, H. F. & G. Witherby, 1921, p. 15.
-- Ellis, A. D., The Story of the Fifth Australian Division, Londres, Hodder & Stoughton, [1920], p. 74.
-- CWGC, Le Grand Beaumart British Cemetery, Steenwerck (fiche 20802), historique.
-- Ministère de la Culture, base Mérimée, PA59000231 (église Saint-Jean-Baptiste, Steenwerck).
+- Ministère de la Culture, base Mérimée, notice PA59000231 (église Saint-Jean-Baptiste, Steenwerck).

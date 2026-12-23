@@ -2,102 +2,69 @@ cliche: 32
 fichier: 20251126_094250.jpg
 date: Jeudi 31 août 1916
 mois: Août 1916
-lieux: Marquay, Ramecourt ?, Saint-Michel-sur-Ternoise, Saint-Pol-sur-Ternoise et Ostreville (Pas-de-Calais)
-titre: À pied à Saint-Pol ; l'église des Carmes et la plaque de Benoît Labre ; cartes
+lieux: Marquay, Rocourt, Saint-Michel-sur-Ternoise, Saint-Pol-sur-Ternoise et Ostreville (Pas-de-Calais)
+titre: À pied à Saint-Pol ; l'église et la plaque de Benoît Labre
 transcription: |
   31 \sl{J} – Enfin, belle journée – \hfill \sl{Aout/16}
   Soleil ardent transformé paysages & humeurs
   Après-midi, promenade à pied j-à St-Pol.
-  Au depart, coupé à travers champs, en
-  haut plateau de \inc{Ramecourt} & arrivé au
-  village de St-Michel-de-Ternoize – puis
-  suivi g^{d}-route – Arras. St-Pol.
+  Au départ, coupé à travers champs, sur
+  haut plateau de Rocourt & arrivé au
+  village de St-Michel-de-Ternoise – puis
+  suivi g^{d}-route = Arras-St-Pol.
   \ind Au fond vallon s'étend cette petite
-  sous-pref^{re} de de – 5000 hab^{ts}
+  sous-pref^{re} de 4 à 5000 hab^{ts} –
   Rues en pente aboutissant à gde-place
   Eglise briques rouges, style hollandais,
   1697 – Remarqué intérieur plaque
   marbre s/1 pilier : rappelant que —
-  \ind mars 1767 le bienh^{x} Benoît Labre \inc{y} passa
-  la nuit en prière \inc{ds} cette = eglise \trait
+  \ind mars 1767 le bienh^{x} Benoît Labre \inc{a} passé
+  la nuit en prière ds cette = église \trait
   \blanc{1}
   Rentré par Ostreville \trait
   Course m'a fait bp de bien
   \blanc{1}
   \filet
-  A Saint-Pol : 12 c^{tes} ples : 50c — \hfill Varia : \inc{10}c
-  Carte du départt : 70c. — \hfill Div. cartes ples : 0\sur{5}{8}0
-  Cartes ples militaires : 40c. — \hfill \addm{080}
+  \ind A Saint-Pol : 12 c^{tes} p^{les} : 50c — \hfill Varia : 10c
+  \ind Carte du départ^{t} : 70c. — \hfill Div. cartes p^{les} : 0^{f}80
+  \ind Cartes p^{les} militaires : 40c. — \hfill \addm{0^{f}80}
+lecture: |
+  = Jeudi 31 août 1916
+  Enfin, belle journée. Soleil ardent a transformé paysages et humeurs.
+  Après-midi, promenade à pied jusqu'à Saint-Pol. Au départ, coupé à travers champs, sur haut plateau de Rocourt, et arrivé au village de Saint-Michel-sur-Ternoise ; puis suivi grande route Arras–Saint-Pol.
+  Au fond du vallon s'étend cette petite sous-préfecture de 4 à 5 000 habitants. Rues en pente aboutissant à grande place. Église briques rouges, style hollandais, 1697. Remarqué à l'intérieur plaque de marbre sur un pilier, rappelant que, le [jour laissé en blanc] mars 1767, le bienheureux Benoît Labre a passé la nuit en prière dans cette même église.
+  Rentré par Ostreville. Course m'a fait beaucoup de bien.
+  $ À Saint-Pol : 12 cartes postales : 50 c. Divers : 10 c. Carte du département : 70 c. Diverses cartes postales : 80 c. Cartes postales militaires : 40 c.
 apparat:
-- ligne: 5
-  lemme: \inc{Ramecourt}
-  type: lecture
-  note: lecture incertaine ; Roëllecourt, plus logique, exclu par la graphie
-- ligne: 6
-  lemme: St-Michel-de-Ternoize
-  type: graphie
-  note: Saint-Michel-sur-Ternoise
-- ligne: 7
-  lemme: g^{d}-route
-  type: abreviation
-  note: grand-route
-- ligne: 7
-  lemme: Arras. St-Pol.
-  type: abreviation
-  note: la grand-route d'Arras à Saint-Pol
-- ligne: 9
-  lemme: sous-pref^{re}
-  type: abreviation
-  note: sous-préfecture
-- ligne: 9
-  lemme: de de
-  type: graphie
-  note: « de » répété (sic)
-- ligne: 9
-  lemme: hab^{ts}
-  type: abreviation
-  note: habitants
+- ligne: 13
+  lemme: que —
+  type: signe
+  note: tiret à la place du jour, laissé en blanc
 - ligne: 14
   lemme: bienh^{x}
   type: abreviation
   note: bienheureux
 - ligne: 14
-  lemme: \inc{y}
+  lemme: \inc{a}
   type: lecture
-  note: 'lecture incertaine ; autre lecture : un tiret'
+  note: 'autre lecture : « y passa »'
 - ligne: 15
-  lemme: \inc{ds}
-  type: lecture
-  note: 'lecture incertaine ; autre lecture : « de »'
-- ligne: 15
-  lemme: '='
+  lemme: cette = église
   type: abreviation
-  note: même (dans cette même église)
-- ligne: 18
-  lemme: \inc{10}c
-  type: lecture
-  note: 'lecture incertaine ; autres lectures : 4c, 11c'
+  note: cette même église
 - ligne: 19
-  lemme: départt
+  lemme: départ^{t}
   type: abreviation
   note: département
 - ligne: 19
-  lemme: Div.
-  type: abreviation
-  note: diverses
-- ligne: 19
-  lemme: '8'
-  type: surcharge
-  note: dans 080, écrit sur 5 (lecture incertaine) ; lire 0,80~F
-- ligne: 20
-  lemme: \addm{080}
-  type: ajout
-  note: reprise du montant surchargé de la l.~19
+  lemme: 0^{f}80
+  type: autre
+  note: montant noirci par l'encre, récrit au-dessous ; à ne compter qu'une fois
 historique: |
-  Ramecourt, au sud-ouest de Saint-Pol, n'est pas sur le trajet ; Roëllecourt, sur la grand-route d'Arras, à 2,9~km de Marquay, conviendrait mieux (OSM), mais la graphie l'exclut. Saint-Pol compte 4~243~habitants en 1911 (Cassini/EHESS). L'église est l'ancienne chapelle des Carmes, datée de 1682 et non de 1697 (Mérimée PA00108424) ; bombardée en 1943--1944, elle a fait place à l'église Saint-Paul (Palissy PM62001934). Benoît-Joseph Labre, né à Amettes, est béatifié en 1860 et canonisé en 1881 : la plaque date sans doute d'entre-temps. Son passage à Saint-Pol en mars 1767, quand il cherche à entrer chez les chartreux ou à la Trappe (Delany 1907), n'est pas attesté ailleurs. Achetée à la douzaine, la carte postale revient ici à 4~c environ, contre 10~c en Flandre (voir f.~3~r\textsuperscript{o}).
+  Saint-Pol, à 6~km de Marquay (OSM), compte 4~243~habitants en 1911 (Cassini/EHESS). « Rocourt » est sans doute un lieu-dit voisin de Marquay (voir f.~19~v\textsuperscript{o}) ; il n'est pas situé. L'église est l'ancienne chapelle des Carmes, datée de 1682, non de 1697 (base Mérimée) ; bombardée en 1943--1944, elle a été remplacée (base Palissy). Benoît Labre, pèlerin mendiant né à Amettes, est béatifié en 1860 et canonisé en 1881 (Delany 1907) : la plaque, qui le dit « bienheureux », date sans doute d'entre-temps. Cette nuit de prière n'est pas attestée ailleurs.
 sources:
 - Ministère de la Culture, base Mérimée, notice PA00108424 (Saint-Pol-sur-Ternoise, église).
 - Ministère de la Culture, base Palissy, notice PM62001934 (Saint-Pol-sur-Ternoise, orgue).
-- Delany, Joseph F., « St. Benedict Joseph Labre », The Catholic Encyclopedia, vol. 2, New York, Robert Appleton Company, 1907.
+- Delany, J. F., « St. Benedict Joseph Labre », The Catholic Encyclopedia, vol. 2, New York, Robert Appleton Company, 1907.
 - Des villages de Cassini aux communes d'aujourd'hui (EHESS), Saint-Pol-sur-Ternoise, recensement de 1911 (consulté par l'intermédiaire de Wikipédia).
-- OpenStreetMap / Nominatim (distances à vol d'oiseau entre chefs-lieux).
+- OpenStreetMap, service Nominatim (distances à vol d'oiseau).

@@ -185,3 +185,48 @@ collation_2026_12:
   avant: Lentement préparé depart Enlevé & rentré
   apres: Lentement préparé depart Enlevé & rentre
   justification: 'Zoom natif, ligne complète et haut de page : aucun accent aigu détaché ne figure au-dessus ni à droite de « rentre » (interligne et marge droite totalement vierges), contrairement à tous les participes accentués de cette page (« préparé », « Enlevé », « quitté », « Monté », « Passé ») qui portent des crochets ou traits détachés très nets. La petite pointe au bout du « e » final prolonge en continu sa boucle.'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: \sl{mer- 4} \hfill \sl{octbr/16}
+    apres: \sl{mer- 4} \hfill \sl{octbre /16}
+  - ligne: 3
+    avant: Lentement préparé depart Enlevé & rentre
+    apres: Lentement préparé départ. Enlevé & rentré
+  - ligne: 4
+    avant: rideaux – mis tt en ordre ds l'appartt
+    apres: rideaux – mis tt en ordre ds l'appart^{t}
+  - ligne: 5
+    avant: Venu gare, puis aux Thermes du \inc{Langdc}
+    apres: Venu gare, puis aux thermes du Languedoc
+  - ligne: 8
+    avant: Passé tt l'après-midi en cie de M^{te}
+    apres: Passé tte l'après-midi en c^{ie} de M^{te}
+  - ligne: 9
+    avant: Longs tete-a-tete tres fort intimes.
+    apres: Longs tête-à-tête très fort intimes.
+  - ligne: 11
+    avant: avec des enfants
+    apres: come des enfants
+  - ligne: 12
+    avant: Puis causé lgt, assis sous gd arbre
+    apres: Puis causé sér^{t}, assis sous gds arbres
+  - ligne: 13
+    avant: Diner à 6^{H} \inc{\fr{1}{2}}
+    apres: Diner à 6^{H} s
+  - ligne: null
+    avant: \inc{Allé} \inc{Entré} seul s/ \inc{quais}
+    apres: null
+  - ligne: 15
+    avant: '& choisi coin ds 1 compartiment'
+    apres: \add{Passé seul s/ quais} \addm{&} Allé choisir coin ds 1 compartiment
+  - ligne: 16
+    avant: Puis resorti salle d'attente. Avec M^{te}
+    apres: Puis ressorti salle d'attente. Avec M^{te}
+  - ligne: 18
+    avant: le long trottoirs cour de G.V.
+    apres: le long trottoirs gare de G. V.
+  - ligne: 19
+    avant: \ind Enfin, dû ns sépare, par
+    apres: \ind Enfin, dû ns séparer, par

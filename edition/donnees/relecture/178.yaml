@@ -216,3 +216,34 @@ collation_2026_12:
   avant: Courses aprè-midi à Frechencourt & Contay
   apres: Courses après-midi à Frechencourt & Contay
   justification: 'Confirmé aux zooms natif et contrasté ×2 : après « a-p-r » et la boucle du « e », le crochet final remontant du « s » réduit précède le trait d''union sous la barre horizontale de l''accent grave, identique à la finale « -rès » de « très » tracée juste dessous (l. 21) et aux « après-midi » du cl. 180.'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 2
+    avant: Matinée et \fr{1}{2} après-midi, temps \inc{merveillt} beau
+    apres: Matinée et \fr{1}{2} après-midi, temps merveillt beau
+  - ligne: 3
+    avant: ciel d'1 bleu foncé. arbres detachaint branches
+    apres: ciel d'1 bleu foncé. arbres détachaient branches
+  - ligne: 7
+    avant: après-midi, à Harponville & Rubempre — \addm{Beauquesne}
+    apres: après-midi, à Harponville & Rubempré \addm{Beauquesne}
+    preuve: 'passe finale du 23 décembre : Un seul trait est tracé : il naît épais juste au-dessus et à droite du e final, puis descend et s''étire, comme les longs accents finals de cette main ; aucun tiret distinct n''est visible.'
+  - ligne: 9
+    avant: Fin journée maussade. Visité famille Denis.
+    apres: Fini journée monotone. Visité famille Denis.
+  - ligne: 17
+    avant: 10 \sl{Mardi}. matinée orage, neige fine
+    apres: 10 \sl{Mardi}. matinée encore, neige fine
+  - ligne: 20
+    avant: Courses après-midi à Frechencourt & Contay
+    apres: Courses après-midi à Fréchencourt & Contay
+    preuve: 'passe finale du 23 décembre : Un crochet épais est soudé à gauche du sommet du c, juste après le e, comme dans « déception ».'
+  - ligne: 21
+    avant: Temps très mauvais. Froid vif. Cest de
+    apres: Temps très mauvais. Froid vif. C'est de
+    preuve: 'passe finale du 23 décembre : Un trait courbe indépendant est tracé en hauteur entre le C et le e : c''est l''apostrophe.'
+  - ligne: 22
+    avant: nouveau l'hiver, helas !
+    apres: nouveau l'hiver, hélas !
+    preuve: 'passe finale du 23 décembre : Un crochet net est soudé à gauche de la hampe du l, juste après le e, alors que le l n''a pas de barre.'

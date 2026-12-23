@@ -119,3 +119,15 @@ collation_2026_12:
   avant: 'Albert, mission frse : 84 fr – —'
   apres: '\ind[2] Albert, mission frse : 84 fr – —'
   justification: 'Confirmé sur zoom HD pleine largeur [0.00 0.78 0.99 1.00] et gauche contrasté [0.00 0.80 0.45 1.00] : la l. 7 « Albert, mission frse : 84 fr – — » débute nettement en retrait à x ≈ 0,155, exactement alignée sous le « Albert » de la l. 6 à droite du trait vertical (x ≈ 0,14), laissant entièrement blanc l''espace sous « merc-18 ». Le retrait \ind[2] restitue fidèlement cet alignement.'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 4
+    avant: Quand, après dinner, les offs partis, enfin seul
+    apres: \ind Quand, après dinner, les offs partis, enfin seul
+  - ligne: 6
+    avant: '\barre{2}merc-\sl{18} Albert : cartes ples : 40c \hfill \sl{oct 16}'
+    apres: '\sl{merc-18} | Albert : cartes ples : 40c \hfill \sl{oct^{bre} 16}'
+  - ligne: 7
+    avant: '\ind[2] Albert, mission frse : 84 fr – —'
+    apres: '\ind[2] | Albert, mission frse : 84 fr – —'

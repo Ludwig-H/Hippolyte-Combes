@@ -171,3 +171,38 @@ collation_2026_12:
   avant: chambre, preoccupé
   apres: chambre, préoccupé
   justification: 'Contre-vérification de collation_2026_11 sur les zooms brut et rehaussé : un accent aigu courbe à l''encre violette, net et bien détaché, figure au-dessus du « o » (déporté d''une demi-lettre à droite du premier « e », sous un blanc complet de la l. 11, dans un mot sans « i » ni « t »), s''ajoutant à l''accent aigu final épais après « -pé ». Erreur avérée de collation_2026_11.'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: 22 \sl{Ve} – Enfin, temps splendide \hfill \sl{Sept /16}
+    apres: \sl{22 Ve} – Enfin, temps splendide \hfill \sl{Sept^{bre} /16}
+  - ligne: 6
+    avant: s/ prairie à coté horse-lines the Bedfs
+    apres: s/ prairie à côté horse-lines des Bedfs
+  - ligne: 9
+    avant: Cme tournais en face château cap
+    apres: \ind Come tournais en face château, cap
+  - ligne: 10
+    avant: Pant m'a appris que we are moving demain.
+    apres: Pant m'a appris que ns are moving demain.
+  - ligne: 11
+    avant: g^{de} deception — & mélancolie —
+    apres: g^{de} déception — & mélancolie —
+    preuve: 'passe finale du 23 décembre : Un crochet à gauche du sommet du c lui donne l''aspect d''un r ; un c ordinaire de cette main n''a pas ce trait, qui est l''accent soudé.'
+  - ligne: 13
+    avant: paquets à faire et voyage a Toul\trait
+    apres: paquets à faire et voyage à Toulse
+  - ligne: 14
+    avant: depart le 25
+    apres: départ le 25
+    preuve: 'passe finale du 23 décembre : Un court trait épais descendant vers la droite coiffe la tête du p, distinct du jambage du q de la ligne du dessus qui vient y mourir.'
+  - ligne: 15
+    avant: Nuit très sombre\trait qq stars au ciel noir.
+    apres: Nuit très sombre qq stars au ciel noir.
+  - ligne: 17
+    avant: '\ind[2] Cantine : \inc{3^{f}}'
+    apres: '\ind[2] Cantine : 3^{f} 50 —'
+  - ligne: 18
+    avant: '\ind Eggs & food : \inc{1 f 10} —'
+    apres: '\ind Eggs & food : 1^{f} 10'

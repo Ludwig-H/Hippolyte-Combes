@@ -195,3 +195,33 @@ collation_2026_12:
   avant: Oté veste & gilet
   apres: Ôté veste & gilet
   justification: 'Zooms natif et contrasté (zoom HD) : centré directement au-dessus du « O » initial (à gauche de la haste du « t »), dans l''espace blanc sous « où » (l. 10, qui porte son propre accent grave au-dessus du « u »), est nettement tracé un accent circonflexe en courte barre horizontale appuyée ; la barre du « t » (trait concave déporté à droite au-dessus du « e ») reproduit exactement le ductus de la barre du « t » de « veste » juste à droite.'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 4
+    avant: Curtis venu me prendre — Sommes allé chercher fourrage
+    apres: Curtis venu me prendre – Sommes allé chercher fourrage
+  - ligne: 5
+    avant: à St-Jans Cappel – et ds le hameau de Le \inc{Mont-Noir}
+    apres: à St-Jans-Cappel – et ds le hameau de La Manche
+  - ligne: 6
+    avant: \ind Rencontré \inc{Leroux} \inc{v.} \inc{ce} village et causé longt s/
+    apres: \ind Rencontré Leroux à ce village et causé longt sur
+  - ligne: 9
+    avant: prendre. \inc{De} 2 à 5^{H}, au plein soleil, ds 1 champ
+    apres: prendre. De 2 à 5^{H}, en plein soleil, ds 1 champ
+  - ligne: 11
+    avant: Ôté veste & gilet – allongé s/ \inc{l'herbe} \del{\ill}
+    apres: \ind ôté veste & gilet – Allongé s/ l'herbe, regardé
+  - ligne: 12
+    avant: paysage et pensé lgt à Marg^{te}. —
+    apres: paysage et pensé lg à Marg^{te}. —
+  - ligne: 19
+    avant: Payé à fermière où je loge pour 4 oeufs et
+    apres: \ind Payé à fermière où je loge pour 4 œufs et
+  - ligne: 22
+    avant: (1) maisons très basses – blancs rideaux aux
+    apres: (1) maisons très basses – beaux rideaux aux
+  - ligne: 24
+    avant: \ind eglise au clocher eff^{l}
+    apres: \ind église au clocher esp^{l}

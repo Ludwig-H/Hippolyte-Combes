@@ -129,3 +129,32 @@ collation_2026_11:
   avant: Visité ds la brasserie
   apres: Visité à la brasserie
   justification: préposition « à » avec accent grave, non « ds »
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: Lundi 16 – | Sur pied à 5^{H} \fr{1}{2} – Très bonne nuit. \hfill \sl{oct/16}
+    apres: Lundi 16 –, Sur pied à 5^{H} \fr{1}{2} – Très bonne nuit. \hfill \sl{Oct^{bre} / 16}
+  - ligne: 2
+    avant: De ma fenetre, pu contempler pleine lune – admirable !
+    apres: De ma fenêtre, pu contempler pleine lune – admirable !
+    preuve: 'passe finale du 23 décembre : Deux signes distincts : un trait à crochet au-dessus de l''intervalle e-t, qui rejoint le haut du t (l''accent), puis une barre séparée à droite (celle du t).'
+  - ligne: 5
+    avant: Colonne, convoi, partie de la colline où campé – à coté du
+    apres: Colonne, convoi, partie de la colline où campé – à côté du
+  - ligne: 8
+    avant: monté plateau dominant village & contrée environnant
+    apres: monté plateau dominant village & contrée environnante
+  - ligne: 11
+    avant: \ind Tout le long routes, très nombreuses unités en marche
+    apres: \ind Tout le long routes, très nombreuses unités en marche,
+  - ligne: 12
+    avant: convois d'A.S.C, R.F.A. etc. etc & infantry battalions !
+    apres: convois d'A.S.C, R.F.A. etc. etc & infantry battalions
+  - ligne: 13
+    avant: \ind Vers 6^{H} s. enfin atteint Warloy. Baillon. Village
+    apres: \ind Vers 6^{H} s., enfin atteint Warloy. Baillon. Village
+    preuve: 'passe finale du 23 décembre : Un point net suit le s, puis une virgule oblique distincte, à l''encre, sous la ligne avant « enfin » ; la tache brune au-dessus est étrangère au tracé.'
+  - ligne: 17
+    avant: \ind[2] Visité à la brasserie et revu amis.
+    apres: \ind[2] Visite à la brasserie et revu amis.

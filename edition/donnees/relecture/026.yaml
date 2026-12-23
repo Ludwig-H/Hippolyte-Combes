@@ -172,3 +172,48 @@ collation_2026_12:
   avant: '1 \inc{fr}. – \hfill Varia : 1 \inc{fr}'
   apres: '1 \inc{fc}. – \hfill Varia : 1 \inc{fc}'
   justification: 'CONFIRME aux zooms 2× et 3× brut et contrasté : dans les deux occurrences après « 1 » et le grand « f » bouclé à la ligne, la seconde lettre est un croissant « c » ouvert à droite (très grand et détaché après « Varia », et dans la première occurrence strictement identique au « c » de « c^{tes} » sur la même ligne), nettement distinct du « r » à jambe verticale de « 4 fr. » (l. 18), et rigoureusement identique au « 1 fc » attesté deux lignes plus loin le lendemain en 028 l. 22 (= 1 franc). Garder \inc{fc} est prudent, la note d''apparat mentionnant l''autre lecture « 1 fr. ».'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 2
+    avant: Matinée temps nuageux –
+    apres: Matinée, temps nuageux –
+  - ligne: 3
+    avant: après-midi vent eclairci ciel & brillé très
+    apres: après-midi vent éclairci ciel & brillé très
+    preuve: 'passe finale du 23 décembre : Le c porte au-dessus de sa tête une pointe avec épaulement à droite, bien plus haute que le e : accent soudé.'
+  - ligne: 5
+    avant: \ind Venu à pied à Steenwerck. Entré \add{église} pr me
+    apres: \ind Venu à pied à Steenwck. Entré \add{église} pour me
+  - ligne: 6
+    avant: reposer 1 peu & y découvert relique d St Hippte,
+    apres: reposer 1 peu & y découvert relique de S^{t} Hippte,
+  - ligne: 8
+    avant: \ind Revu Maurin & causé av lui longuement
+    apres: \ind Revu Monin & causé avec lui longuement
+  - ligne: 9
+    avant: Vers 7^{H}, Fisher venu prendre ts mes sacs
+    apres: Vers 7^{h}, Fisher venu prendre ts mes colis
+  - ligne: 10
+    avant: et les a portes sous la tente d l'office
+    apres: et les a portés sous la tente de l'office
+  - ligne: 11
+    avant: ds \inc{la} champ \trait
+    apres: ds les champs
+  - ligne: 12
+    avant: \ind Impression de melancolie au moment
+    apres: \ind Impression de mélancolie au moment
+    preuve: 'passe finale du 23 décembre : Un crochet net se trouve à gauche de la hampe du l, au-dessus du e, et rejoint la hampe.'
+  - ligne: 14
+    avant: 'Steenwerck : c^{tes} ples : 1 \inc{fc}. – \hfill Varia : 1 \inc{fc}'
+    apres: '\ind Steenwck : ctes ples : 15c. – \hfill Varia : 15c'
+  - ligne: 15
+    avant: 'Matin, reparation à 1 soulier : 40c'
+    apres: 'Matin, réparation à 1 soulier : 40c'
+    preuve: 'passe finale du 23 décembre : Un petit crochet courbe est visible à gauche de la tête du p, au-dessus du e, et s''y soude.'
+  - ligne: 17
+    avant: Donné à Mme Cliquennois, pr cooking
+    apres: \ind Donné à Mme Cliquennois, pour cooking
+  - ligne: 18
+    avant: '\inc{washing} et divers : 4 fr. —'
+    apres: '4 days et divers : 4 fr. —'

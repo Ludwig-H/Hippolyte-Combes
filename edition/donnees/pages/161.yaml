@@ -7,45 +7,45 @@ titre: Rubempré, Montigny et Fréchencourt ; clair de lune ; entretien avec le 
 transcription: |
   1^{er} \sl{Jeudi}. \hfill — \sl{Mars 1917} —
   \ind[2] Très belle journée.
-  après-midi, course, en auto : Rubempré, au château
-  puis Montigny & Frechencourt. Causé lgs av le fils
+  après-midi, course, en auto : Rubempré, au château,
+  puis Montigny & Fréchencourt. Causé lgs avec le fils
   du maire, ds ses champs ensoleillés, vers Pont Noyelles
   \ind après le thé, promenade sur route de Contay.
   Brume estompait horizons. Plateau, d'où belle
   vue panoramique. Moulins à vent. Aux
   carrefours, grands crucifix, cuivre et fer,
   et elancés.
-  Soir, diner pris, ressorti encore. Cheminé le
+  Soir, dîner pris, ressorti encore. Cheminé le
   long route de Toutencourt. Merv^{x} clair de
-  lune — illuminait paysage. Ombre des arbres
-  projetées \inc{sur} le sol. Halo lunaire. Impression
-  de calme reposant & silence absolu \trait
+  lune — illuminait paysage, ombres des arbres
+  projetées sur le sol. Halo lunaire. Impression
+  de calme reposant & silence absolu —
   \blanc{1}
-  \sl{2 Vendredi}. Matinée, brouillard. Vers milieu
+  \sl{2 Vendredi}. matinée, brouillard. Vers milieu
   Jour, soleil, mais pâle. Temps redevenu
   froid.
   \ind Matin, venus à Montigny. Très longue
   & intéressante conversation avec Dr. Dubois —
   \ind Après-midi, liberté entière.
+lecture: |
+  = Jeudi 1er mars 1917
+  Très belle journée.
+  Après-midi, course en auto : Rubempré, au château, puis Montigny et Fréchencourt. Causé longtemps avec le fils du maire, dans ses champs ensoleillés, vers Pont-Noyelles.
+  Après le thé, promenade sur la route de Contay. Brume estompait les horizons. Plateau, d'où belle vue panoramique. Moulins à vent. Aux carrefours, grands crucifix, en cuivre et en fer, élancés.
+  Soir, dîner pris, ressorti encore. Cheminé le long de la route de Toutencourt. Merveilleux clair de lune illuminait le paysage, ombres des arbres projetées sur le sol. Halo lunaire. Impression de calme reposant et de silence absolu.
+  = Vendredi 2 mars 1917
+  Matinée, brouillard. Vers le milieu du jour, soleil, mais pâle. Temps redevenu froid.
+  Matin, venus à Montigny. Très longue et intéressante conversation avec le docteur Dubois.
+  Après-midi, liberté entière.
 apparat:
-- ligne: 4
-  lemme: lgs
-  type: abreviation
-  note: longtemps
 - ligne: 12
   lemme: Merv^{x}
   type: abreviation
   note: merveilleux
 - ligne: 14
-  lemme: \inc{sur}
-  type: lecture
-  note: 'mot empâté ; lecture incertaine ; autre lecture : s/'
-- ligne: 20
-  lemme: Dr.
-  type: abreviation
-  note: docteur
+  lemme: sur
+  type: autre
+  note: mot noirci par l'encre, non rayé
 historique: |
-  Rubempré est à l'ouest d'Hérissart ; Montigny-sur-l'Hallue et Fréchencourt sont dans la vallée de l'Hallue (voir f.~78~v\textsuperscript{o}). Montigny avait logé en juillet 1916 le QG du III~Corps (OH~\mbox{1916-II}, p.~147). Les champs « vers Pont Noyelles » sont ceux de la bataille de l'Hallue, livrée le 23~décembre 1870 par l'armée du Nord de Faidherbe aux troupes de Manteuffel (Wikipedia, « Battle of Hallue »). Le « fils du maire » n'est pas nommé. Combes avait été reçu le 3~janvier par Paul Dubois, maire de Montigny (voir f.~59~v\textsuperscript{o}) ; le « Dr. Dubois » du 2~mars est sans doute un parent, peut-être ce fils. Pour la route de Contay, voir f.~79~v\textsuperscript{o}.
-sources:
-- Miles, W., Military Operations, France and Belgium, 1916, vol. II, Londres, Macmillan, 1938, p. 147.
-- Wikipedia, « Battle of Hallue », consulté le 18 oct. 2026.
+  Rubempré est à l'ouest d'Hérissart ; Montigny et Fréchencourt sont dans la vallée de l'Hallue, une petite rivière. Le 3~janvier, sur la route d'Amiens, Hippolyte s'était arrêté à Montigny chez le docteur Paul Dubois, le maire du village, pour une conversation déjà « fort intéressante » (voir f.~59~v\textsuperscript{o}). Le « fils du maire » rencontré la veille est peut-être le sien ; le carnet ne le dit pas.
+sources: []

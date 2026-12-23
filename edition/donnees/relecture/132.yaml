@@ -263,3 +263,38 @@ collation_2026_12:
   avant: à midi, enfin,
   apres: a midi, enfin,
   justification: 'Zoom 2× brut et contrasté [0.00, 0.85, 0.34, 0.98] : le papier au-dessus de « a » et de « m » (zone d''accent déporté) est 100 % vierge, en contraste total avec le fort accent grave courbe de « à Ste-Marie » plus loin sur la même ligne. Accent grave ajouté à tort par collation_2026_11.'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: \sl{Sam. 27} \hfill \sl{Janv. /17}
+    apres: \sl{Sam. 27} \hfill \sl{Janv. '17}
+  - ligne: 3
+    avant: '\ind Gare d Orsay : 10c. \hfill Cartes ples : 10c'
+    apres: '\ind Gare d''Orsay : 10c. . . . \hfill Cartes ples : 10c'
+    preuve: 'passe finale du 23 décembre : Après le point de « 10c. », trois autres marques d''encre violette s''alignent à la même hauteur jusqu''à « Cartes » (la première plus grosse et irrégulière) ; ce ne sont pas des fibres du papier.'
+  - ligne: 5
+    avant: '\ind Fiacre \inc{taxametre} : 1^{f}45 + 30c = 1 75c'
+    apres: '\ind Fiacre taxamètre : 1^{f}45 + 30c = 1^{f}75c'
+  - ligne: 6
+    avant: '\ind Métro : 15, 15c \hfill Diner : 1^{f}95 + 10c'
+    apres: '\ind Métro : 15, 15c. \hfill Diner : 1^{f}75 + 10c'
+  - ligne: 8
+    avant: 'Magasins Hotel de Ville : 1 brosse à cheveux : 3^{f}95'
+    apres: 'Magasins Hotel de Ville : 1 brosse à cheveux : 3^{f}25'
+  - ligne: 9
+    avant: '\ind Brosse à souliers : 65c. — Peigne fin : \inc{25}c'
+    apres: '\ind Brosse à souliers : 65c. — Peigne fin : 25c'
+  - ligne: 10
+    avant: '\ind Peigne ord^{re} : 95c. — Cirage noir : 50c'
+    apres: '\ind Peigne ord^{re} : \sur{45}{50}c. — Cirage noir : 50c'
+  - ligne: 13
+    avant: En approchant de Toulouse, souvrs jeunesse
+    apres: En approchant de Toulouse, souvirs jeunesse
+  - ligne: 15
+    avant: sœurs, m attendant, cme autrefois, gare
+    apres: sœur, m'attendant, cme autrefois, gare
+  - ligne: 16
+    avant: Vers 8^{H}15, arrivée
+    apres: Vers 8^{H}15, arrivé
+    preuve: 'passe finale du 23 décembre : Après le v en deux traits il n''y a qu''un seul e, à délié final, puis l''accent rejeté à droite ; le tracé est le même que celui d''« arrivé » aux clichés 54 et 131.'

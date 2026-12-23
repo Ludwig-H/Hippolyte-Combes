@@ -3,57 +3,57 @@ fichier: 20251126_103003.jpg
 date: Dimanche 24 septembre 1916
 mois: Septembre 1916
 lieux: Forceville et Acheux-en-Amiénois (Somme)
-titre: Hutte achevée ; fourrage vert à Forceville ; musique militaire à Acheux
+titre: Hutte achevée ; fourrage vert à Forceville ; sacs prêts ; musique militaire à Acheux
 transcription: |
-  \sl{Dim. 24} Levé 7^{H} \fr{1}{2} \hfill \sl{Sept 16}
-  Après 8^{H}, épais brouillard. A 11^{H} seulemt,
+  \sl{Dim. 24} Levé 7^{H} \fr{1}{2} \hfill \sl{Sept^{bre} 16}
+  Après 8^{H}, épais brouillard. A 11^{H} seule^{t},
   soleil l'a dissipé –
   Brume & temps splendide
   Achevé de construire ma hutte, derrière
-  haie d'aubépine Plus spacieuse et haute
+  haie d'aubépine Plus spacieuse & + haute
   \blanc{1}
   Ds la matinée, dû venir à pied à
   Forceville, for green forage. Parcouru
-  village .
+  village –
   Après-midi, chaleur intense –
-  Lunch pris (cap \inc{Newton} invité), me suis
-  retiré sous ma tente et fait ts mes \ill \inc{bagages}
-  en 2 h., tout était prêt
+  Lunch pris (cap \inc{Hewson} invité), me suis
+  retiré sous ma tente et fait ts mes sacs lentemt
+  En 2 h., tout était prêt
   \ind Après le tea, venu me promener à
-  Acheux. Musique mil^{re}, jouait \inc{sur} la
-  place, à g. de l'eglise et devant entrée du
-  Château
+  Acheux. Musique mil^{re}, jouait sur la
+  place, à g. de l'église et devant entrée du
+  Château.
   \ind Rentré au camp à nuit tombante
-  Mieux dormi ds ma hutte \trait
-  Magnifique nuit etoilee —
+  Mieux dormi ds ma hutte
+  Magnifique nuit étoilee —
   Canon, grondé tout le long du front
+lecture: |
+  = Dimanche 24 septembre 1916
+  Levé à 7 heures et demie. Après 8 heures, épais brouillard. À 11 heures seulement, le soleil l'a dissipé. Brume et temps splendide.
+  Achevé de construire ma hutte, derrière une haie d'aubépine. Plus spacieuse et plus haute.
+  Dans la matinée, dû venir à pied à Forceville, pour du fourrage vert. Parcouru le village.
+  Après-midi, chaleur intense. Le déjeuner pris (capitaine Hewson (?) invité), me suis retiré sous ma tente et fait tous mes sacs, lentement : en 2 heures, tout était prêt.
+  Après le thé, venu me promener à Acheux. Une musique militaire jouait sur la place, à gauche de l'église et devant l'entrée du château.
+  Rentré au camp à la nuit tombante. Mieux dormi dans ma hutte. Magnifique nuit étoilée. Le canon a grondé tout le long du front.
 apparat:
-- ligne: 2
-  lemme: seulemt
-  type: abreviation
-  note: seulement
+- ligne: 8
+  lemme: for green forage
+  type: emprunt
+  note: pour du fourrage vert
 - ligne: 11
-  lemme: \inc{Newton}
+  lemme: \inc{Hewson}
   type: lecture
-  note: 'lecture incertaine ; autre lecture : Newson'
+  note: 'nom tracé vite ; autre lecture : Newton'
 - ligne: 12
-  lemme: \ill \inc{bagages}
+  lemme: lentemt
   type: lecture
-  note: mot illisible, puis « bagages » incertain
-- ligne: 13
-  lemme: h.
-  type: abreviation
-  note: heures
+  note: 'lentement ; autre lecture : lestement'
 - ligne: 15
   lemme: mil^{re}
   type: abreviation
   note: militaire
-- ligne: 15
-  lemme: \inc{sur}
-  type: lecture
-  note: 'lecture incertaine ; autre lecture : au'
 historique: |
-  La hutte est au bivouac du tournant de la route de Forceville (voir f.~24~v\textsuperscript{o}). Le 23, la Reserve Army a ouvert la préparation d'artillerie contre la crête de Thiepval (230 pièces lourdes, 570 de campagne) ; le 24 à 7~h, « \textit{in a heavy autumn mist} », la Fourth Army bombarde Morval et Lesbœufs. Le canon annonce son attaque du 25 et celle de Thiepval, le 26, par la 18\textsuperscript{th} Division (OH~\mbox{1916-II}, p.~372, 393--394). Le QG de la 18\textsuperscript{th} Division reste à Acheux jusqu'au 25 (Nichols 1922, p.~79) ; la Mission française a son bureau dans le parc du château (voir f.~22~r\textsuperscript{o}). Le « cap Newton », de lecture incertaine, n'est pas identifié. Les bagages sont ceux de la permission qui commence le lendemain (voir f.~25~v\textsuperscript{o}).
+  Hippolyte campe près d'Acheux, au tournant de la route de Forceville (voir f.~24~v\textsuperscript{o}). Sa permission commence le lendemain (voir f.~25~v\textsuperscript{o}). Le nom de l'invité se lit mal : c'est peut-être le capitaine Hewson, qui commande une autre compagnie de ravitaillement de la division (Nichols 1922, p.~108). Le canon prépare les attaques britanniques des 25 et 26~septembre ; le 26, la division d'Hippolyte attaquera Thiepval (OH~\mbox{1916-II}, p.~372, 393--394).
 sources:
 - Miles, W., Military Operations, France and Belgium, 1916, vol. II, Londres, Macmillan, 1938, p. 372, 393-394.
-- Nichols, G. H. F., The 18th Division in the Great War, Édimbourg et Londres, Blackwood, 1922, p. 79.
+- Nichols, G. H. F., The 18th Division in the Great War, Édimbourg et Londres, Blackwood, 1922, p. 108.

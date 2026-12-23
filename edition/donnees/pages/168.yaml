@@ -3,7 +3,7 @@ fichier: 20251126_111309.jpg
 date: Mardi 13 – jeudi 15 mars 1917
 mois: Mars 1917
 lieux: Hérissart, Mesnil-Martinsart, Puchevillers, Acheux-en-Amiénois et Beaucourt (Somme)
-titre: Seul à Hérissart ; visite aux instituteurs Flutre ; office et mess au billet 216
+titre: Seul à Hérissart ; visite aux Flutre ; bureau et mess au billet 216
 transcription: |
   \sl{Mardi 13 –} \hfill – \sl{Mars 1917} –
   \ind Température douce. Tout le
@@ -12,41 +12,55 @@ transcription: |
   en pleine fange \trait
   \ind Mon l^{t}, dû se rendre à Martinsart. Resté seul à
   Hérissart. Liberté entière. –
-  \ind Après tea, visite à M. & M^{me} Flutre, instituteurs,
-  au Mesnil, \inc{Avait} le fils, eleve de Norm^{le} Sup^{re}
+  \ind Après tea, visite à M. & Mme Flutre, instituteurs,
+  au Mesnil, dont le fils, élève de Norm^{le} Sup^{re}
   \sl{Mercredi 14.} —
   \ind[2] Matinée, pluie fine persistante.
-  Rues & routes detrempées, boue épaisse.
+  Rues & routes, détrempées, boue épaisse.
   Déménagé office et mess au billet 216,
-  rue , tout en face de ma maison
+  rue \hfill , tout en face de \sur{ma}{la} maison
   où j'ai ma chambre Ns sommes 1000 fois
   mieux dans notre nouvelle installation.
   \ind Après-midi, course à Puchevillers ; allé
   de ferme en ferme, à propos de paille
   \ind Fin jour, soleil brillé un peu et dissipé
   nuages \trait
-  – \sl{Jeudi 15}. – Froid piquant matin & fin journée
+  – \sl{Jeudi 15}. – Froid piquant matin & fin journée.
   \fr{1}{2} jour, soleil brillé 1 peu, mais vent glacial.
   \ind Matin & après-midi, courses à Acheux,
   & Beaucourt etc. etc. A acheux Wood,
-  pataugé boue epaisse.
+  pataugé boue épaisse.
+lecture: |
+  = Mardi 13 mars 1917
+  Température douce. Tout le jour, ciel nuageux. Soleil brillé très peu. Routes horriblement boueuses. On patauge en pleine fange.
+  Mon lieutenant, dû se rendre à Martinsart. Resté seul à Hérissart. Liberté entière.
+  Après le thé, visite à M. et Mme Flutre, instituteurs au Mesnil, dont le fils [est] élève de Normale supérieure.
+  = Mercredi 14 mars 1917
+  Matinée, pluie fine persistante. Rues et routes détrempées, boue épaisse. Déménagé bureau et mess au billet 216, rue [nom laissé en blanc], tout en face de la maison où j'ai ma chambre. Nous sommes mille fois mieux dans notre nouvelle installation.
+  Après-midi, course à Puchevillers ; allé de ferme en ferme, à propos de paille.
+  Fin du jour, soleil brillé un peu et dissipé les nuages.
+  = Jeudi 15 mars 1917
+  Froid piquant matin et fin de journée. À la mi-journée, soleil brillé un peu, mais vent glacial.
+  Matin et après-midi, courses à Acheux et Beaucourt, etc. Au bois d'Acheux, pataugé dans une boue épaisse.
 apparat:
-- ligne: 9
-  lemme: \inc{Avait}
-  type: lecture
-  note: 'lecture incertaine ; autre lecture : Ayant'
 - ligne: 9
   lemme: Norm^{le} Sup^{re}
   type: abreviation
   note: (École) normale supérieure
+- ligne: 14
+  lemme: rue
+  type: autre
+  note: nom de la rue laissé en blanc
+- ligne: 14
+  lemme: \sur{ma}{la}
+  type: surcharge
+  note: « la » écrit sur « ma »
 - ligne: 24
   lemme: acheux Wood
   type: emprunt
   note: bois d'Acheux
 historique: |
-  Le lieutenant, sans doute l'officier australien arrivé le 6~mars (voir f.~81~v\textsuperscript{o}), se rend à Martinsart, hameau de Mesnil-Martinsart à 4~km au nord d'Albert, proche du front jusqu'en septembre 1916 (CWGC ; voir f.~75~r\textsuperscript{o}). Les Flutre étaient instituteurs au Mesnil. Leur fils est très probablement Louis-Fernand Flutre, né au Mesnil en 1892, ancien élève de l'École normale supérieure, professeur à Lyon, auteur du \textit{Parler picard de Mesnil-Martinsart} (1955) (Wikidata Q559663 ; BnF). Le billet~216 est un logement numéroté du cantonnement (Fernand-Laurent 1917, p.~227) ; Combes loge depuis le 11 au billet~220 (voir f.~83~r\textsuperscript{o}). Après la mi-mars, gel, dégel et trafic ont « presque ruiné » les routes (OH~\mbox{1917-I}, p.~151).
+  Le lieutenant est sans doute l'officier australien arrivé le 6~mars (voir f.~81~v\textsuperscript{o}). Martinsart, dont le Mesnil est le village voisin, était proche du front jusqu'en septembre 1916 (CWGC). Le fils des Flutre est très probablement Louis-Fernand Flutre, né au Mesnil en 1892, ancien élève de l'École normale supérieure, plus tard professeur à Lyon et auteur du \textit{Parler picard de Mesnil-Martinsart} (Wikidata ; BnF). Hippolyte a sa chambre au billet~220 depuis le 11 (voir f.~83~r\textsuperscript{o}). Le bureau et le mess quittent sans doute le n\textsuperscript{o}~104 et sa « mauvaise installation » (voir f.~74~r\textsuperscript{o}).
 sources:
-- Commonwealth War Graves Commission, notice « Martinsart British Cemetery » (cwgc.org).
+- CWGC, notice « Martinsart British Cemetery » (cwgc.org).
 - Wikidata, Q559663 (Louis-Fernand Flutre) ; BnF, notice de Flutre, L.-F., Le Parler picard de Mesnil-Martinsart (Somme), Genève, Droz / Lille, Giard, 1955.
-- Fernand-Laurent, Chez nos alliés britanniques. Notes et souvenirs d'un interprète, Paris, Boivin, 1917, p. 227.
-- Falls, C., Military Operations, France and Belgium, 1917, vol. I, Londres, Macmillan, 1940, p. 151.

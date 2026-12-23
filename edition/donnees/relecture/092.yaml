@@ -183,3 +183,19 @@ collation_2026_12:
   avant: gelées d'automne. Routes, affr^{t} boueuses
   apres: gelées d'automnes. Routes, affr^{t} boueuses
   justification: 'Zoom natif ×4 et contrasté : après « a-u-t-o-m-n » et la grande boucle ouverte du « e », un jambage final appuyé et distinct plonge sous la ligne avant le point détaché, identique au « -s » final plongeant de « gelées » en tête de même ligne (l''accent aigu de « gelées » étant bien visible au contact du jambage du « f » de « feuillages » l. 17). La normalisation au singulier de collation_2026_11 était erronée.'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: \sl{Sam. 4.} \hfill \sl{Nov^{b} /16}
+    apres: \sl{Sam. 4.} \hfill \sl{Nov^{bre} /16}
+  - ligne: 4
+    avant: Routes entt boueuses Region plate
+    apres: Routes extt boueuses Région plate
+  - ligne: 5
+    avant: Terres devastees. Partout des tentes, des huttes,
+    apres: Terres denudees. Partout des tentes, des huttes,
+  - ligne: 12
+    avant: connu à Bethune.
+    apres: connu à Béthune.
+    preuve: 'passe finale du 23 décembre : Un trait courbe presque vertical descend à gauche du t, au-dessus de l''e, et se soude à l''extrémité de la barre commune à t et h : une simple barre n''aurait pas cette branche montante.'

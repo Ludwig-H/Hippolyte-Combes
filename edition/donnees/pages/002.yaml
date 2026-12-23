@@ -2,66 +2,70 @@ cliche: 2
 fichier: 20251126_092932.jpg
 date: Mardi 25 juillet 1916
 mois: Juillet 1916
-lieux: Lynde et Sercus ? (Nord)
-titre: Rassemblement à Sercus (?) ; arrivée de 36~officiers des Royal Fusiliers
+lieux: Lynde et Sercus (Nord)
+titre: Ciel de Flandre ; ravitaillement à Sercus ; arrivée de trente-six officiers
 transcription: |
   \sl{25 Ma.} \hfill \sl{Juillet 1916}
-  \ind[3] Levé \inc{dès} 8^{H} m \hfill Bien repose
+  \ind[3] Levé dès 8^{H} m \hfill Bien repose
   Toute nuit, pensé tres vivement à Margte \trait
   \ind Toujours même ciel gris et bas : ciel de
   Flandre Beaux arbres élancés aux branches
   retombantes entourent pâturages ou champs
-  d'avoine et de blé – Epis très hauts & serrés
-  Melancolie éparse à travers atmosphère
-  Matin, venu à pied, avec fantastique
-  lieut^{t} Curtis au village de \inc{Sercus}, où notre
-  rassemblement se fait devant cimetière qui
-  entoure eglise très curieuse \trait
-  \ind Apres-midi, bien reposé chambre – quand
+  d'avoine et de blé – Épis très hauts & \inc{ondoyants}
+  Mélancolie éparse à travers atmosphère
+  Matin, venu à pied, avec fantasque
+  lieut^{t} Curtis au village de Sercus, où notre
+  ravitaillement se fait devant cimetière qui
+  entoure église très curieuse \trait
+  \ind Après-midi, bien reposé chambre – quand
   terminé déménagement sur le derrière à
-  cause de l'arrivée 36 off. du R. Fus^{rs} –
-  \ind Visité longuement église village : remarqu\inc{é}
+  cause de l'arrivée 36 off. des R. Fus^{rs} –
+  \ind Visité longuement église village : remarqué
   2 rangs de statues (en plâtre, en bois) sous les
   orgues
-  \ind[2] Vers 7^{H} \fr{1}{2} s., visite des dames du chateau
+  \ind[2] Vers 7^{H} \fr{1}{2} s., visite des dames du château
   et les ai conduites au mess de mes off.
   \filet
-  A Mme \inc{Backer}, pour repas d'hier & 4 oeufs : 1 \inc{f 75}
-  Varia : 75 c
+  A Mme Backer, pour repas d'hier & 4 œufs : 1^{f} 50
+  Varia : 15 c
+lecture: |
+  = Mardi 25 juillet 1916
+  Levé dès 8 heures du matin. Bien reposé. Toute la nuit, pensé très vivement à Marguerite.
+  Toujours même ciel gris et bas : ciel de Flandre. Beaux arbres élancés, aux branches retombantes, entourent pâturages ou champs d'avoine et de blé. Épis très hauts et ondoyants (?). Mélancolie éparse à travers l'atmosphère.
+  Matin, venu à pied, avec le fantasque lieutenant Curtis, au village de Sercus, où notre ravitaillement se fait devant le cimetière qui entoure une église très curieuse.
+  Après-midi, bien reposé dans ma chambre, quand terminé le déménagement sur le derrière, à cause de l'arrivée de 36 officiers des Royal Fusiliers.
+  Visité longuement l'église du village : remarqué 2 rangs de statues (en plâtre, en bois) sous les orgues.
+  Vers 7 heures et demie du soir, visite des dames du château, et les ai conduites au mess de mes officiers.
+  $ À Mme Backer, pour le repas d'hier et 4 œufs : 1,50 F. Divers : 15 c.
 apparat:
-- ligne: 2
-  lemme: \inc{dès}
+- ligne: 5
+  lemme: élancés
+  type: autre
+  note: mot noirci par l'encre, non rayé
+- ligne: 7
+  lemme: \inc{ondoyants}
   type: lecture
-  note: 'lecture incertaine ; autre lecture : des'
-- ligne: 10
-  lemme: \inc{Sercus}
-  type: lecture
-  note: lecture incertaine, r et c cachés par le f de la l.~9
+  note: 'mot noirci et tassé au bord, très incertain ; autres lectures : serrés, nuages'
+- ligne: 14
+  lemme: sur le derrière
+  type: autre
+  note: à l'arrière de la maison
 - ligne: 15
   lemme: R. Fus^{rs}
   type: abreviation
   note: Royal Fusiliers (régiment d'infanterie britannique)
-- ligne: 16
-  lemme: remarqu\inc{é}
-  type: lecture
-  note: fin du mot coupée au bord ; -é restitué
 - ligne: 19
   lemme: s.,
   type: abreviation
   note: soir
-- ligne: 21
-  lemme: \inc{Backer}
-  type: lecture
-  note: 'lecture incertaine ; autres lectures : Becker, Dacker'
-- ligne: 21
-  lemme: 1 \inc{f 75}
-  type: compte
-  note: montant coupé au bord ; 1,75~F probable
+- ligne: 22
+  lemme: Varia
+  type: autre
+  note: 'mot latin : dépenses diverses'
 historique: |
-  « Margte » est Marguerite Calmels (Millau, 1892--1974), fille du docteur Gabriel Calmels (acte de naissance ; INSEE) ; Hippolyte Combes l'épouse à Millau le 25~octobre 1917 (menu du mariage). Il loge sans doute à Lynde (voir f.~2~v\textsuperscript{o}), à 2,7~km de Sercus. L'« église très curieuse » serait Saint-Érasme de Sercus, église-halle du XVI\textsuperscript{e}~s. (Mérimée PA00107816). Les statues sont sans doute celles du jubé du XV\textsuperscript{e}~s. de Saint-Vaast de Lynde, placé en 1695 au fond de la nef (Palissy PM59000995). Les 36~officiers sont très probablement ceux du 11\textsuperscript{th} Royal Fusiliers, 54\textsuperscript{th} Brigade (Nichols 1922, p.~109). Jusqu'à son admission au mess (voir f.~21~v\textsuperscript{o}), il paie ses repas à ses logeuses.
+  Hippolyte est l'interprète d'une compagnie britannique qui porte les vivres à la troupe ; le lieutenant Curtis en est un officier. « Margte » est Marguerite Calmels, sa fiancée, qu'il épousera à Millau le 25~octobre 1917 (acte de naissance ; menu du mariage). Il loge sans doute à Lynde (voir f.~2~v\textsuperscript{o}), tout près de Sercus, dont l'église, Saint-Érasme, est du XVI\textsuperscript{e}~siècle (base Mérimée) ; les statues sont sans doute celles de l'église de Lynde (base Palissy). Jusqu'à son admission au \textit{mess}, la table des officiers (voir f.~21~v\textsuperscript{o}), il paie ses repas aux habitants, ici à M\textsuperscript{me}~Backer.
 sources:
-- Acte de naissance de Marie Marguerite Calmels, Millau, 16 avril 1892 (archives familiales) ; fichier INSEE des personnes décédées (via matchID), décès du 19 mars 1974 à Millau.
-- Menu manuscrit du repas de mariage Combes-Calmels, « 25 octobre 1917 » (archives familiales).
+- Acte de naissance de Marie Marguerite Calmels, Millau, n° 137, 16 avril 1892 (archives familiales).
+- Menu des noces de Marguerite Calmels et d'Hippolyte Combes, Millau, 25 octobre 1917 (archives familiales).
 - Ministère de la Culture, base Mérimée, notice PA00107816 (église Saint-Érasme, Sercus).
 - Ministère de la Culture, base Palissy, notice PM59000995 (jubé, église Saint-Vaast, Lynde).
-- Nichols, G. H. F., The 18th Division in the Great War, Édimbourg-Londres, Blackwood, 1922, p. 109.

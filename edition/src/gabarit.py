@@ -128,6 +128,8 @@ def _note(e: dict) -> str:
     note = "" if note is None else str(note)
     t = e.get("type", "")
     lemme = re.sub(r"\s*\\hfill\s*", " … ", lemme)  # un blanc de la ligne ne s'imprime pas dans le lemme
+    if t == "ajout":
+        lemme = re.sub(r"\\addm?\{((?:[^{}]|\{[^{}]*\})*)\}", r"\1", lemme)  # le mot ajouté, sans ses signes
     lem = rendre(lemme) if lemme else ""
     if t == "emprunt":
         corps = r"\textit{%s} " % _langue(note) + _angl(editorial(_sans_langue(note, lemme))) if note else ""
@@ -153,6 +155,10 @@ def _angl(s: str) -> str:
     lecture proposée reste sur la ligne de « lecture : »."""
     s = re.sub(r"(lectures? :) ", r"\1~", s)
     return re.sub(r"(?<![\\\w{])angl\.", r"\\textit{angl.}", s)
+
+
+# une note de l'éditeur qui dit déjà la rature, l'ajout ou la surcharge remplace la mention automatique
+REDITES = {"ajout": r"ajouté|écrit (?:au-des|sous|en marge)", "rature": r"rayé|biffé", "surcharge": r"écrit\b.* sur |récrit|surcharge"}
 
 
 def colonne_apparat(apparat: list[dict], positions: dict[int, float], notes_auto: dict[int, list],
@@ -192,11 +198,14 @@ def colonne_apparat(apparat: list[dict], positions: dict[int, float], notes_auto
                 # si une note manuelle de même type englobe le lemme automatique (ex. 0\sur{5}{8}0 pour auto '8'), fusionner
                 cl_auto = cle(lemme)
                 for cand in par_ligne_man.get(n, []):
-                    if cand.get("type") == t and cl_auto and cl_auto in cle(cand.get("lemme", "")):
+                    dit = re.search(REDITES.get(t, r"(?!)"), str(cand.get("note", "")))
+                    if (cand.get("type") == t or dit) and cl_auto and cl_auto in cle(cand.get("lemme", "")):
                         cible = [cand]
                         break
             if cible:
                 e = fusion.setdefault(id(cible[0]), dict(cible[0]))
+                if re.search(REDITES.get(t, r"(?!)"), str(e.get("note", ""))):
+                    continue  # la note de l'éditeur dit déjà, plus précisément, la même chose
                 if cle(note) not in cle(e.get("note", "")):
                     if e.get("type") in ("abreviation", "emprunt"):
                         e["note"] = f'{e.get("note", "")} ; {note}'

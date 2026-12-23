@@ -181,3 +181,51 @@ collation_2026_12:
   avant: enfin auto
   apres: enfin, auto
   justification: 'Zoom natif ×3 et contrasté sur les l. 12–13 : entre « enfin » et « auto », un trait vertical effilé vers le bas, posé au niveau de la ligne de base (même hauteur que le pied de « \fr{1}{2} » et même tracé que les virgules de « Pant, » l. 5, « bureau, » l. 6, « ecrit, » l. 7), est nettement séparé par un espace blanc de la barre horizontale complète du « 5 » de la l. 13 au-dessous ; le point du « i » d''« enfin » étant déjà posé en fin de mot, il s''agit indubitablement d''une virgule.'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 2
+    avant: ts paquets termines.
+    apres: ts paquets terminés.
+  - ligne: 3
+    avant: Monté au mess-hut. Là, au breakfast, a
+    apres: porté au mess-hut. Là, au breakfast, eu
+  - ligne: 6
+    avant: au bureau, \inc{Lépin} et surtout Serpin, m'ont
+    apres: au bureau, Pigné et surtout Sapin, m'ont
+  - ligne: 7
+    avant: conseillé demander ordre ecrit, après \inc{avoir} vu Lt Pizzi
+    apres: conseillé demander ordre écrit, après avoir vu L^{t} Pozzi
+  - ligne: 8
+    avant: \ind allé trouver ds sa chambre L^{t} \inc{Pizzi}. —
+    apres: \ind allé trouver ds sa chambre L^{t} Pozzi. –
+  - ligne: 10
+    avant: tempêté. \inc{Col.} Grose, signe ordre daccompagner
+    apres: tempêté. Col^{l} Grose, signé ordre d'accompagner
+  - ligne: 11
+    avant: Lt Curtis. à Acheux \trait
+    apres: Lt Curtis, à Acheux \trait
+    preuve: 'passe finale du 23 décembre : Le signe est un petit trait oblique allongé descendant sous la ligne, comme les virgules voisines, alors que les points de la page sont ronds ou plats.'
+  - ligne: 12
+    avant: \ind a 9^{H} \fr{1}{2} enfin, auto venue me prendre
+    apres: \ind a 9^{H} \fr{1}{2}, enfin, auto venue me prendre
+  - ligne: 13
+    avant: à mon billet 5 & ts mes bagages. Les
+    apres: à mon billet 5 et ts mes bagages. Je s
+  - ligne: 14
+    avant: juché au kit de Lt. Curtis.
+    apres: juché sur kit de R.V. Curtis.
+  - ligne: 15
+    avant: \ind Pluie battante. Routes affreuse \trait
+    apres: \ind Pluie battante. Routes affreuses \trait
+  - ligne: 17
+    avant: Vu Town-Major. Recherché billets & messroom
+    apres: Vu Town-Major. Recherché billets et mess-room
+  - ligne: 19
+    avant: Rues ville etat lamentable. ornières.
+    apres: Rues ville état lamentable. ornières.
+    preuve: 'passe finale du 23 décembre : Un crochet courbe est soudé à gauche du sommet du premier t, distinct de la barre qui part à droite.'
+  - ligne: 20
+    avant: Tout l'apres-midi, perdu temps —
+    apres: Tout l'après-midi, perdu temps —
+    preuve: 'passe finale du 23 décembre : Un crochet courbe croise la tête du s final et ressort à droite : accent soudé au s.'

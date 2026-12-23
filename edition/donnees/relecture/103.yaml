@@ -296,3 +296,65 @@ collation_2026_12:
   avant: \droite (magnif^{t} étoilée
   apres: \droite (magnif^{t} etoilée
   justification: 'Zooms HD natif et contrasté (zoom HD, zoom HD) et comparaison recto-verso : (1) le premier « e » est indubitablement sans accent (espace vierge au-dessus de « e-t-o », seul le point du « i » apparaît au-dessus de « i ») → suppression du premier accent confirmée ; (2) en revanche, le petit trait d''encre noire « ( » au bord droit (x ≈ 0,94, bien au verso et non en transparence) est court (demi-hauteur de ligne), haut perché au-dessus de la ligne de base d''« etoilée », et présente une courbure CONVEXE À GAUCHE / CONCAVE À DROITE (« ( »), exactement inverse de toutes les parenthèses fermantes « ) » hautes et convexes à droite de Combes (cf. « derrière) » 102 l. 12, « (vent) » 104 l. 19 zoom HD, « (Boches) » 107 l. 5 zoom HD ; en outre Combes laisse des parenthèses non refermées sur 33 pages). Situé à ~1,5 lettre en haut à droite du « é » final, ce petit arc « ( » correspond de très près aux accents aigus finaux courbes déportés à droite de Combes (cf. « Gelé » 106 l. 2, « brillé » 106 l. 21, « Dévalé » 150 l. 17). La suppression du second accent et l''ajout de « ) » ne sont donc pas prouvés ; seule la forme « etoilée » est certaine.'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: \sl{Sam. 25} \hfill \sl{Nov /16 –}
+    apres: \sl{Sam. 25} \hfill \sl{Nov^{b} /16 –}
+  - ligne: 3
+    avant: Terrains detrempés, vrais bourbiers. Routes &
+    apres: Terrains détrempés, vrais bourbiers. Routes &
+    preuve: 'passe finale du 23 décembre : Un crochet descendant naît entre le e et la haste du t, plus haut que la barre, et s''y raccorde avec un changement net de direction : accent soudé à la barre.'
+  - ligne: 4
+    avant: rues, ornières profondes où l'on enfonce j-à
+    apres: rues, ornières profondes où l'on enfonce j-\inc{aux}
+  - ligne: 5
+    avant: \fr{1}{2} jambe. C'est desesperant
+    apres: \fr{1}{2} jambe. C'est désespérant
+    preuve: 'passe finale du 23 décembre : Deux crochets nets sont tracés, l''un soudé à la tête du premier s, l''autre à gauche de la tête du r, chacun juste après un e.'
+  - ligne: 8
+    avant: lit du clerk. Lis ou rumine. Triste vie
+    apres: lit du clerk. Lis ou rumine. Triste vie –
+    preuve: 'passe finale du 23 décembre : Un petit trait d''encre détaché, légèrement montant, est posé après « vie » au niveau de la ligne, sans lien avec la ligne 9 ; il est court et pâle mais bien tracé.'
+  - ligne: 10
+    avant: du coté sucrerie et F^{me} Royer \add{\inc{fille}}. Plusrs tués et blessés.
+    apres: du côté sucrerie et Forceville Road. Plusrs tués et blessés.
+  - ligne: 11
+    avant: \ind Sejour ds ma chambre, impossible, à
+    apres: \ind Séjour ds ma chambre, impossible, à
+    preuve: 'passe finale du 23 décembre : Un crochet courbe est soudé à la tête du j juste après le e, et le point du j est tracé séparément plus à droite.'
+  - ligne: 12
+    avant: cause froid et surtout bruits enervants de la rue
+    apres: cause froid et surtout bruits énervants de la rue
+    preuve: 'passe finale du 23 décembre : Un crochet courbe s''élève au-dessus de la tête du premier n et s''y soude à gauche, bien plus haut que les autres n du mot.'
+  - ligne: 14
+    avant: \ind[2] \inc{Durant} la nuit et matinée entiere,
+    apres: \ind[2] Durant la nuit et matinée entière,
+    preuve: 'passe finale du 23 décembre : Un trait épais et oblique, descendant vers la droite, est posé en surcharge sur la tête et la sortie du e final, trop lourd pour un simple délié : accent grave glissé (il pourrait à la rigueur être un'
+  - ligne: 16
+    avant: Rues & routes lavées, \fr{1}{2} des chaussees
+    apres: Rues & routes lavées, \fr{1}{2} des chaussées
+    preuve: 'passe finale du 23 décembre : Après les deux e, un trait courbe haut, dépassant nettement les lettres, se soude à la finale s, là où tombe aussi l''accent de « lavées » sur la même ligne.'
+  - ligne: 17
+    avant: Cotés \inc{\fr{1}{2}}, profondes couches de boue
+    apres: Côtés, profondes couches de boue
+  - ligne: 18
+    avant: \ind Après-midi, pluie cesse peu à peu \trait
+    apres: \ind Après-midi, pluie cesse peu à peu
+  - ligne: 19
+    avant: et fin journée, sans ondee \trait
+    apres: et fin journée, sans ondée
+  - ligne: 20
+    avant: \ind Lt Walsh & son interpte, M. \inc{Deloney}, venus
+    apres: \ind Lt Walsh & son interpte, M. \inc{Delovecque}, venus
+  - ligne: 21
+    avant: a Ach thé ds notre cabane. Les ai
+    apres: à Acheux thé ds notre auto. Les ai
+  - ligne: 22
+    avant: raccompagnés a Herissart. Ainsi pu causer
+    apres: raccompagnés a Hérissart. Bien pu causer
+    preuve: 'passe finale du 23 décembre : Rien n''est tracé au-dessus ni à droite du a, le papier est nu ; la tache la plus proche appartient à l''attaque de « ds » à la ligne 21.'
+  - ligne: 23
+    avant: longt en fr\inc{ç} \trait \hfill Nuit très belle
+    apres: longt av \inc{M} \inc{D} – \hfill Nuit très belle,

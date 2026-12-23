@@ -97,3 +97,12 @@ noms:
     ligne: 16
     identite: Prouville (Somme), près de Bernaville
 source: contrôle
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: \sl{Jeudi 12} \hfill \sl{Oct^{b} /16}
+    apres: \sl{Jeudi 12} \hfill \sl{Oct^{bre} /16}
+  - ligne: 16
+    avant: Prouville, distant de 4 \inc{kils}..
+    apres: Prouville, distant de    kils . .

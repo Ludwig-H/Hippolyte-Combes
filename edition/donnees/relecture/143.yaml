@@ -220,3 +220,40 @@ collation_2026_12:
   avant: Enfin, installé compartiment 2^{e} Cl.
   apres: Enfin, installé compartiment 2 Cl.
   justification: 'Zooms natif et contrasté. Après le « 2 » bouclé, un espace blanc entièrement vierge précède immédiatement le grand arc « C », le « l » bouclé et le point « . » : il n''existe strictement aucun « e » suscrit entre « 2 » et « Cl. ».'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: \sl{Lundi 5} \hfill \sl{Fev '17}
+    apres: \sl{Lundi 5} \hfill \sl{Févr '17}
+  - ligne: 3
+    avant: me suis complu rever g^{de} chambre
+    apres: me suis complu rêver g^{de} chambre
+    preuve: 'passe finale du 23 décembre : Un trait horizontal puis coudé descend sur la tête du v entre e et v ; les v de « venus » et « venant » sur la page n''ont pas ce signe.'
+  - ligne: 4
+    avant: après dejeuner, sorti av M^{te} et ts 2
+    apres: Après déjeuner, sorti av M^{te}. et ts 2
+  - ligne: 6
+    avant: Pris renseignements gare. Decidé ne partir
+    apres: Pris renseignements gare. Décidé ne partir
+    preuve: 'passe finale du 23 décembre : Un trait oblique dépasse nettement la tête du c et s''y soude, distinct du point de l''i et de l''accent final : accent du premier e.'
+  - ligne: 8
+    avant: Terminé journée, + douce intimite.
+    apres: Terminé journée, + douce intimité.
+  - ligne: 11
+    avant: Train venant Beziers, long retard.
+    apres: Train venant Béziers, long retard.
+    preuve: 'passe finale du 23 décembre : Un trait oblique fin se dresse au-dessus de la tête du z et s''y soude, juste après le e : accent glissé.'
+  - ligne: 12
+    avant: Enfin, installé compartiment 2 Cl.
+    apres: Enfin, installé compartiment 2^{e} cl.
+  - ligne: 14
+    avant: Arret à ttes les stations.
+    apres: Arrêt à ttes les stations.
+    preuve: 'passe finale du 23 décembre : Au-dessus du e, un crochet épais avec sa propre pointe se fond dans l''extrémité gauche de la barre du t ; un simple départ de barre n''aurait pas cette pointe ni cette épaisseur.'
+  - ligne: 16
+    avant: Arrivé Saint-Flour à minuit 30 s
+    apres: Arrivé Saint-Flour à minuit 30 \inc{s}
+  - ligne: 17
+    avant: '\crochet{2}Remboursé à Mte cadeaux enfants \inc{Vincens} : 6^{f}'
+    apres: '\crochet{2}Remboursé à Mte cadeaux enfants Vincens : 6^{f}'

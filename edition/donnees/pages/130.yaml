@@ -7,67 +7,53 @@ titre: Nuit en gare d'Amiens ; Paris, gare d'Orsay, puis Neuilly chez M\textsupe
 transcription: |
   \sl{Sam. 27} – \hfill \sl{Janv. 1917}
   \ind Train arrivé enfin à
-  Amiens, vers 2^{H} matin
+  Amiens, vers 2^{H} matin.
   En compagnie de 2 interprètes (dont l'1,
-  Boilly, est prof^{r} à Pont-à-Mousson),
-  sorti gare, et allé à l'abri du soldat,
+  Bailly, est prof^{r} à Pont-à-Mousson),
+  sortis gare, et allés à l'abri du soldat,
   Bd Alsace-Lorraine. aucune place
-  Entré à la Y.M.C.A. Hut, à coté gare
+  Entré à la Y.M.C.A. Hut, à côté gare
   Puis durant des heures, déambulé
   le long quai gare, en attendant train
-  de Boulogne. Paris. Froid très vif
-  Enfin vers 5^{H} \fr{1}{2} \add{(2^{H} de retard)}, train arrivé. Monté
-  compartiment 2e cl, très confortable, mais
+  de Boulogne-Paris. Froid très vif
+  Enfin vers 5^{H} \fr{1}{2} \add{(4^{H} de retard)}, train arrivé. Montés
+  compartiment 2e cl., très confortable, mais
   y air brûlant, irrespirable.
   Pu m'assoupir 1 peu.
   Paris, gare du nord, vers 11^{H} 15 m
-  Pris 1 fiacre et venu gare de Orsay
-  où billet et fait \add{en 10 minutes} enregistrer mes bagages
-  \ind Me suis rendu par le metro à
+  Pris 1 fiacre et venu gare de Orsay \add{en 15 minutes}
+  où billet et fait enregistrer mes bagages
+  \ind Me suis rendu par le métro à
   Neuilly. Tuileries – Porte-Maillot.
   Après 5 m. de marche, arrivé
-  rue d'Armenonville, no \inc{4}6
-  Maison luxueuse. Au 4^{me} étage, à g.
+  rue d'Armenonville, no 26
+  \ind Maison luxueuse. Au 4^{ème} étage, à g.
+lecture: |
+  = Samedi 27 janvier 1917
+  Train arrivé enfin à Amiens vers 2 heures du matin. En compagnie de deux interprètes (dont l'un, Bailly, est professeur à Pont-à-Mousson), sortis de la gare et allés à l'Abri du soldat, boulevard d'Alsace-Lorraine. Aucune place.
+  Entré à la baraque de la Y.M.C.A., à côté de la gare. Puis, durant des heures, déambulé le long du quai de la gare, en attendant le train Boulogne-Paris. Froid très vif.
+  Enfin, vers 5 heures et demie (4 heures de retard), train arrivé. Montés dans un compartiment de 2e classe, très confortable, mais air brûlant, irrespirable. Pu m'assoupir un peu.
+  Paris, gare du Nord, vers 11 h 15. Pris un fiacre et venu en 15 minutes à la gare d'Orsay, où [pris] billet et fait enregistrer mes bagages.
+  Me suis rendu par le métro à Neuilly : Tuileries – Porte Maillot. Après 5 minutes de marche, arrivé rue d'Armenonville, n° 26. Maison luxueuse.
 apparat:
 - ligne: 4
   lemme: l'1
   type: abreviation
   note: l'un
-- ligne: 5
-  lemme: prof^{r}
-  type: abreviation
-  note: professeur
-- ligne: 7
-  lemme: Bd
-  type: abreviation
-  note: boulevard
-- ligne: 13
-  lemme: 2e cl
-  type: abreviation
-  note: deuxième classe
-- ligne: 16
-  lemme: 11^{H} 15 m
-  type: abreviation
-  note: 'onze heures quinze (m : minutes ou matin)'
 - ligne: 17
   lemme: de Orsay
-  type: lecture
-  note: pour « d'Orsay » ; apostrophe possible
+  type: graphie
+  note: pour « d'Orsay »
 - ligne: 21
   lemme: 5 m.
   type: abreviation
   note: cinq minutes
 - ligne: 22
-  lemme: \inc{4}6
-  type: lecture
-  note: 'lecture incertaine ; autres lectures : 26, 66, 86'
-- ligne: 23
-  lemme: 4^{me}
-  type: abreviation
-  note: quatrième
+  lemme: '26'
+  type: autre
+  note: premier chiffre noyé par une tache d'encre
 historique: |
-  Boilly, « prof\textsuperscript{r} à Pont-à-Mousson » (Meurthe-et-Moselle), n'est pas identifié ; l'« abri du soldat » du boulevard d'Alsace-Lorraine non plus. La Y.M.C.A. tenait près de la gare d'Amiens un foyer ouvert la nuit, servant thé, gâteaux et fruits « pour une somme modique » (Fernand-Laurent 1917, p.~92--93). Le compartiment surchauffé contraste avec la crise du charbon : ce même 27~janvier, le gouverneur militaire de Paris met voitures et hommes de corvée au service des municipalités (\textit{La Dépêche}, 28~janv. 1917, p.~2). La ligne~1 du métro s'arrête alors à la Porte Maillot (Wikipédia), d'où la marche jusqu'à la rue d'Armenonville, chez M\textsuperscript{me} Faure (voir f.~65~v\textsuperscript{o}).
+  Bailly n'est pas identifié ; Pont-à-Mousson est en Meurthe-et-Moselle. À Amiens, la Y.M.C.A. tenait près de la gare un foyer ouvert la nuit, avec thé, gâteaux et fruits (Fernand-Laurent 1917, p.~92--93). De la gare d'Orsay partent les trains de Toulouse (voir f.~26~v\textsuperscript{o}). La ligne~1 du métro s'arrête alors à la Porte Maillot (Wikipédia), d'où la marche. Rue d'Armenonville habite M\textsuperscript{me} Faure, cousine de Marguerite, sa fiancée (voir f.~65~v\textsuperscript{o}) ; une lettre d'Hippolyte de novembre 1918 nomme aussi le 26 de cette rue (en annexe, p.~\pageref{annexe:doc5}).
 sources:
-- Fernand-Laurent, Chez nos alliés britanniques (With our British Allies in the Field). Notes et souvenirs d'un interprète, Paris, Boivin, 1917, p. 92-93.
-- La Dépêche (Toulouse), 28 janvier 1917, p. 2 (Gallica, bpt6k4146920v).
-- Wikipédia, « Ligne 1 du métro de Paris », consulté le 18 oct. 2026.
+- Fernand-Laurent, Chez nos alliés britanniques, préface de F. de Tessan, Paris, Boivin, 1917, p. 92-93.
+- Wikipédia, « Ligne 1 du métro de Paris ».

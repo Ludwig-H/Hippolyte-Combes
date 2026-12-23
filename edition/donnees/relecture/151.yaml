@@ -193,3 +193,37 @@ collation_2026_12:
   avant: le dégel, et fin de l'hiver \trait
   apres: le dégel, et fin de l'hiver
   justification: Sur la vue pleine largeur, le court prolongement ondulé à droite du « r » de « l'hiver » est un délié final naturel sans levée de plume qui s'achève vers x ≈ 0,73, laissant plus du quart droit de la ligne vierge (plus court que les déliés finaux non balisés de « lune » l. 16 et « Lefevre » cl. 154 l. 21). Ce n'est pas un \trait de remplissage.
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 3
+    avant: Cy, campée champ devasté sous des tentes.
+    apres: Coy, campée champ dévasté, sous des tentes.
+  - ligne: 4
+    avant: Lunché au mess, où vu L^{t} Bradfield (très aimable
+    apres: Lunché au mess, où vu L^{t} Bradfield, très aimable
+  - ligne: 5
+    avant: Puis visité cantonnem^{t} et causé avec qq N.C.O's & men.
+    apres: Puis visité cantonn^{t} et causé avec qq N.C.O's & men.
+  - ligne: 6
+    avant: \ind Ciel très bleu. Soleil brûlant – De ts côtés,
+    apres: \ind Ciel très bleu. Soleil brûlant – De tt côtés,
+  - ligne: 8
+    avant: '& cachés sous des branchages dessechés.'
+    apres: '& cachés sous des branchages desséchés.'
+  - ligne: 10
+    avant: Au retour, arreté au refilling point, où revu
+    apres: Au retour, arrêté au refilling point, où revu
+  - ligne: 11
+    avant: cap. \inc{Lovet}. Charmant
+    apres: cap. Pant. Charmant
+  - ligne: 13
+    avant: 2^{e} corps, vu cap. de \inc{Casteljau}, énorme & bête
+    apres: 2^{me} corps, vu cap. de Casteljau, énorme & \inc{hébété}
+  - ligne: 19
+    avant: Ds le \fr{1}{2} du jour, ardent soleil réchauffe
+    apres: Ds le \fr{1}{2} du jour, ardent soleil réchauffé
+    preuve: 'passe finale du 23 décembre : Au bout du délié de l''e final se dresse un trait renflé et effilé en haut, de la forme d''un accent, soudé au délié comme dans « Installé » (cliché 131) ; un simple e final s''achève en délié mince. Le '
+  - ligne: 20
+    avant: sensiblement temperature. Bientôt ce sera
+    apres: sensiblement température. Bientôt ce sera

@@ -134,3 +134,25 @@ collation_2026_12:
   avant: Déjeuné chz les Crouzet, ds la + gd intimité
   apres: Dejeuné chz les Crouzet, ds la + gd intimité
   justification: 'Zooms natif et contrasté ×2 : entre « Dejeuné » et « Calmels » (l. 6), il n''existe qu''un unique petit point rond situé au-dessus du second « e » (~0,5 lettre à droite du « j » = point du « j »), outre l''accent aigu courbe en finale à droite du « e » final. Aucun accent aigu sur le premier « e ».'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 2
+    avant: nuit passé très rap^{t}. Dormi 1 peu
+    apres: \ind nuit passé très rap^{t}. Dormi 1 peu
+  - ligne: 3
+    avant: A 7^{H} 30 m., arrivé a Toulouse
+    apres: A 7^{H} 30 m., arrivé à Toulouse
+  - ligne: 5
+    avant: A 11^{Hm} – monté à S^{te} Marie-des-Champs Les dames
+    apres: A 11^{H} m., monté à S^{te} Marie-des-Champs Les dames
+  - ligne: 7
+    avant: Dejeuné chz les Crouzet, ds la + gd intimité
+    apres: \ind Déjeuné avec les Crouzet, ds la + gd intimité
+  - ligne: 8
+    avant: Redescendu apres-midi en ville et fait courses
+    apres: Redescendu après-midi en ville et fait courses
+    preuve: 'passe finale du 23 décembre : Un crochet concave autonome est tracé à droite de l''s et touche son délié final ; il a la même forme que l''accent détaché d''« après-midi » au cliché 40.'
+  - ligne: 11
+    avant: Margte. Charmante de simplicité & de tendresse
+    apres: Marg^{te}. Charmante de simplicité & de tendresse

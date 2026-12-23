@@ -3,47 +3,49 @@ fichier: 20251126_104057.jpg
 date: Lundi 16 octobre 1916
 mois: Octobre 1916
 lieux: Beauval, Beauquesne, Puchevillers et Warloy-Baillon (Somme)
-titre: De Beauval à Warloy-Baillon par Beauquesne et Puchevillers ; routes encombrées
+titre: De Beauval à Warloy-Baillon, par des routes pleines de troupes
 transcription: |
-  Lundi 16 – | Sur pied à 5^{H} \fr{1}{2} – Très bonne nuit. \hfill \sl{oct/16}
-  De ma fenetre, pu contempler pleine lune – admirable !
+  Lundi 16 –, Sur pied à 5^{H} \fr{1}{2} – Très bonne nuit. \hfill \sl{Oct^{bre} / 16}
+  De ma fenêtre, pu contempler pleine lune – admirable !
   Ciel très beau
   \ind Quitté Beauval à 7^{H}30 m.
-  Colonne, convoi, partie de la colline où campé – à coté du
+  Colonne, convoi, partie de la colline où campé – à côté du
   cimetière.
   Passé par Beauquesne
-  monté plateau dominant village & contrée environnant
+  monté plateau dominant village & contrée environnante
   Fait halte au-delà de Puchevillers
   matinée, air glacial, vent pénétrant
-  \ind Tout le long routes, très nombreuses unités en marche
-  convois d'A.S.C, R.F.A. etc. etc & infantry battalions !
-  \ind Vers 6^{H} s. enfin atteint Warloy. Baillon. Village
+  \ind Tout le long routes, très nombreuses unités en marche,
+  convois d'A.S.C, R.F.A. etc. etc & infantry battalions
+  \ind Vers 6^{H} s., enfin atteint Warloy. Baillon. Village
   vraie fourmilière de tommies. – .
   Campés sous tentes, ds 1 champ, en contrebas de la
   route de Senlis.
-  \ind[2] Visité à la brasserie et revu amis.
+  \ind[2] Visite à la brasserie et revu amis.
+lecture: |
+  = Lundi 16 octobre 1916
+  Sur pied à 5 heures et demie. Très bonne nuit. De ma fenêtre, pu contempler la pleine lune, admirable ! Ciel très beau.
+  Quitté Beauval à 7 h 30 du matin. Colonne, convoi, partie de la colline où [elle avait] campé, à côté du cimetière. Passé par Beauquesne. Monté sur le plateau dominant le village et la contrée environnante. Fait halte au-delà de Puchevillers. Matinée : air glacial, vent pénétrant.
+  Tout le long des routes, très nombreuses unités en marche, convois de l'Army Service Corps, de la Royal Field Artillery, etc., etc., et bataillons d'infanterie.
+  Vers 6 heures du soir, enfin atteint Warloy-Baillon. Village : vraie fourmilière de tommies. Campés sous des tentes, dans un champ, en contrebas de la route de Senlis.
+  Visite à la brasserie et revu des amis.
 apparat:
 - ligne: 12
   lemme: A.S.C
   type: abreviation
-  note: Army Service Corps
+  note: 'Army Service Corps : transports et ravitaillement'
 - ligne: 12
   lemme: R.F.A.
   type: abreviation
-  note: Royal Field Artillery
+  note: 'Royal Field Artillery : artillerie de campagne'
 - ligne: 12
-  lemme: infantry battalions
-  type: emprunt
-  note: bataillons d'infanterie
-- ligne: 12
-  lemme: battalions !
-  type: lecture
-  note: le « ! » peut clore la l.~11
-critique: Page écrite en travers du carnet. Les comptes de la journée sont portés en tête du f.~38~v\textsuperscript{o}.
+  lemme: battalions
+  type: autre
+  note: mot noirci par l'encre, non rayé
+critique: Les dépenses de la journée sont au f.~38~v\textsuperscript{o}.
 historique: |
-  À Beauval, la colonne campait près du cimetière communal, où les hôpitaux d'évacuation enterraient leurs morts (CWGC). Ce jour-là, la 54\textsuperscript{th} Brigade marche treize milles jusqu'au bois de Vadencourt, près de Warloy (JMO~7/Bedf, 16~oct. 1916). Haig a son QG avancé à Beauquesne, au château de Valvion, depuis le 27~juin (OH~\mbox{1916-I}, p.~304). Puchevillers est une tête de ligne des munitions et abrite les 3\textsuperscript{rd} et 44\textsuperscript{th} Casualty Clearing Stations (OH~\mbox{1916-I}, p.~274 ; CWGC). Warloy-Baillon a reçu avant le 1\textsuperscript{er}~juillet des ambulances de campagne et un centre opératoire avancé (OH~\mbox{1916-I}, p.~282). Les routes sont encombrées : le II~Corps prépare l'attaque de Regina et de Stuff Trenches, lancée le 21~octobre (OH~\mbox{1916-II}, p.~463).
+  Le convoi quitte l'arrière et se rapproche du front, vers Albert. La brigade que sert la compagnie fait la même étape : treize milles, environ 21~km, jusqu'à un bois voisin de Warloy (JMO~7/Bedf, 16~oct. 1916). L'A.S.C. est le corps auquel appartient la compagnie d'Hippolyte. À Beauval, le cimetière est sans doute celui où les hôpitaux d'évacuation enterraient leurs morts (CWGC). Les routes sont encombrées sans doute parce que l'armée prépare une nouvelle attaque au nord-est d'Albert, lancée le 21~octobre (OH~\mbox{1916-II}, p.~463).
 sources:
-- Commonwealth War Graves Commission, notices « Beauval Communal Cemetery », « Puchevillers British Cemetery » et « Warloy-Baillon Communal Cemetery Extension » (cwgc.org).
-- 'Bedfordshire Archives Service, X550/8/1/1610 : War Diary, 7th (Service) Battalion Bedfordshire Regiment, octobre 1916 (transcription en ligne).'
-- Edmonds, J. E., Military Operations, France and Belgium, 1916, vol. I, Londres, Macmillan, 1932, p. 274, 282, 304.
+- 'Bedfordshire Archives Service, X550/8/1/1610 : War Diary, 7th (Service) Battalion, Bedfordshire Regiment, octobre 1916.'
+- CWGC, notice « Beauval Communal Cemetery » (cwgc.org).
 - Miles, W., Military Operations, France and Belgium, 1916, vol. II, Londres, Macmillan, 1938, p. 463.

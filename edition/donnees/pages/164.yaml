@@ -3,81 +3,96 @@ fichier: 20251126_111137.jpg
 date: Jeudi 8 – vendredi 9 mars 1917
 mois: Mars 1917
 lieux: Hérissart et Toutencourt (Somme)
-titre: Neige ; interprètes Evar (?) et Valet ; consigne de la Mission ; départ préparé
+titre: Neige ; arrivée de l'interprète Valet ; consigne de la Mission ; départ préparé
 transcription: |
   \sl{8 Jeudi}
   Nuit très froide. Gelé fort^{t} — \hfill \sl{Mars 1917} —
   Durant matinée, neige tombée à gros flocons.
   ciel mat & comme voilé de brume
   Liberté entière, matin & soir.
-  \ind Vers 3^{H} s., intte \inc{Evar}, revenu en cie d'1 autre
-  intte Valet, R2, de la 2^{nd} australian division.
-  \inc{Evar}, reparti à Albert sur 1 lorry avec
+  \ind Vers 3^{H} s., int^{te} \inc{Evan}, revenu en c^{ie} d'1 autre
+  int^{te} Valet, ts 2, de la 2^{nd} australian division.
+  \inc{Evan}, reparti à Albert sur 1 lorry avec
   tout son kit. Valet, ext^{t} sympathique
   \ind aussitôt thé pris, allé à pied Mission fr^{se},
   Toutencourt : maréchal logis . – – , m'a dit
   de rester avec mon cap Hérissart j-à son départ,
   puis me rendre au dépôt, Toutencourt
-  Très agréable walk sur route très sèche, temps
-  merv^{x} pleine lune, ciel nuageux & qq étoiles
+  \ind Très agréable walk sur route très sèche, \inc{dans}
+  merv^{se} pleine lune, ciel nuageux & qq étoiles
   9 \sl{Vendredi.} — Nuit, moins froide. Gelé un peu.
   Eveillé chants d'oiseaux.
   matinée, fait ts préparatifs départ —
   Neige tombée à flocons serrés durant
   plusieurs heures, surtout l'après-midi.
   Liberté entière journée. Bien reposé, office
-  Fin soirée, tt penétré tristesse, changement
-  de sit^{on}, & incertitude au sujet nouvelle affectation
+  Fin soirée, tt pénétré tristesse, changement
+  de sit^{n}, & incertitude au sujet nouvelle affectation
   \blanc{2}
   \equerre{2}Après dinner, réglé comptes mess avec cap W^{m}
-  jusqu'à ce soir : \inc{18} f. —
+  jusqu'à ce soir : 14^{f}. —
+lecture: |
+  = Jeudi 8 mars 1917
+  Nuit très froide. Gelé fortement. Durant matinée, neige tombée à gros flocons. Ciel mat et comme voilé de brume.
+  Liberté entière, matin et soir.
+  Vers 3 heures du soir, interprète Evan (?), revenu en compagnie d'un autre interprète, Valet, tous deux de la 2e division australienne. Evan, reparti à Albert sur un lorry avec tout son bagage. Valet, extrêmement sympathique.
+  Aussitôt thé pris, allé à pied à la Mission française, Toutencourt : maréchal des logis [nom laissé en blanc] m'a dit de rester avec mon capitaine à Hérissart jusqu'à son départ, puis me rendre au dépôt, Toutencourt.
+  Très agréable promenade sur route très sèche, dans (?) merveilleuse pleine lune, ciel nuageux et quelques étoiles.
+  = Vendredi 9 mars 1917
+  Nuit, moins froide. Gelé un peu. Éveillé par chants d'oiseaux.
+  Matinée, fait tous préparatifs de départ. Neige tombée à flocons serrés durant plusieurs heures, surtout l'après-midi. Liberté entière toute la journée. Bien reposé, au bureau.
+  Fin de soirée, tout pénétré de tristesse : changement de situation et incertitude au sujet de ma nouvelle affectation.
+  $ Après dîner, réglé comptes du mess avec capitaine Williams jusqu'à ce soir : 14 F.
 apparat:
 - ligne: 6
-  lemme: intte
+  lemme: int^{te}
   type: abreviation
   note: interprète
 - ligne: 6
-  lemme: \inc{Evar}
+  lemme: \inc{Evan}
   type: lecture
-  note: 'lecture incertaine ; autre lecture : Evan'
+  note: 'autre lecture : Evar'
 - ligne: 7
-  lemme: R2
-  type: autre
-  note: sigle non résolu
-- ligne: 7
-  lemme: 2^{nd} australian division
-  type: emprunt
-  note: 2\textsuperscript{e} division australienne
+  lemme: ts 2
+  type: abreviation
+  note: tous deux
 - ligne: 8
-  lemme: \inc{Evar}
+  lemme: \inc{Evan}
   type: lecture
-  note: 'lecture incertaine ; autre lecture : Evan'
+  note: lecture incertaine, comme à la l.~6
 - ligne: 9
   lemme: kit
   type: emprunt
   note: paquetage
+- ligne: 9
+  lemme: ext^{t}
+  type: abreviation
+  note: extrêmement
+- ligne: 11
+  lemme: . – –
+  type: signe
+  note: nom laissé en blanc
 - ligne: 14
   lemme: walk
   type: emprunt
   note: promenade, marche
+- ligne: 14
+  lemme: \inc{dans}
+  type: lecture
+  note: 'autres lectures : sous, temps'
 - ligne: 15
-  lemme: merv^{x}
+  lemme: merv^{se}
   type: abreviation
-  note: merveilleux
+  note: merveilleuse
 - ligne: 23
-  lemme: sit^{on}
+  lemme: sit^{n}
   type: abreviation
   note: situation
 - ligne: 24
   lemme: cap W^{m}
   type: abreviation
   note: capitaine Williams
-- ligne: 25
-  lemme: \inc{18} f.
-  type: lecture
-  note: '18~francs ; lecture incertaine ; autres lectures : 14, 16'
 historique: |
-  Evar (?), qui « revient » ce jour-là, est peut-être le nouvel interprète arrivé le 6, le même jour que l'officier australien qui relève le capitaine Williams (voir f.~81~v\textsuperscript{o}) ; il repart pour Albert. Valet, de la 2\textsuperscript{nd} Australian Division, qui cédera sa chambre à Combes le 11 (voir f.~83~r\textsuperscript{o}), n'est pas identifié ; le sigle « R2 » reste inexpliqué. Le maréchal des logis sans nom est sans doute celui du 6, qui avait promis un « bon poste ». Le « dépôt » de Toutencourt, QG de la Fifth Army jusqu'au 28~mars (LLT), est sans doute celui où la Mission garde les interprètes en attente d'affectation, comme le dépôt des interprètes du Havre en 1914 (Fernand-Laurent 1917, p.~27). Les 18~F (ou 14, ou 16) de mess de mars suivent les 33~F de février (voir f.~80~r\textsuperscript{o}).
+  Le capitaine Williams partira le 10~mars (voir f.~82~v\textsuperscript{o}). Evan (nom incertain) est peut-être l'interprète arrivé le 6 (voir f.~81~v\textsuperscript{o}). Hippolyte s'installera le 11, sans doute dans la chambre que Valet aura quittée (voir f.~83~r\textsuperscript{o}). Le maréchal des logis sans nom est sans doute celui du 6, qui avait promis un «~bon poste~». Le «~dépôt~» est sans doute le lieu où les interprètes attendent une affectation, comme au Havre en 1914 (Fernand-Laurent 1917, p.~27). Les 14~F de mess paient sans doute neuf jours de mars, au même tarif à peu près qu'en février (voir f.~80~r\textsuperscript{o}).
 sources:
-- Baker, C., The Long, Long Trail, « The British Fifth or Reserve Army 1916-1918 » (longlongtrail.co.uk, copie Wayback du 23 juil. 2024).
-- Fernand-Laurent, Chez nos alliés britanniques (With our British Allies in the Field). Notes et souvenirs d'un interprète, Paris, Boivin, 1917, p. 27.
+- Fernand-Laurent, Chez nos alliés britanniques, préface de F. de Tessan, Paris, Boivin, 1917, p. 27.

@@ -147,3 +147,37 @@ collation_2026_12:
   avant: 'compris (40c). – \inc{Touchage} au départ : 50c —'
   apres: 'compris (40c). – Factage au départ : 50c —'
   justification: 'CONFIRME aux zooms 2× et 3× brut et contrasté : 1) l''initiale est le « F » majuscule à crochet supérieur concave en « ∪ » terminé en pointe haute à droite, fût oblique et petite barre médiane, rigoureusement superposable au « F » de « Fait » trois lignes plus haut (l. 12) ; 2) suivent « a » ouvert en haut et « c » identiques à « factage » juste au-dessus (l. 14) ; 3) la quatrième lettre est un « t » à haste droite non bouclée (excluant « h ») surmontée d''une longue barre horizontale très nette au-dessus de « a-g », identique à « -tage » de « factage » (l. 14) ; 4) parallélisme sémantique exact avec « factage à l''arrivée compris (40c) ». La lecture « \inc{Touchage} » de collation_2026_11 est fautive.'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 2
+    avant: \ind Ciel nuageux – s'est tt à fait eclairci –
+    apres: \ind Ciel nuageux – s'est tt à fait éclairci –
+    preuve: 'passe finale du 23 décembre : La tête du premier c est fourchue en v : un crochet d''accent s''y soude à gauche, juste sous le trait de soulignement de la date.'
+  - ligne: 3
+    avant: après-midi et très beau soleil
+    apres: après-midi et très beau soleil.
+    preuve: 'passe finale du 23 décembre : Point d''encre net et isolé sur la ligne de base, un peu à droite du l final.'
+  - ligne: 4
+    avant: '\ind Venu à pied à Steenwerk : 55 m.'
+    apres: '\ind Venu à pied à Steenwerck : 55 m.'
+  - ligne: 6
+    avant: \ind Vers 5^{H}\fr{1}{2}, retrouvé Maurin, et allés
+    apres: \ind Vers 5^{H} \fr{1}{2}, retrouvé Monin, et allés
+  - ligne: 9
+    avant: chz 1 charcutier, causé Provence. Maurin
+    apres: chz 1 charcutier, causé Provence. Monin
+  - ligne: 10
+    avant: m'a decrit avec lyrisme beautés d'Antibes
+    apres: m'a décrit avec lyrisme beautés d'Antibes
+    preuve: 'passe finale du 23 décembre : Crochet courbe bien tracé au-dessus du c et soudé à sa tête, distinct du point de l''i, plus à droite.'
+  - ligne: 12
+    avant: — Fait expédier par 1 comm^{re} d'Erquinghem
+    apres: — Fait expédier par 1 comm^{re} de Erquinghem
+  - ligne: 14
+    avant: 'Steenwerck : 13 kos ; 3^{f}80 ; factage à l''arrivée'
+    apres: 'Steenwerck : 13 kos ; 3^{f}80, factage à l''arrivée'
+    preuve: 'passe finale du 23 décembre : Un seul trait oblique de virgule ; au-dessus, seulement une salissure grise sans encre, alors que le point du « ; » après « kos » est franc.'
+  - ligne: 18
+    avant: '\ind[2] Bain : 1^{25}'
+    apres: '\ind[2] Bain : 1^{f}25'

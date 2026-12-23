@@ -3,43 +3,51 @@ fichier: 20251126_094822.jpg
 date: Vendredi 22 septembre 1916
 mois: Septembre 1916
 lieux: Raincheval (Somme)
-titre: Horaires à la gare de Raincheval ; football des Bedfords ; ordre de départ
+titre: Horaire des trains ; match de football ; ordre de partir le lendemain
 transcription: |
-  22 \sl{Ve} – Enfin, temps splendide \hfill \sl{Sept /16}
+  \sl{22 Ve} – Enfin, temps splendide \hfill \sl{Sept^{bre} /16}
   ciel d'1 bleu intense – Soleil ardent \fr{1}{2} jour
   Après-midi, promené j-à la station de
   Raincheval et me suis renseigné horaire trains
   Au retour, assisté match de football –
-  s/ prairie à coté horse-lines the Bedfs
+  s/ prairie à côté horse-lines des Bedfs
   maillots rouge vif, " blancs – à l'arrière
   -plan, très beaux arbres\trait
-  Cme tournais en face château cap
-  Pant m'a appris que we are moving demain.
-  g^{de} deception — & mélancolie —
+  \ind Come tournais en face château, cap
+  Pant m'a appris que ns are moving demain.
+  g^{de} déception — & mélancolie —
   Dernière nuit chambre, préoccupé
-  paquets à faire et voyage a Toul\trait
-  depart le 25
+  paquets à faire et voyage à Toulse
+  départ le 25
   \blanc{4}
-  Nuit très sombre\trait qq stars au ciel noir.
+  Nuit très sombre qq stars au ciel noir.
   \filet[g]{0.15}
   \ind 2 tins of coffee milk, à la
-  \ind[2] Cantine : \inc{3^{f}}
-  \ind Eggs & food : \inc{1 f 10} —
+  \ind[2] Cantine : 3^{f} 50 —
+  \ind Eggs & food : 1^{f} 10
+lecture: |
+  = Vendredi 22 septembre 1916
+  Enfin, temps splendide. Ciel d'un bleu intense. Soleil ardent la moitié du jour.
+  Après-midi, promené jusqu'à la station de Raincheval et me suis renseigné sur l'horaire des trains. Au retour, assisté à un match de football, sur une prairie à côté des parcs à chevaux des Bedfords : maillots rouge vif, maillots blancs ; à l'arrière-plan, très beaux arbres.
+  Comme je tournais en face du château, le capitaine Pant m'a appris que nous partons demain. Grande déception et mélancolie.
+  Dernière nuit dans la chambre, préoccupé : paquets à faire et voyage à Toulouse, départ le 25.
+  Nuit très sombre, quelques étoiles au ciel noir.
+  $ 2 boîtes de café au lait, à la cantine : 3,50 F. Œufs et nourriture : 1,10 F.
 apparat:
 - ligne: 6
-  lemme: the Bedfs
-  type: emprunt
-  note: les Bedfords (Bedfordshire Regiment)
+  lemme: Bedfs
+  type: abreviation
+  note: 'Bedfords : les soldats du Bedfordshire Regiment'
+- ligne: 7
+  lemme: '" blancs'
+  type: signe
+  note: 'guillemets de répétition : « maillots blancs »'
 - ligne: 10
-  lemme: Pant
-  type: lecture
-  note: nom peut-être abrégé ; officier non identifié
-- ligne: 10
-  lemme: we are moving
+  lemme: ns are moving demain
   type: emprunt
-  note: nous partons, nous changeons de cantonnement
+  note: '« nous partons demain » : français et anglais mêlés'
 - ligne: 13
-  lemme: Toul
+  lemme: Toulse
   type: abreviation
   note: Toulouse
 - ligne: 15
@@ -49,22 +57,12 @@ apparat:
 - ligne: 16
   lemme: 2 tins of coffee milk
   type: emprunt
-  note: deux boîtes de lait concentré au café (?)
-- ligne: 17
-  lemme: \inc{3^{f}}
-  type: lecture
-  note: 'lecture incertaine ; autres lectures : 3 f~5, 35 c'
+  note: deux boîtes de café au lait, sans doute concentré
 - ligne: 18
-  lemme: Eggs & food
+  lemme: Eggs
   type: emprunt
-  note: œufs et nourriture
-- ligne: 18
-  lemme: \inc{1 f 10}
-  type: lecture
-  note: 'lecture incertaine ; autre lecture : 1 f~90'
+  note: œufs
 historique: |
-  La « station de Raincheval » est la gare Raincheval-Arquèves (voir f.~22~r\textsuperscript{o}). Les « Bedfs » sont le 7\textsuperscript{th} Bedfordshire (54\textsuperscript{th} Brigade), à Raincheval depuis le 11~septembre. Son journal note ce jour : « \textit{Received orders to move on 23rd inst. time uncertain} » (JMO~7/Bedf, 22~sept. 1916). Le « cap Pant » n'est pas identifié : aucun « Panton » de l'A.S.C. dans les dossiers d'officiers (TNA, WO 339). Le château est sans doute celui de Raincheval (voir f.~21~v\textsuperscript{o}). La permission lui donnera sept jours pleins à Toulouse, du 27~septembre au 4~octobre (voir ff.~27~v\textsuperscript{o}--32~r\textsuperscript{o}) : la durée réglementaire au 1\textsuperscript{er}~octobre 1916 (Cronier 2013, p.~18 et 32).
+  La « station de Raincheval » est la gare Raincheval-Arquèves (voir f.~22~r\textsuperscript{o}). Hippolyte s'y renseigne pour sa permission : il partira le 25 et retrouvera à Toulouse sa fiancée, Marguerite (voir f.~27~v\textsuperscript{o}). Le journal des Bedfords, que ravitaille la compagnie (voir f.~19~v\textsuperscript{o}), note le même jour l'ordre de partir le lendemain (JMO~7/Bedf, 22~sept. 1916). Le capitaine Pant n'est pas identifié ; c'est sans doute lui qui tient les comptes du mess (voir f.~34~v\textsuperscript{o}).
 sources:
-- 'Bedfordshire Archives Service, X550/8/1/1609 : War Diary, 7th (Service) Battalion Bedfordshire Regiment, septembre 1916 (transcription en ligne).'
-- 'The National Archives (Kew), WO 339 : dossiers d''officiers, catalogue Discovery (recherche « Panton »).'
-- Cronier, E., Permissionnaires dans la Grande Guerre, Paris, Belin, 2013, p. 18 et 32.
+- 'Bedfordshire Archives Service, X550/8/1/1609 : War Diary, 7th (Service) Battalion, Bedfordshire Regiment, septembre 1916.'

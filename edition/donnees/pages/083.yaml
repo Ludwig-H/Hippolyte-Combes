@@ -3,36 +3,49 @@ fichier: 20251126_104346.jpg
 date: Dimanche 22 octobre 1916
 mois: Octobre 1916
 lieux: Albert (Somme)
-titre: Gel ; la Vierge penchée d'Albert ; renvoi annoncé des interprètes de la R.A.T.
+titre: Gel ; la Vierge penchée d'Albert ; les interprètes menacés de renvoi
 transcription: |
-  \sl{Dimanche 22.} \hfill \sl{Oct^{b}/16}
+  \sl{Dimanche 22.} \hfill \sl{Oct^{bre}/16}
   \ind Encore cette nuit, gelé très dur.
   Canonnade, pas cessé un instant.
   \fr{1}{2} jour, très beau soleil Journée superbe
-  Après lunch, promené ville : resté lgs arrête
-  devant église. Murs de brique rouges, façade
-  \inc{si} artistique, et haute tour, atteinte par
+  Après lunch, promené ville : resté lgs arrêté
+  devant église. Murs de briques rouges, façade
+  à mosaïque, et haute tour, atteinte par
   obus bombardement 1914. Vierge, horiz^{le},
   penche Jésus bras ouverts au-dessus place
   Rencontré qq interprètes. Schumacher m'a
-  appris que les 2/3 des interprètes, jeunes R.A.T.
+  appris que les 2/3 des interprètes, j aux R.A.T.
   seront renvoyés régiments frs. . .
   \blanc{3}
-  Canons se sont tus fin jour
+  Canons se sont tus fin jour.
   Au retour du mess, vers 9 H s., lost my way
   sur le plateau, à cause nuit très noire
   Dû errer passim avant revenir Albert
   et retrouver mon billet
   \ind Ce soir, except^{t}, calme absolu
+lecture: |
+  = Dimanche 22 octobre 1916
+  Encore cette nuit, gelé très dur. Canonnade, pas cessé un instant.
+  À la mi-journée, très beau soleil. Journée superbe.
+  Après le déjeuner, promené en ville : resté longtemps arrêté devant l'église. Murs de briques rouges, façade à mosaïque, et haute tour, atteinte par les obus du bombardement de 1914. La Vierge, horizontale, penche Jésus, bras ouverts, au-dessus de la place.
+  Rencontré quelques interprètes. Schumacher m'a appris que les deux tiers des interprètes, jusqu'aux réservistes de l'armée territoriale, seront renvoyés aux régiments français…
+  Canons se sont tus en fin de jour.
+  Au retour du mess, vers 9 heures du soir, perdu mon chemin sur le plateau, à cause de la nuit très noire. Dû errer çà et là avant de revenir à Albert et de retrouver mon billet.
+  Ce soir, exceptionnellement, calme absolu.
 apparat:
-- ligne: 7
-  lemme: \inc{si}
-  type: lecture
-  note: 'lecture incertaine ; autre lecture : « à », sans sens ici'
+- ligne: 4
+  lemme: \fr{1}{2} jour
+  type: abreviation
+  note: au milieu du jour
 - ligne: 8
   lemme: horiz^{le}
   type: abreviation
   note: horizontale
+- ligne: 11
+  lemme: j aux
+  type: abreviation
+  note: jusqu'aux
 - ligne: 11
   lemme: R.A.T.
   type: abreviation
@@ -41,11 +54,16 @@ apparat:
   lemme: lost my way
   type: emprunt
   note: perdu mon chemin
+- ligne: 16
+  lemme: passim
+  type: autre
+  note: 'mot latin : çà et là'
 - ligne: 18
   lemme: except^{t}
   type: abreviation
   note: exceptionnellement
 historique: |
-  La tour de la basilique Notre-Dame de Brebières (voir f.~39~v\textsuperscript{o}) porte la Vierge dorée d'Albert Roze. Les obus l'atteignent en janvier 1915, non en 1914 : le 15, la statue s'incline presque à l'horizontale. Elle reste ainsi jusqu'au 16~avril 1918, quand l'artillerie britannique l'abat (diocèse d'Amiens). L'adjudant interprète Schumacher est déjà nommé en août (voir f.~12~r\textsuperscript{o}). D'après sa fiche matricule, Hippolyte Combes doit sans doute passer dans la R.A.T. le 1\textsuperscript{er}~novembre 1916 : la mesure, dont le texte n'est pas connu, le touche. Le 24, on lui dit qu'il reste à la Mission (voir f.~43~r\textsuperscript{o}) ; la menace reparaît le 1\textsuperscript{er}~décembre (f.~52~v\textsuperscript{o}).
+  L'église est la basilique Notre-Dame de Brebières. Sa tour porte une Vierge dorée à l'Enfant. Les obus l'ont fait basculer en janvier 1915, non en 1914 ; elle reste ainsi, presque à l'horizontale, jusqu'en avril 1918 (diocèse d'Amiens). Schumacher est adjudant à la Mission française (voir f.~12~r\textsuperscript{o}). À quarante ans, Hippolyte doit sans doute passer dans la R.A.T., la réserve de l'armée territoriale, le 1\textsuperscript{er}~novembre (registre matricule). La mesure le menace donc. Rassuré le 24 (voir f.~43~r\textsuperscript{o}), il la craint de nouveau le 1\textsuperscript{er}~décembre (voir f.~52~v\textsuperscript{o}).
 sources:
 - Diocèse d'Amiens, « Notre-Dame de Brebières ou la “Vierge penchée” », 13 mars 2018, amiens.catholique.fr.
+- Registre matricule du recrutement de Toulouse, classe 1896, n° 911 (Archives départementales de la Haute-Garonne ; copie, archives familiales).

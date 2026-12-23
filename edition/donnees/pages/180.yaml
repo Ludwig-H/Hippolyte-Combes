@@ -7,7 +7,7 @@ titre: Beau samedi, puis pluies ; soirée chez les Denis ; neige et grêle le 17
 transcription: |
   \sl{14 Sam.} \hfill — \sl{Avril 1917} —
   \ind Enfin, très belle journée,
-  temperature se rechauffe, soleil ardent
+  température se réchauffe, soleil ardent
   Après-midi seulement, course à Pierregot. Matin
   & soirée, liberté entière.
   \blanc{1}
@@ -19,24 +19,39 @@ transcription: |
   \equerre{1}Washing : 60c. —
   \blanc{1}
   \sl{16 Lundi.}
-  \ind Après-midi, course à Pierregot
-  Tout le jour, et le soir surtout, pluies très fortes
+  \ind après-midi, course à Pierregot
+  Tout le jour, et le soir surtout, pluie très forte
   Passé soirée chz la famille Denis. Rentré
   home sous 1 pluie battante, torrentielle,
   et ds nuit très noire.
   \blanc{1}
   17 \sl{Mardi}. Temps toujours affreux. Averses
-  intermittentes. après-midi neige et grêle
+  intermittentes. après-midi, neigé et grêlé
   tour à tour. Froid de plus en plus vif –
-  \ind C'est de nouveau l'hiver \trait
+  \ind C'est de nouveau l'hiver
   Matin & après-midi, courses en auto, à
-  \ind Frechencourt & Rubempré
+  \ind Fréchencourt & Rubempré
+lecture: |
+  = Samedi 14 avril 1917
+  Enfin, très belle journée ; température se réchauffe, soleil ardent. Après-midi seulement, course à Pierregot. Matin et soirée, liberté entière.
+  = Dimanche 15 avril 1917
+  Pluie fine et air tiède. Tout le jour, averses, temps froid. Matin et soir, repos absolu. Resté plusieurs heures au bureau, à lire.
+  $ Blanchissage : 60 c.
+  = Lundi 16 avril 1917
+  Après-midi, course à Pierregot. Tout le jour, et le soir surtout, pluie très forte. Passé soirée chez la famille Denis. Rentré chez moi sous une pluie battante, torrentielle, et dans nuit très noire.
+  = Mardi 17 avril 1917
+  Temps toujours affreux. Averses intermittentes. Après-midi, neigé et grêlé tour à tour. Froid de plus en plus vif. C'est de nouveau l'hiver.
+  Matin et après-midi, courses en auto, à Fréchencourt et Rubempré.
 apparat:
+- ligne: 6
+  lemme: \add{air}
+  type: ajout
+  note: ajouté sous la ligne, au-dessus de « froid »
 - ligne: 15
   lemme: home
   type: emprunt
   note: chez moi, au logement
 historique: |
-  Le mauvais temps limite les courses du service d'achats de paille et de fourrage aux villages proches d'Hérissart : Pierregot, Rubempré, Fréchencourt (voir f.~89~r\textsuperscript{o}). L'« Office » où Hippolyte Combes passe son dimanche à lire est le bureau que le service occupe, avec le mess, au billet~216 d'Hérissart depuis le 14~mars (voir f.~84~r\textsuperscript{o}), après avoir quitté le n\textsuperscript{o}~104 (f.~74~r\textsuperscript{o}). Le blanchissage, 60~c, est dans la moyenne de l'hiver (le plus souvent de 50 à 80~c, jusqu'à 1,70~F le 20~février, f.~78~v\textsuperscript{o}). La famille Denis n'est pas identifiée (voir f.~89~r\textsuperscript{o}). Le lundi 16~avril, l'armée française lance l'offensive Nivelle au Chemin des Dames, entre Soissons et Reims, par un temps froid et pluvieux (Offenstadt 2004) ; le carnet n'en dit rien.
+  L'« Office » est le bureau d'Hippolyte, installé avec le mess au logement n\textsuperscript{o}~216 depuis le 14~mars (voir f.~84~r\textsuperscript{o}). Il avait déjà vu les Denis à Pâques, le 8~avril (voir f.~89~r\textsuperscript{o}). Le 16~avril, l'armée française lance l'offensive Nivelle au Chemin des Dames, par un temps froid et pluvieux (Offenstadt 2004) ; le carnet n'en dit rien.
 sources:
 - Offenstadt, N. (dir.), Le Chemin des Dames. De l'événement à la mémoire, Paris, Stock, 2004.

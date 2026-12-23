@@ -231,3 +231,40 @@ collation_2026_12:
   avant: au 1er etage – —
   apres: au 1^{er} etage – —
   justification: 'Zooms natif et contrasté (zoom HD) comparés à « 1^{er} » au cl. 137 l. 1 (zoom HD) : la base de « er » est nettement surélevée à mi-hauteur du « 1 », alignée sur le sommet de « au » et de « etage » et bien au-dessus de la ligne de base commune. Suscription franche conforme à BALISAGE.md.'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: \sl{Sam. 3} \hfill \sl{Fevr. '17}
+    apres: \sl{Sam. 3} \hfill \sl{Févr. '17}
+  - ligne: 3
+    avant: mis ordre ds mes affaires & caisses
+    apres: mis ordre ds mes affaires & caisses –
+  - ligne: 4
+    avant: A 8^{H} \fr{1}{2}, chz \inc{Auriol}, joaillier, puis chz dentiste
+    apres: A 8^{H} \fr{1}{2}, chz Escribe, joaillier, puis chz dentiste
+  - ligne: 7
+    avant: oncle m'a accompagnés gare
+    apres: oncle ns a accompagnés gare
+  - ligne: 8
+    avant: Pris express midi 30. 15 m. de retard.
+    apres: Pris express midi 39. 15 m. de retard.
+  - ligne: 9
+    avant: A Carcassonne. pu embrasser Jean
+    apres: A Carcassonne, pu embrasser Jean
+    preuve: 'passe finale du 23 décembre : Signe allongé et oblique, descendant vers la droite, et non un point rond ; la petite marque brune voisine est une fibre.'
+  - ligne: 10
+    avant: A Béziers, à 4^{H} \fr{1}{2}. Montes à pied ville
+    apres: A Béziers, à 4^{H} \fr{1}{2}. Montés à pied ville
+  - ligne: 14
+    avant: Vieux wagons, pas de 2\inc{ème} –
+    apres: Vieux wagons, pas de 2^{ème} –
+  - ligne: 15
+    avant: Délicieuse intimité s/ l'epaule de Mte
+    apres: Délicieuse intimité s/ l'épaule de Mte
+  - ligne: 21
+    avant: fait accuiel très affectueux
+    apres: \ind fait accuiel très affectueux
+  - ligne: 23
+    avant: au 1^{er} etage – —
+    apres: au 1^{er} étage – —

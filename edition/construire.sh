@@ -1,40 +1,48 @@
 #!/bin/bash
-# Construction complète de l'édition : fac-similés, cartes, planche, crédits, source LaTeX, PDF, livret A4,
-# exports de la transcription, vérifications. Les étapes indépendantes tournent en parallèle sur tous les
-# processeurs (une carte par processus) ; les trois passes de XeLaTeX restent successives.
+# Construction complète de l'édition : fac-similés, cartes, album, planche, crédits, source LaTeX, PDF, livret A4,
+# exports du texte, vérifications. Les étapes indépendantes tournent en parallèle ; les passes de XeLaTeX se suivent.
+#
+# usage : edition/construire.sh [--dem DOSSIER] [--relief-france FICHIER.tif]
+#   --dem            relief Copernicus GLO-30 (tuiles .tif) pour les cartes du carnet
+#   --relief-france  relief Natural Earth (SR_HR.tif) pour les cartes de France
+# Sans ces deux fonds, trop lourds pour le dépôt, les cartes de cartes/pdf/ sont conservées telles quelles.
 set -euo pipefail
 cd "$(dirname "$0")"
-N=$(nproc)
-
-# 1. Fac-similés, cartes (si les MNT externes sont présents), puis planche et crédits (séquencés)
-DEM_DIR="/workspaces/hc_work/carto/dem"
-args=("$@")
-for ((i=0; i<${#args[@]}; i++)); do
-  if [[ "${args[$i]}" == "--dem" && $((i+1)) -lt ${#args[@]} ]]; then
-    DEM_DIR="${args[$((i+1))]}"
-  fi
+DEM=/workspaces/hc_work/carto/dem
+RELIEF=/workspaces/hc_work/carto/SR_HR.tif
+while (($#)); do
+  case "$1" in
+    --dem) DEM="$2"; shift 2 ;;
+    --relief-france) RELIEF="$2"; shift 2 ;;
+    *) echo "option inconnue : $1" >&2; exit 2 ;;
+  esac
 done
 
+xetex() { xelatex -interaction=nonstopmode -halt-on-error "$1" > /dev/null; }
+
+# 1. Images : fac-similés, cartes, album de famille, planche d'écriture, crédits
 pids=()
 python3 src/preparer_facsimiles.py & pids+=($!)
-if [[ -d "$DEM_DIR" ]]; then
+if [[ -d "$DEM" && -f "$RELIEF" ]]; then
   python3 -c "import yaml; print('\n'.join(c['id'] for c in yaml.safe_load(open('cartes/cartes.yaml', encoding='utf-8'))['cartes']))" |
-    xargs -P "$N" -I{} python3 cartes/generer_cartes.py --seule {} "$@" & pids+=($!)
+    xargs -P "$(($(nproc) / 2 + 1))" -I{} python3 cartes/generer_cartes.py --dem "$DEM" --relief-france "$RELIEF" --seule {} & pids+=($!)
 else
-  echo "note : MNT externes absents ($DEM_DIR) — conservation des PDF cartographiques existants dans cartes/pdf/"
+  echo "note : fonds de relief absents ; cartes existantes conservées (cartes/pdf/)"
 fi
-(python3 src/planche.py && python3 src/credits_illustrations.py) & pids+=($!)
+(python3 src/album.py && python3 src/planche.py && python3 src/credits_illustrations.py) & pids+=($!)
 for p in "${pids[@]}"; do wait "$p"; done
 
-# 2. Source LaTeX et PDF
+# 2. Source LaTeX et PDF : deux passes, la double page modèle du mode d'emploi, puis deux passes
 python3 src/generer.py
-for i in 1 2 3; do
-  xelatex -interaction=nonstopmode -halt-on-error livre_journal.tex > /dev/null
-done
+xetex livre_journal.tex
+xetex livre_journal.tex
+python3 src/modele.py
+xetex livre_journal.tex
+xetex livre_journal.tex
 
 # 3. Livret A4 et exports, en parallèle ; puis vérifications
 pids=()
-(python3 src/livret.py && xelatex -interaction=nonstopmode -halt-on-error livret_A4.tex > /dev/null) & pids+=($!)
+(python3 src/livret.py && xetex livret_A4.tex) & pids+=($!)
 python3 src/exporter.py & pids+=($!)
 for p in "${pids[@]}"; do wait "$p"; done
 python3 src/verifier.py

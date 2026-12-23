@@ -3,84 +3,69 @@ fichier: 20251126_105931.jpg
 date: Samedi 13 – lundi 15 janvier 1917
 mois: Janvier 1917
 lieux: Acheux-en-Amiénois, Beaucourt-sur-l'Hallue, Montigny-sur-l'Hallue, Louvencourt, Saint-Léger-lès-Authie et Doullens (Somme)
-titre: Départ en permission fixé au 26 ; neige sur les arbres ; course à Doullens
+titre: Départ en permission fixé au 26 ; neige sur les arbres ; Doullens
 transcription: |
-  \sl{13 Sam}. \hfill \sl{Janv. 17}
-  \ind Tout le jour, pluie fine et \add{(neige fondue)}
-  brouillard froid —
+  \sl{13 Sam.} \hfill \sl{Janv. '17}
+  \ind Tout le jour, pluie fine \add{(neige fondue)} et
+  brouillard froid –
   \ind Après-midi, course en auto à Beaucourt &
   Montigny.
-  \ind Matin, au bureau mission V^{e} corps : Vu
+  \ind Matin, venu bureau mission V^{e} corps. Vu
   cap. Huguet : mon départ fixé définit^{t} au 26 ct —
   \blanc{1}
-  14 D. Neige tombée à gros flocons durant
+  14 \sl{D.} Neige tombé à gros flocons durant
   matinée entière. Toits & arbres recouverts couche
-  blanche. Branches ext^{t} jolies avec \inc{ce} leger
-  duvet – ainsi ouatées
+  blanche. Branches ext^{t} jolies avec ce léger
+  duvet – ainsi ouatées –
   \ind[2] Après-midi, course à Louvencourt et
   à St-Léger –
   \blanc{1}
-  \sl{15 L} Pluie fine, par intermittence
-  Course à Doullens. Paysages, asz pittoresq
+  \sl{15 L} Pluie fine, par intermittences
+  \ind Course à Doullens. Paysages, asz pittor^{que}
   au delà de Beauquesne – Champs couverts de
-  neige – Masses sombres des arbres. Arbres &
+  neige – Masses sombres des arbres. Clochers &
   maisons de village se détachent davantage
   au \fr{1}{2} du blanc (Raincheval). Brume monte
-  \ind 3 h. de liberté à Doullens visité ville.
-  arret église etc.
-  \equerre{2}— 2 douz. c^{tes} p^{les} : \inc{1^{f}} — \hfill — Lunch : 1^{f} \inc{50}
-  — 1 plaque chocolat : \inc{65} c
+  \ind 2 h. de liberté à Doullens Visité ville.
+  arrêté église etc.
+  \equerre{2}— 2 douz. c^{tes} p^{les} : 1^{f} —. – Lunch = 1^{f} 50
+  – 1 plaque chocolat : 65 c
+lecture: |
+  = Samedi 13 janvier 1917
+  Tout le jour, pluie fine (neige fondue) et brouillard froid.
+  Après-midi, course en auto à Beaucourt et Montigny.
+  Matin, venu au bureau de la Mission du Ve corps. Vu le capitaine Huguet : mon départ fixé définitivement au 26 courant.
+  = Dimanche 14 janvier 1917
+  Neige tombée à gros flocons durant la matinée entière. Toits et arbres recouverts d'une couche blanche. Branches extrêmement jolies avec ce léger duvet, ainsi ouatées.
+  Après-midi, course à Louvencourt et à Saint-Léger.
+  = Lundi 15 janvier 1917
+  Pluie fine, par intermittences.
+  Course à Doullens. Paysages assez pittoresques au-delà de Beauquesne. Champs couverts de neige. Masses sombres des arbres. Clochers et maisons de village se détachent davantage au milieu du blanc (Raincheval). Brume monte.
+  2 heures de liberté à Doullens. Visité la ville. Arrêté à l'église, etc.
+  $ 2 douzaines de cartes postales : 1 F. Déjeuner : 1,50 F. 1 plaque de chocolat : 65 c.
 apparat:
-- ligne: 6
-  lemme: V^{e} corps
-  type: abreviation
-  note: cinquième corps (britannique)
-- ligne: 7
-  lemme: définit^{t}
-  type: abreviation
-  note: définitivement
 - ligne: 7
   lemme: ct
   type: abreviation
-  note: courant (du mois)
+  note: courant (du mois en cours)
+- ligne: 8
+  lemme: tombé
+  type: graphie
+  note: pour « tombée »
 - ligne: 10
-  lemme: \inc{ce}
-  type: lecture
-  note: lecture incertaine ; « ce » demandé par le sens
-- ligne: 13
-  lemme: St-Léger
+  lemme: ext^{t}
   type: abreviation
-  note: Saint-Léger(-lès-Authie)
+  note: extrêmement
 - ligne: 15
-  lemme: pittoresq
+  lemme: asz pittor^{que}
   type: abreviation
-  note: pittoresques
+  note: assez pittoresques
 - ligne: 19
   lemme: au \fr{1}{2}
   type: abreviation
   note: au milieu
-- ligne: 20
-  lemme: 3 h.
-  type: abreviation
-  note: trois heures
-- ligne: 22
-  lemme: douz.
-  type: abreviation
-  note: douzaines
-- ligne: 22
-  lemme: \inc{1^{f}}
-  type: lecture
-  note: 'lecture incertaine ; autre lecture : 1 5'
-- ligne: 22
-  lemme: \inc{50}
-  type: lecture
-  note: 'lecture incertaine ; autre lecture : 90'
-- ligne: 23
-  lemme: \inc{65} c
-  type: lecture
-  note: 'lecture incertaine ; autre lecture : 60 c'
 historique: |
-  Le « bureau mission V\textsuperscript{e} corps » est celui de la Mission française auprès du V~Corps. Son QG est revenu la veille de Doullens à Acheux (LLT) : le V~Corps reprend au nord de l'Ancre le secteur du XIII~Corps (OH~\mbox{1917-I}, p.~69), dont le bureau payait encore Hippolyte Combes le 5~janvier (f.~60~r\textsuperscript{o}). Le capitaine Huguet, qui l'avait convoqué le 5~novembre 1916 (f.~47~r\textsuperscript{o}), n'est pas identifié ; rien ne le rattache au général Victor Huguet. Beaucourt et Montigny sont ceux de l'Hallue (voir f.~59~v\textsuperscript{o}). Le départ du 26 est celui de la seconde permission ; Hippolyte Combes rentrera le 7~février. La neige du 14 ouvre un grand gel d'un mois (OH~\mbox{1917-I}, p.~66). Si la somme est bien de 1~F, les cartes postales reviennent à un peu plus de 4~c pièce.
+  La Mission française a un bureau auprès du V\textsuperscript{e}~corps britannique, dont l'état-major est revenu la veille de Doullens à Acheux (LLT). Le capitaine Huguet, de cette Mission, avait déjà fait venir Hippolyte le 5~novembre (voir f.~47~r\textsuperscript{o}). Le départ du 26 est celui de sa seconde permission (voir f.~64~r\textsuperscript{o}) ; il rentrera le 7~février (voir f.~73~r\textsuperscript{o}). Beaucourt et Montigny sont sans doute les deux villages de la vallée de l'Hallue (voir ff.~49~r\textsuperscript{o} et 59~v\textsuperscript{o}). La neige du 14 annonce un grand gel d'un mois (OH~\mbox{1917-I}, p.~66).
 sources:
-- Baker, C., « The British V Corps in France and Flanders », The Long, Long Trail, https://www.longlongtrail.co.uk (copie Wayback du 5 août 2020).
-- Falls, C., Military Operations, France and Belgium, 1917, vol. I, The German Retreat to the Hindenburg Line and the Battles of Arras, Londres, Macmillan, 1940, p. 66, 69.
+- Baker, C., The Long, Long Trail, « The British V Corps in France and Flanders » (longlongtrail.co.uk).
+- Falls, C., Military Operations, France and Belgium, 1917, vol. I, Londres, Macmillan, 1940, p. 66.

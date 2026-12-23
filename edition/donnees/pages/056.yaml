@@ -5,18 +5,18 @@ mois: Septembre 1916
 lieux: Toulouse et Blagnac (Haute-Garonne)
 titre: M\textsuperscript{me} de Labarthe ; Purpan et Blagnac avec Marguerite ; sautoir chez Pfister
 transcription: |
-  29 \sl{Ve.} \hfill \sl{Sept /16}
+  \sl{29 Ve.} \hfill \sl{Sept^{bre} /16}
   \ind Tout le jour, ciel nuagx.
   Fin après-midi, courte averse \trait
-  Matin, venu voir Mme de Labarthe : g^{de} amie
+  Matin, venu voir Mme de Labarthe : tjs aussi
   affectueuse & attachée.
-  Marché dejeun Restaurant du Chge – et retrouvé M^{te}
-  Affection reciproque de + en + profonde. Intimité
+  Monté déjeun S^{te} Marie des Chps – et retrouvé M^{te}
+  Affection réciproque de + en + profonde. Intimité
   tjs + g^{de} –
-  Après-\inc{repas}, course en tram. Esquirol – Purpan
+  \ind Après repas, course en tram. Esquirol – Purpan.
   Longue halte aux Ruines. Assis côte à côte
-  sur reste de pilier, doux epanchts & baisers intimes
-  av ma Femme –
+  sur reste de pilier, doux épanchts & baisers intimes
+  av ma Fiancée –
   Continué à pied j-à Blagnac. Reposé ds
   la chapelle du monastere.
   allé ensuite prairie au bord de la Garonne
@@ -26,33 +26,42 @@ transcription: |
   \blanc{3}
   — Trams : 20c, 40c, 60c, 40, 40c –
   Chz Pfister, sautoir en or — : 300^{f} net 295^{f}
-  Remboursé à mes voisines (oeufs, beurre etc.) : 2 \inc{75}
+  Remboursé à mes voisines (oeufs, beurre etc.) : 2^{f} 85
   Fruits : 25c + 55c. – Fleurs : 25c
+lecture: |
+  = Vendredi 29 septembre 1916
+  Tout le jour, ciel nuageux. Fin d'après-midi, courte averse.
+  Matin, venu voir Mme de Labarthe : toujours aussi affectueuse et attachée.
+  Monté déjeuner à Sainte-Marie-des-Champs, et retrouvé Marguerite. Affection réciproque de plus en plus profonde. Intimité toujours plus grande.
+  Après repas, course en tram : Esquirol – Purpan. Longue halte aux Ruines. Assis côte à côte sur un reste de pilier, doux épanchements et baisers intimes avec ma fiancée.
+  Continué à pied jusqu'à Blagnac. Reposé dans la chapelle du monastère. Allé ensuite dans une prairie au bord de la Garonne. Assis sur l'herbe haute, en face d'une petite grève.
+  Venus à pied jusqu'aux Ponts-Jumeaux, d'où pris tram jusqu'à la rue d'Alsace.
+  $ Trams : 20 c, 40 c, 60 c, 40 c, 40 c. Chez Pfister, sautoir en or : 300 F, net 295 F. Remboursé à mes voisines (œufs, beurre, etc.) : 2,85 F. Fruits : 25 c + 55 c. Fleurs : 25 c.
 apparat:
 - ligne: 6
-  lemme: Chge
+  lemme: S^{te} Marie des Chps
   type: abreviation
-  note: Change (Restaurant du Change)
-- ligne: 6
-  lemme: dejeun
-  type: abreviation
-  note: déjeuné
+  note: Sainte-Marie-des-Champs
 - ligne: 9
-  lemme: Après-\inc{repas}
-  type: lecture
-  note: lecture incertaine
+  lemme: repas
+  type: autre
+  note: mot noirci par l'encre, non rayé
+- ligne: 10
+  lemme: Assis côte
+  type: autre
+  note: mots noircis par l'encre, non rayés
 - ligne: 11
-  lemme: epanchts
+  lemme: épanchts
   type: abreviation
   note: épanchements
 - ligne: 21
-  lemme: 2 \inc{75}
+  lemme: 2^{f} 85
   type: lecture
-  note: 2,75~F probable
+  note: 'autre lecture : 2~F~75'
 historique: |
-  M\textsuperscript{me} de Labarthe est peut-être la mère du « docteur de \LJinc{L}.— » de la lettre du 16~juin 1916 (« dont la mère m'est tant dévouée », en annexe, p.~\pageref{annexe:doc3}). Les « Ruines » de Purpan sont l'amphithéâtre gallo-romain de Purpan-Ancely (Office de tourisme de Toulouse). La « chapelle du monastère » de Blagnac est sans doute celle des cisterciennes installées en 1852 au domaine de Maniban (Daraux 2002). Pfister était horloger-bijoutier au 24, place des Carmes, à l'angle de la rue de Languedoc (\textit{L'Express du Midi}, 25~déc. 1911, p.~3) ; le sautoir, sans doute pour Marguerite, coûte près de quatre quinzaines de solde (voir f.~23~v\textsuperscript{o}). Ses « voisines » de la rue de Languedoc sont sans doute les dames Delsol (voir f.~68~v\textsuperscript{o}).
+  M\textsuperscript{me} de Labarthe est peut-être la mère de l'ami médecin dont parle la lettre du 16~juin 1916 (en annexe, p.~\pageref{annexe:doc3}). Les « Ruines » sont l'amphithéâtre romain de Purpan, à l'ouest de Toulouse (Office de tourisme de Toulouse). La chapelle de Blagnac est sans doute celle des cisterciennes (Daraux 2002). Pfister est horloger-bijoutier place des Carmes (\textit{L'Express du Midi}, 25~déc. 1911, p.~3). Le sautoir, longue chaîne de cou, est sans doute pour Marguerite ; il coûte près de deux mois de solde (voir f.~23~v\textsuperscript{o}). Les voisines d'Hippolyte sont sans doute les dames Delsol (voir f.~68~v\textsuperscript{o}).
 sources:
-- Lettre d'Hippolyte Combes à sa sœur [Françoise], « Au front, vendredi 16 juin 1916 », 4 p. (archives familiales ; en annexe).
-- Office de tourisme de Toulouse, « Amphithéâtre romain de Purpan et thermes d'Ancely », toulouse-tourisme.com, consulté le 18 oct. 2026.
+- Lettre d'Hippolyte Combes à sa sœur [Françoise], « Du front, vendredi 16 juin 1916 », 4 p. (archives familiales ; en annexe).
+- Office de tourisme de Toulouse, « Amphithéâtre romain de Purpan et thermes d'Ancely », toulouse-tourisme.com.
 - Daraux, J.-P., « L'œuvre de Louis Mazetier (1888-1952) au monastère de Blagnac », L'Auta, janvier 2002 (Rosalis, ark:/12148/bpt6k9610682g).
-- L'Express du Midi (Toulouse), 25 déc. 1911, p. 3 (publicité Pfister) (Rosalis, ark:/12148/bpt6k5383179k).
+- L'Express du Midi (Toulouse), 25 décembre 1911, p. 3 (publicité Pfister).

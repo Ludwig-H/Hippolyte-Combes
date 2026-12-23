@@ -107,3 +107,20 @@ collation_2026_12:
   avant: glaciale. Boue tjs epaisse et liquide
   apres: glaciale. Boue tjs épaisse et liquide
   justification: 'Confirmé sur zoom HD natif et contrasté [0.38 0.06 0.72 0.17] / [0.42 0.07 0.68 0.16] : au sommet gauche de la hampe du « p » (décalé de 0,5 à 1 lettre à droite de l''« e ») apparaît un accent aigu en croissant concave « ◟ » net et appuyé, identique aux deux accents aigus de « pénétrant » (081 l. 13) et aux « ép-/dép- » de 068 l. 15, 070 l. 7, 078 l. 12 et 080 l. 8, et totalement absent des « p » ordinaires de la même page (« peu » l. 2, « pour » / « repas » / « plateau » l. 9, « petite » l. 10, « pénétrant » l. 13).'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 5
+    avant: kilometres. Duel d'artillerie formidable
+    apres: kilomètres. Duels d'artillerie formidables
+  - ligne: 7
+    avant: Grondement canons finit par enerver
+    apres: Grondement canons finit par énerver
+    preuve: 'passe finale du 23 décembre : Une boucle haute, étrangère au n, surmonte son premier jambage juste après le e : accent lié à la tête du n.'
+  - ligne: 12
+    avant: \ind Me suis vite organisé ds ma chambrette
+    apres: \ind Me suis vite organisé ds une chambrette
+  - ligne: 17
+    avant: les eclairs d'innombrables bouches à feu.
+    apres: les éclairs d'innombrables bouches à feu.
+    preuve: 'passe finale du 23 décembre : La tête du c est fourchue : un petit trait oblique distinct s''y soude à gauche du sommet, accent du é glissé à droite.'

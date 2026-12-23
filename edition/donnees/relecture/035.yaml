@@ -159,3 +159,39 @@ collation_2026_12:
   avant: menacantes, venu à pied à Roellecourt.
   apres: menaçantes, venu à pied à Roellecourt.
   justification: 'Zooms 2x et serré natifs et contrastés comparés à « menaçant » (034 l. 12) : une cédille détachée noire, épaisse et parfaitement nette en crochet concave ◡ flotte dans l''interligne directement sous le c de « menaçantes », séparée par un blanc net du e de « retour » (l. 19, mot sans accent dont le t porte sa propre barre juste à droite). Elle est strictement identique à la cédille de « menaçant » en 034 l. 12 ; l''affirmation de collation_2026_11 (« espace inférieur entièrement vierge ») est contredite par l''image HD.'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 3
+    avant: – tour à tour fine & averses
+    apres: – tour à tour fine & averse –
+  - ligne: 8
+    avant: me Rejouis, à la pensée de quitter cet
+    apres: me Réjouis, à la pensée de quitter cet
+    preuve: 'passe finale du 23 décembre : Un petit crochet est soudé à gauche du sommet du j, distinct du point rond du j situé plus haut à droite.'
+  - ligne: 9
+    avant: obscur & boueux hameau, ou ns avons eté
+    apres: obscur & boueux hameau, où ns avons été
+  - ligne: 11
+    avant: 5 \sl{Ma.} Matin, prairie, appris par 1 \inc{orderly}
+    apres: 5 \sl{Ma.} Matin, prairie, appris par 1 milit^{r}
+  - ligne: 12
+    avant: N.C.O. que départ retardé. Sorti pr me renseig
+    apres: N.C.O. que départ retardé. Sorti pour me renseigner
+  - ligne: 13
+    avant: 'Eu confirmaton mauvaise nouvelle : encore 8'
+    apres: 'Eu confirmation mauvaise nouvelle : encore 5'
+  - ligne: 14
+    avant: jours à moisir ici, helas!
+    apres: jours à moisir ici, hélas!
+    preuve: 'passe finale du 23 décembre : Un crochet épais bute contre la gauche de la hampe du l, juste après le e : accent glissé à droite.'
+  - ligne: 15
+    avant: \ind[2] Et toujours, même temps affr. –
+    apres: \ind[2] Et toujours, même temps affreux –
+  - ligne: 19
+    avant: Au retour, sous pluie battante
+    apres: Au retour, sous pluie battante –
+    preuve: 'passe finale du 23 décembre : Après « battante », un trait horizontal fin à l''encre brune, droit et assez long, est distinct du point du j de la ligne du dessous auquel il touche ; trop droit pour une fibre.'
+  - ligne: 20
+    avant: \ind Temps abominable jusq à fin jour –
+    apres: \ind Temps abominable jusqu'à fin jour –

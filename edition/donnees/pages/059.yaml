@@ -5,63 +5,54 @@ mois: Octobre 1916
 lieux: Toulouse (Haute-Garonne)
 titre: Tête-à-tête avec Marguerite ; visite de sa mère ; chapelle de Nazareth
 transcription: |
-  \sl{2 L.} Temps splendide \hfill \sl{Octbre 1916}
-  Matinée, cme \inc{tjs} resté appart^{t} & trouvé
-  charme melancolique à laisser souvenirs
+  2 \sl{L.} \hfill \sl{Octbre 1916}
+  \ind[2] Temps splendide
+  Matinée, cme tjs resté appart^{t} & trouvé
+  charme mélancolique à laisser souvenirs
   s'éveiller peu à peu ds mon esprit
   \blanc{1}
   Monté à S^{te} Marie vers 11^{H} \fr{1}{2} –
-  Avant et surtout après dejeun, ds le petit
+  \ind Avant et surtout après déjeun, ds le petit
   salon, très long & intime tête à tête av
-  M^{te} – Ainsi pu deviner profondeur sentimt
+  M^{te} – Ainsi pu découvrir profondeur sentim^{t}
   qu'elle a pour moi . – –
   \blanc{2}
   Descendu seul vers 4^{H} s diverses courses
-  Dès 5^{H}, chz moi. Visite de Marg^{te} & de sa
+  Dès 5^{H}, chez moi. Visite de Marg^{te} & de sa
   mère ds mon appart^{t}. Marg^{te}, charmante
   de simplicité & de grâce
-  à Chapelle Nazareth – à 6^{H} \inc{\fr{1}{2}} \trait
+  à Chapelle Nazareth – à 6^{H} s —
   Ts 3, promené rue Alsace, regardé
   vitrines des magasins & remonté tram Cote-Pavée
-  A 9^{H} 30, avec Jean, partis —
-  Très belle nuit étoilée – Air doux – & \inc{parfumé}
+  A 9^{H}30, avec Jean, partis —
+  Très belle nuit étoilée – Air doux – g^{d} calme
   \filet
-  Trams : 10, 10, 30 \hfill – — Chapelet pr. \inc{Bonny}.
-  \droite 1 25
+  \ind Trams : 10, 10, 30 \hfill – — Chapelet pr. \inc{Berning}.
+  \droite 1^{f} 25
+lecture: |
+  = Lundi 2 octobre 1916
+  Temps splendide. Matinée, comme toujours, resté à l'appartement et trouvé charme mélancolique à laisser souvenirs s'éveiller peu à peu dans mon esprit.
+  Monté à Sainte-Marie vers 11 heures et demie. Avant et surtout après déjeuner, dans le petit salon, très long et intime tête-à-tête avec Marguerite. Ainsi pu découvrir profondeur du sentiment qu'elle a pour moi…
+  Descendu seul vers 4 heures du soir. Diverses courses. Dès 5 heures, chez moi. Visite de Marguerite et de sa mère dans mon appartement. Marguerite, charmante de simplicité et de grâce.
+  À la chapelle Nazareth, à 6 heures du soir. Tous trois, promené rue Alsace, regardé vitrines des magasins et remonté en tram à la Côte-Pavée.
+  À 9 h 30, avec Jean, partis. Très belle nuit étoilée. Air doux. Grand calme.
+  $ Trams : 10 c, 10 c, 30 c. Chapelet pour Berning (?) : 1,25 F.
 apparat:
-- ligne: 2
-  lemme: \inc{tjs}
-  type: lecture
-  note: 'lecture probable ; autre lecture : ft'
-- ligne: 6
-  lemme: dejeun
-  type: abreviation
-  note: déjeuner
-- ligne: 8
-  lemme: sentimt
+- ligne: 9
+  lemme: sentim^{t}
   type: abreviation
   note: sentiment
-- ligne: 14
-  lemme: \inc{\fr{1}{2}}
-  type: lecture
-  note: 'et demie, lecture probable ; autre lecture : s. (soir)'
-- ligne: 18
-  lemme: \inc{parfumé}
-  type: lecture
-  note: 'lecture probable ; autre lecture : l''arbre'
-- ligne: 19
-  lemme: \inc{Bonny}
-  type: lecture
-  note: lecture incertaine ; prénom ou diminutif
+- ligne: 16
+  lemme: Ts 3
+  type: abreviation
+  note: 'tous trois : Hippolyte, Marguerite et sa mère'
 - ligne: 20
-  lemme: 1 25
-  type: compte
-  note: prix du chapelet (1,25~F)
+  lemme: \inc{Berning}
+  type: lecture
+  note: 'lecture incertaine ; autre lecture : Bernuy'
 historique: |
-  « Sa mère » est Valentine Cartairade (1858--1943), épouse du D\textsuperscript{r} Gabriel Calmels, médecin à Millau (acte de naissance de Marguerite, Millau, 1892 ; PC-Annexe). La chapelle Notre-Dame-de-Nazareth, rue Philippe-Féral, près de l'appartement, date du XV\textsuperscript{e} siècle ; rendue au culte en 1800, elle accueille pendant la guerre des services pour les morts (Mérimée PA00094499 ; \textit{Le Télégramme}, 10~mars 1916, p.~4). Le tram de la Côte-Pavée part du Capitole (Baedeker 1912, p.~298, 300). Sur Jean, voir f.~29~v\textsuperscript{o}. « Bonny » n'est pas identifié. Ce jour, le 7\textsuperscript{th} Bedfordshire, de la 54\textsuperscript{th} Brigade, va en train d'Acheux à Candas (voir f.~33~v\textsuperscript{o}).
+  La mère de Marguerite est Valentine Cartairade (1858--1943), femme du D\textsuperscript{r} Gabriel Calmels, médecin à Millau (acte de naissance de Marguerite, 1892 ; PC-Annexe). La chapelle Notre-Dame-de-Nazareth, rue Philippe-Féral, est près de l'appartement (base Mérimée). Le tram de la Côte-Pavée les ramène vers la maison des Crouzet (voir f.~27~v\textsuperscript{o}). Le soir, Jean redescend avec Hippolyte, comme la veille (voir f.~29~v\textsuperscript{o}). Berning (lecture incertaine) est peut-être celui qui, le 7~août, lui avait appris le déménagement de la compagnie (voir f.~7~v\textsuperscript{o}).
 sources:
 - Acte de naissance de Marie Marguerite Calmels, Millau, n° 137, 16 avril 1892 (archives familiales).
-- Combes, P., livre familial dactylographié et annexe généalogique (PC-Livre, PC-Annexe), archives familiales.
-- Ministère de la Culture, base Mérimée, notice PA00094499 (chapelle Notre-Dame-de-Nazareth, Toulouse), pop.culture.gouv.fr, consultée le 18 oct. 2026.
-- Le Télégramme, 10 mars 1916, p. 4 (ark:/12148/bd6t53866190s), Rosalis, Bibliothèque de Toulouse.
-- Baedeker, K., Le Sud-Ouest de la France, de la Loire à la frontière d'Espagne, Leipzig, K. Baedeker, 1912, p. 298, 300.
+- Combes, P., Une étude de la famille Combes de Castelnau-Pégayrols, annexe 2, « Les Calmels » (PC-Annexe ; archives familiales).
+- Ministère de la Culture, base Mérimée, notice PA00094499 (chapelle Notre-Dame-de-Nazareth, Toulouse).

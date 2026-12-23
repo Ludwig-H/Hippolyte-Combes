@@ -219,3 +219,30 @@ collation_2026_12:
   avant: Chants du \inc{jour}. —
   apres: Chants du jour. —
   justification: 'Zooms natif et rehaussé comparés à « journée » l. 2 et l. 22 : « j » bouclé à gauche sans équivoque (écartant « ſ »/« soir »), suivi de trois pointes serrées reproduisant exactement le ductus « o-u-r » de « journée » l. 2 (et non les 5 minimes de « u-i-n ») et d''UN seul point décalé à droite au-dessus de « u » (identique à « journée » l. 22, alors que « juin » appellerait deux points). Ajouté à l''impossibilité grammaticale (« du juin ») et calendaire (6 janvier 1917), « jour » est paléographiquement et sémantiquement certain.'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 2
+    avant: \ind Très belle journée ensoleillee,
+    apres: \ind Très belle journée ensoleillée,
+    preuve: 'passe finale du 23 décembre, cas faible revu : Le trait sous la fin de « journée » est le haut du d de « froide » (ligne 3), donc pas de virgule ; après « ensoleillée », le signe en 7 réunit un crochet identique à l''accent de «'
+  - ligne: 4
+    avant: \ind Matinée course en auto à Louvencourt,
+    apres: \ind Matinée, course en auto à Louvencourt,
+  - ligne: 14
+    avant: matin & soir, Arquèves, Raincheval, St. \inc{Leg}
+    apres: matin & soir, Arquèves, Raincheval, St. Léger \inc{&c}
+  - ligne: 16
+    avant: vu M. Guibet, à Raincheval...
+    apres: avec M. \inc{Guihet}, à Raincheval...
+  - ligne: 17
+    avant: \ind Après-midi, à Hedauville, route de
+    apres: \ind Après-midi, à Hédauville, route de
+    preuve: 'passe finale du 23 décembre : Un crochet courbe est tracé à droite de l''e et touche la haste du d par la gauche : accent glissé.'
+  - ligne: 20
+    avant: \ind Morris, était out riding —
+    apres: \ind Monin, était out riding –
+  - ligne: 22
+    avant: fine — Toute la nuit & durant journée
+    apres: fine — Toute la nuit & durant journée,
+    preuve: 'passe finale du 23 décembre : Un trait oblique fin et détaché descend sous la fin du mot, à la place d''une virgule, sans se rattacher à aucune lettre voisine.'

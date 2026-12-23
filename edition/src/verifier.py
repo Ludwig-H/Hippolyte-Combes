@@ -101,6 +101,29 @@ def verifier_donnees(erreurs: list[str]) -> list[dict]:
     return pages
 
 
+def verifier_presentation(erreurs: list[str], avertissements: list[str]) -> None:
+    """Lecture suivie de chaque page ; citations du carnet dans les textes ; glossaire et table des abréviations ; images de l'album."""
+    import contextlib
+    import io
+
+    import citations
+    import formes
+    for c in charger(EDITION / "donnees" / "codicologie.yaml")["cliches"]:
+        if c["statut"] == "page" and not (charger(EDITION / "donnees" / "pages" / f"{c['cliche']:03d}.yaml").get("lecture") or "").strip():
+            erreurs.append(f"{c['cliche']:03d}.yaml : lecture suivie absente")
+    fautes, _, nb = citations.controler([p for f in citations.FICHIERS if (p := EDITION / "textes" / f"{f}.tex").exists()])
+    erreurs += [f"citation : {x}" for x in fautes]
+    avertissements.append(f"{nb} passages cités contrôlés dans les textes de présentation")
+    sortie = io.StringIO()
+    with contextlib.redirect_stdout(sortie):
+        P = formes.pages(); formes.glossaire(P); formes.abreviations(P)
+    erreurs += sortie.getvalue().strip().split("\n") if sortie.getvalue().strip() else []
+    for g in charger(EDITION / "donnees" / "album.yaml")["rangees"]:
+        for im in g["images"]:
+            if not (EDITION / "illustrations" / f"{im['image']}.jpg").exists():
+                erreurs.append(f"album : image absente {im['image']}")
+
+
 def verifier_export(pages: list[dict], erreurs: list[str]) -> None:
     chemin = EDITION.parent / "transcriptions" / "livre_journal_donnees.json"
     if not chemin.exists():
@@ -116,7 +139,7 @@ def verifier_export(pages: list[dict], erreurs: list[str]) -> None:
         for champ in ("fichier", "ordre", "feuillet", "face"):
             if p.get(champ) != c.get(champ):
                 erreurs.append(f"export JSON {c['cliche']:03d} : {champ} périmé")
-        for champ in ("date", "mois", "lieux", "titre", "transcription", "apparat", "critique", "historique", "sources"):
+        for champ in ("date", "mois", "lieux", "titre", "transcription", "lecture", "apparat", "critique", "historique", "sources"):
             if p.get(champ) != source.get(champ):
                 erreurs.append(f"export JSON {c['cliche']:03d} : {champ} périmé")
 
@@ -216,6 +239,8 @@ def verifier_pdf(pages: list[dict], erreurs: list[str], avertissements: list[str
         erreurs.append(f"Libertinus absente du PDF ({sorted(polices)[:6]})")
     avertissements.append(f"{len(pages)} vis-à-vis et images incorporées contrôlés ; export JSON confronté aux YAML")
     avertissements.append(f"PDF : {d.page_count} pages, {pdf.stat().st_size / 1e6:.1f} Mo")
+    if pdf.stat().st_size > 99e6:
+        erreurs.append("PDF de plus de 99 Mo : GitHub le refuserait")
     # Contrôle du livret A4 et de l'export Markdown
     livret_pdf = EDITION / "livret_A4.pdf"
     if not livret_pdf.exists():
@@ -235,6 +260,7 @@ def verifier_pdf(pages: list[dict], erreurs: list[str], avertissements: list[str
 def main() -> int:
     erreurs, avertissements = [], []
     pages = verifier_donnees(erreurs)
+    verifier_presentation(erreurs, avertissements)
     verifier_export(pages, erreurs)
     verifier_compilation(erreurs, avertissements)
     verifier_pdf(pages, erreurs, avertissements)

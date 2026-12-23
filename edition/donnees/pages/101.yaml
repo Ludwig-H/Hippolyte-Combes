@@ -2,61 +2,72 @@ cliche: 101
 fichier: 20251126_104849.jpg
 date: Lundi 20 – mardi 21 novembre 1916
 mois: Novembre 1916
-lieux: Acheux-en-Amiénois, Bouzincourt, Contay, Englebelmer et Léalvillers (Somme)
-titre: Boue et convois à Acheux ; nuit noire à Englebelmer ; remarque de Curtis
+lieux: Acheux-en-Amiénois, Bavelincourt, Contay et Léalvillers (Somme)
+titre: Boue et convois à Acheux ; nuit noire à Contay ; remarque de Curtis
 transcription: |
   \sl{20 Lundi –} \hfill \sl{Nov – /16}
-  \ind Auj-dhui, comme hier, ciel nuageux Fines
+  \ind Aujd'hui, comme hier, ciel nuageux Fines
   ondées, matin & soir
-  Rues & routes etat lamentable, couvertes
+  Rues & routes état lamentable, couvertes
   de boue glissante & épaisse.
   \ind Ts les jours, passe des heures à regarder rue –
-  debout devant fenetre chambre ou assis s/ lit à coté
-  Mouvement inouï. Lorries, wagons, cars etc etc
-  Et defilé incessant de troupes revenant de l'avant
+  debout devant fenêtre chambre ou assis s/ lit à côté
+  Mouvement \inc{extraor^{re}}. Lorries, wagons, cars etc etc.
+  Et défilé incessant de troupes revenant de l'arrière
   ou des tranchées –
   \ind Souvent aussi, cortèges de prisonniers allemands
-  Après-midi, longue course en auto : Bouzincourt
-  au retour, arrêt à Contay. Nuit noire. cherché refuge
-  à Englebelmer. Dû lattendre ds obscurité profonde : le long
+  \ind Après-midi, longue course en auto : Bavelincourt
+  au retour, arrêt à Contay. Nuit noire. Cherché réfugié
+  d'Englebelmer. Dû tâtonner ds obscurité profonde ; le long
   hauts murs du château. Boue épaisse . – –
   \ind Au retour, ciel merv.^{t} étoilé ! . . Nuit noire
-  [ — Cartes ples d Acheux : 45c . — Timbres : \inc{2 f} \add{Carnet \inc{60}}
+  \crochet{1} — Cartes ples d'Acheux : 45 c. – Timbres : \inc{4} \add{Carnet à 0 50}
   \filet
-  21 \sl{Ma –} Epais brouillard, matin & soir.
+  21 \sl{Ma –} Épais brouillard, matin & soir.
   \fr{1}{2} jour, soleil brillé 1 peu
-  Routes etat lamentable Couche profonde
+  Routes état lamentable Couche profonde
   de boue liquide. Humidité pénétrante
-  \ind Matin, libre Après-midi, s/ lorry
+  \ind Matin, liberté Après-midi, s/ lorry
   à Lealvillers. Au retour, office, remarque
-  +tot désobligeante de Curtis : faché
+  +tôt désobligeante de Curtis : fâché
   contre lui –
+lecture: |
+  = Lundi 20 novembre 1916
+  Aujourd'hui, comme hier, ciel nuageux. Fines ondées, matin et soir. Rues et routes en état lamentable, couvertes de boue glissante et épaisse.
+  Tous les jours, passe des heures à regarder la rue, debout devant la fenêtre de la chambre, ou assis sur le lit à côté. Mouvement extraordinaire (?). Lorries, chariots, autos, etc., etc. Et défilé incessant de troupes revenant de l'arrière ou des tranchées.
+  Souvent aussi, cortèges de prisonniers allemands.
+  Après-midi, longue course en auto : Bavelincourt. Au retour, arrêt à Contay. Nuit noire. Cherché un réfugié d'Englebelmer. Dû tâtonner dans une obscurité profonde, le long des hauts murs du château. Boue épaisse.
+  Au retour, ciel merveilleusement étoilé ! Nuit noire.
+  $ Cartes postales d'Acheux : 45 c. Timbres : 4 (?), carnet à 50 c.
+  = Mardi 21 novembre 1916
+  Épais brouillard, matin et soir. À la mi-journée, soleil brillé un peu. Routes en état lamentable. Couche profonde de boue liquide. Humidité pénétrante.
+  Matin, liberté. Après-midi, sur un lorry, à Léalvillers. Au retour, au bureau, remarque plutôt désobligeante de Curtis : fâché contre lui.
 apparat:
-- ligne: 2
-  lemme: Auj-dhui
-  type: abreviation
-  note: aujourd'hui
 - ligne: 8
-  lemme: cars
+  lemme: \inc{extraor^{re}}
+  type: lecture
+  note: 'extraordinaire ; autre lecture : militaire'
+- ligne: 8
+  lemme: wagons, cars
   type: emprunt
-  note: automobiles
+  note: chariots, autos
+- ligne: 16
+  lemme: merv.^{t}
+  type: abreviation
+  note: merveilleusement
 - ligne: 17
-  lemme: \inc{2 f}
+  lemme: \inc{4}
   type: lecture
-  note: 'lecture probable ; autres lectures : 4 f, 6 f'
-- ligne: 17
-  lemme: \inc{60}
-  type: lecture
-  note: 'lecture incertaine ; autre lecture : 50'
+  note: 'chiffre seul, sans unité : 4 timbres, ou 4 francs'
+- ligne: 19
+  lemme: \fr{1}{2} jour
+  type: abreviation
+  note: au milieu du jour
 - ligne: 24
-  lemme: +tot
+  lemme: +tôt
   type: abreviation
   note: plutôt
-critique: |
-  Le dimanche 19~novembre n'a pas d'entrée.
+critique: Le dimanche 19~novembre n'a pas d'entrée.
 historique: |
-  Les prisonniers viennent de la bataille de l'Ancre (13--18~novembre ; voir f.~49~r\textsuperscript{o}). Les troupes reviennent après les relèves : la 37\textsuperscript{th} Division remplace la 63\textsuperscript{rd} dès le 14 au soir, la 32\textsuperscript{nd} la 51\textsuperscript{st} le 17 (OH~\mbox{1916-II}, p.~507, 513). Bouzincourt, à 7,5~km au sud-est d'Acheux, et Englebelmer, à 5,5~km à l'est, sont des postes d'ambulances (CWGC). Englebelmer est sur la route Contay--Hédauville--Martinsart, presque la seule utilisable de jour comme de nuit près du front (OH~\mbox{1916-I}, p.~271) ; il sera bientôt presque vide d'habitants (voir f.~54~r\textsuperscript{o}). Contay, gare de munitions et siège de deux hôpitaux d'évacuation (OH~\mbox{1916-I}, p.~273--274 ; CWGC), impose un détour de 8~km au sud-ouest (la lecture du nom est toutefois assurée sur le manuscrit). Le lieutenant Curtis sera remplacé le 2~décembre par le capitaine Williams (voir f.~52~v\textsuperscript{o}).
-sources:
-- Miles, W., Military Operations, France and Belgium, 1916, vol. II, Londres, Macmillan, 1938, p. 507, 513.
-- Edmonds, J. E., Military Operations, France and Belgium, 1916, vol. I, Londres, Macmillan, 1932, p. 271, 273-274.
-- Commonwealth War Graves Commission, notices historiques « Bouzincourt Communal Cemetery Extension », « Englebelmer Communal Cemetery Extension » et « Contay British Cemetery » (cwgc.org).
+  La rue est la route de Léalvillers, où il loge (voir f.~47~r\textsuperscript{o}). Les prisonniers viennent de la bataille de l'Ancre, du 13 au 18 (voir f.~49~r\textsuperscript{o}). Bavelincourt est voisin de Contay, lui-même à 8~km au sud-ouest d'Acheux ; le château est sans doute celui de Contay. Englebelmer est près du front ; le 7~décembre, Hippolyte n'y verra plus d'habitants (voir f.~54~r\textsuperscript{o}). Des réfugiés de ce village se réuniront le 13~décembre à Toutencourt (voir f.~55~r\textsuperscript{o}). Le lieutenant Curtis, l'officier qu'Hippolyte accompagne, sera remplacé le 2~décembre par le capitaine Williams (voir f.~52~v\textsuperscript{o}).
+sources: []

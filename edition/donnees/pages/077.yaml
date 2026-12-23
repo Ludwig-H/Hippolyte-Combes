@@ -3,36 +3,33 @@ fichier: 20251126_104143.jpg
 date: Mardi 17 octobre 1916 (suite)
 mois: Octobre 1916
 lieux: Warloy-Baillon, Senlis-le-Sec, Bouzincourt et Hédauville (Somme)
-titre: Après Senlis, bivouac dans un champ dévasté près de Bouzincourt ; nuit de pluie
+titre: Bivouac dans un champ dévasté près de Bouzincourt ; nuit de pluie
 transcription: |
-  Dépassé Senlis. Campé ds 1 champ devasté, \fr{1}{2} route entre
-  Bouzincourt & Hedauville — Rien laissé par ceux qui
-  sejourné ici avant ns. Dû faire installations sommaires
+  Dépassé Senlis. Campé ds 1 champ dévasté, \fr{1}{2} route entre
+  Bouzincourt & Hédauville Rien laissé par ceux qui
+  séjourné ici avant ns. Dû faire installations sommaires
   Ménagé sorte de hutte ouverte par devant pour abriter mes
   sacs.
   Couché ds mess-tent, allongé s/ fauteuil-toile
-  Tte la nuit, plu averse Froid pénétrant \trait
+  Tte la nuit, plu à verse Froid pénétrant
   Aucun confort –
   \blanc{5}
-  \sl{17 mardi} \hfill \sl{oct 16}
+  \sl{17 mardi} \hfill \sl{oct^{bre}/16}
+lecture: |
+  + Dépassé Senlis. Campé dans un champ dévasté, à mi-route entre Bouzincourt et Hédauville. Rien laissé par ceux qui ont séjourné ici avant nous. Dû faire des installations sommaires. Ménagé une sorte de hutte, ouverte par devant, pour abriter mes sacs.
+  Couché dans la tente du mess, allongé sur un fauteuil de toile. Toute la nuit, plu à verse. Froid pénétrant. Aucun confort.
 apparat:
 - ligne: 1
   lemme: \fr{1}{2} route
   type: abreviation
   note: mi-route, à mi-chemin
-- ligne: 7
-  lemme: plu averse
-  type: lecture
-  note: pour « plu à verse »
-- ligne: 9
-  lemme: '16'
-  type: lecture
-  note: 'autre lecture : /6 (pour /16)'
-critique: Page écrite en travers ; suite du récit du 17~octobre commencé f.~38~v\textsuperscript{o}.
+- ligne: 6
+  lemme: mess-tent
+  type: emprunt
+  note: tente du mess
+critique: Suite du récit du 17~octobre, commencé au f.~38~v\textsuperscript{o}.
 historique: |
-  Senlis-le-Sec abrite depuis le 24~juillet 1916 le QG du II~Corps (Jacob), dont relève alors la 18\textsuperscript{th} Division (LLT, « II Corps »). Le bivouac est entre Bouzincourt, à 4~km au nord-ouest d'Albert, et Hédauville, 3,5~km plus au nord-ouest. Hédauville est sur la route Contay--Englebelmer--Aveluy, « pratiquement la seule » route proche du front utilisable de jour comme de nuit (OH~\mbox{1916-I}, p.~271). Le QG de la division y était du 25~septembre au 6~octobre, pendant l'attaque de Thiepval (Nichols 1922, p.~79). Le 17 au soir, la pluie reprend (OH~\mbox{1916-II}, p.~444), quelques heures avant l'attaque de la Fourth Army sur les crêtes du Transloy, le 18 à 3~h~40.
+  Senlis est Senlis-le-Sec, village de la Somme entre Warloy et Bouzincourt. Bouzincourt est à 4~km au nord-ouest d'Albert, Hédauville à 3,5~km plus loin dans la même direction. L'état-major de la division d'Hippolyte avait déjà occupé Hédauville du 25~septembre au 6~octobre, pendant l'attaque de Thiepval (Nichols 1922, p.~79). La pluie revient le 17 au soir (OH~\mbox{1916-II}, p.~444). Hippolyte passera deux nuits dans ce camp, avant de partir pour Albert le 19 (voir f.~40~v\textsuperscript{o}).
 sources:
-- The Long, Long Trail, « The British II Corps in France and Flanders » (archive Wayback, nov. 2024).
-- Edmonds, J. E., Military Operations, France and Belgium, 1916, vol. I, Londres, Macmillan, 1932, p. 271.
 - Nichols, G. H. F., The 18th Division in the Great War, Édimbourg et Londres, Blackwood, 1922, p. 79.
 - Miles, W., Military Operations, France and Belgium, 1916, vol. II, Londres, Macmillan, 1938, p. 444.

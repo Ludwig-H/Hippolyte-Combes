@@ -245,3 +245,41 @@ collation_2026_12:
   avant: — chz
   apres: — chez
   justification: 'Ultra-zoom natif (zoom HD) : entre l''arche du « h » et la tête du « z » plongeant figure une grande boucle d''« e » ouverte, large et parfaitement formée (« chez » en toutes lettres), en contraste net avec l''abréviation « chz » sans boucle d''« e » au cl. 137 l. 10 (zoom HD). (Sous-chaîne non chevauchante avec batch_23_20 et batch_23_22 sur la même ligne 19.)'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 4
+    avant: matinée, venu rejoindre M^{te} \inc{p su} tram à St Ser.
+    apres: matinée, venu rejoindre M^{te} & sa sœur à St Jérôme
+  - ligne: 5
+    avant: ver 10^{H}. Ensemble, fait marché à V. Hugo
+    apres: vers 10^{H}. Ensemble, fait marché à V. Hugo
+  - ligne: 7
+    avant: rues bien abritées. Visité Hotel d'assezat,
+    apres: rues bien abritées. Visité Hotel d'assézat,
+    preuve: 'passe finale du 23 décembre : Un accent net, épais puis effilé, est tracé au-dessus du a final et touche le t, qui a sa propre barre plus bas ; c''est l''accent du e, glissé loin à droite.'
+  - ligne: 9
+    avant: Puis montés mon appart^{t} et y reposé 2 long^{ues}
+    apres: Puis montés mon appart^{t} et y reposé 2 longues
+  - ligne: 10
+    avant: heures. Evité troubler qq grandes precieuses
+    apres: heures. Etalé tables qq gravures précieuses
+  - ligne: 11
+    avant: A S^{te} Marie, ver 6^{H}\fr{1}{2}. Retour à pied, ver
+    apres: A S^{te} Marie, vers 6^{H}\fr{1}{2}. Retour à pied, vers
+  - ligne: 12
+    avant: 9^{H}. Legers flocons neige tombaient sur le sol
+    apres: 9^{H}. Légers flocons neige tombaient sur le sol
+    preuve: 'passe finale du 23 décembre : Grand trait courbe à pointe fine, au-dessus et à gauche du g, soudé à sa panse : accent du e glissé à droite, distinct des jambages de la ligne supérieure.'
+  - ligne: 14
+    avant: '\crochet{8}— Halles Victor Hugo : Gigot d''agneau : 5^{f} —'
+    apres: '\equerre{8}— Halles Victor Hugo : Gigot d''agneau : 5^{f} —'
+  - ligne: 16
+    avant: '\fr{1}{2} beurre : 60c. — Boite sardines : \inc{2^{f}} —'
+    apres: '\fr{1}{4} beurre : 60c. – Boîte sardines : 2^{f} –'
+  - ligne: 18
+    avant: 'figues : 1^{f} — gâteau aux noix : 1^{f} 25 c —'
+    apres: 'figues : 1^{f}. – gâteau aux noix : 1^{f}25c'
+  - ligne: 19
+    avant: 'gâteau des allées : 1 \inc{90}. — chez \inc{Henry} \inc{Testex}'
+    apres: 'gâteau des alliés : 1^{f}50. – chez Heinz Testex'

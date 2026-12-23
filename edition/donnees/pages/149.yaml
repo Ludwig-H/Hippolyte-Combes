@@ -3,40 +3,54 @@ fichier: 20251126_110659.jpg
 date: Jeudi 8 février 1917 (suite) ; vendredi 9 février 1917 (matin)
 mois: Février 1917
 lieux: Hérissart et Rubempré (Somme)
-titre: Grand gel ; promenade à Rubempré ; vendredi 9, nuit glaciale et matinée libre
+titre: Grand gel ; promenade à pied à Rubempré ; nuit glaciale, matinée libre
 transcription: |
   \sl{Jeudi 8 (suite)} \hfill Février \sl{1917}
   Temps merv^{t} beau. Ciel bleu, soleil ardent
   gelé très fort. Terre durcie, j-à g^{de} profondeur
   après-midi, promenade à pied à Rubempré.
-  Rayons ardents faisaient etinceler neige durcie,
+  Rayons ardents faisaient étinceler neige durcie,
   qui recouvrait champs – –
-  Region, moins banale qu'environs d'Acheux
+  Région, moins banale qu'environs d'Acheux
   vallonnements, petites hauteurs, couronnées de
   moulins à vent.
-  \inc{45 m.} de marche.
+  45 m. de marche.
   1 h. ds ma chambre, où tt rangé et
   terminé installation.
   \ind Froid toujours très vif.
   Couché vers 9^{H} s. – 1 peu de couture, lit
   \filet
-  – \sl{Ven. 9} — Nuit toujours \inc{excessv^{t}} froide
+  – \sl{Ven. 9} — Nuit toujours excess^{t} froide
   gelé très fort. Ciel clair, pleine lune,
-  vif eclat
-  Matinee, liberté complète. Mais trop froid
-  pour pouvoir ecrire chambre
+  vif éclat
+  Matinée, liberté complète. Mais trop transi
+  pour pouvoir écrire chambre
+lecture: |
+  + Temps merveilleusement beau. Ciel bleu, soleil ardent. Gelé très fort. Terre durcie jusqu'à grande profondeur.
+  Après-midi, promenade à pied à Rubempré. Rayons ardents faisaient étinceler la neige durcie qui recouvrait les champs. Région moins banale que les environs d'Acheux : vallonnements, petites hauteurs, couronnées de moulins à vent. Quarante-cinq minutes de marche.
+  Une heure dans ma chambre, où tout rangé et terminé mon installation. Froid toujours très vif.
+  Couché vers 9 heures du soir. Un peu de couture, lit.
+  = Vendredi 9 février 1917
+  Nuit toujours excessivement froide. Gelé très fort. Ciel clair, pleine lune, vif éclat.
+  Matinée, liberté complète. Mais trop transi pour pouvoir écrire dans ma chambre.
 apparat:
+- ligne: 2
+  lemme: merv^{t}
+  type: abreviation
+  note: merveilleusement
+- ligne: 8
+  lemme: vallonnements
+  type: autre
+  note: mot noirci par l'encre, non rayé
 - ligne: 10
-  lemme: \inc{45 m.}
-  type: lecture
-  note: 'lecture incertaine (quarante-cinq minutes) ; autre lecture : 2~h.'
+  lemme: 45 m.
+  type: abreviation
+  note: 45 minutes
 - ligne: 15
-  lemme: \inc{excessv^{t}}
-  type: lecture
-  note: 'lecture incertaine (excessivement) ; autre lecture : excess^{t}'
+  lemme: excess^{t}
+  type: abreviation
+  note: excessivement
 historique: |
-  Haig note lui aussi que la longue période de gel « avait gelé le sol à grande profondeur », jusqu'au dégel de la troisième semaine de février (Haig, \textit{Despatches}, p.~69--70). Rubempré (Somme) est à 2,5~km environ à l'ouest-sud-ouest d'Hérissart. Hippolyte Combes en connaissait déjà les fermes, visitées pour les achats de paille (voir f.~62~r\textsuperscript{o}). Le secteur sert alors de zone d'étape aux divisions qui montent vers l'Ancre : le 14~janvier, le 7\textsuperscript{th} Bedfordshire, de la 18\textsuperscript{th} Division, cantonnait encore dans la « Rubempré Area » avant de gagner le front (JMO~7/Bedf, janv. 1917). La pleine lune avait eu lieu le 7~février (iCalendrier).
+  Rubempré est à 2,5~km environ d'Hérissart. Hippolyte connaît déjà ce village : le 16~janvier, il y est allé « de ferme en ferme » chercher de la paille (voir f.~62~r\textsuperscript{o}). Il avait aussi remarqué des moulins à vent dans la région, à la fin de novembre (voir f.~52~r\textsuperscript{o}). Haig, le commandant en chef britannique, note lui aussi que ce long gel « avait gelé le sol à grande profondeur » (Haig 1919, p.~69--70). Le gel ne cédera vraiment que le 16~février (voir f.~77~v\textsuperscript{o}).
 sources:
-- Boraston, J. H. (éd.), Sir Douglas Haig's Despatches (December 1915 – April 1919), Londres et Toronto, J. M. Dent & Sons, 1919, p. 69-70 (dépêche du 31 mai 1917).
-- 'Bedfordshire Archives Service, X550/8/1/1701 : War Diary, 7th (Service) Battalion, Bedfordshire Regiment, janvier 1917.'
-- iCalendrier, « Calendrier lunaire février 1917 » (icalendrier.fr/calendrier-lunaire/fevrier-1917), consulté le 18 oct. 2026.
+- Boraston, J. H. (éd.), Sir Douglas Haig's Despatches, Londres, Dent, 1919, p. 69-70 (dépêche du 31 mai 1917).

@@ -134,3 +134,39 @@ collation_2026_12:
   avant: '\ind — Canteen, station de Raincheval :'
   apres: '\ind — Canteen station de Raincheval :'
   justification: 'Contre-vérification de collation_2026_11 sur les zooms brut et rehaussé confrontés à la l. 16 : à la l. 16, une virgule verticale basse est nettement détachée avant l''attaque du « s » de « station » ; à la l. 19, l''espace entre le « n » plongeant de « Canteen » et « station » est totalement vierge de virgule — seule la haste du « d » de « Cananda » (l. 20) monte par-dessous, et le trait oblique à droite est le délié d''attaque continu montant au sommet du « s » initial de « station ». Erreur avérée de collation_2026_11.'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: 14 \sl{J.} matin, ciel bleu & soleil \hfill \sl{Sept^{r} /16}
+    apres: 14 \sl{J.} matinée, ciel bleu & soleil \hfill \sl{Sept^{r}/16}
+  - ligne: 5
+    avant: les parc du château – maisonnette toile
+    apres: le parc du château – maisonnette toile
+  - ligne: 7
+    avant: \ind Fait route avec \inc{Lereux}
+    apres: \ind Fait route avec Leroux
+  - ligne: 8
+    avant: Bourg très coquet
+    apres: Pays très coquet
+    preuve: même tracé que « Pays » au cl. 69
+  - ligne: 9
+    avant: \ind Fin jour, 1^{er} froid d'automne
+    apres: \ind Fin jour, 1^{ers} froids d'automne
+  - ligne: 12
+    avant: 15 \sl{Ve} – nuit froide – matinee ext^{t} fraiche
+    apres: 15 \sl{Ve} – nuit froide – matinee ext^{t} fraîche
+    preuve: 'passe finale du 23 décembre : Au-dessus de l''i, un long signe ondulé file jusqu''au sommet du c ; il est bien plus étendu que les simples points d''i de la page (froide, nuit).'
+  - ligne: 14
+    avant: Impressions de fin eté & comm^{t} automne
+    apres: Impressions de fin été & comm^{t} automne
+    preuve: sondage du 23 décembre, confirmé par un second lecteur
+  - ligne: 17
+    avant: Exerc. de grenades & mines de champs
+    apres: Exerc. de grenades & mines ds champs
+  - ligne: 19
+    avant: '\ind — Canteen station de Raincheval :'
+    apres: '\ind — Canteen, station de Raincheval :'
+  - ligne: 20
+    avant: \ind[2] \inc{Cananda} In Flanders . – . 1^{f} 25 —
+    apres: \ind[2] Canada In Flanders . – . 1^{f}25 –

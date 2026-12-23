@@ -5,60 +5,68 @@ mois: Février 1917
 lieux: Toulouse (Haute-Garonne) ; Carcassonne (Aude) ; Béziers (Hérault) ; Millau (Aveyron)
 titre: Départ de Toulouse avec Marguerite ; Carcassonne, Béziers, arrivée à Millau
 transcription: |
-  \sl{Sam. 3} \hfill \sl{Fevr. '17}
+  \sl{Sam. 3} \hfill \sl{Févr. '17}
   \ind Levé 5^{H} –
-  mis ordre ds mes affaires & caisses
-  A 8^{H} \fr{1}{2}, chz \inc{Auriol}, joaillier, puis chz dentiste
+  mis ordre ds mes affaires & caisses –
+  A 8^{H} \fr{1}{2}, chz Escribe, joaillier, puis chz dentiste
   A 10^{H}, quitté maison et rejoint Margte
   Partis de S^{te} Marie, vers 11^{H} 40
-  oncle m'a accompagnés gare
-  Pris express midi 30. 15 m. de retard.
-  A Carcassonne. pu embrasser Jean
-  A Béziers, à 4^{H} \fr{1}{2}. Montes à pied ville
+  oncle ns a accompagnés gare
+  Pris express midi 39. 15 m. de retard.
+  A Carcassonne, pu embrasser Jean
+  A Béziers, à 4^{H} \fr{1}{2}. Montés à pied ville
   et visité rapid^{t} cath^{le}. Admiré panorama
   terrasse. Plaine, rivière et soleil couchant
   \ind Repartis de Béziers à 5^{H}23, petit train
-  Vieux wagons, pas de 2\inc{ème} –
-  Délicieuse intimité s/ l'epaule de Mte
+  Vieux wagons, pas de 2^{ème} –
+  Délicieuse intimité s/ l'épaule de Mte
   \blanc{1}
   A 10^{H} 30, à Millau.
   \ind Pierre à la gare nous attendait –
   Impressions silence profond en débarquant
   ville natale
   A la maison de Mte, parents m'ont
-  fait accuiel très affectueux
+  \ind fait accuiel très affectueux
   On m'a donné 1 des + belles chambres,
-  au 1^{er} etage – —
+  au 1^{er} étage – —
+lecture: |
+  = Samedi 3 février 1917
+  Levé 5 heures. Mis ordre dans mes affaires et caisses. À 8 heures et demie, chez Escribe (?), joaillier, puis chez le dentiste. À 10 heures, quitté la maison et rejoint Marguerite.
+  Partis de Sainte-Marie vers 11 h 40. Oncle nous a accompagnés à la gare. Pris l'express de midi 39. 15 minutes de retard.
+  À Carcassonne, pu embrasser Jean. À Béziers, à 4 heures et demie. Montés à pied en ville et visité rapidement la cathédrale. Admiré le panorama de la terrasse. Plaine, rivière et soleil couchant.
+  Repartis de Béziers à 5 h 23, petit train. Vieux wagons, pas de 2e [classe]. Délicieuse intimité sur l'épaule de Marguerite.
+  À 10 h 30, à Millau. Pierre à la gare nous attendait. Impressions : silence profond en débarquant dans la ville natale.
+  À la maison de Marguerite, ses parents m'ont fait un accueil très affectueux. On m'a donné une des plus belles chambres, au 1er étage.
 apparat:
 - ligne: 4
-  lemme: \inc{Auriol}
+  lemme: Escribe
   type: lecture
-  note: 'lecture incertaine ; autre lecture : Auriole'
-- ligne: 8
-  lemme: midi 30
+  note: 'nom peu sûr ; autre lecture : Escrite'
+- ligne: 6
+  lemme: 11^{H} 40
   type: lecture
-  note: le 0, empâté, ressemble à un 9
+  note: 'chiffre empâté ; autre lecture : 11~h~20'
 - ligne: 8
   lemme: 15 m.
   type: abreviation
   note: 15 minutes
 - ligne: 11
-  lemme: rapid^{t}
-  type: abreviation
-  note: rapidement
-- ligne: 11
   lemme: cath^{le}
   type: abreviation
-  note: cathédrale (Saint-Nazaire de Béziers)
+  note: cathédrale
 - ligne: 14
-  lemme: 2\inc{ème}
-  type: lecture
-  note: 'lecture incertaine ; autre lecture : 2\textsuperscript{e} ; deuxième classe'
+  lemme: 2^{ème}
+  type: abreviation
+  note: deuxième classe
+- ligne: 21
+  lemme: accuiel
+  type: graphie
+  note: pour « accueil »
 critique: |
   Les comptes de la journée sont au f.~70~r\textsuperscript{o}.
 historique: |
-  L'« oncle » est sans doute Émile Crouzet (voir f.~27~v\textsuperscript{o}) ; Jean est sans doute celui de Toulouse (voir f.~29~v\textsuperscript{o}), peut-être l'abbé Jean Crouzet ; sa présence à Carcassonne n'est pas expliquée. À Béziers, la cathédrale Saint-Nazaire domine l'Orb et la plaine (Baedeker 1914, p.~107). Le « petit train » de 17~h~23 suit la ligne des Causses par Bédarieux et Tournemire (Baedeker 1914, p.~282--287). À Millau, où Hippolyte Combes est né le 14~août 1876 (acte n\textsuperscript{o}~395), les attend « Pierre », sans doute Pierre Calmels (1884--1924), médecin, frère de Marguerite. La maison des parents de Marguerite, bâtie par son père, le D\textsuperscript{r} Gabriel Calmels (1852--1921), est au 10, rue Alfred-Guibert (PC-Annexe).
+  L'« oncle » est sans doute Émile Crouzet (voir f.~66~r\textsuperscript{o}). Jean est peut-être l'abbé Jean Crouzet (voir f.~29~v\textsuperscript{o}) ; sa présence à Carcassonne n'est pas expliquée. À Béziers, la cathédrale Saint-Nazaire domine l'Orb et la plaine (Baedeker 1914, p.~107). Hippolyte est né à Millau le 14~août 1876 (acte n\textsuperscript{o}~395). « Pierre » est sans doute Pierre Calmels, médecin, frère de Marguerite. Leur père, le D\textsuperscript{r} Gabriel Calmels, a fait bâtir la maison, au 10, rue Alfred-Guibert (PC-Annexe).
 sources:
-- Baedeker, K., Southern France including Corsica, 6e éd., Leipzig, Baedeker, 1914, p. 106-107 et 282-287.
+- Baedeker, K., Southern France, 6e éd., Leipzig, Baedeker, 1914, p. 107.
 - Acte de naissance de Marie Lucien Hippolyte Combes, Millau, n° 395, 16 août 1876 (archives familiales).
-- Combes, P., annexe du livre familial dactylographié (PC-Annexe) et arbre généalogique (2020), p. 106 (archives familiales).
+- Combes, P., Une étude de la famille Combes de Castelnau-Pégayrols, annexe 2, « Les Calmels » (PC-Annexe ; archives familiales).

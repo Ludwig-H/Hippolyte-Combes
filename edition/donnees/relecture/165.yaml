@@ -188,3 +188,37 @@ collation_2026_12:
   avant: mais ce soir, pris \add{mon} parti – et resigné
   apres: mais ce soir, pris \add{mon} parti – et résigné
   justification: 'Zoom natif et contrasté serré (0.70-1.00, 0.58-0.71 et 0.79-1.00, 0.61-0.68) : deux diacritiques nettement séparés par un large espace blanc d''une largeur de lettre et de formes distinctes surmontent « -s-i-g- » dans une zone vierge de toute interférence supérieure — à gauche, au-dessus du « s » (déporté +1 lettre à droite du premier « e »), un court trait oblique épais « \ » = accent aigu ; à droite, au-dessus du « g » (déporté +1 lettre à droite du « i »), un petit point rond = point du « i ». L''hypothèse d''un « point dédoublé du i » de collation_2026_11 est réfutée.'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 3
+    avant: paquets, sanglé valise.
+    apres: paquets, excepté valise.
+  - ligne: 4
+    avant: Etrange sensation de melancolie, au moment de
+    apres: Etrange sensation de mélancolie, au moment de
+    preuve: 'passe finale du 23 décembre : Un petit trait se détache à gauche du sommet du premier l ; le second l du mot n''a rien de tel.'
+  - ligne: 6
+    avant: Malgré moi, souvenirs affluent de ce \inc{6} derniers
+    apres: Malgré moi, souvenirs affluent de ces 4 derniers
+  - ligne: 7
+    avant: mois. Incertitude lendemain. & situation \inc{precaire}
+    apres: mois. Incertitude lendemain. q. situation recevrai-je ?
+    preuve: 'passe finale du 23 décembre : Après l''e final, un signe à crochet supérieur gauche puis descente verticale, au bord du feuillet, a la forme d''un point d''interrogation réduit ; un s final n''aurait pas ce crochet.'
+  - ligne: 8
+    avant: \ind Cap. \inc{Morris}, William, partis definit^{t} vers
+    apres: \ind Cap. Morris. William, partis définit^{t} vers
+  - ligne: 9
+    avant: 10^{H} matin. Dès lors, suis sans fonctions, entier^{t}
+    apres: 10^{H} matin. Dès lors, suis sans fonctions, entièr^{t}
+    preuve: 'passe finale du 23 décembre : Deux signes se suivent au-dessus de la fin du mot, un trait court pour le point de l''i puis un crochet courbe lié au t suscrit, qui est l''accent.'
+  - ligne: 14
+    avant: \ind ciel nuagex – Temps très doux —
+    apres: \ind Ciel nuageux. Temps très doux —
+  - ligne: 16
+    avant: Reposé, ecrit, lu, dans l'office
+    apres: Reposé, écrit, lu, dans l'office
+  - ligne: 18
+    avant: matinée, tt pénétré melancolie
+    apres: matinée, tt pénétré mélancolie
+    preuve: 'passe finale du 23 décembre : Un crochet net est soudé à gauche de la hampe du premier l de « mélancolie », au-dessus et à droite de l''e.'

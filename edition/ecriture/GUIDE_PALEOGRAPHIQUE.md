@@ -1,7 +1,7 @@
 # Guide paléographique : l'écriture d'Hippolyte Combes (*Livre-Journal*, 1916–1917)
 
 Synthèse des études E1 (clichés 002–060), E2 (066–131) et E3 (abréviations, lectures suspectes), mise à jour après les collations d'octobre–décembre 2026 ; à lire avec
-`../BALISAGE.md`, `ABREVIATIONS.md`, `LEXIQUE.md` ; 27 extraits types vérifiés : `../donnees/planche.yaml`. Renvoi « 049
+`../BALISAGE.md`, `ABREVIATIONS.md`, `LEXIQUE.md` ; extraits types : `../donnees/planche.yaml`. Renvoi « 049
 [.19 .843 .345 .89] dormi » = cliché, rectangle x0 y0 x1 y1 relatif à la photographie entière (074–079 : image telle
 qu'enregistrée), mot ; « l. » = ligne de texte (filets et blancs exclus).
 
@@ -194,3 +194,20 @@ qu'enregistrée), mot ; « l. » = ligne de texte (filets et blancs exclus).
     transcrit en chiffre.
 30. **Instruments** : montants au crayon (003 [.25 .79 .99 .89]), total ajouté à l'encre violette (117
     [.45 .855 1.0 .96]), colonne ajoutée (027) — utile pour la datation relative des ajouts (non repris dans le registre `critique` imprimé).
+
+## Pièges relevés à la relecture de décembre 2026
+
+- **Bavure n'est pas rature.** Dix-neuf mots passaient pour rayés ; quatorze sont seulement noircis par l'encre et se lisent (« regardé », « cadavre »,
+  « nouveau », « seul », « lamentable »…). Une rature d'Hippolyte est un trait net, oblique ou horizontal, qui dépasse le mot (« Remisé », cliché 119).
+- **L'accent glisse et se soude.** L'accent du e se pose souvent sur la tête de la lettre suivante (t, l, p, f, c, g, v) : un petit crochet à gauche du
+  sommet, qui donne au t l'aspect d'un Y, distinct de sa barre et du point de l'i (« fenêtre », « étendue », cliché 17 ; « été », cliché 43). On l'a longtemps cru
+  absent. Il l'est parfois pour de bon : la lettre a alors la même tête qu'ailleurs (« ecrire », cliché 149).
+- **Le 5 à longue haste** (comme un ſ) se prend pour un f : « 1f » suivi d'un c est 15 c. Le vrai f des francs est petit et suscrit, souvent réduit à une boucle et une barre.
+- **Le 4 est ouvert**, à deux jambages : il se prend pour un 2, un h ou « de ». **Le 7 est barré** ; sans barre, c'est un 1 dont la tête touche le f suscrit.
+- **« avec » s'écrit « aun »** (trois jambages et un délié) ; « au » n'en a que deux.
+- **Les noms propres** se jugent d'un feuillet à l'autre, jamais seuls : Monin, Sapin et Pozzi étaient lus de trois ou quatre façons.
+- **m, n, u, i** : compter les jambages. « Monin » en a trois, puis quatre ; « Maurin » en aurait un de plus.
+- **Le + isolé** devant un nom veut dire « plusieurs » (« + magasins », « + selles »).
+- **Petits chiffres 1 et 2 sous les mots** (clichés 124 et 137) : ils disent dans quel ordre lire.
+- **L'arithmétique aide à lire les sommes** : la solde est de 5,25 F par jour, soit 78,75 F pour quinze jours et 84 F pour seize.
+

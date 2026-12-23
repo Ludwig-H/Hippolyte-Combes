@@ -3,34 +3,42 @@ fichier: 20251126_093100.jpg
 date: Jeudi 27 juillet 1916
 mois: Juillet 1916
 lieux: Lynde, Renescure et Hazebrouck (Nord)
-titre: Renescure, châteaux et église ; à cheval à Hazebrouck ; solde et achats
+titre: Renescure et ses deux châteaux ; à cheval à Hazebrouck
 transcription: |
   \sl{27 J.} \hfill \sl{Juillet /16}
-  \ind Aussitot après breakfast, venu à pied
-  à Renescure Tjours meme temps gris et
-  saturé de melancolie.
+  \ind Aussitôt après breakfast, venu à pied
+  à Renescure Tjours même temps gris et
+  saturé de mélancolie.
   Village très intéressant
-  2 superbes chateaux M-Age – fossé entourant
+  2 superbes châteaux M-Age – fossé entourant
   chateau – tours à chaque angle du carré –
-  donjon etc. etc.
+  donjons etc. etc.
   Eglise m'a aussi retenu lgs – Double nef
   \blanc{2}
   Après lunch, venu à cheval à Hazebrouck.
-  Ville parait assez importante
+  Ville paraît assez importante
   grande place –
-  Eglise – (avec Square à g.
+  Eglise – , avec Square à g.
   \ind Fin journée mélancolique : arpenté lgs
-  seul petite allée jardins potagers devant my
+  seul petites allées jardins potagers devant my
   cottage. Temps de brouillard. Silence et
-  désert funebre...
+  désert funèbre...
   \filet
   \sl{A Renescure} : boîte de plumes : 1^{f}50. —
   \ind[2] 2 carnets timbres-postes : 2^{f} + 2^{f}. —
-  Cartes p^{les} : d Ypres : 1^{f}20. – C. P de Renescure : 60c +
-  \ind[2] Solde : 84 fr. — \hfill C. ples (varia) : 50c. —
-  A Hazebrouck C. ples : 60 + 10 c. – \hfill 1 cahier cartonné : 1^{f}50
-  Cte d Etat-major : 90c. \hfill 3 \inc{elastiq} de rechange
-  \droite (bretelles) : 65c —
+  Cartes p^{les} : d'Ypres : 4^{f} 20. — C. P. de Renescure : 60 c +
+  \droite C^{tes} p^{les} (varia) : \inc{30} c. —
+  \sl{A Hazebrouck} : Solde : 84 fr. — \hfill 1 cahier cartonné : 1^{f} 50
+  \ind[2] C^{tes} p^{les} : 60 + 10 c. – \hfill 3 elastiques de rechange
+  C^{te} d'Etat-major : 90 c. \hfill (bretelles) : 65 c –
+lecture: |
+  = Jeudi 27 juillet 1916
+  Aussitôt après le petit déjeuner, venu à pied à Renescure. Toujours même temps gris et saturé de mélancolie.
+  Village très intéressant. 2 superbes châteaux Moyen Âge : fossé entourant le château, tours à chaque angle du carré, donjons, etc., etc. L'église m'a aussi retenu longtemps. Double nef.
+  Après le déjeuner, venu à cheval à Hazebrouck. Ville paraît assez importante. Grande place. Église, avec square à gauche.
+  Fin de journée mélancolique : arpenté longtemps, seul, les petites allées des jardins potagers devant mon cottage. Temps de brouillard. Silence et désert funèbre…
+  $ À Renescure : boîte de plumes : 1,50 F ; 2 carnets de timbres-poste : 2 F + 2 F. Cartes postales d'Ypres : 4,20 F ; cartes postales de Renescure : 60 c ; cartes postales diverses : 30 c (?).
+  $ À Hazebrouck : solde : 84 F. Cartes postales : 60 c + 10 c ; carte d'état-major : 90 c ; 1 cahier cartonné : 1,50 F ; 3 élastiques de rechange (bretelles) : 65 c.
 apparat:
 - ligne: 6
   lemme: M-Age
@@ -40,31 +48,26 @@ apparat:
   lemme: my
   type: emprunt
   note: mon
-- ligne: 16
-  lemme: cottage
-  type: emprunt
-  note: maisonnette
 - ligne: 19
-  lemme: carnets timbres-postes
-  type: lecture
-  note: signe entre les mots rapporté au f de la l.~20 ; ou esperluette
+  lemme: carnets
+  type: disposition
+  note: le petit signe qui suit ce mot est le f de « 4 f 20 », à la ligne suivante
 - ligne: 20
-  lemme: C. P
+  lemme: C. P.
   type: abreviation
-  note: cartes postales (de même C. ples, l.~21--22)
-- ligne: 23
-  lemme: Cte
+  note: cartes postales
+- ligne: 21
+  lemme: \inc{30}
+  type: lecture
+  note: 'premier chiffre surchargé ; autres lectures : 50, 80'
+- ligne: 24
+  lemme: C^{te}
   type: abreviation
   note: carte
-- ligne: 23
-  lemme: \inc{elastiq}
-  type: lecture
-  note: 'élastiques ; lecture incertaine ; autre lecture : elastics'
 historique: |
-  À Renescure (4~km de Lynde, OSM), les deux châteaux sont le château de Zuthove, entouré de douves (Mérimée PA00107784), et le château dit de Philippe de Comines (Mérimée PA00107783), où le chroniqueur naquit avant 1447 (Feller-Vest 2015). L'église à double nef est Notre-Dame-de-l'Assomption (Palissy). À Hazebrouck, l'église de la grand-place est Saint-Éloi, du XV\textsuperscript{e}~s. (Mérimée PA00107549). La solde de 84~F est le premier des dix-neuf versements de la Mission militaire française notés dans le carnet ; peut-être seize jours à 5,25~F (calcul de l'éditeur). La carte d'état-major est une feuille au 1/80~000 (\textit{French-English Dictionary} 1919, s.v. « Carte »).
+  Renescure est à 4~km de Lynde (OSM). Les deux châteaux sont celui de Zuthove, entouré de douves, et celui dit de Philippe de Comines (base Mérimée), où ce chroniqueur naquit avant 1447 (Feller-Vest 2015). L'église à double nef est Notre-Dame-de-l'Assomption (base Palissy) ; celle d'Hazebrouck, Saint-Éloi (base Mérimée). Les 84~F ne sont pas une dépense : c'est la solde que verse à Hippolyte la Mission militaire française, qui paie les interprètes ; peut-être seize jours à 5,25~F (calcul de l'éditeur ; voir f.~18~v\textsuperscript{o}).
 sources:
 - Ministère de la Culture, base Mérimée, notices PA00107784 (château de Zuthove, Renescure), PA00107783 (château dit de Philippe de Comines, Renescure), PA00107549 (église Saint-Éloi, Hazebrouck).
 - Ministère de la Culture, base Palissy, objets mobiliers de la commune de Renescure (église Notre-Dame-de-l'Assomption).
-- Feller-Vest, Veronika, « Commynes, Philippe de », Dictionnaire historique de la Suisse, version en ligne du 18 nov. 2015.
-- French-English Dictionary of Military Terms and of Other Terms Useful to Officers, Londres, HMSO, 1919, s.v. « Carte ».
-- OpenStreetMap / Nominatim, distances à vol d'oiseau entre chefs-lieux.
+- Feller-Vest, V., « Commynes, Philippe de », Dictionnaire historique de la Suisse, version en ligne du 18 nov. 2015.
+- OpenStreetMap, service Nominatim (distances à vol d'oiseau).

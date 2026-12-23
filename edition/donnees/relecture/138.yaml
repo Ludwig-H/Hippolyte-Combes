@@ -229,3 +229,27 @@ collation_2026_12:
   avant: \sl{Février 1917} –
   apres: \sl{Février} 1917 –
   justification: 'Zoom contrasté (zoom HD) : le trait appuyé de soulignement débute sous « ev » et s''interrompt nettement avant le « 1 » de « 1917 », sans couvrir aucun chiffre du millésime, exactement comme « \sl{Janvier} 1917 » au cl. 135 l. 1 (zoom HD).'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 4
+    avant: Matin & soir, venu chz dentiste, M. de Lersay,
+    apres: Matin & soir, venu chz dentiste, M. de \inc{Sevray},
+  - ligne: 5
+    avant: rue \inc{La} Fayette. Très bien soigné par j. dame,
+    apres: rue La Fayette. Très bien soigné par j. dame,
+  - ligne: 6
+    avant: operatrice
+    apres: opératrice
+  - ligne: 8
+    avant: 'monté chz Henriette : y retrouvé Marg^{te} \inc{etc}'
+    apres: 'monté chz Henriette : y retrouvé Marg^{te} etc'
+  - ligne: 12
+    avant: 105 fr. – Petit anneau pour attacher pendantif
+    apres: 105 fr. – Petit anneau pour attacher pendentif
+  - ligne: 13
+    avant: à sautoir, free. — \inc{1} boite pastilles de
+    apres: 'à sautoir : free. — 4 boîtes pastilles de'
+  - ligne: 16
+    avant: Quitte à regret Tl^{s}, sacrifiant 3 jours entiers
+    apres: Quitté à regret T^{se}, sacrifiant 3 jours entiers

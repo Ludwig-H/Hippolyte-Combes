@@ -101,3 +101,25 @@ collation_2026_12:
   avant: forage. Conduit fourragères ds les
   apres: forage Conduit fourragères ds les
   justification: 'Confirmé sur zoom HD natif et contrasté [0.00 0.13 0.35 0.23] : le papier entre le délié final de « forage » et la majuscule « C » de « Conduit » est totalement vierge de tout point, en contraste frappant avec le gros point rond appuyé de « champs. Tout » immédiatement au-dessous (l. 5). Point inexistant sur l''autographe.'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 3
+    avant: matin & après-midi, occupé pour green
+    apres: matin & après-midi, occupé par green
+  - ligne: 4
+    avant: forage Conduit fourragères ds les
+    apres: forage Conduit fourragères ds des
+  - ligne: 9
+    avant: mètres, lisière foret arbres
+    apres: mètres, lisière foret, arbres
+  - ligne: 10
+    avant: massés les 1 à côté des autres
+    apres: massés les 1 à côté des autres –
+  - ligne: 12
+    avant: + eclatantes et qui se détachaient
+    apres: + éclatantes et qui se détachaient
+    preuve: 'passe finale du 23 décembre : La tête du c porte un petit crochet à gauche qui lui donne une forme en Y : c''est l''accent glissé et soudé au c.'
+  - ligne: 15
+    avant: merveilleuse. Lune pleine
+    apres: merveilleuse. Lune pleine,

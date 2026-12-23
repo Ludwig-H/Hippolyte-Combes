@@ -3,28 +3,37 @@ fichier: 20251126_104314.jpg
 date: Vendredi 20 octobre 1916
 mois: Octobre 1916
 lieux: Albert (Somme)
-titre: Bombardement avant Regina Trench ; mess dans une cahute de caisses vides
+titre: Canonnade jour et nuit ; le mess dans une cahute de caisses vides
 transcription: |
   \sl{Vendredi 20} \hfill \sl{Oct^{b}/16}
   \ind[2] Enfin, soleil brillé 1 peu. mais bise
   glaciale. Boue tjs épaisse et liquide
   \ind Tt jour, bombard^{t} terrifiant à qq
-  kilometres. Duel d'artillerie formidable
+  kilomètres. Duels d'artillerie formidables
   Vitres et portes tremblant continuellement
-  Grondement canons finit par enerver
+  Grondement canons finit par énerver
   Sommeil, impossible
   \ind Monté pour mes repas plateau voisin
   où mess-room ds 1 petite cahute faite
   avec des caisses vides de munitions.
-  \ind Me suis vite organisé ds ma chambrette
+  \ind Me suis vite organisé ds une chambrette
   \ind Temps froid pénétrant.
   \ind Nuit, du haut colline où notre
   Coy bivouaque, très impressionnant spectacle
   à g. : horizon tout illuminé par
-  les eclairs d'innombrables bouches à feu.
+  les éclairs d'innombrables bouches à feu.
   \ind Canonnade ne cesse pas et, par
   moments, d'1 intensité et violence
   extrême \trait
+lecture: |
+  = Vendredi 20 octobre 1916
+  Enfin, soleil brillé un peu, mais bise glaciale. Boue toujours épaisse et liquide.
+  Tout le jour, bombardement terrifiant à quelques kilomètres. Duels d'artillerie formidables. Vitres et portes tremblant continuellement. Le grondement des canons finit par énerver. Sommeil impossible.
+  Monté pour mes repas au plateau voisin, où la salle du mess [est] dans une petite cahute faite avec des caisses vides de munitions.
+  Me suis vite organisé dans une chambrette.
+  Temps froid, pénétrant.
+  La nuit, du haut de la colline où notre compagnie bivouaque, très impressionnant spectacle à gauche : horizon tout illuminé par les éclairs d'innombrables bouches à feu.
+  La canonnade ne cesse pas et, par moments, d'une intensité et d'une violence extrêmes.
 apparat:
 - ligne: 4
   lemme: bombard^{t}
@@ -34,8 +43,11 @@ apparat:
   lemme: mess-room
   type: emprunt
   note: salle du mess
+- ligne: 15
+  lemme: Coy
+  type: abreviation
+  note: Company, la compagnie
 historique: |
-  Le soleil et le vent froid du 20 concordent avec l'histoire officielle : après un jour de pluie, « un grand vent sécha un peu la boue » (OH~\mbox{1916-II}, p.~462). Le « duel d'artillerie » prépare l'attaque du II~Corps du 21~octobre, à 12~h~06, sur Regina et Stuff Trenches, sur la crête au nord de Courcelette et de Thiepval. Elle est appuyée par 200 pièces lourdes et l'artillerie de campagne de sept divisions (OH~\mbox{1916-II}, p.~463). Dans la 18\textsuperscript{th} Division, la 53\textsuperscript{rd} Brigade (10\textsuperscript{th} Essex, 8\textsuperscript{th} Norfolk) prend sa part de Regina Trench et fait prisonniers 6~officiers et 309~hommes (Nichols 1922, p.~131). La « colline » est celle des briqueteries au nord d'Albert (voir f.~40~v\textsuperscript{o}).
+  Hippolyte dort dans la petite chambre trouvée la veille et monte prendre ses repas au camp, sur la colline des briqueteries (voir f.~40~v\textsuperscript{o}). Les canons qu'il entend préparent l'attaque britannique du lendemain contre Regina Trench, une tranchée allemande au nord-est d'Albert, sur la crête au-delà de Thiepval et de Courcelette. Deux cents pièces lourdes y prennent part, sans compter l'artillerie de campagne (OH~\mbox{1916-II}, p.~463).
 sources:
-- Miles, W., Military Operations, France and Belgium, 1916, vol. II, Londres, Macmillan, 1938, p. 462-463.
-- Nichols, G. H. F., The 18th Division in the Great War, Édimbourg et Londres, Blackwood, 1922, p. 131.
+- Miles, W., Military Operations, France and Belgium, 1916, vol. II, Londres, Macmillan, 1938, p. 463.

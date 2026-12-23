@@ -231,3 +231,33 @@ collation_2026_12:
   avant: \ind Trè belle journée. Soleil printanier.
   apres: \ind Très belle journée. Soleil printanier.
   justification: Au zoom HD natif et contrasté (0.00-0.26, 0.55-0.68), même ductus cursif complet de « Très » (« T » majuscule à barre de tête en crochet + « r » + « e » + cuvette finale relevée du « s » sous l'accent grave horizontal), identique trait pour trait au « Très » du cl. 171 l. 20 et au « très » du cl. 172 l. 5.
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 3
+    avant: dur. Au reveil, trouvé boue sechée.
+    apres: dur. Au réveil, trouvé boue séchée.
+  - ligne: 5
+    avant: Early lunch terminé venus à Albert, par
+    apres: Early lunch terminé, venus à Albert, par
+  - ligne: 6
+    avant: Contay-Warloy Senlis. Revu av interet ville
+    apres: Contay - Warloy - Senlis. Revu av intérêt ville
+  - ligne: 8
+    avant: etc. etc. & troupes australiennes cantonnées.
+    apres: etc. etc. Y troupes australiennes cantonnées.
+  - ligne: 9
+    avant: Au retour, long arrêt à Ribemont. pour
+    apres: Au retour, long arrêt à Ribemont, pour
+  - ligne: 12
+    avant: '[Blacksmith d''Herissart : répar à ferrure \inc{sac} : 30 c'
+    apres: '\crochet{1} Blacksmith d''Hérissart : répar^{on} ferrure sac : 30c'
+  - ligne: 17
+    avant: '& retour de \inc{=}, avec Lt. Wentworth. air si'
+    apres: '& retour de =, avec Lt. Wentworth. Air si'
+  - ligne: 18
+    avant: chaud que sué bp \add{Auto aux workshops} Marche m'a fait bien.
+    apres: chaud que sué bp. Marche m'a fait bien. \add{- Auto, aux workshops}
+  - ligne: 21
+    avant: '[A Toutencourt c^{tes} p^{les} : 1^{f} + 15 c'
+    apres: '\equerre{2} A Toutencourt : c^{tes} p^{les} : 1^{f} + 15c'

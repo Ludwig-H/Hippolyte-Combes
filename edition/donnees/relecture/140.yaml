@@ -142,3 +142,31 @@ collation_2026_12:
   avant: '– Supplément pour m''etre declassé en 2^{e} : 1^{f} –'
   apres: '– Supplément pour m''etre déclassé en 2^{e} : 1^{f} –'
   justification: 'Zooms natif et contrasté (zoom HD, zoom HD) : un accent aigu en croissant vertical « ( » déporté d''environ 0,8 lettre à droite du premier « e » recoupe nettement le sommet du « c » (avec superposition d''encre violette bien visible sur le natif), sous un interligne vierge sous le tiret de la l. 7. Sa forme et sa taille sont jumelles de celles de l''accent aigu final du même mot « déclassé » ainsi que de « Délicieuse » (cl. 139 l. 15).'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: \sl{Sam. 3} – \hfill \sl{Fev. '17}
+    apres: \sl{Sam. 3} – \hfill \sl{Févr. '17}
+  - ligne: 2
+    avant: – Dentiste M. de Lersay, 1 grand nettoyage
+    apres: – Dentiste, M. de \inc{Sevray}, 1 grand nettoyage
+  - ligne: 3
+    avant: 'et 3 plombages : \inc{40}^{f} – net : 25 –'
+    apres: 'et 3 plombages : 40^{f} – net : 35^{f} –'
+  - ligne: 4
+    avant: '\droite – Broche A.P.C : 3^{f}'
+    apres: \droite – Broche A.S.C .. 3^{f}
+  - ligne: 5
+    avant: '– Trams à Toulouse : 20c., + 20c'
+    apres: '– Trams à Toulouse : 20c., + 40c'
+    preuve: même pied remontant que dans 40^f (l. 3)
+  - ligne: 8
+    avant: '– Supplément pour m''etre déclassé en 2^{e} : 1^{f} –'
+    apres: '– Supplément pour m''être déclassé en 2^{e} : 1^{f} –'
+  - ligne: 9
+    avant: '– Billet \fr{1}{2} pl. Béziers . Millau : 1 80'
+    apres: '– Billet \fr{1}{4} pl. Béziers-Millau : 1^{f}80'
+  - ligne: 10
+    avant: '– Buffet de Bedarieux : 6 75 + 25c'
+    apres: '– Buffet de Bédarieux : 6^{f}75 + 25c'

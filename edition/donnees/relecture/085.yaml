@@ -131,3 +131,26 @@ collation_2026_12:
   avant: fondrière, On patauge ds la boue.
   apres: fondrière. On patauge ds la boue.
   justification: 'Zooms 2× natif et contrasté sur « fondrière. On » et « Liberté » (l. 18) : sur-correction avérée de collation_2026_11. Après « fondrière », on observe un point rond appuyé sur la ligne de base (identique au point d''« entière. » l. 18, alors que la virgule authentique après « chambrette , » l. 19 est un long trait vertical), nettement séparé par un interstice blanc du sommet de la hampe du « t » de « Liberté » juste au-dessous ; en outre « On » commence par une majuscule. Lecture « fondrière. » indubitable.'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 3
+    avant: Durant matinée, \add{\inc{tombent}} averses fines sans
+    apres: Durant matinée, \add{tombé} averses fines sans
+  - ligne: 8
+    avant: '\ind matin, venu mission Fr^{se} : adjudant'
+    apres: '\ind Matin, venu mission Fr^{se} : adjudant'
+  - ligne: 9
+    avant: Lepin & L^{t} Pizzi m'ont appris que ne \inc{quitter}
+    apres: Sapin & Lt^{t} Pozzi m'ont appris que ne quittons
+  - ligne: 11
+    avant: \ind[2] Vers 11^{H} m, qq obus s/ prairie, à
+    apres: \ind[2] Vers 11^{H} m., qq obus s/ prairie, à
+    preuve: 'passe finale du 23 décembre : Le délié final du m bute sur un point épais, arrondi et bien encré, distinct de la virgule qui suit : point d''abréviation soudé.'
+  - ligne: 14
+    avant: \sl{merc. 25} Tjours même temps, pluvieux,
+    apres: \sl{merc. 25}/ Tjours même temps, pluvieux,
+  - ligne: 19
+    avant: chambrette, lis ou ecris. Vie
+    apres: chambrette, lis ou écris. Vie
+    preuve: 'passe finale du 23 décembre : Le c est coiffé d''un crochet épais prolongé vers la droite, qui dépasse sa tête normale : accent soudé.'

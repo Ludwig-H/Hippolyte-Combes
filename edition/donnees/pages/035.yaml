@@ -3,67 +3,57 @@ fichier: 20251126_094345.jpg
 date: Lundi 4 – mardi 5 septembre 1916
 mois: Septembre 1916
 lieux: Marquay et Roëllecourt (Pas-de-Calais)
-titre: Pluie ; paquets faits, puis départ retardé ; à pied à Roëllecourt ; solde
+titre: Pluie ; paquets faits, mais le départ est retardé
 transcription: |
   \sl{4 L} \hfill \sl{Sept^{bre} 1916}
   \ind[2] Tout le jour, pluie
-  – tour à tour fine & averses
+  – tour à tour fine & averse –
   \ind Matin, venu à Roellecourt, sur 1 wagon
   Retourné à pied.
   \ind Après-midi, fait avec lenteur ts mes
   paquets . Ts mes préparatifs terminés à 5^{H} 1/2
-  me Rejouis, à la pensée de quitter cet
-  obscur & boueux hameau, ou ns avons eté
+  me Réjouis, à la pensée de quitter cet
+  obscur & boueux hameau, où ns avons été
   si mal.
   \blanc{3}
   \filet
-  5 \sl{Ma.} Matin, prairie, appris par 1 \inc{orderly}
-  N.C.O. que départ retardé. Sorti pr me renseig
-  Eu confirmaton mauvaise nouvelle : encore 8
-  jours à moisir ici, helas!
-  \ind[2] Et toujours, même temps affr. –
+  5 \sl{Ma.} Matin, prairie, appris par 1 milit^{r}
+  N.C.O. que départ retardé. Sorti pour me renseigner
+  Eu confirmation mauvaise nouvelle : encore 5
+  jours à moisir ici, hélas!
+  \ind[2] Et toujours, même temps affreux –
   ciel couvert de nuages – Pluie \sl{intermittente}
   \ind[2] Après-midi, malgré averses
   menaçantes, venu à pied à Roellecourt.
-  Au retour, sous pluie battante
-  \ind Temps abominable jusq à fin jour –
+  Au retour, sous pluie battante –
+  \ind Temps abominable jusqu'à fin jour –
   \ind — Mission Fr.^{se} : solde & indemnité :
   \droite 78^{f} 75c
+lecture: |
+  = Lundi 4 septembre 1916
+  Tout le jour, pluie, tour à tour fine et averse.
+  Matin, venu à Roëllecourt sur un chariot. Retourné à pied.
+  Après-midi, fait avec lenteur tous mes paquets. Tous mes préparatifs terminés à 5 heures et demie. Me réjouis à la pensée de quitter cet obscur et boueux hameau, où nous avons été si mal.
+  = Mardi 5 septembre 1916
+  Matin, prairie : appris par un militaire, sous-officier anglais, que départ retardé. Sorti pour me renseigner. Eu confirmation de la mauvaise nouvelle : encore 5 jours à moisir ici, hélas !
+  Et toujours même temps affreux. Ciel couvert de nuages. Pluie intermittente.
+  Après-midi, malgré averses menaçantes, venu à pied à Roëllecourt. Au retour, sous pluie battante. Temps abominable jusqu'à fin du jour.
+  $ Mission française, solde et indemnité : 78,75 F.
 apparat:
 - ligne: 4
   lemme: wagon
   type: emprunt
-  note: chariot, voiture de convoi, non wagon de chemin de fer
-- ligne: 11
-  lemme: \inc{orderly}
-  type: lecture
-  note: 'lecture incertaine (mot très contracté) ; orderly N.C.O. : sous-officier de service'
+  note: chariot de la compagnie, non wagon de chemin de fer
 - ligne: 12
   lemme: N.C.O.
   type: abreviation
   note: 'Non-Commissioned Officer : sous-officier'
-- ligne: 12
-  lemme: renseig
-  type: abreviation
-  note: renseigner
-- ligne: 13
-  lemme: confirmaton
-  type: abreviation
-  note: confirmation
-- ligne: 15
-  lemme: affr.
-  type: abreviation
-  note: affreux
-- ligne: 20
-  lemme: jusq à
-  type: abreviation
-  note: jusqu'à
 - ligne: 21
   lemme: Fr.^{se}
   type: abreviation
   note: française (Mission française auprès de l'armée britannique)
 historique: |
-  Roëllecourt, sur la route de Saint-Pol à Arras, à 2,9~km de Marquay (OSM), abrite sans doute le bureau de la Mission française où Hippolyte Combes touche sa solde. Les 78,75~F font une quinzaine à 5,25~F, comme les 84~F du 18~août en faisaient seize (voir f.~11~r\textsuperscript{o}). L'ordre d'opérations n\textsuperscript{o}~28 du 4~septembre transférait la division à la Reserve Army dans la nuit du 6 au 7 ; il porte « \textit{Cancelled 5 a.m. 5.9.16} » (JMO~7/Bedf, 4--5~sept. 1916). Les « 8~jours » d'attente seront quatre : l'ordre n\textsuperscript{o}~29 du 8 fixe le transfert à la nuit du 10 au 11, et la compagnie quitte Marquay le 9 (ibid. ; voir f.~20~r\textsuperscript{o}). Le « wagon » est sans doute une voiture de la compagnie.
+  Le « boueux hameau » est Marquay, où Hippolyte loge depuis le 25~août dans une maison « sale, moisie » (voir f.~15~r\textsuperscript{o}). Roëllecourt est à 3~km (OSM) ; la Mission française, qui paie les interprètes, y a sans doute son bureau. Les 78,75~F font quinze jours à 5,25~F. L'ordre de départ, donné le 4~septembre, est annulé le 5 à 5~heures du matin (JMO~7/Bedf, 4--5~sept. 1916). L'attente durera quatre jours : la compagnie quitte Marquay le 9 (voir f.~20~r\textsuperscript{o}).
 sources:
-- 'Bedfordshire Archives Service, X550/8/1/1609 : War Diary, 7th (Service) Battalion Bedfordshire Regiment, septembre 1916, ordres d''opérations n° 28 (4 sept.) et 29 (8 sept.) (transcription en ligne).'
-- OpenStreetMap / Nominatim (distances à vol d'oiseau entre chefs-lieux).
+- 'Bedfordshire Archives Service, X550/8/1/1609 : War Diary, 7th (Service) Battalion, Bedfordshire Regiment, septembre 1916, ordre d''opérations n° 28 du 4 septembre.'
+- OpenStreetMap, service Nominatim (distances à vol d'oiseau).

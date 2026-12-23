@@ -190,3 +190,39 @@ collation_2026_12:
   avant: Puis attendu lgt.
   apres: Puis attendu \inc{lgt.}
   justification: 'Zoom ×3 natif et contrasté : le groupe lu « lgt. » comporte effectivement quatre tracés distincts et non trois, tous propres à la l. 15 (sans intrusion de la l. 16 départemental) : (1) petite haste barrée (+ ou t), (2) jambage plongeant (g/q), (3) haute courbe détachée à gauche, (4) haute haste bouclée à arche courbe vers la droite sans barre de t (aspect h) suivie d''un point net. L''ancienne analyse (relecture/050.yaml) plaçait à tort la barre de t à droite ; la lecture « lgt. » ne rendant pas compte de tous les traits, le balisage \inc{lgt.} (avec note d''apparat obligatoire) est pleinement fondé. Sous-chaîne restreinte à « Puis attendu lgt. » (compartimt traité en batch_09_11).'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: \sl{25 L} \hfill \sl{Sept /16}
+    apres: \sl{25 L.} \hfill \sl{Sept^{re} /16}
+  - ligne: 6
+    avant: Bientot, entier^{t} pret à partir
+    apres: Bientôt, entièr^{t} prêt à partir.
+    preuve: 'passe finale du 23 décembre : La barre du t débute par un crochet relevé au-dessus du e (circonflexe soudé) ; un petit point d''encre, éloigné, suit « partir ».'
+  - ligne: 8
+    avant: Dû venir à Forceville avec L^{t} Ford, for green
+    apres: Dû revenir à Forceville avec L^{t} Ford, for green
+  - ligne: 11
+    avant: du convoy allant au railhead puis continué
+    apres: du convoy allant au railhead, puis continué
+    preuve: 'passe finale du 23 décembre : Un petit signe encré oblique, bas sur la ligne, est isolé entre « railhead » et « puis ».'
+  - ligne: 12
+    avant: à travers chps j à station d'Acheux-Varennes
+    apres: à travers chps j à station d'Acheux–Varennes
+  - ligne: 13
+    avant: Laisse mes colis à Office de l'R.T.O. & venu
+    apres: Laissé mes colis à l'office de l'R.T.O. et vers
+  - ligne: 14
+    avant: village dejeuner.
+    apres: village déjeuner.
+    preuve: 'passe finale du 23 décembre, cas faible revu : Mot empâté, mais la tête du j montre une petite pointe à gauche du sommet, à la place où l''accent se soude d''ordinaire.'
+  - ligne: 15
+    avant: Puis attendu \inc{lgt.} ds mon compartimt petit
+    apres: Puis attendu + d'1 h. ds mon compartimt petit
+  - ligne: 18
+    avant: '\equerre{2}Tip à mon groom : 2^{f} — Biscuits.'
+    apres: '\equerre{2}Tip à mon groom : 2^{f} — \hfill Biscuits.'
+  - ligne: 19
+    avant: 'Lunch à Acheux : 1^{f} 50 \hfill 0.50c'
+    apres: 'Lunch à Acheux : 1^{f}50 \hfill 0.50^{c}'

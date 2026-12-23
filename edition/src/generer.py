@@ -90,22 +90,76 @@ def table_concordance(codico: list[dict], pages: dict) -> str:
     ])
 
 
-def hauteur_commune(illustrations: list[dict], plafond: float = 44.0, legende: float = 48.0, intervalle: float = 8.0) -> float:
-    """Hauteur (mm) commune aux photographies d'une ouverture de chapitre : la plus grande, au plus le plafond de
-    \\LJphoto, pour laquelle les photographies, chacune dans un cadre d'au moins la largeur minimale de légende,
-    tiennent côte à côte dans la justification (intervalle de 8 mm, comme dans l'ouverture)."""
-    from PIL import Image
-    pre = (ICI / "preambule.tex").read_text(encoding="utf-8")
-    dim = {k: float(v) for k, v in re.findall(r"(paperwidth|inner|outer)=([\d.]+)mm", pre)}
-    justification = dim["paperwidth"] - dim["inner"] - dim["outer"]
-    rapports = []
-    for i in illustrations:
-        with Image.open(EDITION / i["fichier"]) as im:
-            rapports.append(im.size[0] / im.size[1])
-    h = plafond
-    while h > 10 and sum(max(h * r, legende) for r in rapports) + intervalle * (len(rapports) - 1) > justification:
-        h -= 0.1
-    return h
+def ouverture(ch: dict) -> str:
+    """Page de gauche d'un chapitre : titre, carte (une, ou deux côte à côte à la même hauteur), étapes numérotées."""
+    cartes = ch.get("cartes") or [f"carte_{ch['numero']}"]
+    if len(cartes) == 1:
+        c = r"\includegraphics[width=\textwidth]{cartes/pdf/%s.pdf}" % cartes[0]
+    else:
+        c = r"\hfill ".join(r"\includegraphics[height=\LJhauteurcarte]{cartes/pdf/%s.pdf}" % x for x in cartes)
+    etapes = "\n".join(r"\LJetape{%s}{%s}" % (e["n"], e["texte"]) for e in ch.get("parcours", []))
+    return r"\LJouverture{%s}{%s}{%s}{%s}{%s}" % (ch["numero"], ch["titre"], ch["periode"], c, etapes)
+
+
+def pleine_page(ch: dict) -> str:
+    """Photographie en regard de la première page du chapitre (page de droite ou de gauche, selon la longueur du texte)."""
+    p = ch.get("photographie")
+    return r"\LJpleinepage[%s]{%s}{%s}" % (p.get("largeur", r"\textwidth"), p["fichier"], p["legende"]) if p else ""
+
+
+_ORDINAL = re.compile(r"(?<![\w\\{])(\d+(?=(?:ers|er|res|re|es|e)\b)|I(?=(?:er|re)\b)|(?=[XVI])X{0,3}(?:IX|IV|V?I{0,3})(?=e\b))(ers|er|res|re|es|e)(?!\w)")
+
+
+def lisible(t: str) -> str:
+    """Typographie du français courant : lettres supérieures (1er, 152e, Mme) et espaces insécables."""
+    t = _ORDINAL.sub(r"\1\\textsuperscript{\2}", t)
+    t = re.sub(r"\bM(mes|me|lles|lle)\b", r"M\\textsuperscript{\1}", t)
+    t = re.sub(r"\bMe(?= [A-ZÉ][a-zé])", r"M\\textsuperscript{e}", t)
+    t = re.sub(r"\bn°\s*", r"n\\textsuperscript{o}~", t)
+    t = re.sub(r"(?<=\d) (?=(?:h|c|F|m|km|kg|francs?|centimes?|heures?|mètres?|kilomètres?|jours?)\b)", "~", t)
+    t = re.sub(r"(?<=\dh|~h) (?=\d)", "~", t)
+    t = re.sub(r"(?<=\d) (?=(?:%s)\b)" % "|".join(MOIS), "~", t)
+    t = re.sub(r"\b(le|Le|à|À|au|vers|Vers|de|du|et|p\.|f\.|M\.|MM\.) (?=\d)", r"\1~", t)
+    t = re.sub(r"\b(MM?\.|M\\textsuperscript\{\w+\}) (?=et\b|[A-ZÉ])", r"\1~", t)
+    return t
+
+
+def lecture_suivie(lecture: list[dict], pages: dict, chapitres: list[dict]) -> str:
+    """Le carnet en français courant, d'après le champ « lecture » de chaque page.
+
+    Une ligne « = date » ouvre une journée ; « $ » introduit les comptes ; « + » continue le paragraphe de la page
+    précédente ; toute autre ligne est un paragraphe. Le feuillet est rappelé en marge. Un chapitre qui commence au
+    milieu d'une journée prend son titre avant cette journée : on ne coupe pas le récit."""
+    debut = {ch["premier_cliche"]: ch for ch in chapitres}
+    out, titre = [], ""
+    for c in lecture:
+        n = c["cliche"]
+        if n in debut:
+            ch = debut[n]
+            titre = r"\LJlecturechapitre{%s}{%s}{%s}" % (ch["numero"], ch["titre"], ch["periode"])
+        txt = (pages[n].get("lecture") or "").strip()
+        if not txt:
+            continue
+        if titre:
+            jours = [i for i, x in enumerate(out) if x.startswith(r"\LJlecturejour")]
+            out.insert(jours[-1] if jours and txt[0] != "=" else len(out), titre)
+            titre = ""
+        marque = r"\LJmarquefolio{%s}{cl%03d}" % (folio(c["feuillet"], c["face"]), n)
+        for ligne in txt.split("\n"):
+            ligne = ligne.strip()
+            if not ligne:
+                continue
+            t = lisible(gabarit.editorial(ligne[1:].strip() if ligne[0] in "=$+" else ligne))
+            if ligne[0] == "=":
+                out.append(r"\LJlecturejour{%s}{%s}" % (t, marque))
+            elif ligne[0] == "$":
+                out.append(r"\LJlecturecomptes{%s%s}" % (marque, t))
+            elif ligne[0] == "+":
+                out.append(r"\LJlecturesuite{%s%s}" % (marque, t))
+            else:
+                out.append(r"\LJlecturepar{%s%s}" % (marque, t))
+            marque = ""
+    return "\n".join(out)
 
 
 def construire(dossier_pages: Path, dossier_images: str, sortie: Path) -> None:
@@ -130,21 +184,9 @@ def construire(dossier_pages: Path, dossier_images: str, sortie: Path) -> None:
         n = c["cliche"]
         if n in debut_chapitre:
             ch = debut_chapitre[n]
-            illustrations = ch.get("illustrations", [])
-            if len(illustrations) > 1:  # côte à côte, à la même hauteur
-                h = hauteur_commune(illustrations)
-                photos = [r"\LJphoto[%.1fmm]{\textwidth}{%s}{%s}" % (h, i["fichier"], i["legende"]) for i in illustrations]
-            else:
-                photos = [r"\LJphoto{%s}{%s}{%s}" % (i.get("largeur", "0.48\\textwidth"), i["fichier"], i["legende"])
-                          for i in illustrations]
-            illus = r"\hspace*{\fill}" + r"\hspace{8mm}".join(photos) + r"\hspace*{\fill}"
-            corps.append(r"\LJouverture{%s}{%s}{%s}{cartes/pdf/carte_%s.pdf}{%s}" % (
-                ch["numero"], ch["titre"], ch["periode"], ch["numero"], illus))
-            corps.append(texte(f"chapitres/{ch['numero']}.tex"))
-            fin = ch.get("illustration_fin")
-            corps.append(r"\LJfinintro{%s}{%s}" % (
-                r"\begin{center}\LJphotofin{%s}{%s}\end{center}" % (fin["fichier"], fin["legende"]) if fin else "",
-                Path(fin["fichier"]).stem if fin else ""))
+            corps.append(ouverture(ch))
+            corps.append("\\begin{LJgrandcorps}\n" + texte(f"chapitres/{ch['numero']}.tex") + "\n\\end{LJgrandcorps}")
+            corps.append(pleine_page(ch))
         p = pages[n]
         meta = {
             "feuillet": folio(c["feuillet"], c["face"]),
@@ -163,12 +205,14 @@ def construire(dossier_pages: Path, dossier_images: str, sortie: Path) -> None:
     tex = [
         (ICI / "preambule.tex").read_text(encoding="utf-8"),
         r"\begin{document}",
+        texte("album.tex"),
         texte("liminaires.tex"),
         r"\tableofcontents",
+        texte("avant_lire.tex"),
         texte("introduction.tex"),
         texte("titre_journal.tex"),
         *corps,
-        texte("annexes.tex"),
+        texte("annexes.tex").replace("%LECTURE-SUIVIE%", lecture_suivie(lecture, pages, chapitres)),
         concordance,
         loci_index.index_latex(occ, info, entites),
         texte("colophon.tex"),

@@ -192,3 +192,37 @@ collation_2026_12:
   avant: \ind[2] vu Cap. H.
   apres: \ind[2] vu Cap. H
   justification: Aux zooms couleur et contrasté (c105_l26_capH), « Cap. » est suivi d'un point rond bien noir, mais « H » s'achève par un long délié final courbe horizontal vers la droite, suivi de papier totalement blanc sans aucun point abréviatif.
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 8
+    avant: bureau mission F^{se} \inc{5^{me}} armée, cap. Bresson
+    apres: bureau mission F^{se}, 5^{ème} armée, cap. Fresson
+  - ligne: 14
+    avant: 'depenses du mess à Acheux : 70^{f}'
+    apres: 'dépenses du mess, à Acheux : 70^{f}'
+    preuve: 'passe finale du 23 décembre : Un trait oblique propre, avec son attaque arrondie, est placé au pied du mot après le second s ; il touche « novembre » en bas mais n''appartient à aucune hampe de ce mot.'
+  - ligne: 16
+    avant: '\ind[2] (Nugget) boot polish : 30c'
+    apres: '\droite (Nugget) boot polish : \inc{30}c'
+  - ligne: 18
+    avant: \ind nuit, gelé très fortt Temps sec & froid
+    apres: \ind Nuit, gelé très fort^{t}. Temps sec & froid
+  - ligne: 21
+    avant: Vers \inc{1}^{h} après-midi, Cap. Williams, arrivé \add{tout} \inc{Mess} \add{\inc{large}}
+    apres: Vers 1^{h} après midi, Cap. Williams, arrive, \add{tout} essoufflé \add{\inc{rouge}}
+  - ligne: 22
+    avant: Il vient remplacer Lt Curtis. Etonnement profond
+    apres: Il vient remplacer L^{t} Curtis. Etonnement profond
+  - ligne: 23
+    avant: Curtis, à Martinsart. A son retour, (tout
+    apres: Curtis, à Martinsart. A son retour, tout
+  - ligne: 24
+    avant: '\ind surpris : visibl^{t} découragé — que faire)'
+    apres: '\ind appris : absol^{t} découragé — Que faire ?'
+  - ligne: 25
+    avant: \ind Soir, venu au bureau mission y
+    apres: \ind Soir, venu au bureau mission &
+  - ligne: 26
+    avant: \ind[2] vu Cap. H
+    apres: \ind[2] vu Cap. de

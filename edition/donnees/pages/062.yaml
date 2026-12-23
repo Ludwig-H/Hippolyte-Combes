@@ -5,53 +5,51 @@ mois: Octobre 1916
 lieux: Toulouse (Haute-Garonne)
 titre: 'Dernier jour à Toulouse : Sainte-Marie avec Marguerite, adieux à la gare'
 transcription: |
-  \sl{mer- 4} \hfill \sl{octbr/16}
+  \sl{mer- 4} \hfill \sl{octbre /16}
   \ind[2] Sur pied dès 6^{H} –
-  Lentement préparé depart Enlevé & rentre
-  rideaux – mis tt en ordre ds l'appartt
-  Venu gare, puis aux Thermes du \inc{Langdc}
+  Lentement préparé départ. Enlevé & rentré
+  rideaux – mis tt en ordre ds l'appart^{t}
+  Venu gare, puis aux thermes du Languedoc
   A 11^{H} m. , quitté maison. Monté à
   S^{te} Marie –
-  Passé tt l'après-midi en cie de M^{te}
-  Longs tete-a-tete tres fort intimes.
+  Passé tte l'après-midi en c^{ie} de M^{te}
+  Longs tête-à-tête très fort intimes.
   Promené au fond du parc. Joué
-  avec des enfants
-  Puis causé lgt, assis sous gd arbre
-  Diner à 6^{H} \inc{\fr{1}{2}}
+  come des enfants
+  Puis causé sér^{t}, assis sous gds arbres
+  Diner à 6^{H} s
   M^{te} voulu absol^{t} m'accompagner gare
-  \inc{Allé} \inc{Entré} seul s/ \inc{quais}
-  & choisi coin ds 1 compartiment
-  Puis resorti salle d'attente. Avec M^{te}
+  \add{Passé seul s/ quais} \addm{&} Allé choisir coin ds 1 compartiment
+  Puis ressorti salle d'attente. Avec M^{te}
   & oncle Crouzet , promené au dehors
-  le long trottoirs cour de G.V.
-  \ind Enfin, dû ns sépare, par
+  le long trottoirs gare de G. V.
+  \ind Enfin, dû ns séparer, par
   ménagement pour l'oncle \trait
+lecture: |
+  = Mercredi 4 octobre 1916
+  Sur pied dès 6 heures. Lentement préparé départ. Enlevé et rentré rideaux, mis tout en ordre dans l'appartement. Venu à la gare, puis aux Thermes du Languedoc.
+  À 11 heures du matin, quitté la maison. Monté à Sainte-Marie.
+  Passé toute l'après-midi en compagnie de Marguerite. Longs tête-à-tête, très fort intimes. Promené au fond du parc. Joué comme des enfants. Puis causé sérieusement, assis sous grands arbres.
+  Dîner à 6 heures du soir. Marguerite a voulu absolument m'accompagner à la gare. Passé seul sur les quais et allé choisir un coin dans un compartiment. Puis ressorti dans la salle d'attente. Avec Marguerite et oncle Crouzet, promené au dehors, le long des trottoirs de la gare de grande vitesse. Enfin, dû nous séparer, par ménagement pour l'oncle.
 apparat:
-- ligne: 5
-  lemme: \inc{Langdc}
+- ligne: 12
+  lemme: sér^{t}
   type: abreviation
-  note: Languedoc ; lecture incertaine
-- ligne: 13
-  lemme: \inc{\fr{1}{2}}
-  type: lecture
-  note: 'lecture incertaine ; autre lecture : s. (soir)'
+  note: sérieusement
 - ligne: 14
   lemme: absol^{t}
   type: abreviation
   note: absolument
 - ligne: 15
-  lemme: \inc{Allé} \inc{Entré} seul s/ \inc{quais}
-  type: lecture
-  note: lecture incertaine (Allé repris ou suivi d'Entré ; fin de ligne serrée)
-- ligne: 19
-  lemme: G.V.
+  lemme: Allé
+  type: autre
+  note: mot noirci par l'encre, non rayé
+- ligne: 18
+  lemme: G. V.
   type: abreviation
-  note: grande vitesse (cour de la gare)
-- ligne: 20
-  lemme: sépare
-  type: lecture
-  note: séparer, r final non écrit
+  note: grande vitesse (bagages et messageries)
+critique: La journée continue au f.~32~r\textsuperscript{o}.
 historique: |
-  Le passage matinal à la gare est sans doute l'achat du billet pour Orsay, porté dans les comptes du lendemain (voir f.~32~r\textsuperscript{o}). Les Thermes du Languedoc sont dans la rue même de l'appartement, et Sainte-Marie-des-Champs est sans doute la maison des Crouzet (voir f.~27~v\textsuperscript{o}). L'oncle est Émile Crouzet (v.~1842--1926), ancien agent de change à Millau, mari de la tante paternelle de Marguerite, sans doute Élisabeth Calmels (\textit{Le Télégramme}, 24~déc. 1926) : il a alors environ 74~ans. La cour « de G.V. » est celle de la grande vitesse (bagages, messageries).
+  Hippolyte passe d'abord à la gare, sans doute pour acheter son billet, puis aux Thermes pour un bain : les deux figurent dans les comptes du jour (voir f.~32~r\textsuperscript{o}). L'oncle est Émile Crouzet (v.~1842--1926), ancien agent de change à Millau (\textit{Le Télégramme}, 24~déc. 1926, p.~4). Il a environ 74~ans, d'où sans doute le « ménagement ».
 sources:
-- Le Télégramme (Toulouse), 24 déc. 1926, p. 4 (Rosalis, Bibliothèque de Toulouse).
+- Le Télégramme (Toulouse), 24 décembre 1926, p. 4.

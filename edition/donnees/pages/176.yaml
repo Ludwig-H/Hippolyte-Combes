@@ -7,36 +7,54 @@ titre: Tourmente de neige, fourrage à Toutencourt ; Jeudi saint, villages sans 
 transcription: |
   \centre — \sl{Avril 1917} —
   4 \sl{Merc.} — Temps affreux – Matinée, tourmente
-  de neige. Course à Toutencourt. Sous les flocons
-  drus et serré, aller de ferme en ferme, pr
+  de neige. Courses à Toutencourt. Sous les flocons
+  drus et serrés, aller de ferme en ferme, pour
   acheter fourrage
   \ind Après-midi, liberté entière. Ecrit ds ma
-  chambre et lu jx au bureau
+  chambre et lu lgs au bureau
   \blanc{1}
-  [Hair cut : 90 c . . . — Carnets de timbres : 4^{f} —
+  [Hair cut : 30 c . . . — Carnets de timbres : 4^{f} —
   \filet
   5 \sl{Jeudi-Saint} — Enfin, belle journée. ciel bleu,
-  \ind[2] tout ensoleillé
+  \ind[2] tout ensoleillé.
   Après-midi, course en auto. Acheux, par
   Contay - Warloy - Varennes. Ts ces villages, très calmes
-  paraissent deserts, maintenant sans troupes
-  Diner terminé, promenade habituelle à —
-  proximité d'Herissart. Beau sunset, derriere
+  paraissent déserts, maintenant sans troupes
+  \ind dinner terminé, promenade habituelle à
+  proximité d'Hérissart. Beau sunset, derrière
   ligne de cyprès du cimetière. Contemplé vue
   panoramique circulaire.
-  \ind Soir, eglise village, entendu preche passion
+  \ind Soir, église village, entendu prêcher passion
   \ind Nuit merv^{se}. Pleine lune, magnifique —
+lecture: |
+  = Mercredi 4 avril 1917
+  Temps affreux. Matinée, tourmente de neige. Courses à Toutencourt. Sous les flocons drus et serrés, aller de ferme en ferme, pour acheter fourrage.
+  Après-midi, liberté entière. Écrit dans ma chambre et lu longtemps au bureau.
+  $ Coupe de cheveux : 30 c. Carnets de timbres : 4 F.
+  = Jeudi 5 avril 1917
+  Jeudi saint. Enfin, belle journée. Ciel bleu, tout ensoleillé.
+  Après-midi, course en auto. Acheux, par Contay, Warloy, Varennes. Tous ces villages, très calmes, paraissent déserts, maintenant sans troupes.
+  Dîner terminé, promenade habituelle à proximité d'Hérissart. Beau coucher de soleil, derrière la ligne de cyprès du cimetière. Contemplé vue panoramique circulaire.
+  Soir, église du village, entendu prêcher la Passion.
+  Nuit merveilleuse. Pleine lune, magnifique.
 apparat:
-- ligne: 7
-  lemme: jx
-  type: abreviation
-  note: journaux
+- ligne: 8
+  lemme: Hair cut
+  type: emprunt
+  note: coupe de cheveux
+- ligne: 8
+  lemme: 30 c
+  type: lecture
+  note: 'chiffre empâté ; autre lecture : 90~c'
+- ligne: 15
+  lemme: sunset
+  type: emprunt
+  note: coucher de soleil
 - ligne: 19
   lemme: merv^{se}
   type: abreviation
   note: merveilleuse
 historique: |
-  Le 4~avril, dans la même neige, la 59\textsuperscript{th} Brigade attaque Metz-en-Couture, à quelque 45~km à l'est (OH~\mbox{1917-I}, p.~159, 161). Le 5, Contay, Warloy-Baillon et Varennes sont vides : avec le repli allemand sur la ligne Hindenburg, les hôpitaux d'évacuation (\textit{Casualty Clearing Stations}) installés à Contay depuis août 1916 sont partis vers l'est, et le cimetière militaire de Varennes, ouvert par la 39\textsuperscript{th} CCS, sera abandonné en mai 1917 (CWGC). Le même jour, la prise de Ronssoy libère « le dernier village du département de la Somme » encore aux mains allemandes (OH~\mbox{1917-I}, p.~162--169). La coupe de cheveux, payée 30~c en février (f.~78~v\textsuperscript{o}), coûte ici 90~c.
+  À la mi-mars, les Allemands se sont repliés de trente à quarante kilomètres, sur la ligne Hindenburg. Les troupes ont suivi, et les villages de l'arrière se sont vidés. Les hôpitaux militaires installés à Contay depuis août 1916 sont partis eux aussi (CWGC). Hippolyte avait déjà visité le cimetière d'Hérissart le 7~mars (voir f.~81~v\textsuperscript{o}).
 sources:
-- Falls, C., Military Operations, France and Belgium, 1917, vol. I, The German Retreat to the Hindenburg Line and the Battles of Arras, Londres, Macmillan, 1940, p. 159, 161, 162-169.
-- Commonwealth War Graves Commission, Contay British Cemetery et Varennes Military Cemetery, notices historiques (consultées le 17 oct. 2026).
+- CWGC, notice « Contay British Cemetery » (cwgc.org).

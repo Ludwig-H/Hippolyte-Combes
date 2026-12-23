@@ -107,7 +107,7 @@ def index_latex(occ: dict, info: dict[int, dict], entites: dict) -> str:
             if liste or e.get("refs_extra") or e.get("renvoi"):
                 entrees.append((e, liste))
         entrees.sort(key=lambda x: _cle_tri(x[0]["nom"]))
-        out.append(r"\LJindex{%s}{%%" % titre)
+        out.append(r"\LJindex[index:%s]{%s}{%%" % (cat, titre))
         for e, liste in entrees:
             vus, refs = set(), []
             for n, k in liste:

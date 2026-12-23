@@ -5,43 +5,44 @@ mois: Janvier 1917
 lieux: Acheux-en-Amiénois, Belle-Église (Arquèves), Raincheval et Puchevillers (Somme)
 titre: Neige et gel ; courses à Belle-Église, Raincheval et Puchevillers ; solde
 transcription: |
-  18 \sl{Jeudi} Matin (Canonnade — \hfill \sl{Janvier '17}
+  18 \sl{Jeudi} Matin, canonnade – \hfill \sl{Janvier '17}
   \ind Temps froid. Neige,
   restée s/ toits & champs
-  Matin, course en auto à Belle-église,
-  Raincheval & Puchevillers. Plaines blanches
-  se confondent à l'horizon rapproché avec ciel
+  Matin, course en auto à Belle-Eglise,
+  Raincheval & Puchevillers. Plaines blanches,
+  se confondant à l'horizon rapproché avec ciel
   mat. Légère buée —
   \ind Après-midi, liberté entière –
   \blanc{2}
   \filet
   19 \sl{Vendredi}
-  \ind ciel mat & bas. Tempér^{re}, pas froide
+  \ind ciel mat & bas. Tempé^{re}, pas froide
   Neige pas encore fondue Toits, arbres et
   champs tout blancs
-  \ind Après-midi, course à Puchevillers. par
+  \ind Après-midi, course à Puchevillers, par
   Raincheval. Neige comme cristallisée, durcie
-  – ds les champs, Buée grise s'élève à l'horizon
-  Froid pénetrant. Il gèle dejà très fort
+  – ds les champs. Buée grise s'élève à l'horizon
+  Froid pénétrant. Il gèle dejà très fort
   \ind[2] — Matin, au bureau Mission
-  Ve corps, solde : 84 fr —
+  V^{e} corps, solde : 84 fr —
   \blanc{4}
+lecture: |
+  = Jeudi 18 janvier 1917
+  Matin, canonnade. Temps froid. Neige restée sur les toits et les champs.
+  Matin, course en auto à Belle-Église, Raincheval et Puchevillers. Plaines blanches, se confondant à l'horizon rapproché avec le ciel mat. Légère buée.
+  Après-midi, liberté entière.
+  = Vendredi 19 janvier 1917
+  Ciel mat et bas. Température pas froide. Neige pas encore fondue. Toits, arbres et champs tout blancs.
+  Après-midi, course à Puchevillers, par Raincheval. Neige comme cristallisée, durcie, dans les champs. Buée grise s'élève à l'horizon. Froid pénétrant. Il gèle déjà très fort.
+  $ Matin, au bureau de la Mission du Ve corps, solde : 84 F.
 apparat:
-- ligne: 1
-  lemme: '''17'
+- ligne: 10
+  lemme: Tempé^{re}
   type: abreviation
-  note: '1917'
+  note: température
 - ligne: 15
   lemme: s'élève à l'horizon
-  type: lecture
-  note: mots repassés, peu lisibles ; lus d'après le contexte
-- ligne: 18
-  lemme: Ve corps
-  type: abreviation
-  note: cinquième corps (britannique)
+  type: autre
+  note: mots empâtés par l'encre, non rayés
 historique: |
-  Belle-Église est le hameau d'Arquèves où Hippolyte Combes a suivi le battage de la paille (voir f.~54~r\textsuperscript{o}). Raincheval abritait en décembre l'Army Purchase Board (f.~56~r\textsuperscript{o}) ; Puchevillers garde jusqu'en mars 1917 les 3\textsuperscript{rd} et 44\textsuperscript{th} Casualty Clearing Stations (LLT, CCS). La canonnade du 18 au matin fait peut-être suite à l'opération menée la veille par la 11\textsuperscript{th} Division contre les postes à l'ouest de la route de Beaucourt à Puisieux (OH~\mbox{1917-I}, p.~69). La neige du 17 (f.~62~r\textsuperscript{o}) tient sous le gel venu vers le 14--16~janvier (OH~\mbox{1917-I}, p.~66 ; Barbé 1917, p.~181). Le bureau de la Mission suit le QG du V~Corps, revenu à Acheux le 12 (f.~61~v\textsuperscript{o}). Les 84~F sont la solde d'une seconde quinzaine de seize jours à 5,25~F (voir f.~40~r\textsuperscript{o}).
-sources:
-- Falls, C., Military Operations, France and Belgium, 1917, vol. I, Londres, Macmillan, 1940, p. 66, 69.
-- The Long, Long Trail (C. Baker), « Locations of British Casualty Clearing Stations », copie Wayback du 13 janv. 2018.
-- Barbé, G., « L'hiver 1916-1917 », Journal d'agriculture pratique, n. s., t. 30, 1917, p. 181-182.
+  Belle-Église et Raincheval sont des étapes habituelles des tournées d'Hippolyte : à la ferme, on bat sans doute la paille de l'armée ; à Raincheval se trouve le bureau qui l'achète (voir ff.~54~r\textsuperscript{o} et 56~r\textsuperscript{o}). La neige du 17 (voir f.~62~r\textsuperscript{o}) reste au sol : c'est le début du grand gel (voir f.~61~v\textsuperscript{o}). Les 84~F sont la solde de seize jours, à 5,25~F par jour (voir f.~40~r\textsuperscript{o}). Elle est versée par le bureau du V\textsuperscript{e}~corps, et non plus par celui du XIII\textsuperscript{e} (voir ff.~60~r\textsuperscript{o} et 61~v\textsuperscript{o}).

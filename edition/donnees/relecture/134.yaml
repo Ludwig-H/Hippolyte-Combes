@@ -199,3 +199,39 @@ collation_2026_12:
   avant: 2^{f}25 –
   apres: 2^{f}25c –
   justification: 'Zoom 3× brut et contrasté [0.42, 0.88, 0.82, 0.98] : immédiatement à droite du « 5 » en « ℓ » de « 2^{f}25 » et devant le tiret « – », un grand « c » en croissant concave vers la droite est nettement tracé à l''encre violette pleine sur la ligne de base, rigoureusement identique au « c » de « 30c » sur la même ligne et des « 10c » de la l. 21, entièrement détaché de « Sernin » (l. 24). Lecture « 2^{f}25c » indubitable.'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 2
+    avant: Levé 7^{H} \fr{1}{2}
+    apres: Levé 7^{H} \fr{1}{2}.
+    preuve: 'passe finale du 23 décembre : Un point rond et net se trouve à droite, à hauteur du bas du 2 de la fraction ; il est séparé de la barre du t de « temps », mot qui n''appelle aucun point.'
+  - ligne: 5
+    avant: confort chambre retrouvée
+    apres: confort chambre silencieuse –
+  - ligne: 7
+    avant: sans peine, panier fleurs Nice. Colis sans
+    apres: sans peine, panier fleurs Nice. Colis \del{non}
+  - ligne: 8
+    avant: étiquette, ouverture, et feuille postal disparues.
+    apres: étiquette, arrachée, et feuille postal, disparues.
+  - ligne: 14
+    avant: reveillée, dans & autour de cette admirable
+    apres: réveillée, dans & autour de cette admirable
+    preuve: sondage du 23 décembre, confirmé par un second lecteur
+  - ligne: 15
+    avant: eglise romane \trait
+    apres: église romane \trait
+    preuve: sondage du 23 décembre, confirmé par un second lecteur
+  - ligne: 18
+    avant: \ind Enfin, allé prendre au Capitole
+    apres: \ind Enfin, allés prendre au Capitole
+  - ligne: 19
+    avant: notre tram pr Côte Pavée.
+    apres: notre tram par Côte Pavée.
+  - ligne: 22
+    avant: 'Mag. du Capitole : boîte de 3 savonnettes – 2^{f} \inc{90}'
+    apres: 'Mag. du Capitole : boîte de 3 savonnettes : 2^{f}10'
+  - ligne: 23
+    avant: 'Brosse à dents p. Margte : 2^{f}25c – C^{tes} p^{les} : 30c'
+    apres: 'Brosse à dents pr. Marg^{te} : 2^{f}25c — Ctes ples : 30c'

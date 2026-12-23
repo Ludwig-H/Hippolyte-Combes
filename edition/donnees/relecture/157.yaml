@@ -233,3 +233,46 @@ collation_2026_12:
   avant: boueuse & impraticable
   apres: boueuses & impraticable
   justification: 'Sur le zoom HD brut et contrasté (cl. 157 l. 23), confronté directement à « boueuses » (cl. 157 l. 4) et au singulier « boueuse » (cl. 159 l. 5), le mot se lit indubitablement « b-o-u-e-u-s-e-s » : deux « s » cursifs montants de pleine hauteur encadrent un petit « e » médian, le second « s » épais retombant nettement sur la ligne de base devant « & » (alors que « boueuse » au cl. 159 l. 5 ne présente qu''un seul « s » suivi d''un « e » bas à délié plat).'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: '19 \sl{Lundi}. ( En caisse: 225^{f}95) \hfill \sl{Fevrier 1917}'
+    apres: '19 \sl{Lundi}. (En \sl{caisse} : 225^{f}95) \hfill Février \sl{1917}'
+    preuve: 'passe finale du 23 décembre : Un crochet épais à gauche du sommet du v se prolonge en trait vers la droite et coiffe la lettre : accent glissé et soudé, distinct du point du i placé plus loin.'
+  - ligne: 4
+    avant: Matinee, malgré pluie & routes boueuses,
+    apres: Matinée, malgré pluie & routes boueuses,
+    preuve: 'passe finale du 23 décembre : En plus de la barre du t, détachée au-dessus de « in », une seconde marque épaisse est posée au-dessus du dernier e : c''est l''accent.'
+  - ligne: 8
+    avant: cap^{e} \inc{Leonard} nouveaux arrangements pour billets
+    apres: corp^{l} Leonard nouveaux arrangements pour billets
+  - ligne: 9
+    avant: \ind Le soir même, vers 7^{H}, déménagé du 7b
+    apres: \ind Le soir même, vers 7^{H}, déménagé du 74
+  - ligne: 10
+    avant: à la chambre qu'occupait cap Williams, à
+    apres: à la chambre qu'occupait capt Williams, à
+  - ligne: 11
+    avant: coté office. Pièce très froide et surtout humide,
+    apres: côté office. Pièce très froide et surtout humide,
+    preuve: 'passe finale du 23 décembre : Deux traits distincts : l''un part au-dessus du o et bute contre la haste du t (circonflexe), l''autre, à droite du t, est l''accent du é.'
+  - ligne: 13
+    avant: '\ind Vers 9^{H} \fr{1}{2}, prop^{re} du no 104, malade : me'
+    apres: '\ind Vers 9^{H}1/2, prop^{re} du no 104, malade : me'
+  - ligne: 14
+    avant: suis devoué pour elle. Allé chercher curé et M.O ?
+    apres: suis dévoué pour elle. Allé chercher curé et M. O ? – –
+    preuve: 'passe finale du 23 décembre : Un crochet net surmonte la tête du premier jambage du v et s''y soude, en plus de l''accent bien détaché du é final.'
+  - ligne: 22
+    avant: pour trouver paille & foin. Route abst
+    apres: pour trouver paille & foin. Routes abst
+  - ligne: 23
+    avant: boueuses & impraticable
+    apres: boueuses & impraticables
+  - ligne: 25
+    avant: '\crochet{2}A Albertine ( à Herissart : 1 70 blanchissage'
+    apres: '\crochet{2} A Albertine, à Hérissart : 1^{f}70, blanchissage'
+  - ligne: 26
+    avant: '\ind et pour service chambre ; en tout : 2 fr'
+    apres: '\ind[2] et pour service chambre ; en tout : 2 fr'

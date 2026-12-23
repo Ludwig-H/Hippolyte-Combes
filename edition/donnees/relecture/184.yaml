@@ -185,3 +185,25 @@ collation_2026_12:
   avant: courses
   apres: course
   justification: 'Confirmé au zoom natif ×2 : le mot se lit « c-o-u-r-s-e » au singulier — après le « s » médian montant, le « e » final se termine par un simple délié horizontal sans aucun « s » final (ni plongeant en « ʒ », ni crochet), identique au singulier « course » des cl. 181 l. 16 et 183 l. 3, 4 et 21, par contraste avec le pluriel « courses »/« Courses » à « s » plongeant des cl. 181 l. 8 et 186 l. 3.'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 5
+    avant: Après diner, très agreable promenade petit
+    apres: Après dinner, très agréable promenade petit
+    preuve: 'passe finale du 23 décembre : Un croissant épais à pointe haute, plus élevé que les lettres voisines, est soudé à gauche de la tête du a, après le e.'
+  - ligne: 6
+    avant: chemin de Puchevillers, le long de dug-outs et
+    apres: chemin de Puchevillers, le long des dug-outs et
+  - ligne: 7
+    avant: des tranchées. Ciel bleu chaud soleil.
+    apres: des tranchées. Ciel bleu, chaud soleil.
+    preuve: 'passe finale du 23 décembre : Un petit trait détaché suit « bleu » au niveau de la ligne ; il est distinct du point du i et de l''accent de « étoilée », tous deux visibles séparément au-dessous.'
+  - ligne: 11
+    avant: où revu av plaisir famille Mortreux –
+    apres: où revu av plaisir famille \inc{Mértreux} –
+    preuve: 'passe finale du 23 décembre : Un grand croissant s''élève au-dessus de la tête du r, après le e, même forme que l''accent de « Départ » et de « Hénencourt » ; la lecture du nom reste incertaine.'
+  - ligne: 12
+    avant: Après-midi, Pierregot & Rubempre Rentré
+    apres: Après-midi, Pierregot & Rubempré Rentré
+    preuve: 'passe finale du 23 décembre : Après le e complet, un croissant distinct part nettement plus haut que la lettre et se prolonge en long délié : accent soudé à la finale (le délié s''achève sur un empâtement qui pourrait être un point'

@@ -5,67 +5,54 @@ mois: Septembre 1916
 lieux: Acheux-en-Amiénois, Gézaincourt, Amiens et Longueau (Somme)
 titre: 'En permission : Gézaincourt, Amiens ; avions allemands sur Longueau'
 transcription: |
-  \sl{25 Lundi.} (Suite) \hfill \sl{Sept /16}
+  \sl{25 Lundi} (Suite) \hfill \sl{Sept^{re} /16}
   au ciel bleu, qq saucisses, nettement detachées.
-  Enfin, vers 3^{H} 1/, départ
+  \ind Enfin, vers 3^{H} s., départ
   Doucement bercé par mouvemt train. Et caresse
   brise légère
-  Verdures etincelantes de lumière. Bois ensoleillés.
-  A Gzaincourt, vers 4^{H}\fr{1}{2}, changé train.
+  Verdures étincelantes de lumière. Bois ensoleillés.
+  A Gezaincourt, vers 4^{H} \fr{1}{2}, changé train.
   Reparti à 5^{H} ds train venant de Doullens
   A Amiens, vers 8^{H} s
-  Monté train de \inc{permissrin} pr Paris. Compartimt
-  de 3^{e} cl., av grossiers poilus, barbus & sales
+  Monté train de permiss^{res} pr Paris. Compartimt
+  de 3^{e} cl., où grossiers poilus, barbus & sales
   Roulé tte nuit.
   Après avoir quitté Amiens, et au croisemt
   de Longueau, survolé par des taubes qui
-  jeté bombes obus ds les airs. Ciel fouillé
+  jeté bombes Obus ds les airs. Ciel fouillé
   par les projecteurs. Très beau spectacle
   \blanc{4}
-  Pas descendu à Creil (en route)
+  Pas descendu à Creil (eu tort)
   Voyagé tte la nuit \trait
+lecture: |
+  + Au ciel bleu, quelques saucisses, nettement détachées.
+  Enfin, vers 3 heures du soir, départ. Doucement bercé par le mouvement du train. Et caresse d'une brise légère. Verdures étincelantes de lumière. Bois ensoleillés.
+  À Gézaincourt, vers 4 heures et demie, changé de train. Reparti à 5 heures dans le train venant de Doullens.
+  À Amiens, vers 8 heures du soir. Monté dans le train de permissionnaires pour Paris. Compartiment de 3e classe, où grossiers poilus, barbus et sales. Roulé toute la nuit.
+  Après avoir quitté Amiens, et au croisement de Longueau, survolé par des taubes qui ont jeté des bombes. Obus dans les airs. Ciel fouillé par les projecteurs. Très beau spectacle.
+  Pas descendu à Creil (eu tort). Voyagé toute la nuit.
 apparat:
 - ligne: 2
   lemme: saucisses
   type: autre
   note: ballons captifs d'observation
 - ligne: 3
-  lemme: 3^{H} 1/
+  lemme: 3^{H} s.
   type: abreviation
-  note: 3~heures et demie (fraction inachevée)
-- ligne: 4
-  lemme: mouvemt
-  type: abreviation
-  note: mouvement
-- ligne: 7
-  lemme: Gzaincourt
-  type: graphie
-  note: Gézaincourt
+  note: 3~heures du soir, c'est-à-dire de l'après-midi
 - ligne: 10
-  lemme: \inc{permissrin}
-  type: lecture
-  note: 'permissionnaires abrégé ; lecture incertaine ; autre lecture : permissres'
-- ligne: 10
-  lemme: Compartimt
+  lemme: permiss^{res}
   type: abreviation
-  note: Compartiment
+  note: permissionnaires
 - ligne: 11
-  lemme: 3^{e} cl.
-  type: abreviation
-  note: troisième classe
-- ligne: 13
-  lemme: croisemt
-  type: abreviation
-  note: croisement
+  lemme: poilus
+  type: autre
+  note: soldats français, dans le parler populaire
 - ligne: 14
   lemme: taubes
   type: autre
   note: avions allemands (all. \textit{Taube}, « colombe »)
-- ligne: 17
-  lemme: (en route)
-  type: lecture
-  note: 'autre lecture, moins probable : (en retard)'
 historique: |
-  Les trains spéciaux de permissionnaires circulent depuis l'automne 1915 ; le réseau du Nord en fait rouler 11~800 en 1916 (Lafon 1922, p.~105, 153). Longueau, au sud-est d'Amiens, est le nœud de la ligne Creil--Clermont--Longueau, grande artère du front de la Somme (Lafon 1922, p.~115). Les obus et les projecteurs sont ceux de la défense antiaérienne. Ce raid de nuit n'a pas été retrouvé dans les sources consultées. Creil et Le Bourget sont les deux grandes gares régulatrices des armées françaises de la Somme (Lafon 1922, p.~99, 115). Hippolyte Combes descend au Bourget au matin (voir f.~26~v\textsuperscript{o}).
+  À Gézaincourt, près de Doullens, Hippolyte passe du petit train à la grande ligne. Des trains spéciaux de permissionnaires circulent depuis l'automne 1915 (Lafon 1922, p.~105). Longueau, au sud-est d'Amiens, est un grand nœud de voies ferrées, essentiel au front de la Somme (Lafon 1922, p.~115). Les obus et les projecteurs sont ceux de la défense contre avions. « Eu tort » : Hippolyte regrette de n'être pas descendu à Creil, sans doute parce qu'il doit descendre au Bourget avant le jour (voir f.~26~v\textsuperscript{o}).
 sources:
-- Lafon, G., Les Chemins de fer français pendant la guerre, thèse de droit, Paris, A. Rousseau, 1922, p. 99, 105, 115, 153.
+- Lafon, G., Les Chemins de fer français pendant la guerre, thèse de droit, Paris, A. Rousseau, 1922, p. 105, 115.

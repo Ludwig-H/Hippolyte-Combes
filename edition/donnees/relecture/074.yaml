@@ -140,3 +140,32 @@ collation_2026_12:
   avant: Enfin, en route vers 11^{H} 15 m.
   apres: Enfin, en route vers 11^{H} 15 m
   justification: 'Confirmé sur zoom HD natif et contrasté [0.30 0.24 0.65 0.42] / [0.38 0.26 0.56 0.36] : la ligne de base à droite du délié final de « m » est entièrement blanche. Le seul point rond visible plus bas à droite est situé au-dessus du « o » de « région » (l. 7), exactement à la même hauteur que le point de l''« i » de « paisible » immédiatement à droite : c''est indubitablement le point de l''« i » de « région », non un point abréviatif après « 15 m ».'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: \sl{Dim. 15} \hfill \sl{oct / 16}
+    apres: \sl{Dim. 15} \hfill \sl{oct^{bre} / 16}
+  - ligne: 2
+    avant: \ind[2] Levé 6^{H} \fr{1}{2}. \inc{Tot} paquets terminés. Quitté maison
+    apres: \ind[2] Levé 6^{H} \fr{1}{2}. Tôt paquets terminés. Quitté maison définitt
+  - ligne: 3
+    avant: Au mess, lgs avant 9 h. \hfill définitt
+    apres: Au mess, lgs avant 8 h.
+  - ligne: 6
+    avant: Enfin, en route vers 11^{H} 15 m
+    apres: Enfin, en route sur 11^{H} 15 m.
+  - ligne: 8
+    avant: Arrets fréquents le long routes
+    apres: Arrêts fréquents le long routes
+    preuve: 'passe finale du 23 décembre : Un signe à tête épaisse est posé au-dessus de l''e, à gauche de la hampe du t, et se soude à la barre ; ailleurs (« fréquents », « Petite ») la barre du t part seulement à droite de la hampe.'
+  - ligne: 9
+    avant: Au delà de , averses très fortes
+    apres: Au delà de . . , averses très fortes
+  - ligne: 11
+    avant: eclairci, soleil brille –
+    apres: éclairci, soleil brille –
+    preuve: 'passe finale du 23 décembre : Un petit crochet courbe se voit à gauche du sommet du groupe « cl », distinct de la boucle de l''f de « Enfin » : accent glissé à droite.'
+  - ligne: 15
+    avant: 'Cartes p^{les} à Beauval : \inc{15} c'
+    apres: '\ind Cartes p^{les} à Beauval : 25 c'

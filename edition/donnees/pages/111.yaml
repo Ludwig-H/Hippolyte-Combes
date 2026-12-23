@@ -5,9 +5,9 @@ mois: Décembre 1916
 lieux: Acheux-en-Amiénois, Belle-Église (Arquèves), Raincheval, Toutencourt et Puchevillers (Somme)
 titre: Boue ; courses de Belle-Église au Quesnoy ; un capitaine « présomptueux & vain »
 transcription: |
-  \sl{15 Vendr} – \hfill Déc.^{b} \sl{1916}
+  \sl{15 Vendredi} \hfill Déc.^{r} \sl{1916}
   \ind neigé 1 peu durant nuit. Mais pluie fine
-  tt fondu matinée et chaussees, recouvertes \add{\inc{ruisseaux}}
+  tt fondu matinée et chaussées, recouvertes neige et
   couche de boue liquide
   \ind Pas quitté village de toute la journée.
   Resté lgs à l'office, devant brasero, ou ds ma
@@ -17,46 +17,47 @@ transcription: |
   \ind[4] en auto à Belle Eglise, Arquèves,
   Raincheval, Toutencourt et ferme du
   Quesnoy
-  Sur les routes en très mauvais état, voiture
+  Sur les routes \add{en} très mauvais état, voiture –
   ressaute. On est cahoté, secoué, jeté
-  de cote et d'autre. Fatigue extrême
-  \ind Tjours même temps, ciel brumeux
+  de côté et d'autre. Fatigue extrême
+  \ind Tjours même temps, ciel brumeux,
   chaussees luisantes de boue liquide
   A c. endroits, on y patauge à pleine
   cheville
   \ind[2] Jours se suivent, monotones &
-  ternes. occupations uniformes. Société de mon
-  off. ( 1 cap. de 20 ans, présomptueux & vain )
-  peu agreable.
+  ternes. Occupations uniformes. Société de mon
+  off., 1 cap. de 20 ans, présomptueux & vain,
+  peu agréable.
   \blanc{1}
-  \ind — Cartes ples : 25c
+  \ind — Cartes ples : 25 c
+lecture: |
+  = Vendredi 15 décembre 1916
+  Neigé un peu durant la nuit. Mais pluie fine a tout fondu dans la matinée, et chaussées recouvertes de neige et d'une couche de boue liquide.
+  Pas quitté le village de toute la journée. Resté longtemps au bureau, devant le brasero, ou dans ma chambre, et beaucoup lu, pour me distraire.
+  = Lundi 18 décembre 1916
+  Aujourd'hui, comme hier, courses en auto à Belle-Église, Arquèves, Raincheval, Toutencourt et ferme du Quesnoy. Sur les routes en très mauvais état, la voiture ressaute. On est cahoté, secoué, jeté de côté et d'autre. Fatigue extrême.
+  Toujours même temps : ciel brumeux, chaussées luisantes de boue liquide. À certains endroits, on y patauge à pleine cheville.
+  Les jours se suivent, monotones et ternes. Occupations uniformes. Société de mon officier, un capitaine de 20 ans, présomptueux et vain, peu agréable.
+  $ Cartes postales : 25 c.
 apparat:
-- ligne: 1
-  lemme: Vendr
-  type: abreviation
-  note: vendredi
 - ligne: 3
-  lemme: \inc{ruisseaux}
-  type: lecture
-  note: 'lecture incertaine (finale en « t » barré plutôt qu''en « x ») ; autres lectures : rugueux, visqueux'
-- ligne: 8
-  lemme: Aujd'hui
-  type: abreviation
-  note: aujourd'hui
+  lemme: recouvertes
+  type: autre
+  note: barre du t prolongée ; mot non rayé
 - ligne: 8
   lemme: come
   type: graphie
-  note: pour comme
+  note: pour « comme »
 - ligne: 12
   lemme: en
   type: ajout
-  note: ajouté après coup, semble-t-il
+  note: ajouté sous la ligne, semble-t-il après coup
 - ligne: 17
   lemme: c.
   type: abreviation
   note: certains
 critique: Les 16 et 17~décembre ne sont pas notés.
 historique: |
-  Le 18, et sans doute le dimanche 17 (« come hier »), Hippolyte Combes suit le circuit des achats de paille : Belle-Église et Arquèves, où l'on bat la paille depuis le 8 (voir f.~54~r\textsuperscript{o}) ; Raincheval, siège de l'Army Purchase Board (voir f.~46~r\textsuperscript{o}). La « ferme du Quesnoy », souvent revue jusqu'en janvier 1917, est sans doute le lieu-dit le Quesnoy, à Puchevillers (IGN). Le « cap. de 20 ans » est le capitaine Williams, arrivé le 2~décembre (voir f.~52~v\textsuperscript{o}), ancien \textit{office boy} (f.~53~v\textsuperscript{o}). Le 4, Hippolyte Combes le trouvait « de + en + sympathique » (f.~53~r\textsuperscript{o}) ; voir l'incident du 24 (f.~56~v\textsuperscript{o}).
+  Le 18, et sans doute le dimanche 17 (« come hier »), Hippolyte fait la tournée des achats de paille : Belle-Église et Arquèves, où l'on bat la paille depuis le 8 (voir f.~54~r\textsuperscript{o}) ; Raincheval, siège du bureau d'achats de l'armée (voir f.~56~r\textsuperscript{o}). La ferme du Quesnoy est sans doute au lieu-dit de ce nom, à Puchevillers (IGN). Le « cap. de 20 ans » est Williams, le 4 encore jugé « de + en + sympathique » (voir f.~53~r\textsuperscript{o}) ; la veille de Noël, un mot de lui le blessera (voir f.~56~v\textsuperscript{o}).
 sources:
-- 'IGN, Géoplateforme, service de géocodage, index des points d''intérêt : « le Quesnoy », lieu-dit habité, Puchevillers (data.geopf.fr, consulté le 18 oct. 2026).'
+- 'IGN, Géoplateforme, service de géocodage, index des points d''intérêt : « le Quesnoy », lieu-dit habité, Puchevillers (data.geopf.fr).'

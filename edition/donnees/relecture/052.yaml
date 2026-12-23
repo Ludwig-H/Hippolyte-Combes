@@ -168,3 +168,34 @@ collation_2026_12:
   avant: des Invalides, pr demande autorison de
   apres: des Invalides, pr demande autoris^{on} de
   justification: 'Zoom ×2 et ×3 natif et contrasté comparé à l''autorison (l. 5) et milit^{re} (l. 4) : sur une ligne de base parfaitement horizontale entre demande, autoris et de, la finale contractée -on est totalement détachée du s et nettement surélevée, ses deux pieds reposant à la ligne de tête de autoris et de (laissant dessous un large blanc où vient se loger la boucle supérieure du R de Revenu, l. 14). Contraste flagrant avec l''autorison sur la ligne à la l. 5.'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: \sl{mardi 26} \hfill \sl{Sept^{r} 16}
+    apres: \sl{Mardi 26} \hfill \sl{Sept^{re} /16}
+  - ligne: 4
+    avant: Suivi voies, \inc{j'que} bureau milit^{re}. Là
+    apres: \ind Suivi voies, j'aux bureau milit^{res}. Là
+  - ligne: 5
+    avant: obtenu l'autorison de sortir et accompagne
+    apres: obtenu l'autoris^{n} de sortir et accompagné
+  - ligne: 7
+    avant: du Bourget, sortie de la rue de Flandre,
+    apres: Au Bourget, ext^{té} de la rue de Flandre,
+  - ligne: 9
+    avant: du Nord. De là, par métro, arrivé
+    apres: du Nord. De là, par métro, \add{changé au Châtelet} arrivé
+  - ligne: 10
+    avant: à station Tuileries. \add{changé au Chatelet} Traversé jardin et
+    apres: à station Tuileries. Traversé jardin et
+  - ligne: 12
+    avant: Me suis rendu à la place (hôtel.
+    apres: Me suis rendu à la place, hôtel
+    preuve: 'passe finale du 23 décembre : Le point est gris-noir et non violet, placé au-dessus de la ligne de base, semblable aux mouchetures du papier ailleurs sur la page.'
+  - ligne: 13
+    avant: des Invalides, pr demande autoris^{on} de
+    apres: des Invalides, pr demander autoris^{n} de
+  - ligne: 20
+    avant: \ind Jardin du Luxemb \trait
+    apres: \ind Jardin du Luxembg

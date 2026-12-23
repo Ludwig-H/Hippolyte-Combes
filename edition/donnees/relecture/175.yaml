@@ -235,3 +235,53 @@ collation_2026_12:
   avant: \ind apres-midi, degel rapide. Routes
   apres: \ind après-midi, degel rapide. Routes
   justification: Aux zooms natif et contrasté (zoom HD), un épais accent grave oblique descendant vers la droite (« \ ») couronne nettement le sommet du « s » final de « après » (identique à la l. 13), en contraste direct avec les « s » finaux en simple tige droite de « champs » juste au-dessus (l. 22) et de « changées » juste au-dessous (l. 24).
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 5
+    avant: 'matin & soir, course en auto : Belle Eglise,'
+    apres: 'matin & soir, courses en auto : Belle-Eglise,'
+  - ligne: 6
+    avant: Pierregot, Rainneville
+    apres: Pierregot, Raineville
+  - ligne: 7
+    avant: gde fatigue nerveuse \trait
+    apres: gde fatigue nerveuse
+  - ligne: 8
+    avant: '\ind[2] [mess : du   au 31 mars : 27^{f}50]'
+    apres: '\ind[2] [mess : du \hfill au 31 mars : 27^{f}50]'
+    preuve: disposition vue sur la photographie (blanc, crochet ou équerre)
+  - ligne: 9
+    avant: 2 \sl{Lundi}. Nuit froide. au reveil, trouvé
+    apres: 2 \sl{Lundi}. Nuit froide. Au réveil, trouvé
+  - ligne: 11
+    avant: Tout le jour, liberté complète \trait Resté matin
+    apres: Tout le jour, liberté complète – Resté matin
+  - ligne: 14
+    avant: neige à gros flocons.
+    apres: neigé à gros flocons.
+  - ligne: 15
+    avant: Fin soirée, degel et fonte neige. Rues
+    apres: Fin soirée, dégel et fonte neige. Rues
+  - ligne: 16
+    avant: noyées boue liquide \trait
+    apres: noyées boue liquide
+  - ligne: 17
+    avant: '[Washing : 50c. . — Clous souliers : 60c'
+    apres: '[Washing : 50 c. . — Clous souliers : 60 c'
+  - ligne: 18
+    avant: \sl{3 mardi}. – Matin & soir, courses en auto
+    apres: \sl{3 mardi}. – Matin & soir, courses en auto,
+  - ligne: 20
+    avant: et Rubempré. \del{et Raincheval}
+    apres: et Rubempré. et Raincheval
+  - ligne: 21
+    avant: Surtout matin, en descendant côte de Herissart
+    apres: Surtout matin, en descendant côte de Hérissart
+  - ligne: 23
+    avant: \ind après-midi, degel rapide. Routes
+    apres: \ind après-midi, dégel rapide. Routes
+  - ligne: 24
+    avant: changées en marecages
+    apres: changées en marécages
+    preuve: 'passe finale du 23 décembre : Un crochet haut est soudé à la tête du c, juste après le e, et se distingue du jambage de la ligne du dessus qui tombe sur le e.'

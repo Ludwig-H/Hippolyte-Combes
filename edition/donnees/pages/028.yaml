@@ -3,39 +3,39 @@ fichier: 20251126_094058.jpg
 date: Vendredi 25 août 1916 (suite)
 mois: Août 1916
 lieux: Bailleul (Nord) ; Saint-Pol-sur-Ternoise et Marquay (Pas-de-Calais)
-titre: Réflexions dans le train ; arrivée trempé à Marquay ; dîner au mess
+titre: Réflexions amères dans le train ; arrivée à Marquay, trempé ; invité au mess
 transcription: |
-  \sl{Ven. 25} (suite) \hfill Aout \sl{1916}
-  En gare de Bailleul, vers 1^{H}, – ds le
-  train, \inc{jouée} par tommies, musique
-  d'\inc{harmonique}, monotone & banal
-  sous le ciel pommelé de nuees grises & blanchatres
-  Reflexions amères. L'Etat pt bien mobiliser nos
-  corps, il n'aura j. notre intellige, notre
+  \sl{Ven. 25} (suite) \hfill Août \sl{1916}
+  \ind En gare de Bailleul, vers 1^{H} s – ds le
+  train, jouée par tommies, musique
+  d'harmonica, monotone & banale
+  sous le ciel pommelé de nuées grises & blanchâtres
+  Réflexions amères. L'Etat pt bien mobiliser nos
+  corps, il n'aura j. notre intellig^{c}, notre
   cœur \trait
-  \ind[2] Ciel de + en + bas & nuag \trait
-  orage menaçant. 1 legère brise souffle
+  \ind[2] Ciel de + en + bas & nuagx
+  orage menaçant. 1 légère brise souffle
   qui ns caresse visage délicieus^{t}. Bruit
   doux de feuillages froissés par la brise ds
   tilleuls en bordure voie ferrée \hfill –
-  \ind Pluie nous a trempé j-à la peau \trait
+  \ind Pluie averse a trempé j.-à la peau
   Vers 7^{H} enfin, arrivé à Marquay
   petit hameau perdu en haut d'1 plateau
   d Artois. Avec bp de peine, pu trouver
   chambrette exiguë où coucherai lit à côte de
-  celui du \inc{vx} \inc{g} d'office
-  \sl{Invité} à diner par off^{rs} \sl{mess} \trait
-  \ind Tip au groom : \inc{1}
-  Food : Bailleul : 75c. – St-Pol : 1 fc
+  celui du vx gd-père
+  \ind \sl{Invité} à diner par off à \sl{mess}
+  \ind[2] Tip au groom : 1f
+  Food : Bailleul : 75c. – St-Pol : 15c
+lecture: |
+  + En gare de Bailleul, vers 1 heure du soir, dans le train : musique d'harmonica jouée par des tommies, monotone et banale, sous le ciel pommelé de nuées grises et blanchâtres.
+  Réflexions amères. L'État peut bien mobiliser nos corps, il n'aura jamais notre intelligence, notre cœur.
+  Ciel de plus en plus bas et nuageux, orage menaçant. Une légère brise souffle, qui nous caresse le visage délicieusement. Bruit doux de feuillages froissés par la brise dans les tilleuls en bordure de la voie ferrée.
+  Pluie ; averse m'a trempé jusqu'à la peau. Vers 7 heures enfin, arrivé à Marquay, petit hameau perdu en haut d'un plateau d'Artois. Avec beaucoup de peine, pu trouver chambrette exiguë où coucherai, lit à côté de celui du vieux grand-père.
+  Invité à dîner par les officiers au mess.
+  $ Pourboire au groom : 1 F.
+  $ Nourriture : Bailleul : 75 c ; Saint-Pol : 15 c.
 apparat:
-- ligne: 3
-  lemme: \inc{jouée}
-  type: lecture
-  note: 'autre lecture : joué'
-- ligne: 4
-  lemme: d'\inc{harmonique}
-  type: lecture
-  note: 'pour harmonica ? ; autre lecture : harmonica'
 - ligne: 6
   lemme: pt
   type: abreviation
@@ -45,46 +45,14 @@ apparat:
   type: abreviation
   note: jamais
 - ligne: 7
-  lemme: intellige
+  lemme: intellig^{c}
   type: abreviation
   note: intelligence
 - ligne: 9
-  lemme: nuag
+  lemme: nuagx
   type: abreviation
   note: nuageux
-- ligne: 11
-  lemme: délicieus^{t}
-  type: abreviation
-  note: délicieusement
-- ligne: 12
-  lemme: brise
-  type: lecture
-  note: 'autre lecture : bise'
-- ligne: 19
-  lemme: \inc{vx} \inc{g}
-  type: lecture
-  note: vieux g(arçon) d'office ? ; groupe non résolu
-- ligne: 20
-  lemme: off^{rs}
-  type: abreviation
-  note: officiers
-- ligne: 21
-  lemme: \inc{1}
-  type: lecture
-  note: 1 (franc) ; pas de f
-- ligne: 22
-  lemme: 75c.
-  type: lecture
-  note: 'autre lecture : 45c'
-- ligne: 22
-  lemme: 1 fc
-  type: abreviation
-  note: 1~franc
 historique: |
-  Marquay, à 6~km à l'est de Saint-Pol, est l'un des cantonnements de la 54\textsuperscript{th} Brigade (JMO~7/Bedf, ordre n\textsuperscript{o}~26, 23~août 1916) ; le 12\textsuperscript{th} Middlesex y loge jusqu'au 9~septembre (Wyrall [1926], p.~309). C'est l'arrière de la Third Army, qui tient le front d'Hébuterne à Vimy (Miles 1938, p.~543, n.~3) ; la division y fait « \textit{three weeks' battle training} » avant de regagner la Somme (Nichols 1922, p.~78). Les « Reflexions amères » sur l'État rappellent sa lettre du 16~juin 1916 à sa sœur, sans doute Françoise, carmélite : « Toutes ces abstractions gloire, honneur etc quel tas de blagues ! » (en annexe, p.~\pageref{annexe:doc3}). Le \textit{groom} est sans doute Connelly (voir f.~6~r\textsuperscript{o}).
+  Les \textit{tommies} sont les soldats britanniques. Marquay est à 6~km à l'est de Saint-Pol ; la compagnie y reste jusqu'au 9~septembre (voir f.~20~r\textsuperscript{o}). Simple soldat, Hippolyte ne mange pas encore à la table des officiers : il souligne « Invité » et « mess », et n'en deviendra membre que le 12~septembre (voir f.~21~v\textsuperscript{o}). Ses réflexions rappellent la lettre du 16~juin 1916 à sa sœur, sans doute Françoise, carmélite : « Toutes ces abstractions gloire, honneur etc quel tas de blagues ! » (en annexe, p.~\pageref{annexe:doc3}). Le \textit{groom} est sans doute Connelly (voir f.~6~r\textsuperscript{o}).
 sources:
-- 'Bedfordshire Archives Service, X550/8/1/1608 : War Diary, 7th (Service) Battalion Bedfordshire Regiment, août 1916, ordre d''opérations n° 26 du 23 août (transcription en ligne).'
-- Wyrall, Everard, The Die-Hards in the Great War, vol. I, Londres, Harrison & Sons, [1926], p. 309.
-- Miles, Wilfrid (comp.), Military Operations, France and Belgium, 1916, vol. II, Londres, Macmillan, 1938, p. 543, n. 3.
-- Nichols, G. H. F., The 18th Division in the Great War, Édimbourg et Londres, Blackwood, 1922, p. 78.
-- Lettre d'Hippolyte Combes à sa sœur [Françoise], « Au front, vendredi 16 juin 1916 », 4 p. (archives familiales ; en annexe).
+- Lettre d'Hippolyte Combes à sa sœur [Françoise], « Du front, vendredi 16 juin 1916 », 4 p. (archives familiales ; en annexe).

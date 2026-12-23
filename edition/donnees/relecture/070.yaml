@@ -144,3 +144,29 @@ collation_2026_12:
   avant: feuillues \trait
   apres: feuillues
   justification: 'Confirmé sur zoom HD pleine largeur [0.00 0.44 0.95 0.57] et serré [0.00 0.45 0.45 0.55] : le tracé prolongeant le « s » final de « feuillues » est un délié final arqué vers le bas, sans levée de plume, d''environ 0,07 de la largeur de page (s''arrêtant à x ≈ 0,32 et laissant les deux tiers droits vierges), strictement comparable par son gabarit et sa courbure au délié final de « formidable » (081 l. 5, non balisé) et très différent des vrais traits de remplissage rectilignes ou détachés (071 l. 18, 081 l. 20 « extrême \trait »). La balise \trait (rendue en filet jusqu''à la marge) ne correspond pas au manuscrit.'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 4
+    avant: Après-midi, pénétré foret qui s'étend à 1
+    apres: Après-midi, pénétré forêt qui s'étend à 1
+  - ligne: 5
+    avant: faible distance de la route et parallel^{t} –
+    apres: faible distance de la route et parallèl^{t} –
+    preuve: 'passe finale du 23 décembre : Crochet bien visible soudé à gauche du dernier l, au-dessus et à droite du e, identique à celui de « mélancolique ».'
+  - ligne: 6
+    avant: Sentiers encore boueux et jonchés de feuilles \inc{roussies}.
+    apres: Sentiers encore boueux et tt jonchés de feuilles roussies.
+  - ligne: 7
+    avant: Feuillages épais & verts. Ds les taillis, enchevêtrt
+    apres: Feuillages épais & verts. Ds les taillis, enchevêtr^{t}
+  - ligne: 9
+    avant: \sur{\ill}{s'élèvent} très haut, arbres plusis fois
+    apres: s'élèvent très haut, arbres plusis fois
+  - ligne: 15
+    avant: admiré ciel mervt eclairé par \add{pleine} lune.
+    apres: admiré ciel mervt éclairé par \add{pleine} lune.
+    preuve: sondage du 23 décembre, confirmé par un second lecteur
+  - ligne: 17
+    avant: à regarder les moindres détails, bien
+    apres: à regarder Les moindres détails, bien

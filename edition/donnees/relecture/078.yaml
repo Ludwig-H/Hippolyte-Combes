@@ -139,3 +139,21 @@ collation_2026_12:
   avant: Puis erré passim. arrêté lgs devant basilique
   apres: Puis erré passim. arreté lgs devant basilique
   justification: 'Confirmé sur zoom HD natif et contrasté [0.32 0.33 0.58 0.47] / [0.36 0.35 0.52 0.45] (sur-correction de collation_2026_11) : aucun accent circonflexe en chevron « ^ » (comparer « pâle » 076 l. 8 et « Dû » 077 l. 3). Le tracé concave vers le haut (« ∪ ») accolé au haut gauche de la haste du « t » est la barre incurvée du « t » (sinon non barré), rigoureusement identique au ductus du « t » de « couvert » à la l. 12 de la même page (où aucun accent n''existe) ; le second croissant à droite du « t » est l''accent aigu de « é ». De plus, toutes les autres occurrences d''« arret(s)/arreté » dans le carnet (033, 039, 063, 074, 083, 100, 104, 123, 152, 154) sont sans circonflexe.'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: \sl{merc – 18} \hfill \sl{oct /16}
+    apres: \sl{merc- 18} \hfill \sl{oct^{bre}/16}
+  - ligne: 6
+    avant: d'obus et venu à Albert. Mission fr^{sé}.
+    apres: d'obus et venu à Albert. Mission fr^{se}.
+  - ligne: 7
+    avant: Puis erré passim. arreté lgs devant basilique
+    apres: Puis erré passim. arrêté lgs devant basilique
+  - ligne: 13
+    avant: Fin journée, resté en dehors de mon abri. Assis sur
+    apres: Fin journée, resté en observ^{n} ds mon abri. Assis sur
+  - ligne: 14
+    avant: 1 caisse, regardé à loisir camp & au-delà route
+    apres: 1 caisse, regardé à loisir camp et au-delà route

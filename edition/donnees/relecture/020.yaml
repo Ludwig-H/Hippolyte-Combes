@@ -119,3 +119,29 @@ collation_2026_12:
   avant: \ind — donné à ma propri pour
   apres: \ind — donné à ma propri, pour
   justification: Sur les zooms brut et contrasté, un trait oblique net et bien encré, conforme aux virgules de la page, est tracé sur la ligne de base entre le délié final de « propri » et « pour » ; son extrémité inférieure affleure seulement le haut de l'arche fermée du « 2 » bouclé de la l. 11 (avec un net décrochement, le « 2 » ne portant jamais de haste supérieure).
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: 15 \sl{ma – \inc{Assomptn}.} \hfill \sl{Aout /16}
+    apres: 15 \sl{Ma – Assomption}. \hfill \sl{Août /16}
+  - ligne: 2
+    avant: Toute matinee et 1 peu après-midi ;
+    apres: Toute matinée et 1 peu après-midi ;
+    preuve: 'passe finale du 23 décembre : Une marque d''encre nette est posée au-dessus des deux e finals, loin du i et séparée de la barre du t ; sa forme courte laisse un léger doute avec un point d''i très décalé.'
+  - ligne: 3
+    avant: fortes ondées. Routes détrempées. Aucun
+    apres: fortes ondées. Routes détrempées. Aucune
+  - ligne: 5
+    avant: ds ma chambre Large pièce ; très
+    apres: ds ma chambre Large pièce, très
+    preuve: 'passe finale du 23 décembre : Un seul croissant en virgule est tracé ; au-dessus on ne voit que le bas d''un jambage de la ligne précédente et d''infimes grains, pas de point de point-virgule.'
+  - ligne: 7
+    avant: fenêtre, où me tiens sans cesse \trait
+    apres: fenêtre, où me tiens sans cesse
+  - ligne: 10
+    avant: \ind — donné à ma propri, pour
+    apres: \ind – donné à ma propri, pour
+  - ligne: 11
+    avant: 'cooking semaine derniere et 2 l. lait : 5^{f} —'
+    apres: 'cooking semaine derniere et 2 l. lait : 5^{f} –'

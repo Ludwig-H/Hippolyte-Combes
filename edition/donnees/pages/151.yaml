@@ -3,72 +3,61 @@ fichier: 20251126_110737.jpg
 date: Samedi 10 février 1917 (suite) – dimanche 11 février 1917
 mois: Février 1917
 lieux: Hérissart, Aveluy, Senlis-le-Sec et Acheux-en-Amiénois (Somme)
-titre: 152\textsuperscript{nd} Company route d'Aveluy ; Mission du II~Corps à Senlis ; dimanche 11, gel
+titre: Visite à son ancienne compagnie, route d'Aveluy ; retour par Senlis ; gel
 transcription: |
   \sl{Sam. 10} (suite) \hfill \sl{Février 1917}
   Continué en auto route d'Aveluy mon ancienne
-  Cy, campée champ devasté sous des tentes.
-  Lunché au mess, où vu L^{t} Bradfield (très aimable
-  Puis visité cantonnem^{t} et causé avec qq N.C.O's & men.
-  \ind Ciel très bleu. Soleil brûlant – De ts côtés,
+  Coy, campée champ dévasté, sous des tentes.
+  Lunché au mess, où vu L^{t} Bradfield, très aimable
+  Puis visité cantonn^{t} et causé avec qq N.C.O's & men.
+  \ind Ciel très bleu. Soleil brûlant – De tt côtés,
   vastes horizons. Canons de marine, en batterie
-  & cachés sous des branchages dessechés.
+  & cachés sous des branchages desséchés.
   2 avions boches, canonnés ds l'azur —
-  Au retour, arreté au refilling point, où revu
-  cap. \inc{Lovet}. Charmant
+  Au retour, arrêté au refilling point, où revu
+  cap. Pant. Charmant
   \ind Rentrés vers 3^{H} \fr{1}{2}, par Senlis. A la miss^{ion} fr.
-  2^{e} corps, vu cap. de \inc{Casteljau}, énorme & bête
+  2^{me} corps, vu cap. de Casteljau, énorme & \inc{hébété}
   Passé par Acheux
   Soleil rouge disparaissait à l'horizon.
   nuit étoilée et sans lune
   \blanc{2}
   \sl{Dim. 11} — Nuit toujours très froide. Gelé
   extr^{t} fort.
-  Ds le \fr{1}{2} du jour, ardent soleil réchauffe
-  sensiblement temperature. Bientôt ce sera
+  Ds le \fr{1}{2} du jour, ardent soleil réchauffé
+  sensiblement température. Bientôt ce sera
   le dégel, et fin de l'hiver
+lecture: |
+  + Continué en auto sur la route d'Aveluy. Mon ancienne compagnie, campée dans un champ dévasté, sous des tentes. Déjeuné au mess, où vu le lieutenant Bradfield, très aimable. Puis visité le cantonnement et causé avec quelques sous-officiers et soldats.
+  Ciel très bleu. Soleil brûlant. De tous côtés, vastes horizons. Canons de marine, en batterie et cachés sous des branchages desséchés. Deux avions boches, canonnés dans l'azur.
+  Au retour, arrêté au refilling point, où revu le capitaine Pant. Charmant.
+  Rentrés vers 3 heures et demie, par Senlis. À la Mission française du 2e corps, vu le capitaine de Casteljau, énorme et hébété (?). Passé par Acheux. Soleil rouge disparaissait à l'horizon. Nuit étoilée et sans lune.
+  = Dimanche 11 février 1917
+  Nuit toujours très froide. Gelé extrêmement fort. Dans le milieu du jour, ardent soleil a réchauffé sensiblement la température. Bientôt ce sera le dégel, et la fin de l'hiver.
 apparat:
 - ligne: 3
-  lemme: Cy
+  lemme: Coy
   type: abreviation
-  note: 'Company : compagnie (la 152\textsuperscript{nd} Company A.S.C.)'
-- ligne: 4
-  lemme: Lunché
-  type: emprunt
-  note: déjeuné (verbe formé sur l'anglais \textit{lunch})
-- ligne: 5
-  lemme: cantonnem^{t}
-  type: abreviation
-  note: cantonnement
+  note: '\textit{Company} : compagnie'
 - ligne: 5
   lemme: N.C.O's
   type: abreviation
-  note: 'Non-Commissioned Officers : sous-officiers'
+  note: '\textit{Non-Commissioned Officers} : sous-officiers'
 - ligne: 5
   lemme: men
   type: emprunt
   note: hommes de troupe
-- ligne: 11
-  lemme: \inc{Lovet}
-  type: lecture
-  note: 'lecture incertaine ; autre lecture : Louvet'
-- ligne: 12
-  lemme: miss^{ion} fr.
-  type: abreviation
-  note: Mission française
 - ligne: 13
-  lemme: \inc{Casteljau}
+  lemme: \inc{hébété}
   type: lecture
-  note: 'lecture incertaine ; autre lecture : Castelyau'
+  note: 'autre lecture : bébête'
 - ligne: 18
   lemme: extr^{t}
   type: abreviation
   note: extrêmement
 critique: La journée du dimanche 11, commencée ici, est reprise sous la même date au f.~76~r\textsuperscript{o}.
 historique: |
-  La 152\textsuperscript{nd} Company, « mon ancienne Cy », quittée le 2~novembre, campe sur la route d'Aveluy, à l'arrière du secteur que la 18\textsuperscript{th} Division tient au sud de l'Ancre depuis le 16~janvier (Nichols 1922, p.~139 ; OH~\mbox{1917-I}, p.~69). Le 17~février, la division attaquera à Boom Ravine (OH~\mbox{1917-I}, p.~75--82). Le lieutenant Bradfield est peut-être Godfrey Edward Bradfield, de l'A.S.C. (TNA, WO 339/44046) ; le capitaine « Lovet » n'est pas identifié. Senlis-le-Sec abrite depuis le 21~janvier 1917 le QG du II~Corps, dont relève la division, et sa Mission française (LLT) ; le capitaine de Casteljau n'est pas identifié.
+  L'« ancienne Coy » est la 152\textsuperscript{e}~compagnie, qu'Hippolyte a quittée le 2~novembre (voir f.~45~v\textsuperscript{o}). Elle ravitaille une brigade de la 18\textsuperscript{e}~division, qui tient depuis le 16~janvier un secteur au sud de l'Ancre (Nichols 1922, p.~139). Au \textit{refilling point}, ses voitures chargent les vivres. Le capitaine Pant, officier de la compagnie, tenait sans doute les comptes du mess (voir f.~34~v\textsuperscript{o}). Senlis abrite l'état-major du II\textsuperscript{e}~corps britannique (LLT) ; le capitaine de Casteljau n'est pas identifié.
 sources:
-- Nichols, G. H. F., The 18th Division in the Great War, Édimbourg et Londres, W. Blackwood & Sons, 1922, p. 139.
-- Falls, C., Military Operations, France and Belgium, 1917, vol. I, The German Retreat to the Hindenburg Line and the Battles of Arras, Londres, Macmillan, 1940, p. 69, 75-82.
-- 'The National Archives (Kew), WO 339/44046 : dossier d''officier du Lieutenant G. E. Bradfield, Royal Army Service Corps (notice du catalogue).'
-- The Long, Long Trail (C. Baker), « The British II Corps in France and Flanders », copie Wayback du 6 nov. 2024.
+- Nichols, G. H. F., The 18th Division in the Great War, Édimbourg et Londres, Blackwood, 1922, p. 139.
+- Baker, C., The Long, Long Trail, « The British II Corps in France and Flanders » (longlongtrail.co.uk).

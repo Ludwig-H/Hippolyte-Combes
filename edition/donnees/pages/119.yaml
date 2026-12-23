@@ -3,49 +3,56 @@ fichier: 20251126_105446.jpg
 date: Mercredi 3 janvier 1917
 mois: Janvier 1917
 lieux: Acheux-en-Amiénois, Belle-Église (Arquèves), Montigny-sur-l'Hallue et Amiens (Somme)
-titre: Course à Amiens par Montigny ; capitaine Trefton (?) ; visite de la cathédrale
+titre: 'Une journée à Amiens : visite de la cathédrale et petits achats'
 transcription: |
   3 \sl{Mercredi} \hfill — \sl{Janvier /17} —
   \ind Course à Amiens \trait
   ciel couvert, pluie menacé tout le jour –
-  Temps +tot tiède & doux \trait
-  Depart 9^{H} m. 2 \inc{offs}, venus avec nous \trait
+  Temps +tôt tiède & doux \trait
+  Départ 9^{H} m. 2 offs, venus avec nous \trait
   Arrêt à Belle-Eglise et + long, à Montigny,
-  Chz M. Dubois Paul, maire – avec qui eu
+  Chz Dr. Dubois Paul, maire – avec qui eu
   conversation fort intéressante \trait
   Vers 11^{H}, à Amiens.
   \del{Remisé} garé notre auto ds la cour de
   l'Hotel de la Paix, rue – et dès lors,
   pour moi, liberté complête j-à 3^{H} \fr{1}{2} s.
-  Rencontré, Cap. \inc{Trefton} rue Sire Firmin Leroux
+  \ind Rencontré ! Cap.. Fresson rue Sire Firmin Leroux –
   (La Semeuse : instrum^{ts} agricoles etc.
-  \ind Après dejeuner, visite à la cath^{le}, y
+  \ind Après déjeuner, visite à la cath^{le}, y
   passé plus d'1 heure . . . Admiré à
   loisir choses & détails dejà vus . –
   Promené çà et là, le long rues centre \trait
-  Repartis vers 4^{H} s. –
+  Repartis vers 4^{H} s. . .
   \blanc{2}
-  — \sl{Amiens} – 12 Ctes ples : 40c. — +10 C^{tes} ples : 20c
-  3 boutons khaki – : 40c. — \hfill Dejeuner : 1^{f} \inc{75} c —
-  5 gravures ocre cathedrale : 2^{f} 50. –
+  — \sl{Amiens} – 12 Ctes ples : 40c. \add{+ 10 c} — C^{tes} ples : 20c
+  3 boutons khaki – : 40c. — \hfill Déjeuner : 1^{f} 75 c —
+  5 gravures ocre cathédrale : 2^{f} 50. –
   1 bonnet police drap bleu : 3^{f} 75c
+lecture: |
+  = Mercredi 3 janvier 1917
+  Course à Amiens. Ciel couvert, pluie a menacé tout le jour. Temps plutôt tiède et doux.
+  Départ 9 heures du matin. 2 officiers venus avec nous.
+  Arrêt à Belle-Église et, plus long, à Montigny, chez le docteur Paul Dubois, maire, avec qui eu conversation fort intéressante.
+  Vers 11 heures, à Amiens. Garé notre auto dans la cour de l'Hôtel de la Paix, rue [nom laissé en blanc], et dès lors, pour moi, liberté complète jusqu'à 3 heures et demie du soir.
+  Rencontré ! Capitaine Fresson, rue Sire-Firmin-Leroux (La Semeuse : instruments agricoles, etc.).
+  Après déjeuner, visite à la cathédrale, y passé plus d'une heure… Admiré à loisir choses et détails déjà vus.
+  Promené çà et là, le long des rues du centre.
+  Repartis vers 4 heures du soir.
+  $ Amiens : 12 cartes postales, 40 c + 10 c ; cartes postales, 20 c ; 3 boutons kaki, 40 c ; déjeuner, 1,75 F ; 5 gravures ocre de la cathédrale, 2,50 F ; 1 bonnet de police en drap bleu, 3,75 F.
 apparat:
-- ligne: 1
-  lemme: /17
-  type: abreviation
-  note: '1917'
 - ligne: 4
-  lemme: +tot
+  lemme: +tôt
   type: abreviation
   note: plutôt
-- ligne: 5
-  lemme: \inc{offs}
-  type: lecture
-  note: 'officiers ; autre lecture : off.'
-- ligne: 13
-  lemme: \inc{Trefton}
-  type: lecture
-  note: 'lecture incertaine ; autre lecture : Trefcon'
+- ligne: 10
+  lemme: \del{Remisé}
+  type: rature
+  note: « Remisé », rayé et remplacé par « garé »
+- ligne: 11
+  lemme: rue –
+  type: disposition
+  note: nom de la rue laissé en blanc
 - ligne: 14
   lemme: instrum^{ts}
   type: abreviation
@@ -54,21 +61,15 @@ apparat:
   lemme: cath^{le}
   type: abreviation
   note: cathédrale
-- ligne: 20
-  lemme: 12 Ctes ples
-  type: abreviation
-  note: 12 cartes postales
 - ligne: 21
   lemme: khaki
   type: emprunt
   note: kaki
-- ligne: 21
-  lemme: 1^{f} \inc{75} c
-  type: lecture
-  note: '1,75~F ; autre lecture : 1,95~F'
+- ligne: 23
+  lemme: bonnet police
+  type: autre
+  note: calot du soldat français
 historique: |
-  Montigny est sans doute Montigny-sur-l'Hallue, où Hippolyte Combes verra le 2~mars un « Dr. Dubois » (f.~80~v\textsuperscript{o}). Ni le maire Paul Dubois, ni le capitaine Trefton [?], ni la maison « La Semeuse » ne sont identifiés. Réquisitions et réclamations passent d'abord par le maire ou le garde champêtre (\textit{Blackwood's}, juin 1917, p.~935--939). Amiens avait subi des bombardements aériens ; les portails de la cathédrale étaient protégés par des sacs de terre (Michelin 1919, p.~9--10, 26--27). L'Hôtel de la Paix est sans doute celui du 15, rue Duméril, qui annonce en 1919 un abri pour vingt voitures (Michelin 1919, liste des hôtels). Le « bonnet police » est le calot français : en kaki, les interprètes gardaient le képi ou le casque (Tessan, dans Fernand-Laurent 1917, p.~\textsc{xii}--\textsc{xiii}).
+  Montigny est sans doute Montigny-sur-l'Hallue. Hippolyte y retournera le 2~mars parler longuement avec le même docteur (voir f.~80~v\textsuperscript{o}). Le capitaine Fresson est de la Mission française auprès de la V\textsuperscript{e}~armée britannique ; Hippolyte l'avait vu à Toutencourt le 1\textsuperscript{er}~décembre (voir f.~52~v\textsuperscript{o}). L'Hôtel de la Paix est sans doute celui du 15, rue Duméril (Michelin, Amiens, 1919). Les portails de la cathédrale étaient alors protégés des bombes par des sacs de terre (Michelin, Amiens, 1919, p.~26--27).
 sources:
-- Anonyme (« A Divisional Claims Officer »), « Claims », Blackwood's Magazine, vol. 201, n° 1220, juin 1917, p. 935-939.
-- Michelin & Cie, Amiens before and during the War, Clermont-Ferrand, Michelin, 1919, p. 9-10, 26-27 et liste des hôtels (renseignements au 1er mars 1919).
-- Fernand-Laurent, Chez nos alliés britanniques (With our British Allies in the Field). Notes et souvenirs d'un interprète, préface de François de Tessan, Paris, Boivin, 1917, p. XII-XIII.
+- Michelin, Amiens before and during the War, Clermont-Ferrand, Michelin, 1919, p. 26-27 et liste des hôtels (renseignements au 1er mars 1919).

@@ -180,3 +180,33 @@ collation_2026_12:
   avant: \sl{2 S.} \hfill \sl{Sepbr /16}
   apres: \sl{2 S.} \hfill \sl{Sept^{bre} /16}
   justification: 'Zoom natif et contrasté comparé aux en-têtes de 033 l. 1, 035 l. 1 et 036 l. 1 : après S-e-p (haste du p plongeant sous le trait de soulignement), deux hautes hastes distinctes se succèdent — d''abord la haste droite non bouclée du t, puis la finale contractée ^{bre} nettement suscrite (haute boucle du b suivie de l''ondulation re en exposant devant /16), ductus rigoureusement identique à « Sept^{bre} » des clichés voisins.'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 3
+    avant: couvertes de rosée mouillant souliers et \inc{l'eau}
+    apres: couvertes de rosée mouillant souliers et l'eau
+  - ligne: 9
+    avant: \ind Aprè-midi, entier^{t} libre
+    apres: \ind Après-midi, entièr^{t} libre
+  - ligne: 11
+    avant: (1 shirt, 1 vest 1 p. socks. 1 handk^{ch} )
+    apres: \ind (1 shirt, 1 towel, 1 p. socks. 1 handk^{ch})
+  - ligne: 14
+    avant: \ind Sensation enivrante de gd air & d'espace
+    apres: \ind Sensations enivrantes de g^{d} air & d'espace
+    preuve: 'passe finale du 23 décembre : Le long trait courbe sous la fin de « air » touche le o de « où » à la ligne du dessous : c''est l''apostrophe de « d''où », de même forme que celle de « d''espace » ; aucun autre signe ne suit « air ».'
+  - ligne: 17
+    avant: \ind A St-Pol, reposé lgs église – \add{avant & aprè} au \inc{repas}
+    apres: \ind A St-Pol, reposé lgs église – où vêpres \add{avant & après}
+  - ligne: 18
+    avant: Parcouru plusis fois et lentement rues
+    apres: Parcouru plusieurs fois et lentement rues
+  - ligne: 19
+    avant: petite ville banale — –
+    apres: petite ville banale, — –
+    preuve: 'passe finale du 23 décembre : Au bout du délié final de « banale », un crochet épais distinct plonge sous la ligne, en forme de virgule, avant les tirets.'
+  - ligne: 20
+    avant: Au Retour grosses nuées encre ciel – \add{annoncant} orage
+    apres: Au Retour, grosses nuées encre ciel – \add{annoncant} orage
+    preuve: 'passe finale du 23 décembre : Un petit trait courbe isolé, au niveau de la ligne entre « Retour » et « grosses », descend toucher la barre du t de « avant » sans appartenir à sa hampe : c''est une virgule.'

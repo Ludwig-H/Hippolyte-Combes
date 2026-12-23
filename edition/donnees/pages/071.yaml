@@ -3,29 +3,41 @@ fichier: 20251126_103913.jpg
 date: Mardi 10 octobre 1916
 mois: Octobre 1916
 lieux: Barlette (Ribeaucourt, Somme)
-titre: Chargement de luzerne (\textit{green forage}) en lisière des bois ; nuit de pleine lune
+titre: Chargement de luzerne près des bois ; nuit de pleine lune
 transcription: |
   \sl{Mardi 10} \hfill Oct^{bre} \sl{1916}
   \ind[2] Enfin, très belle journée.
-  matin & après-midi, occupé pour green
-  forage Conduit fourragères ds les
+  matin & après-midi, occupé par green
+  forage Conduit fourragères ds des
   champs. Tout en surveillant le
   chargement, assis s/ 1 botte de
   luzerne – et rempli yeux vue
   des bois. Devant moi, à qq 40 ou 50
-  mètres, lisière foret arbres
-  massés les 1 à côté des autres
+  mètres, lisière foret, arbres
+  massés les 1 à côté des autres –
   très belles teintes que le soleil rendait
-  + eclatantes et qui se détachaient
+  + éclatantes et qui se détachaient
   sur le ciel bleu –
   \ind[2] Comme ts les soirs, nuit
-  merveilleuse. Lune pleine
+  merveilleuse. Lune pleine,
   brillant d'1 vive lueur ds l'immensité
   firmament. qq rares étoiles
   gde paix épandue \trait
-apparat: []
+lecture: |
+  = Mardi 10 octobre 1916
+  Enfin, très belle journée.
+  Matin et après-midi, occupé par le fourrage vert. Conduit fourragères dans des champs. Tout en surveillant le chargement, assis sur une botte de luzerne, et rempli mes yeux de la vue des bois. Devant moi, à quelque 40 ou 50 mètres, lisière de la forêt, arbres massés les uns à côté des autres : très belles teintes, que le soleil rendait plus éclatantes et qui se détachaient sur le ciel bleu.
+  Comme tous les soirs, nuit merveilleuse. Lune pleine, brillant d'une vive lueur dans l'immensité du firmament. Quelques rares étoiles. Grande paix épandue.
+apparat:
+- ligne: 3
+  lemme: green
+  type: emprunt
+  note: '\textit{green forage} : fourrage vert'
+- ligne: 15
+  lemme: Lune
+  type: autre
+  note: mot noirci par l'encre, non rayé
 historique: |
-  Le \textit{green forage} est le fourrage vert des chevaux. Le \textit{Field Service Pocket Book} range la luzerne parmi les « green foods », avec le ray-grass, le sainfoin et le trèfle (FSPB 1914, chap.~6, « Forage », §~20) ; on pouvait la donner « in lieu of part of the hay ration » (\textit{Veterinary Services} 1925, p.~566). Hippolyte Combes a déjà mené cette corvée à Saint-Jans-Cappel et à Raincheval (voir ff.~3~v\textsuperscript{o} et 22~v\textsuperscript{o}). Les « fourragères » sont sans doute les voitures de la compagnie, \textit{limber} et \textit{G.S. wagons}, qu'il nomme le 12 (voir f.~37~r\textsuperscript{o}). Les bois sont ceux de Barlette (voir f.~35~v\textsuperscript{o}).
+  La luzerne est un fourrage vert pour les chevaux de la compagnie ; elle peut remplacer une partie de leur foin (\textit{Veterinary Services} 1925, p.~566). Hippolyte accompagne les voitures et surveille le chargement, comme il l'a fait près de Saint-Jans-Cappel en juillet et à Raincheval en septembre (voir ff.~3~v\textsuperscript{o} et 22~v\textsuperscript{o}). Les « fourragères » sont sans doute les chariots de la compagnie, qu'il appelle « wagons » le lendemain (voir f.~36~v\textsuperscript{o}). La forêt est sans doute celle où il s'est promené la veille (voir f.~35~v\textsuperscript{o}).
 sources:
-- Field Service Pocket Book, 1914, Londres, HMSO, 1914, chap. 6, « Forage », § 20.
-- Blenkinsop, L. J., et Rainey, J. W. (éd.), Veterinary Services (History of the Great War based on Official Documents), Londres, HMSO, 1925, p. 566.
+- Blenkinsop, L. J., et Rainey, J. W. (éd.), Veterinary Services, Londres, HMSO, 1925, p. 566.

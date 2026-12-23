@@ -263,3 +263,59 @@ collation_2026_12:
   avant: \ind horizon nuageux
   apres: \ind horizon nuagx
   justification: 'Zooms natif et contrasté : « n-u-a-g » est immédiatement suivi d''un grand « x » croisé qui coupe le filet de séparation, sans aucune lettre « -eu- » intermédiaire ; abréviation identique à « nuagx. » au cl. 056 l. 2.'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: \sl{30 Samedi.} \hfill \sl{Septb /16}
+    apres: \sl{30 Samedi.} \hfill \sl{Sept^{bre} /16}
+  - ligne: 2
+    avant: \ind Tout le jour, temps \inc{pluvx}. Fine ondée qui dure peu
+    apres: \ind Tout le jour, temps pluvx. Fine ondée qui dure peu
+  - ligne: 3
+    avant: Matin – venu voir Mme de Labarthe, au 12.. \inc{A}
+    apres: Matin, venu voir Mme de Labarthe, au 12.. Et
+  - ligne: 4
+    avant: pour cette amie, attachemt profond. –
+    apres: pour cette amie, attachemt profond..
+  - ligne: 6
+    avant: Dans petit salon, qq minutes de tête à-tête \inc{delicieux}
+    apres: Dans petit salon, qq minutes de tête à-tête délicieux
+  - ligne: 7
+    avant: av Margte ...
+    apres: av Marg^{te}...
+  - ligne: 10
+    avant: tribune puis au clocher, par escalier très
+    apres: tribune, puis au clocher, par escalier très
+    preuve: 'passe finale du 23 décembre, cas faible revu : Un petit signe d''encre violette, courbe et détaché, se trouve juste à gauche du p, à mi-hauteur comme la virgule de « matin, venu » ; il est seulement très proche du p et sa forme '
+  - ligne: 11
+    avant: raide & très étroit, presque 1 echelle Là-haut,
+    apres: raide & très étroit, presque 1 échelle Là-haut,
+    preuve: 'passe finale du 23 décembre : La tête du c est anormalement large, à deux pointes et avec une encoche à gauche, alors que les c de « clochers » et « cloches » ont une tête simple : l''accent y est soudé et empâté.'
+  - ligne: 13
+    avant: Paysage nullement banal. Verdure & lignes d'arbres
+    apres: Paysage nullement banal. Verdure & lignes d'arbres,
+  - ligne: 14
+    avant: clochers de village, à l'horizon – — Ciel tout
+    apres: clochers de village, à l'horizon.. — Ciel tout
+  - ligne: 17
+    avant: Sons differents & très melodieux – p. \inc{Remq} &
+    apres: sons différents & très mélodieux – & Revenu &
+  - ligne: 19
+    avant: Terre-Cabade. Admiré tombeau imité d'un
+    apres: Terre-Corbade. Admiré tombeau imité d'un
+    preuve: jambage de r net entre la voyelle et le b
+  - ligne: 21
+    avant: \inc{Venus} devant caveau des PP. Jésuites & celui du
+    apres: \ind Venus devant caveau des PP. Jésuites & celui du
+  - ligne: 23
+    avant: profondt emus au souvenir de notre gd ami & de Josèphe
+    apres: profondt émus au souvenir de notre gd ami & de Josèphe
+    preuve: 'passe finale du 23 décembre : Un trait oblique distinct part du sommet du e, avec sa propre pointe, et descend se souder à la tête du m : c''est l''accent.'
+  - ligne: 25
+    avant: traverse – Pluie cessé bientot & soleil couché
+    apres: traverse – Pluie cessé bientôt & soleil couché
+    preuve: 'passe finale du 23 décembre : Un crochet montant, à gauche du t, se distingue de la longue barre épaisse qui part plus bas vers la droite.'
+  - ligne: 27
+    avant: 'Tram : 20c. – Sweets & cakes : 3f – Bière & \add{limonade} 0.80c.'
+    apres: '\ind Tram : 20c. – Sweets & cakes : 35c – Bière & limonade 0.80c.'

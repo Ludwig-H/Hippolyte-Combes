@@ -233,3 +233,31 @@ collation_2026_12:
   avant: Éveillé chants d'oiseaux.
   apres: Eveillé chants d'oiseaux.
   justification: 'Zoom natif et contrasté serré (0.00-0.22, 0.57-0.655) : le « E » majuscule initial ne porte aucun accent aigu — sa barre horizontale supérieure se termine par un petit empattement qui touche directement le soulignement de « Vendredi. », et tout l''espace blanc au-dessus de « v-e » (zone habituelle d''un accent déporté) est totalement vierge. Seul le « é » final porte un fort accent aigu. Rectifie l''ajout fautif de collation_2026_11.'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 6
+    avant: \ind Vers 3^{H} s., intte \inc{Evar}, revenu en cie d'1 autre
+    apres: \ind Vers 3^{H} s., int^{te} \inc{Evan}, revenu en c^{ie} d'1 autre
+  - ligne: 7
+    avant: intte Valet, R2, de la 2^{nd} australian division.
+    apres: int^{te} Valet, ts 2, de la 2^{nd} australian division.
+  - ligne: 8
+    avant: \inc{Evar}, reparti à Albert sur 1 lorry avec
+    apres: \inc{Evan}, reparti à Albert sur 1 lorry avec
+  - ligne: 14
+    avant: Très agréable walk sur route très sèche, temps
+    apres: \ind Très agréable walk sur route très sèche, \inc{dans}
+  - ligne: 15
+    avant: merv^{x} pleine lune, ciel nuageux & qq étoiles
+    apres: merv^{se} pleine lune, ciel nuageux & qq étoiles
+  - ligne: 22
+    avant: Fin soirée, tt penétré tristesse, changement
+    apres: Fin soirée, tt pénétré tristesse, changement
+    preuve: 'passe finale du 23 décembre : La tête du n porte un crochet oblique ajouté, plus haut que ses jambages, en plus des deux accents détachés qui suivent.'
+  - ligne: 23
+    avant: de sit^{on}, & incertitude au sujet nouvelle affectation
+    apres: de sit^{n}, & incertitude au sujet nouvelle affectation
+  - ligne: 25
+    avant: 'jusqu''à ce soir : \inc{18} f. —'
+    apres: 'jusqu''à ce soir : 14^{f}. —'

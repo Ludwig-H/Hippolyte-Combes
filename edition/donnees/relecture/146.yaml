@@ -162,3 +162,45 @@ collation_2026_12:
   avant: \sl{merc. 7}
   apres: \sl{Merc. 7}
   justification: Zooms natif et contrasté, comparés aux « m » minuscules de « minuit » l. 5 et de l'en-tête « mardi 6 » du cl. 145. L'initiale est un grand « M » majuscule anguleux à long délié d'attaque et trois pointes hautes, de même module que le « 7 » et que le « V » majuscule de « Voyagé » dessous, nettement plus grand que « e-r-c ». (Sous-chaîne exacte isolée pour s'appliquer sans conflit avec batch_25_07 sur la même ligne 1.)
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: \sl{Merc. 7} – \hfill \sl{Fevrier 1917}
+    apres: \sl{Merc. 7} – \hfill \sl{Février 1917}
+    preuve: 'passe finale du 23 décembre : Petit crochet oblique au sommet gauche du v, après l''e, distinct du point de l''i plus à droite.'
+  - ligne: 5
+    avant: a minuit \add{30}, à Amiens.
+    apres: A minuit \add{30}, à Amiens.
+  - ligne: 8
+    avant: Resté 2 h. salles d'attente gare, absol^{t} comble
+    apres: Resté 2 h. salles d'attente gare, absol^{t} combles
+  - ligne: 9
+    avant: Enfin parti train de Doullens 6^{H} 7m
+    apres: Enfin parti train de Doullens 6^{H} 7m.
+    preuve: 'passe finale du 23 décembre : Le délié final du m s''amincit puis bute sur une pastille ronde et épaisse : point soudé, absent des autres déliés de la page.'
+  - ligne: 10
+    avant: Train, lenteur désespérante. Arrets
+    apres: Train, lenteur désespérante. Arrêts
+    preuve: sondage du 23 décembre, confirmé par un second lecteur
+  - ligne: 13
+    avant: ciel \inc{d'1} bleu foncé, pâle à l'horizon.
+    apres: ciel d'1 bleu foncé, porté à l'espoir.
+  - ligne: 15
+    avant: plané, evolué ciel bleu, juste au-
+    apres: plané, évolué ciel bleu, juste au-
+    preuve: 'passe finale du 23 décembre : Crochet qui dépasse à gauche de la tête du v, juste après l''e initial : accent soudé, distinct de celui de la finale.'
+  - ligne: 17
+    avant: de ces avions et taches blanches
+    apres: de ces avions et tâches blanches
+  - ligne: 19
+    avant: me suis rendu à pied ancien billet
+    apres: me suis rendu à pied ancien billet.
+    preuve: 'passe finale du 23 décembre : La barre basse du t se termine par une pastille ronde plus large que le trait, sur la ligne de base : point soudé.'
+  - ligne: 20
+    avant: M. & Mme \inc{Carlumont} m'ont offert déjeuner
+    apres: M. & Mme Carlumont m'ont offert déjeuner
+  - ligne: 22
+    avant: Après m'etre rasé, lavé, brossé, sorti,
+    apres: Après m'être rasé, lavé, brossé, sorti,
+    preuve: sondage du 23 décembre, confirmé par un second lecteur

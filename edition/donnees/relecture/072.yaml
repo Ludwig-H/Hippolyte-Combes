@@ -97,3 +97,9 @@ collation_2026_12:
   avant: \sl{Mer. 11} \hfill Oct^{bre} /16
   apres: \sl{Mer. 11} \hfill \sl{Oct^{bre} /16}
   justification: 'Confirmé sur zoom HD pleine largeur [0.00 0.00 1.00 0.17] et serré contrasté [0.58 0.00 1.00 0.17] : un long trait violet continu et appuyé, effilé à gauche et plus épais à droite avec une pente ascendante d''environ 7° identique au soulignement de « \sl{Mer. 11} », court de l''aplomb du « O » de « Oct^{bre} » jusqu''à « /16 ». Ce n''est en aucun cas une barre de « tt » de « battante » (l. 3) : le trait débute largement à gauche du « b » au-dessus de « pluie » et s''arrête avant la seconde haste de « tt » sans barrer les « t » de « battante ».'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 3
+    avant: manière pareille. Sous pluie battante,
+    apres: manière prosaïque. Sous pluie battante,

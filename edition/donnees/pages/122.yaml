@@ -3,62 +3,67 @@ fichier: 20251126_105920.jpg
 date: Mercredi 10 – vendredi 12 janvier 1917
 mois: Janvier 1917
 lieux: Acheux-en-Amiénois, Saint-Léger-lès-Authie, Belle-Église (Arquèves), Authie, Louvencourt, Raincheval, Beauquesne, Septenville et Rubempré (Somme)
-titre: Canonnade sur Miraumont ; retrouvé Morris ; neige, grésil et courses en auto
+titre: « Mon vieux Monin » enfin retrouvé ; canonnade ; courses sous la neige
 transcription: |
-  \sl{10 Me} \hfill — \sl{Janvier 1917} —
+  10 \sl{Mer} \hfill — \sl{Janvier 1917} —
   \ind Toute la nuit & matinée,
   très violente canonnade s/ ligne de Miraumt
   \ind Course en auto à St-Léger & Belle-Eglise,
-  où rencontré, enfin mon vieux Morris.
+  où rencontré, enfin, mon vieux Monin.
   \ind Après-midi, liberté entière. Visite de
-  Morris à mon billet. Causé de tt 1 peu
+  Monin à mon billet. Causé de tt 1 peu
   \ind Temps froid, neige & pluie glaciale
   \ind [ — Mandat-poste à Imbert, opticien,
-  Paris, pour réparatn pince-nez et pour
+  Paris, pour réparation pince-nez et pour
   1 neuf (d'après ordonnance : 19 fr.
   \blanc{1}
   \sl{11 J} – Neige & pluie fine, presque tt le jour
   \ind a whole day, off —
-  Mis à jour correspce \inc{moult} en arriéré.
-  Soir, diné \del{seul}. Rentré tot chambre
+  Mis à jour, corresp^{ce} nouvel an arriérées.
+  Soir, diné seul. Rentré tôt chambre
   \blanc{1}
   \sl{12 Ve}. Durant nuit, neigé encore
   \ind – Toute matinée, averses et giboulées,
-  grésil & neige Surpris par tempête au
-  retour d'Authie & sur la route d'Arqueves,
+  grêle & neige. Surpris par tempête au
+  retour d'Authie & sur la route d'Arquèves,
   plateaux de Louvencourt
-  \ind Courses en auto : Louvencourt, St-Léger
-  Raincheval, Beauquesne, où dejeuné au
+  \ind Courses en auto : Louvencourt, St-Léger,
+  Raincheval, Beauquesne, où déjeuné au
   Café Continental
-  \ind Après-midi, à Septenville & Rubempré
+  \ind Après-midi, à Septenville & Rubempré,
   Rentré vers 6^{H}, nuit noire.
+lecture: |
+  = Mercredi 10 janvier 1917
+  Toute la nuit et la matinée, très violente canonnade sur la ligne de Miraumont.
+  Course en auto à Saint-Léger et Belle-Église, où rencontré, enfin, mon vieux Monin.
+  Après-midi, liberté entière. Visite de Monin à mon billet. Causé de tout un peu.
+  Temps froid, neige et pluie glaciale.
+  $ Mandat-poste à Imbert, opticien, Paris, pour réparation pince-nez et pour un neuf (d'après ordonnance) : 19 F.
+  = Jeudi 11 janvier 1917
+  Neige et pluie fine, presque tout le jour. Une journée entière de repos.
+  Mis à jour la correspondance du nouvel an, arriérée. Soir, dîné seul. Rentré tôt dans ma chambre.
+  = Vendredi 12 janvier 1917
+  Durant la nuit, neigé encore. Toute la matinée, averses et giboulées, grêle et neige. Surpris par la tempête au retour d'Authie et sur la route d'Arquèves, plateaux de Louvencourt.
+  Courses en auto : Louvencourt, Saint-Léger, Raincheval, Beauquesne, où déjeuné au Café Continental.
+  Après-midi, à Septenville et Rubempré. Rentré vers 6 heures, nuit noire.
 apparat:
 - ligne: 3
   lemme: Miraumt
   type: abreviation
-  note: Miraumont (Somme)
-- ligne: 4
-  lemme: St-Léger
-  type: abreviation
-  note: Saint-Léger(-lès-Authie)
-- ligne: 10
-  lemme: réparatn
-  type: abreviation
-  note: réparation
+  note: Miraumont
 - ligne: 13
   lemme: a whole day, off
   type: emprunt
   note: une journée entière de repos
 - ligne: 14
-  lemme: correspce
-  type: abreviation
-  note: correspondance
-- ligne: 14
-  lemme: \inc{moult}
-  type: lecture
-  note: 'lecture incertaine ; autre lecture : mouvt'
+  lemme: nouvel an arriérées
+  type: autre
+  note: le courrier du nouvel an, resté en retard
+- ligne: 15
+  lemme: seul
+  type: autre
+  note: mot noirci par l'encre, non rayé
 historique: |
-  La canonnade, déjà notée le 9 (voir f.~60~v\textsuperscript{o}), prépare deux opérations du XIII~Corps au nord de l'Ancre : le 10 à 2~h, le 2\textsuperscript{nd} Border (7\textsuperscript{th} Division) attaque « The Triangle », à 1~000~yards à l'est de Beaumont-Hamel ; le 11, la 91\textsuperscript{st} Brigade prend Munich Trench (OH~\mbox{1917-I}, p.~67--69). Belle-Église avait été tête de ligne pour les vivres en juillet 1916 (OH~\mbox{1916-I}, p.~274). Imbert est l'opticien du boulevard Saint-Michel à qui Hippolyte Combes a envoyé une boîte recommandée fin décembre (f.~58~r\textsuperscript{o}) ; le 27~janvier, il passera chez lui et le trouvera mobilisé (f.~65~v\textsuperscript{o}).
+  Monin est l'ami de l'été 1916, sans doute interprète lui aussi (voir f.~7~r\textsuperscript{o}) ; la veille, à Hédauville, Hippolyte l'avait manqué (voir f.~60~v\textsuperscript{o}). La canonnade accompagne deux attaques britanniques près de Beaumont-Hamel, les 10 et 11~janvier (OH~\mbox{1917-I}, p.~67--69). Le pince-nez était sans doute dans la boîte envoyée le 28~décembre à l'opticien Imbert (voir f.~58~r\textsuperscript{o}). Le 27~janvier, Hippolyte passera chez lui, à Paris, et apprendra qu'il est mobilisé (voir f.~65~v\textsuperscript{o}).
 sources:
-- Falls, C., Military Operations, France and Belgium, 1917, vol. I, The German Retreat to the Hindenburg Line and the Battles of Arras, Londres, Macmillan, 1940, p. 67–69.
-- 'Edmonds, J. E., Military Operations, France and Belgium, 1916, vol. I, Sir Douglas Haig''s Command to the 1st July : Battle of the Somme, Londres, Macmillan, 1932, p. 274.'
+- Falls, C., Military Operations, France and Belgium, 1917, vol. I, Londres, Macmillan, 1940, p. 67-69.

@@ -173,3 +173,43 @@ collation_2026_12:
   avant: \droite 1.25
   apres: \droite 1 25
   justification: 'Zooms natif et contrasté : l''espace entre « 1 » et « 25 » (2 empâté + 5 en ℓ) est totalement blanc, sans aucun point décimal ; le seul point voisin est nettement au-dessus du « 1 », aligné sur la ligne de base de « pr. » à la l. 19.'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: null
+    apres: 2 \sl{L.} \hfill \sl{Octbre 1916}
+  - ligne: 2
+    avant: \sl{2 L.} Temps splendide \hfill \sl{Octbre 1916}
+    apres: \ind[2] Temps splendide
+  - ligne: 3
+    avant: Matinée, cme \inc{tjs} resté appart^{t} & trouvé
+    apres: Matinée, cme tjs resté appart^{t} & trouvé
+  - ligne: 4
+    avant: charme melancolique à laisser souvenirs
+    apres: charme mélancolique à laisser souvenirs
+    preuve: 'passe finale du 23 décembre : Un crochet net part à gauche de la hampe du l, à mi-hauteur : c''est l''accent glissé et soudé au l ; le l de « laisser », même ligne, n''en a pas.'
+  - ligne: 7
+    avant: Avant et surtout après dejeun, ds le petit
+    apres: \ind Avant et surtout après déjeun, ds le petit
+  - ligne: 9
+    avant: M^{te} – Ainsi pu deviner profondeur sentimt
+    apres: M^{te} – Ainsi pu découvrir profondeur sentim^{t}
+  - ligne: 12
+    avant: Dès 5^{H}, chz moi. Visite de Marg^{te} & de sa
+    apres: Dès 5^{H}, chez moi. Visite de Marg^{te} & de sa
+  - ligne: 15
+    avant: à Chapelle Nazareth – à 6^{H} \inc{\fr{1}{2}} \trait
+    apres: à Chapelle Nazareth – à 6^{H} s —
+  - ligne: 18
+    avant: A 9^{H} 30, avec Jean, partis —
+    apres: A 9^{H}30, avec Jean, partis —
+  - ligne: 19
+    avant: Très belle nuit étoilée – Air doux – & \inc{parfumé}
+    apres: Très belle nuit étoilée – Air doux – g^{d} calme
+  - ligne: 20
+    avant: 'Trams : 10, 10, 30 \hfill – — Chapelet pr. \inc{Bonny}.'
+    apres: '\ind Trams : 10, 10, 30 \hfill – — Chapelet pr. \inc{Berning}.'
+  - ligne: 21
+    avant: \droite 1 25
+    apres: \droite 1^{f} 25

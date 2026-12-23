@@ -226,3 +226,30 @@ collation_2026_12:
   avant: \ind Tempérre printanière On pt travailler
   apres: \ind Tempérre printanière. On pt travailler
   justification: 'Confirmé sur zoom natif 2×/contrasté (0.38–0.72, 0.88–0.99) et bande 116_bot : un point appuyé d''encre noire foncée est posé exactement sur la ligne de base dans l''espace entre « printanière » et la majuscule « On », entièrement détaché du jambage du « p » de « après-midi » (l. 22, bien plus haut) et sans lien avec « et » (l. 24, déjà pourvu de sa barre de « t » et dépourvu de « i » ou d''accent).'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: 28 \sl{Jeudi} \hfill Decembre \sl{1916}
+    apres: 28 \sl{Jeudi} \hfill Décembre \sl{1916}
+  - ligne: 4
+    avant: du côté d'Hebuterne
+    apres: du côté d'Hébuterne
+    preuve: 'passe finale du 23 décembre : Un petit crochet bouclé est soudé à gauche de la hampe du b, juste après le e, à la place habituelle de l''accent glissé.'
+  - ligne: 6
+    avant: routes, redevenues affreut boueuses
+    apres: routes, redevenues affreust boueuses
+  - ligne: 9
+    avant: '\ind[2] Tout jour, liberté : car in workshop'
+    apres: '\ind[2] Tout jour, liberté : car in workshops'
+  - ligne: 20
+    avant: Louvencourt
+    apres: Louvencourt . – –
+    preuve: 'passe finale du 23 décembre : Un point et deux tirets courts, nettement tracés, suivent le mot dans l''alignement montant de la ligne 20 ; ils sont au-dessus de « 3^{H} ½ » et détachés de ses chiffres.'
+  - ligne: 21
+    avant: \ind Rentré à 3^{H} s.
+    apres: \ind Rentrés à 3^{H} s.
+  - ligne: 22
+    avant: Liberté entière fin après-midi
+    apres: Liberté entière fin après-midi.
+    preuve: 'passe finale du 23 décembre : Un point d''encre net suit le mot à distance, au-dessus de l''extrémité de la barre de « travailler » ; les deux i ont déjà leurs points et celui de « travailler » est plus à droite.'

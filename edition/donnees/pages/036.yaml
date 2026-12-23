@@ -3,58 +3,38 @@ fichier: 20251126_094449.jpg
 date: Dimanche 3 septembre 1916 (suite)
 mois: Septembre 1916
 lieux: Marquay et Saint-Pol-sur-Ternoise (Pas-de-Calais)
-titre: Avoine sur pied ; achats à Saint-Pol
+titre: Champs d'avoine sous la brise ; achats à Saint-Pol
 transcription: |
   \sl{3 D.} \hfill Sept^{bre} /16
   \ind Champs d'avoine non encore \trait
-  fauchés, tout jaunes – et qui
-  bruissaient monotone, sous la caresse \trait
+  fauchés, tout jaunes – et épis
+  bruissaient monotone, sous la caresse
   de la brise –
   \blanc{14}
-  \droite \inc{3} \ill . 1/2h – 60
+  \droite 3 \inc{boug.} & 1 pain – 60^{c}
   \filet
-  \sl{A Saint-Pol} : ctes p^{les} : 30 c. \hfill + \inc{5}
-  Carte du dep^{t} Somme : 70 c. \add{Geog. du Pas de Calais : \inc{35}}
-  1 boîte de saddle soap : 1^{f} 50 \hfill Varia : 30 c
-  1 Eponge : 60 – – — 1/4 livre choc^{t} Poulain : \inc{f}
+  \sl{A Saint-Pol} : c^{tes} p^{les} : 30c. \hfill + 25
+  \ind Carte du dép^{t} Somme : 70c. \add{Géogr. : du Pas de Calais : 35}
+  1 boîte de saddle soap : 1^{f} 50 \hfill Varia : 30c
+  1 éponge : 60 . . — 1/4 livre choc^{t} Poulain : \inc{1^{f}}
+lecture: |
+  + Champs d'avoine non encore fauchés, tout jaunes ; et épis bruissaient, monotones, sous la caresse de la brise.
+  $ 3 bougies (?) et 1 pain : 60 c.
+  $ À Saint-Pol, cartes postales : 30 c + 25 c. Carte du département de la Somme : 70 c. Géographie du Pas-de-Calais : 35 c. 1 boîte de savon pour selle : 1,50 F. Divers : 30 c. 1 éponge : 60 c. Un quart de livre de chocolat Poulain : 1 F (?).
 apparat:
 - ligne: 6
-  lemme: \inc{3} \ill . 1/2h – 60
+  lemme: \inc{boug.}
   type: lecture
-  note: premier chiffre 3 ou 8 ; mot suivant illisible (« long » ?)
-- ligne: 6
-  lemme: 1/2h
-  type: abreviation
-  note: demi-heure
-- ligne: 7
-  lemme: + \inc{5}
-  type: lecture
-  note: 'lecture incertaine ; autre lecture : f'
-- ligne: 8
-  lemme: dep^{t}
-  type: abreviation
-  note: département
-- ligne: 8
-  lemme: Geog.
-  type: abreviation
-  note: Géographie
-- ligne: 8
-  lemme: \inc{35}
-  type: lecture
-  note: lecture incertaine ; second chiffre 5 ou f, comme à la l.~7
+  note: bougies ; encre pâle, lecture probable
 - ligne: 9
   lemme: saddle soap
   type: emprunt
   note: savon de sellerie (pour l'entretien des cuirs)
 - ligne: 10
-  lemme: choc^{t}
-  type: abreviation
-  note: chocolat
-- ligne: 10
-  lemme: \inc{f}
+  lemme: \inc{1^{f}}
   type: lecture
-  note: lecture incertaine (f, ou 5) ; tracé coupé au bord
+  note: chiffre à demi perdu au bord du feuillet
+critique: La journée du dimanche 3~septembre commence au f.~17~v\textsuperscript{o}.
 historique: |
-  La carte de la Somme, au même prix que la carte du département achetée le 31~août (voir f.~16~v\textsuperscript{o}), précède d'un jour l'ordre qui transfère la division à la Reserve Army, sur la Somme (voir f.~18~v\textsuperscript{o}) : la destination était connue ou pressentie. Le \textit{saddle soap} entretient le cuir des selles : Hippolyte Combes suit la compagnie à cheval (voir f.~20~r\textsuperscript{o}). Le chocolat Poulain est la marque lancée en 1848 par Victor-Auguste Poulain, de Blois (Ville de Blois 2015). Sur son prix, voir l'introduction du chapitre~\textsc{ii}.
-sources:
-- Blois (Ville de), dossier de presse « Les belles images de Poulain », exposition du 15 septembre au 31 octobre 2015, 16 septembre 2015.
+  Le 31~août, Hippolyte avait déjà acheté à Saint-Pol une carte du département, au même prix (voir f.~16~v\textsuperscript{o}). Il prend cette fois celle de la Somme : la destination de la division était sans doute déjà connue ou pressentie. Huit jours plus tard, la compagnie arrive à Raincheval, dans la Somme (voir f.~21~r\textsuperscript{o}). Le savon entretient le cuir des selles : Hippolyte suit la compagnie à cheval (voir f.~20~r\textsuperscript{o}).
+sources: []

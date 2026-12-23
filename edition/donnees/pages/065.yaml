@@ -3,40 +3,41 @@ fichier: 20251126_103743.jpg
 date: Jeudi 5 octobre 1916 (suite)
 mois: Octobre 1916
 lieux: Paris ; Amiens et Doullens (Somme)
-titre: Train de Paris à 1~h~15 ; Amiens à 6~h, Doullens vers minuit ; nuit en gare
+titre: 'Retour vers le front : Amiens, puis nuit en gare de Doullens'
 transcription: |
-  Parti train 1^{H}15 s \inc{(} (espere \add{il y \inc{en} 1} à 10^{H}5
+  Parti train 1^{H}15 s ? (\add{il y a 1} express à 10^{H}5
   \droite matin )
   \blanc{2}
   a Amiens , à 6^{H} s —
-  Depart à 6^{H}30 s —
+  Départ à 6^{H}30 s —
   \blanc{1}
   à Doullens , vers minuit
   Dû coucher gare \trait
   \blanc{4}
   \filet
-  \add{Paris} Métro : 15c 15 c
-  Food ... : 25c, 25c, 50c , \hfill Drink : 10, c
-  Consigne : 10c \trait
+  \add{\sl{Paris}} Métro : 15c, 15 c
+  \ind Food ... : 25c, 25c, 50c , Drinks : 10c,
+  \ind Consigne : 10c \trait
+lecture: |
+  + Parti par le train de 1 h 15 du soir (il y a un express à 10 h 5 du matin).
+  À Amiens, à 6 heures du soir. Départ à 6 h 30 du soir.
+  À Doullens, vers minuit. Dû coucher à la gare.
+  $ Paris. Métro : 15 c, 15 c. Nourriture : 25 c, 25 c, 50 c. Boissons : 10 c. Consigne : 10 c.
 apparat:
 - ligne: 1
   lemme: 1^{H}15 s
   type: abreviation
-  note: 1~heure 15 (du) soir, soit 13~h~15
+  note: 1~heure 15 du soir, soit 13~h~15
 - ligne: 1
-  lemme: \inc{(}
-  type: lecture
-  note: lecture incertaine ; parenthèse amorcée puis reprise ?
+  lemme: il y a 1
+  type: ajout
+  note: 'ajouté au-dessus de la ligne : « il y a un express »'
 - ligne: 1
-  lemme: \inc{en}
-  type: lecture
-  note: 'lecture incertaine ; autre lecture : eût'
-- ligne: 8
-  lemme: 10, c
-  type: lecture
-  note: 'virgule ou c ? lire : 10 c'
+  lemme: '?'
+  type: signe
+  note: 'signe peu net, sans point : peut-être une parenthèse manquée'
+critique: 'Page sans date : suite de la journée du 5~octobre, commencée f.~32~v\textsuperscript{o}.'
 historique: |
-  Le train part de la gare du Nord, où Hippolyte Combes a laissé ses paquets le matin (voir f.~32~v\textsuperscript{o}) : c'est la « Consigne : 10c » des comptes. Le ticket de métro à 15~c est celui de 2\textsuperscript{e} classe (Baedeker 1913, p.~30). À l'aller, il avait pris à Amiens un train de permissionnaires, après être venu d'Acheux-Varennes par le petit train départemental (voir f.~25~v\textsuperscript{o} et f.~26~r\textsuperscript{o}). Au retour, ignorant que sa division a quitté l'Ancre, il remonte vers Doullens. La ville est alors un grand centre sanitaire : hôpital militaire français dans la citadelle, \textit{Casualty Clearing Stations} britanniques depuis mars 1916 (CWGC, Doullens Communal Cemetery Extension No. 1).
+  Le train part de la gare du Nord, où Hippolyte a laissé ses paquets le matin (voir f.~32~v\textsuperscript{o}) : d'où la « Consigne ». Les deux tickets de métro, sans doute ceux de ses deux trajets du jour, sont au prix de la 2\textsuperscript{e}~classe (Baedeker 1913, p.~30). Hippolyte ignore encore que sa division a changé de place pendant sa permission : il ne l'apprend que le lendemain (voir f.~33~v\textsuperscript{o}). Il revient donc par Doullens, sans doute pour gagner Acheux, d'où il était parti le 25~septembre (voir f.~25~v\textsuperscript{o}).
 sources:
-- Baedeker, K., Paris and Environs, with Routes from London to Paris, 18e éd., Leipzig, K. Baedeker, 1913, p. 30.
-- Commonwealth War Graves Commission, notice « Doullens Communal Cemetery Extension No. 1 », cwgc.org, consultée le 18 oct. 2026.
+- Baedeker, K., Paris and Environs, 18e éd., Leipzig, Baedeker, 1913, p. 30.

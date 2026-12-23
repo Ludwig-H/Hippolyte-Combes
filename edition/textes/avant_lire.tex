@@ -1,0 +1,48 @@
+% avant_lire.tex -- mode d'emploi du livre, avant l'introduction.
+\LJpageimpaire
+\renewcommand{\LJmois}{Comment lire ce livre}\renewcommand{\LJfolio}{}
+\chapter*{Comment lire ce livre}\addcontentsline{toc}{chapter}{Comment lire ce livre}
+
+\LJchapeau{Ce livre donne trois fois le carnet : en image, en transcription exacte, et en français courant.}
+
+\begin{LJjalons}[34mm]
+\LJjalon{Pour l'histoire}{Commencez par \textit{Hippolyte Combes et les siens} (p.~\pageref{intro:famille}), puis lisez le carnet d'une traite, abréviations développées, presque tous les mots anglais traduits, dans la \textit{Lecture suivie} (p.~\pageref{annexe-lecture}).}
+\LJjalon{Pour le document}{Ouvrez n'importe quelle double page, à partir de la page~\pageref{cl002} : à droite la page du carnet, à gauche ce qu'on y lit, ligne pour ligne.}
+\LJjalon{Pour s'y retrouver}{Chaque chapitre s'ouvre sur une carte dont les étapes sont numérotées. Le \textit{Qui est qui} (p.~\pageref{intro:qui}) présente les proches ; le glossaire (p.~\pageref{annexe-glossaire}) explique les mots anglais ; les index (p.~\pageref{index:personnes}) retrouvent un nom ou un lieu.}
+\end{LJjalons}
+
+\subsection*{Vingt abréviations pour commencer}
+
+\begin{center}\small\renewcommand{\arraystretch}{1.12}
+\begin{tabular}{@{}>{\LJpolice}l@{\hspace{2.5mm}}l@{\hspace{7mm}}>{\LJpolice}l@{\hspace{2.5mm}}l@{\hspace{7mm}}>{\LJpolice}l@{\hspace{2.5mm}}l@{\hspace{7mm}}>{\LJpolice}l@{\hspace{2.5mm}}l@{}}
+ds & dans & tt, tte & tout, toute & av & avec & 7\LJsup{H} m. & 7 h du matin\\
+ns & nous & tjs & toujours & chz & chez & 7\LJsup{H} s. & 7 h du soir\\
+pr & pour & lgs & longtemps & s/ & sur & 1\LJsup{f} 50 & 1,50~franc\\
+qq & quelques & bp & beaucoup & j-à & jusqu'à & C\LJsup{tes} p\LJsup{les} & cartes postales\\
+gde & grande & 1 & un, une & + & plus & M\LJsup{te} & Marguerite\\
+\end{tabular}
+\end{center}
+
+Trois signes de l'éditeur : un petit point d'interrogation après un mot (\LJinc{ondoyants}) signale une lecture incertaine ; [\textit{illis.}], un mot illisible ; \LJadd{mot}, un mot ajouté par Hippolyte entre les lignes. Les autres sont expliqués page~\pageref{intro:signes}, et dix-huit exemples de son écriture sont montrés page~\pageref{planche}.
+
+\clearpage
+\subsection*{La double page, pas à pas}
+
+\begin{center}
+\begin{tikzpicture}[x=1mm,y=1mm,
+  c/.style={circle,fill=LJbleu,text=white,font=\fontsize{7.5pt}{7.5pt}\selectfont\bfseries\LJchiffres,inner sep=0pt,minimum size=4.2mm,draw=white,line width=0.6pt}]
+  \node[anchor=south west,inner sep=0pt,draw=black!40,line width=0.4pt] at (0,0) {\includegraphics[width=68mm]{illustrations/modele_gauche.pdf}};
+  \node[anchor=south west,inner sep=0pt,draw=black!40,line width=0.4pt] at (70,0) {\includegraphics[width=68mm]{illustrations/modele_droite.pdf}};
+  \foreach \n/\x/\y in {1/0.8/89.4, 2/23.6/89.2, 3/41/86, 4/0.8/65, 5/66.6/62, 6/0.8/12, 7/136/50} \node[c] at (\x,\y) {\n};
+\end{tikzpicture}
+\end{center}
+
+{\small\begin{multicols}{2}\raggedright\setlength{\parindent}{0pt}\setlength{\parskip}{0.8mm}
+\textbf{1}~\textbf{Le feuillet.} «~f.~1~r\textsuperscript{o}~» : premier feuillet, recto (\textit{r\textsuperscript{o}}) ; \textit{v\textsuperscript{o}} : verso. C'est l'adresse de la page.\par
+\textbf{2}~\textbf{La date.} Ajoutée par l'éditeur.\par
+\textbf{3}~\textbf{Le lieu et le résumé.}\par
+\textbf{4}~\textbf{La transcription.} Une ligne imprimée pour une ligne écrite, avec son orthographe et ses abréviations. Les lignes sont comptées de cinq en cinq.\par
+\textbf{5}~\textbf{Les notes de lecture.} Le chiffre est celui de la ligne : abréviations rares, mots anglais, lectures difficiles.\par
+\textbf{6}~\textbf{Le commentaire.} Qui, où, quoi. Au-dessus, sur bien des pages, une ligne de renvois (\textit{supra}, plus haut ; \textit{infra}, plus bas) indique où retrouver la même personne ou le même lieu.\par
+\textbf{7}~\textbf{La page du carnet.}\par
+\end{multicols}}

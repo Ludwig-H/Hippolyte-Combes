@@ -3,87 +3,76 @@ fichier: 20251126_094511.jpg
 date: Mercredi 6 – jeudi 7 septembre 1916
 mois: Septembre 1916
 lieux: Marquay, Saint-Pol-sur-Ternoise et Saint-Michel-sur-Ternoise (Pas-de-Calais)
-titre: Visite à M\textsuperscript{me} Vauchel avec Curtis ; promenade à Saint-Pol et Saint-Michel
+titre: Visite à une ferme avec Curtis ; promenade à Saint-Pol et Saint-Michel
 transcription: |
-  \sl{6 Me} Enfin beau temps – \hfill \sl{Septbre 1916}
+  \sl{6 Mer} \hfill \sl{Sept^{bre} 1916}
+  \ind[2] Enfin, beau temps –
   Après-midi superbe Chaud soleil.
-  Resté 2 h sur pature, assis chaise à
+  Resté 2 h sur pâture, assis chaise à
   l'ombre de vieux arbres Bain de gd air.
-  A 6^{H} s., dû accompagner Lt C^{tis} à
+  \ind A 6^{H} s., dû accompagner L^{t} C^{tis} à
   ferme voisinage Y très bien accueillis
-  par propri, M^{me} Vauchel, femme très
-  intelligente & raisonnant admir^{t}.
+  par propri, M^{me} Vandal, personne très
+  intelligente & raisonnant admir.^{t}
   \ind Languis tjs ds ce trou perdu, et
   sale, où aucune distraction \trait
   \blanc{2}
   \filet
   7 J Encore très b. journée –
-  \inc{Sitot} Après-dejeun, parti campagne. marché
-  lentement et faits haltes frequentes ds le
+  Sitot Après-déjeuner, parti campagne. Marché
+  lentement et faits haltes fréquentes ds le
   carré gazonné de calvaires, ds 1 bois ou au
   bord champs d'avoine
   Soleil ardent \trait
-  Passé \fr{1}{2} longue heure ds cette petite ville de
-  St-Pol : aux maisons briques, rues en pente
-  aboutissant à gde place et eglise
-  Retour par St. Michel-sur-Ternoise : arrêt prolongé
-  ds le petit cimetière ombragé par vieux \inc{ifs} et tt
-  envahi par hautes herbes – au \fr{1}{2} s'elève l'eglise
+  Passé 2 longues heures ds cette petite ville de
+  St-Pol : aux maisons basses, rues en pente
+  aboutissant à gde place et église
+  Retour par St-Michel-sur-Ternoise : arrêt prolongé
+  ds le petit cimetière ombragé par vieux arbres et tt
+  envahi par hautes herbes – au \fr{1}{2} s'élève l'église
   dont le clocher octogonal en pierre sculptée est
-  \del{\ill} \inc{Puis} \hfill [ C^{tes} p^{les} : \inc{15 c}. – Hair cut : \inc{25} c
-  allée de pins \hfill Consommations : \inc{40} c
+  \inc{remarquable} . – Puis \hfill [ C^{tes} p^{les} : 15c. – Hair cut : 25c
+  allée de pins \hfill Consommations : 40c
+lecture: |
+  = Mercredi 6 septembre 1916
+  Enfin, beau temps. Après-midi superbe, chaud soleil. Resté 2 heures sur pâture, assis sur une chaise à l'ombre de vieux arbres. Bain de grand air.
+  À 6 heures du soir, dû accompagner le lieutenant Curtis à une ferme du voisinage. Y [avons été] très bien accueillis par la propriétaire, Mme Vandal, personne très intelligente et raisonnant admirablement.
+  Languis toujours dans ce trou perdu, et sale, où aucune distraction.
+  = Jeudi 7 septembre 1916
+  Encore très belle journée. Sitôt après déjeuner, parti dans la campagne. Marché lentement et fait haltes fréquentes dans le carré gazonné de calvaires, dans un bois ou au bord des champs d'avoine. Soleil ardent.
+  Passé 2 longues heures dans cette petite ville de Saint-Pol, aux maisons basses, rues en pente aboutissant à grande place et église.
+  Retour par Saint-Michel-sur-Ternoise : arrêt prolongé dans le petit cimetière ombragé par vieux arbres et tout envahi par hautes herbes. Au milieu s'élève l'église, dont le clocher octogonal en pierre sculptée est remarquable (?). Puis allée de pins.
+  $ Cartes postales : 15 c. Coupe de cheveux : 25 c. Consommations : 40 c.
 apparat:
-- ligne: 7
+- ligne: 8
   lemme: propri
   type: abreviation
   note: propriétaire
-- ligne: 8
-  lemme: admir^{t}.
+- ligne: 9
+  lemme: admir.^{t}
   type: abreviation
   note: admirablement
-- ligne: 12
-  lemme: \inc{Sitot}
-  type: lecture
-  note: lecture incertaine
-- ligne: 12
-  lemme: dejeun
-  type: abreviation
-  note: déjeuner
-- ligne: 13
+- ligne: 14
   lemme: faits
-  type: lecture
+  type: graphie
   note: pour « fait »
-- ligne: 17
-  lemme: \fr{1}{2}
-  type: lecture
-  note: demi (« une longue demi-heure »)
-- ligne: 21
-  lemme: \inc{ifs}
-  type: lecture
-  note: 'lecture incertaine ; autre lecture : ormes'
-- ligne: 22
+- ligne: 15
+  lemme: calvaires
+  type: autre
+  note: croix dressées au bord des chemins
+- ligne: 23
   lemme: au \fr{1}{2}
   type: abreviation
   note: au milieu
-- ligne: 24
-  lemme: \inc{Puis}
-  type: lecture
-  note: 'lecture incertaine ; autre lecture : Lui'
-- ligne: 24
-  lemme: \inc{15 c}
-  type: lecture
-  note: 'lecture incertaine ; autre lecture : 1 f.'
-- ligne: 24
-  lemme: \inc{25}
-  type: lecture
-  note: 'lecture incertaine ; autre lecture : 35'
 - ligne: 25
-  lemme: \inc{40}
+  lemme: \inc{remarquable}
   type: lecture
-  note: 'lecture incertaine ; autre lecture : 50'
-critique: La phrase sur le clocher de Saint-Michel reste en suspens après « est » ; le compte et les mots « allée de pins » ont été ajoutés après coup.
+  note: mot noirci par l'encre, sans doute non rayé ; lecture probable
+- ligne: 25
+  lemme: 15c
+  type: lecture
+  note: 'lecture probable ; autre lecture : 75c'
 historique: |
-  Le beau temps revient : le journal des Bedfords note « \textit{Fine weather} » les 6 et 7~septembre, après un 5 pluvieux (JMO~7/Bedf, 5--7~sept. 1916). Le départ étant retardé (voir f.~18~v\textsuperscript{o}), la 54\textsuperscript{th} Brigade s'exerce au creusement et à la construction rapide d'abris enterrés (ibid.). M\textsuperscript{me} Vauchel, propriétaire d'une ferme voisine, n'est pas identifiée ; la visite avec Curtis tient sans doute à un achat de fourrage vert (voir f.~9~v\textsuperscript{o}). Le 7, Hippolyte Combes va à pied à \mbox{Saint-Pol}, à 6,1~km de Marquay, et revient par Saint-Michel-sur-Ternoise (4,6~km ; OSM). La coupe de cheveux (25 ou 35~c) lui coûtera 50~c à Albert en octobre (voir f.~43~v\textsuperscript{o}).
+  M\textsuperscript{me}~Vandal n'est pas connue autrement. Le lieutenant Curtis s'occupe du fourrage de la compagnie (voir f.~15~v\textsuperscript{o}) : la visite à la ferme tient sans doute à un achat. Le lendemain, Hippolyte va à pied à Saint-Pol, à 6~km de Marquay (OSM), pour la troisième fois en huit jours (voir ff.~16~v\textsuperscript{o} et 17~v\textsuperscript{o}). Il rentre par Saint-Michel, déjà traversé le 31~août. Il avait aussi remarqué un clocher octogonal à Ligny-Saint-Flochel, le 1\textsuperscript{er}~septembre (voir f.~17~r\textsuperscript{o}).
 sources:
-- 'Bedfordshire Archives Service, X550/8/1/1609 : War Diary, 7th (Service) Battalion Bedfordshire Regiment, septembre 1916 (transcription en ligne).'
-- OpenStreetMap / Nominatim (distances à vol d'oiseau entre chefs-lieux).
+- OpenStreetMap, service Nominatim (distances à vol d'oiseau).

@@ -221,3 +221,36 @@ collation_2026_12:
   avant: peu agréable.
   apres: peu agreable.
   justification: 'Vérifié sur zooms natif et rehaussé : tout l''interligne au-dessus de « r-e-a-b-l-e » est parfaitement vierge de tout diacritique détaché (seul le bas de la hampe du « p » de « cap. » l. 21 descend à gauche du « a » initial). Aucun accent aigu sur « agreable. ».'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: \sl{15 Vendr} – \hfill Déc.^{b} \sl{1916}
+    apres: \sl{15 Vendredi} \hfill Déc.^{r} \sl{1916}
+  - ligne: 3
+    avant: tt fondu matinée et chaussees, recouvertes \add{\inc{ruisseaux}}
+    apres: tt fondu matinée et chaussées, recouvertes neige et
+  - ligne: 12
+    avant: Sur les routes en très mauvais état, voiture
+    apres: Sur les routes \add{en} très mauvais état, voiture –
+    preuve: 'passe finale du 23 décembre : Un petit trait horizontal, détaché du délié final de l''e et placé plus bas, est tracé contre le bord droit du feuillet.'
+  - ligne: 14
+    avant: de cote et d'autre. Fatigue extrême
+    apres: de côté et d'autre. Fatigue extrême
+    preuve: 'passe finale du 23 décembre : Un trait posé au-dessus de l''o rejoint le t par la gauche sans le traverser, et un accent oblique part de la tête de l''e final vers « et ».'
+  - ligne: 15
+    avant: \ind Tjours même temps, ciel brumeux
+    apres: \ind Tjours même temps, ciel brumeux,
+  - ligne: 20
+    avant: ternes. occupations uniformes. Société de mon
+    apres: ternes. Occupations uniformes. Société de mon
+  - ligne: 21
+    avant: off. ( 1 cap. de 20 ans, présomptueux & vain )
+    apres: off., 1 cap. de 20 ans, présomptueux & vain,
+  - ligne: 22
+    avant: peu agreable.
+    apres: peu agréable.
+    preuve: 'passe finale du 23 décembre : Un crochet montant, plus haut que les lettres voisines, se dresse entre l''e et l''a et se soude à la tête de l''a : c''est l''accent glissé à droite, qui donne l''aspect d''un s.'
+  - ligne: 23
+    avant: '\ind — Cartes ples : 25c'
+    apres: '\ind — Cartes ples : 25 c'

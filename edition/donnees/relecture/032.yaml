@@ -205,3 +205,38 @@ collation_2026_12:
   avant: 'A Saint-Pol : 12 ctes ples : 50c — \hfill Varia : \inc{10}c'
   apres: 'A Saint-Pol : 12 c^{tes} ples : 50c — \hfill Varia : \inc{10}c'
   justification: 'Zoom 2x avec repères horizontaux de ligne de base : dans « 12 c^{tes} », la base de « tes » est indubitablement surélevée d''une pleine hauteur d''œil, alignée sur le sommet du c et nettement au-dessus de la ligne de base de « A Saint-Pol : 12 c » et « 50c » (plus nette encore que « C^{tes} » en 037 l. 24). En revanche, pour « ples », la base de « les » redescend sous le niveau de « tes » et repose quasiment sur la ligne de base générale (au même niveau que « 12 c », « 50c » et « Varia », plus bas encore que « cartes ples » en 041 l. 21) : conformément à COORDINATION_GEMINI_CODEX.md (« suscrits seulement si les lettres sont nettement au-dessus de la ligne ; dans le doute, forme gardée »), seule la suscription « c^{tes} » est retenue et « ples » reste non suscrit.'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 4
+    avant: Au depart, coupé à travers champs, en
+    apres: Au départ, coupé à travers champs, sur
+  - ligne: 5
+    avant: haut plateau de \inc{Ramecourt} & arrivé au
+    apres: haut plateau de Rocourt & arrivé au
+  - ligne: 6
+    avant: village de St-Michel-de-Ternoize – puis
+    apres: village de St-Michel-de-Ternoise – puis
+  - ligne: 7
+    avant: suivi g^{d}-route – Arras. St-Pol.
+    apres: suivi g^{d}-route = Arras-St-Pol.
+  - ligne: 9
+    avant: sous-pref^{re} de de – 5000 hab^{ts}
+    apres: sous-pref^{re} de 4 à 5000 hab^{ts} –
+    preuve: 'passe finale du 23 décembre : Petit trait horizontal net, détaché, juste à droite de hab^{ts} et à hauteur de sa ligne de base ; il surplombe « places », mot qui n''appelle aucun signe à cet endroit.'
+  - ligne: 14
+    avant: \ind mars 1767 le bienh^{x} Benoît Labre \inc{y} passa
+    apres: \ind mars 1767 le bienh^{x} Benoît Labre \inc{a} passé
+  - ligne: 15
+    avant: la nuit en prière \inc{ds} cette = eglise \trait
+    apres: la nuit en prière ds cette = église \trait
+    preuve: 'passe finale du 23 décembre : Un crochet fin et courbe, distinct de la panse du g, est tracé entre le e et la tête du g et s''y soude : c''est l''accent glissé à droite.'
+  - ligne: 18
+    avant: 'A Saint-Pol : 12 c^{tes} ples : 50c — \hfill Varia : \inc{10}c'
+    apres: '\ind A Saint-Pol : 12 c^{tes} p^{les} : 50c — \hfill Varia : 10c'
+  - ligne: 19
+    avant: 'Carte du départt : 70c. — \hfill Div. cartes ples : 0\sur{5}{8}0'
+    apres: '\ind Carte du départ^{t} : 70c. — \hfill Div. cartes p^{les} : 0^{f}80'
+  - ligne: 20
+    avant: 'Cartes ples militaires : 40c. — \hfill \addm{080}'
+    apres: '\ind Cartes p^{les} militaires : 40c. — \hfill \addm{0^{f}80}'

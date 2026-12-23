@@ -101,3 +101,28 @@ collation_2026_11:
   avant: \add{Géog. du Pas
   apres: \add{Geog. du Pas
   justification: 'Aucun accent aigu sur le e de « Geog. » : les deux points superposés visibles plus haut à droite constituent le deux-points après « p^{les} » de la l. 7. Adapter aussi le lemme d''apparat l. 8 (Géog. -> Geog.).'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 3
+    avant: fauchés, tout jaunes – et qui
+    apres: fauchés, tout jaunes – et épis
+  - ligne: 4
+    avant: bruissaient monotone, sous la caresse \trait
+    apres: bruissaient monotone, sous la caresse
+  - ligne: 6
+    avant: \droite \inc{3} \ill . 1/2h – 60
+    apres: \droite 3 \inc{boug.} & 1 pain – 60^{c}
+  - ligne: 7
+    avant: '\sl{A Saint-Pol} : ctes p^{les} : 30 c. \hfill + \inc{5}'
+    apres: '\sl{A Saint-Pol} : c^{tes} p^{les} : 30c. \hfill + 25'
+  - ligne: 8
+    avant: 'Carte du dep^{t} Somme : 70 c. \add{Geog. du Pas de Calais : \inc{35}}'
+    apres: '\ind Carte du dép^{t} Somme : 70c. \add{Géogr. : du Pas de Calais : 35}'
+    preuve: 'passe finale du 23 décembre : Un trait oblique supplémentaire monte au-dessus du o, à gauche de sa tête et soudé à lui ; même tracé que dans « géogr. » du cliché 179.'
+  - ligne: 9
+    avant: '1 boîte de saddle soap : 1^{f} 50 \hfill Varia : 30 c'
+    apres: '1 boîte de saddle soap : 1^{f} 50 \hfill Varia : 30c'
+  - ligne: 10
+    avant: '1 Eponge : 60 – – — 1/4 livre choc^{t} Poulain : \inc{f}'
+    apres: '1 éponge : 60 . . — 1/4 livre choc^{t} Poulain : \inc{1^{f}}'

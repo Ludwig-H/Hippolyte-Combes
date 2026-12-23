@@ -8,34 +8,41 @@ transcription: |
   21 \sl{J.} \hfill \sl{Sept^{bre} /16}
   \ind[2] Ts ces derniers jours, averses continuelles.
   Routes boueuses transformées en ornières
-  \ind Enfin, \inc{ce} matin, malgré temps
+  \ind Enfin, ce matin, malgré temps
   menaçant, pluie pas tombée.
   \ind Après-midi, ciel tjs nuageux – mais
-  soleil brille un peu \trait
+  soleil brillé un peu \trait
   \ind Venu à cheval à Acheux – bureau
   mission fr, hutte s/ la pelouse château
-  A 4^{H} \fr{1}{2}, retour – et sans \inc{avoir} été mouillé
+  A 4^{H} \fr{1}{2}, retour – et sans avoir été mouillé
   \blanc{3}
   \ind Fin journée, assez belle \trait
   \blanc{4}
   \filet
   \ind A Acheux : solde : 78^{f}. 75 c
   \ind[2] — Cartes ples : 0.25 c.
+lecture: |
+  = Jeudi 21 septembre 1916
+  Tous ces derniers jours, averses continuelles. Routes boueuses transformées en ornières.
+  Enfin, ce matin, malgré temps menaçant, pluie pas tombée. Après-midi, ciel toujours nuageux, mais soleil brillé un peu.
+  Venu à cheval à Acheux : bureau de la Mission française, hutte sur la pelouse du château. À 4 heures et demie, retour, et sans avoir été mouillé.
+  Fin de journée assez belle.
+  $ À Acheux : solde : 78,75 F. Cartes postales : 25 c.
 apparat:
 - ligne: 4
-  lemme: \inc{ce}
-  type: lecture
-  note: mot taché ; lecture probable
-- ligne: 10
-  lemme: \inc{avoir}
-  type: lecture
-  note: 'lecture incertaine ; autre lecture : avr'
-- ligne: 12
-  lemme: 78^{f}. 75 c
-  type: compte
-  note: 78,75~F ; 5 à longue haste, non f
+  lemme: ce
+  type: autre
+  note: mot taché par l'encre, non rayé
+- ligne: 5
+  lemme: menaçant
+  type: autre
+  note: mot noirci par l'encre, non rayé
+- ligne: 13
+  lemme: 0.25 c.
+  type: signe
+  note: 25 centimes ; le trait qui barre le 2 est la queue du 5 de la ligne précédente
+critique: Aucune entrée pour les 19 et 20~septembre.
 historique: |
-  L'histoire officielle juge le réseau routier de la zone « peu nombreux et médiocre » pour plus de 400~000~hommes et 100~000~chevaux (OH~\mbox{1916-I}, p.~271) : d'où les ornières entre Raincheval et Acheux. À Acheux, le bureau divisionnaire de la Mission française occupe la hutte du parc du château déjà vue le 14 (voir f.~22~r\textsuperscript{o}). Les 78,75~F sont la solde de quinzaine, du même montant que le 5~septembre à Roëllecourt (voir f.~18~v\textsuperscript{o}) : 15~jours à 5,25~F. Le même jour, la 18\textsuperscript{th} Division reprend du génie de la 49\textsuperscript{th} Division les tranchées au sud de Thiepval, qu'elle attaquera le 26 (Nichols 1922, p.~79).
+  Le bureau de la Mission française est la « maisonnette toile \& planches » déjà vue le 14 dans le parc du château d'Acheux (voir f.~22~r\textsuperscript{o}). Hippolyte y touche sa solde de quinzaine : 78,75~F, soit 15~jours à 5,25~F, comme le 5~septembre à Roëllecourt (voir f.~18~v\textsuperscript{o}). Le réseau routier de la région, « peu nombreux et médiocre » selon l'histoire officielle britannique, devait servir à plus de 400~000~hommes et 100~000~chevaux (OH~\mbox{1916-I}, p.~271).
 sources:
 - Edmonds, J. E., Military Operations, France and Belgium, 1916, vol. I, Londres, Macmillan, 1932, p. 271.
-- Nichols, G. H. F., The 18th Division in the Great War, Édimbourg et Londres, Blackwood, 1922, p. 79.

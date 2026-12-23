@@ -215,3 +215,59 @@ collation_2026_12:
   avant: 'après-midi, longue course en auto : Raincheval'
   apres: 'apres-midi, longue course en auto : Raincheval'
   justification: 'Zooms HD natif et contrasté (zoom HD), directement comparés aux deux autres occurrences sur la même page — l. 4 « après-midi » (zoom HD) et l. 22 « Après-midi, » (zoom HD), portant chacune une barre d''accent grave très appuyée au-dessus de « s- » : l''interligne au-dessus de « a-p-r-e-s » à la l. 14 est entièrement vierge de tout accent grave (seule une poussière microscopique de 2 pixels apparaît au-dessus du trait d''union, sans rapport avec les barres d''accent appuyées de la page).'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: 28 \sl{Ma} \hfill \sl{Nov^{bre} 1916}
+    apres: 28 \sl{Ma.} \hfill \sl{Nov^{b} 1916}
+  - ligne: 3
+    avant: Routes, état \del{lamentable} matin, \inc{rendormi}
+    apres: Routes, état lamentable \hfill Matin, Vers 20 obus
+  - ligne: 5
+    avant: Chateau, reçu aimablt par M. & M \inc{Vasse};
+    apres: Chateau, reçu aimablt par M. & Mme Vasse ;
+    preuve: sondage du 23 décembre, confirmé par un second lecteur
+  - ligne: 6
+    avant: et pris thé av eux — Gros canons, tt
+    apres: et pris thé av eux – \hfill Gros canon, tt
+  - ligne: 8
+    avant: Traversé regions plates, terrains defonces \trait
+    apres: Traversé régions plates, terrains défoncés
+  - ligne: 9
+    avant: Convois de ttes sortes.
+    apres: Convois de ttes sortes –
+  - ligne: 10
+    avant: au retour, nuit noire, eclairs bleuâtres
+    apres: au retour, nuit noire, éclairs bleuâtres
+    preuve: sondage du 23 décembre, confirmé par un second lecteur
+  - ligne: 13
+    avant: \ind Matin, très epais brouillard
+    apres: \ind Matin, très épais brouillard
+    preuve: 'passe finale du 23 décembre : Un crochet net est soudé à gauche du sommet du p, accent glissé de l''e, distinct du point de l''i placé plus à droite.'
+  - ligne: 14
+    avant: 'apres-midi, longue course en auto : Raincheval'
+    apres: 'après-midi, longue course en auto : Raincheval'
+    preuve: 'passe finale du 23 décembre : La tête de l''s porte un petit trait effilé vers la droite qui forme un triangle avec elle : accent soudé à l''s, comme dans les autres « après » du carnet.'
+  - ligne: 15
+    avant: Puchevillers, Rubempré et Septenville & Pierregot
+    apres: Puchevillers, Rubempré et Septonville & Pierregot
+  - ligne: 16
+    avant: Brouillard se lève, de + en + dense et ensevelit
+    apres: Brouillard se lève, de + en + dense et enveloppe
+  - ligne: 20
+    avant: \sl{30 J} — \hfill Temps couvert
+    apres: \sl{30 J} – \hfill Temps couvert
+  - ligne: 22
+    avant: 'Après-midi, course en auto : Septenville'
+    apres: 'Après-midi, course en auto : Septonville'
+  - ligne: 23
+    avant: \addm{aller} Au retour. arret à Herissart. Y pris thé
+    apres: \add{aller} & au retour. arrêt à Hérissart. Y pris thé
+  - ligne: 25
+    avant: Soir, diné 1^{re} fois au nouveau mess
+    apres: Soir, diné 1^{ère} fois au nouveau mess
+    preuve: 'passe finale du 23 décembre : Le signe sur l''i est un simple point rond, sans trait de circonflexe ; seul l''accent de l''e final est tracé, épais et long.'
+  - ligne: 26
+    avant: 49 C, chambre de L^{t} Curtis.
+    apres: \inc{HQ} C, chambre du L^{t} Curtis.

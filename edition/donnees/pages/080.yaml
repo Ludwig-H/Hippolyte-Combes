@@ -3,40 +3,51 @@ fichier: 20251126_104235.jpg
 date: Jeudi 19 octobre 1916
 mois: Octobre 1916
 lieux: Bouzincourt, Hédauville et Albert (Somme)
-titre: Pluie torrentielle ; bivouac au \textit{brickfield area} d'Albert ; chambre en ville
+titre: Pluie torrentielle ; bivouac aux briqueteries d'Albert ; une petite chambre près du camp
 transcription: |
-  \sl{Jeudi 19} \hfill \sl{Oct^{bre}/16}
+  \sl{Jeudi 19} \hfill \sl{Oct^{re}/16}
   \centre Levé 6^{H}
-  Reveillé par orage \trait
+  \ind Réveillé par \inc{Myer}
   Tte nuit, pluie torrentielle. Durant tte
   matinée, averses n'ont pas cessé. Sol
   détrempé, impraticable
   Abrité sous tente verte du mess ,
   attendu départ
   Tout ruisselant d'eau .
-  Quitté camp vers 11^{H}. Monté s/ 1 wagon
+  Quitté camp vers 11^{H}. Monté s/ 1 wagon.
   Vers 1^{H}, arrivé au brickfield area,
   où ns devons bivouaquer
   Tentes et abris, dressés ds la boue et
-  sous pluie battante \trait
-  \ind Reussi par trouver petite chambre \inc{ds}
+  sous pluie battante.
+  \ind Réussi par trouver petite chambre, à
   maison rue voisine, à qq 3 ou 400 mètres
   du camp. Y installé.
   \ind Toute nuit, bruit ininterrompu
   très forte canonnade
-  \ind — Cartes ples d'Albert : 20c
+  \ind — Cartes ples d'Albert : 20 c
+lecture: |
+  = Jeudi 19 octobre 1916
+  Levé à 6 heures. Réveillé par Myer (?).
+  Toute la nuit, pluie torrentielle. Durant toute la matinée, averses n'ont pas cessé. Sol détrempé, impraticable. Abrité sous la tente verte du mess, attendu le départ. Tout ruisselant d'eau.
+  Quitté le camp vers 11 heures. Monté sur un chariot. Vers 1 heure, arrivé au secteur des briqueteries, où nous devons bivouaquer. Tentes et abris dressés dans la boue et sous une pluie battante.
+  Réussi à trouver une petite chambre, dans une maison de la rue voisine, à quelque 3 ou 400 mètres du camp. M'y suis installé.
+  Toute la nuit, bruit ininterrompu, très forte canonnade.
+  $ Cartes postales d'Albert : 20 c.
 apparat:
+- ligne: 3
+  lemme: \inc{Myer}
+  type: lecture
+  note: 'sans doute un nom d''homme ; autre lecture : Myers'
+- ligne: 10
+  lemme: wagon.
+  type: emprunt
+  note: chariot, non wagon de chemin de fer
 - ligne: 11
   lemme: brickfield area
   type: emprunt
   note: secteur des briqueteries
-- ligne: 15
-  lemme: \inc{ds}
-  type: lecture
-  note: 'lecture incertaine ; autre lecture : « à »'
 historique: |
-  À 9~h~45, la Reserve Army reporte de 24~heures l'attaque de Regina et Stuff Trenches ; un message de 13~h~30 la fixe au 21~octobre (OH~\mbox{1916-II}, p.~461--462). Le même jour, le 7\textsuperscript{th} Bedfordshire, bataillon de la 54\textsuperscript{th} Brigade que sert la compagnie, quitte Bouzincourt pour Albert (JMO~7/Bedf, 17--19~oct. 1916). Le \textit{wagon} est sans doute une voiture à chevaux de la compagnie (\textit{G.S. wagon}), non un train. Le \textit{brickfield area} désigne sans doute les \textit{Brickfields}, anciennes briqueteries à la sortie nord d'Albert, vers Aveluy, devenues en 1916 une vaste zone de bivouac. Bouzincourt est à 3~km à l'ouest-nord-ouest de ce camp (journal d'A. Linfoot, 58\textsuperscript{th} Field Ambulance, 8--9~nov. 1916).
+  Le camp qu'Hippolyte quitte ce matin est un champ entre Bouzincourt et Hédauville (voir f.~39~r\textsuperscript{o}). Un bataillon de la brigade que ravitaille sa compagnie gagne aussi Albert ce jour-là (JMO~7/Bedf, 19~oct. 1916). Le \textit{brickfield area} désigne sans doute d'anciennes briqueteries à la sortie nord de la ville, devenues en 1916 une vaste zone de bivouac (Linfoot, oct.--nov. 1916). Hippolyte garde sans doute sa petite chambre jusqu'au départ pour Acheux, le 2~novembre (voir f.~45~v\textsuperscript{o}). Myer, nommé ici seulement, n'est pas identifié.
 sources:
-- Miles, W., Military Operations, France and Belgium, 1916, vol. II, Londres, Macmillan, 1938, p. 461-462.
-- 'Bedfordshire Archives Service, X550/8/1/1610 : War Diary, 7th (Service) Battalion Bedfordshire Regiment, octobre 1916 (transcription en ligne).'
-- Linfoot, A., journal de guerre (58th Field Ambulance, R.A.M.C.), édition annotée en ligne, arthurlinfoot.org.uk, entrées du 23 oct. au 9 nov. 1916, consultée le 18 oct. 2026.
+- 'Bedfordshire Archives Service, X550/8/1/1610 : War Diary, 7th (Service) Battalion, Bedfordshire Regiment, octobre 1916.'
+- Linfoot, A., journal de guerre (58th Field Ambulance, R.A.M.C.), édition annotée en ligne, arthurlinfoot.org.uk, entrées du 23 oct. au 9 nov. 1916.

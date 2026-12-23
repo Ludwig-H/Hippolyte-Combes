@@ -1,28 +1,37 @@
 cliche: 93
 fichier: 20251126_104647.jpg
 date: Jeudi 2 novembre 1916 (suite) ; vendredi 3 novembre 1916
+mois: Novembre 1916
 lieux: Acheux-en-Amiénois, Raincheval et Albert (Somme)
-titre: Visite au major Levy à Raincheval ; aller-retour à Albert ; solde de la Mission (doublon photographique du f.~46~r\textsuperscript{o})
+titre: Visite au major Levy à Raincheval ; aller-retour à Albert ; solde de la Mission
 transcription: |
-  après le diner, \add{course} en auto à Raincheval.
+  après le diner, \add{couru} en auto à Raincheval.
   Vu major Levy, of the D.O.S.T.
-  nuit très noire. — Couché assz tard
+  nuit très noire. – Couché assz tard
   \crochet{3}Donné à Victor Duchateau : 5^{f} —
   Mess, octobre : 47^{f} 70
   Acheux : c^{tes} p^{les} : 15 c
   \filet
   \sl{3 Ve} matin, ciel couvert, 1 peu de soleil
-  \ind[2] l'apres-midi
+  \ind[2] l'après-midi
   Partis en auto avec L^{t} Curtis. Resté à Albert
-  et revenu seul s/ 1 lorry \trait Routes
+  et revenu seul s/ 1 lorry \trait. Routes
   mauvaises et sillonnées de véhicules divers
   Revenu au camp, 152 Coy et au
   bureau mission.
   \ind après lunch, 2^{H} 30, acheux
-  passé journée ds ma chambre. — au bureau
+  passé – journée ds ma chambre. – au bureau
   \blanc{2}
   — Mission, Albert : 48^{f} 75 (30^{f} retenus pour
   \droite 6 jours de permission)
+lecture: |
+  + Après le dîner, couru en auto à Raincheval. Vu le major Levy, du D.O.S.T. Nuit très noire. Couché assez tard.
+  $ Donné à Victor Duchâteau : 5 F. Mess, octobre : 47,70 F. Acheux, cartes postales : 15 c.
+  = Vendredi 3 novembre 1916
+  Matin, ciel couvert ; un peu de soleil l'après-midi.
+  Partis en auto avec le lieutenant Curtis. Resté à Albert et revenu seul sur un lorry. Routes mauvaises et sillonnées de véhicules divers. Revenu au camp, 152e compagnie, et au bureau de la Mission.
+  Après le déjeuner, à 2 h 30, Acheux. Passé la journée dans ma chambre, au bureau.
+  $ Mission, Albert : 48,75 F (30 F retenus pour 6 jours de permission).
 apparat:
 - ligne: 2
   lemme: of the
@@ -30,8 +39,14 @@ apparat:
   note: de la
 - ligne: 2
   lemme: D.O.S.T.
-  type: autre
-  note: sigle non attesté ; peut-être D. of S. and T. (voir commentaire)
-critique: Reproduction de la même page manuscrite que le f.~46~r\textsuperscript{o} (cliché~091 ; journées des 2 et 3~novembre 1916).
-historique: 'Cette photographie reproduit la même page que le f.~46~r\textsuperscript{o} (cliché~091) : rencontre du major Levy à Raincheval, don de 5~F à Victor Duchâteau, puis compte de 48,75~F à la Mission d''Albert avec retenue de 30~F pour six jours de permission (soit 78,75~F, solde exacte d''une quinzaine). Voir le commentaire du f.~46~r\textsuperscript{o}.'
-mois: Novembre 1916
+  type: abreviation
+  note: sigle obscur ; peut-être la direction du ravitaillement et des transports
+- ligne: 16
+  lemme: 48^{f} 75
+  type: compte
+  note: 48,75 + 30 = 78,75 F, soit quinze jours à 5,25 F
+critique: Second cliché de la même page que le cliché 91 ; non imprimé. Suite de la journée du 2~novembre commencée f.~45~v\textsuperscript{o}.
+historique: |
+  Raincheval est à 7~km à l'ouest d'Acheux ; le bureau d'achats de l'armée, l'\textit{Army Purchase Board}, s'y trouve en décembre (voir f.~56~r\textsuperscript{o}). Le major Levy en est sans doute le chef ; en mars 1917, il obtiendra qu'Hippolyte y reste (voir f.~83~r\textsuperscript{o}). Victor Duchâteau est peut-être le fils aîné du logeur d'Albert, sous-officier dans l'artillerie belge (voir f.~44~r\textsuperscript{o}). Les 30~F retenus sont sans doute l'indemnité de 5~F par jour, non versée pendant la permission de fin septembre (\textit{Bulletin des armées}, 22~mars 1916 ; voir f.~25~v\textsuperscript{o}).
+sources:
+- Bulletin des armées de la République, 2e année, n° 186, 22 mars 1916, p. 2 (« Les permissions »).

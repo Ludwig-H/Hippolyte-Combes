@@ -150,3 +150,28 @@ collation_2026_11:
   avant: air brulant, soleil torride
   apres: air brûlant, soleil torride
   justification: À l'ultra-zoom [0.16 0.84 0.42 0.99], un accent circonflexe cursif en crochet démarre nettement au-dessus du second jambage du « u » de « brûlant » et s'étire vers la boucle du « l » (bien distinct de la hampe descendante du « p » de « impossible » l. 16 située plus à gauche).
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 2
+    avant: \ind Encore journee de chaleur caniculaire.
+    apres: \ind Encore journée de chaleur caniculaire.
+    preuve: 'passe finale du 23 décembre : Le e final porte au sommet un petit trait à crochet gauche filant à droite, étranger à la boucle du e et de même forme que les accents de la page : accent soudé à la dernière lettre.'
+  - ligne: 6
+    avant: le Lys. Causé lgs avec éclusier –
+    apres: la Lys. Causé lgs avec éclusier
+  - ligne: 8
+    avant: gazonnée – Trouvé oasis d ombre
+    apres: gazonnée – Trouvé oasis d'ombre \add{de fraîcheur}
+    preuve: 'passe finale du 23 décembre : Un long trait oblique isolé se dresse entre le d et le o, distinct du jambage bouclé du g de « berge » qui tombe plus à droite : c''est l''apostrophe, comme dans « s''éloigner ».'
+  - ligne: 9
+    avant: champ de luzerne, \del{devant} \add{en face de} champs
+    apres: champ de luzerne, devant champs
+  - ligne: 11
+    avant: Allongé s/ le dos, gouté repos
+    apres: Allongé s/ le dos, goûté repos
+    preuve: 'passe finale du 23 décembre : Outre l''accent du é, un trait séparé part au-dessus du u et s''arrête contre la haste du t sans la traverser : c''est le circonflexe glissé à droite, tracé comme dans « château ».'
+  - ligne: 16
+    avant: lire – impossible s'eloigner,
+    apres: lire – impossible s'éloigner,
+    preuve: 'passe finale du 23 décembre : Outre l''apostrophe, un petit crochet épais se détache à gauche du sommet du l et s''y soude, au contact du jambage de la ligne du dessus : c''est l''accent glissé à droite.'

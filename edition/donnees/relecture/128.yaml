@@ -207,3 +207,64 @@ collation_2026_12:
   avant: retard. Quitté Gezaincourt, à 10^{H}30. s.
   apres: retard. Quitté Gézaincourt, à 10^{H}30. s.
   justification: 'Confirmé sur zoom 2× natif et contrasté (zoom HD) : séparé par un filet blanc de la finale plongeante du « n » de « Train » (l. 23), un fort croissant courbe « ( » en pleine encre violette coiffe le sommet du « z » (~0,5 lettre à droite du « e »), identique aux occurrences de 128 l. 20 et 129 l. 7 et absent des « z » sans « é » préalable (« Gzaincourt » 051 l. 7, « horizon » 128 l. 14, « chz » 131 l. 10).'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: \sl{26 Vendredi} – \hfill \sl{Janvier /17}
+    apres: \sl{26 Vendredi} – \hfill \sl{Janvier /17} –
+    preuve: 'passe finale du 23 décembre : Un trait horizontal détaché suit le 7, qui a déjà sa propre barre plus haut ; il est aussi distinct du soulignement.'
+  - ligne: 2
+    avant: \ind Levé 8^{H}\inc{30} m
+    apres: \ind Levé 8^{H}10 m
+  - ligne: 3
+    avant: nuit extt froide, gelé très fort. \fr{1}{2} jour, soleil
+    apres: nuit extt froide. gelé très fort. \fr{1}{2} jour, soleil
+    preuve: 'passe finale du 23 décembre : Le signe est un point rond ; le trait placé dessous est la tête du f de la ligne suivante, non une queue de virgule.'
+  - ligne: 4
+    avant: brillé et très vif eclat
+    apres: brillé et très vif éclat
+  - ligne: 6
+    avant: A midi, fait prendre à gare 2 sacs par voiture
+    apres: A midi, fait prendre à gare 2 sacs par \inc{voiturier}
+  - ligne: 7
+    avant: qui \inc{fait} service poste \trait
+    apres: qui \sur{f}{a}ssure service postal
+  - ligne: 8
+    avant: \ind après dejeun, venu à pied station, vers 2^{H}
+    apres: \ind après déjeuner, venu à pied station, vers 2^{H}.
+  - ligne: 9
+    avant: Attendu patiemment départ train – installé 2e cl. \add{compartiment}
+    apres: Attendu patiemment départ train – installé 2^{e} cl. \add{compartiment}
+  - ligne: 10
+    avant: Soleil brûlant s/ les vitres, du coté de Varennes
+    apres: Soleil brûlant s/ les vitres, du côté de Varennes
+    preuve: 'passe finale du 23 décembre : Un crochet épais est tracé à gauche du sommet du t, au-dessus du o, distinct de l''accent final posé après le e.'
+  - ligne: 12
+    avant: dont les particules, cme des grains de diam
+    apres: dont les particules, cme des grains de sucre,
+  - ligne: 13
+    avant: etincellent sous les rayons solaires
+    apres: étincellent sous les rayons solaires
+  - ligne: 16
+    avant: \ind 1 interp^{te}, monté compart^{t}. Entré en
+    apres: \ind 1 interpr^{te}, monté compart^{t}. Entrés en
+  - ligne: 17
+    avant: Conver^{\inc{it}}. Echangé nos impressions & jugements
+    apres: convers^{on}. Echangé nos impressions & jugements
+  - ligne: 20
+    avant: A Gézaincourt, a 4^{H}30
+    apres: A Gézaincourt, à 4^{H}30
+  - ligne: 21
+    avant: Là, dû attendre correspce, ds salle surchauff
+    apres: Là, dû attendre corresp^{ce}, ds salle surchauffée,
+  - ligne: 22
+    avant: au \fr{1}{2} de voy^{rs}, soldats permiss^{re} ou paysans, \inc{foule}
+    apres: au \fr{1}{2} de voy^{rs}, soldats permiss^{res} ou paysans,
+  - ligne: 23
+    avant: très bruyante. Train de Doullens, 3^{H} de
+    apres: très bruyants. Train de Doullens, 3^{H} de
+  - ligne: 24
+    avant: retard. Quitté Gézaincourt, à 10^{H}30. s.
+    apres: retard. Quitté Gézaincourt, à 10^{H}30. s –
+    preuve: 'passe finale du 23 décembre : Le signe final est un trait court horizontal, nettement plus large que haut, bien différent du petit point rond qui suit 30.'

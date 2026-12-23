@@ -195,3 +195,38 @@ collation_2026_12:
   avant: \ind Journée & nuit entt calmes. Aucune \trait
   apres: \ind Journée & nuit ent^{t} calmes. Aucune \trait
   justification: 'Zooms 2× natif et contrasté avec grille de mesure sur la l. 20, confrontés à « absol^{t} » (l. 4 du même feuillet) : après « e-n-t » posés sur la ligne de base avec « nuit » et « calmes » (y≈275–280, œil≈68 px), le trait de liaison remonte obliquement vers un second « t » barré haut dont le pied s''arrête à y=248 (~0,44 œil au-dessus de la ligne de base) et dont le sommet dépasse nettement le premier « t » (y=132 vs 152, +20 px). Parfaitement conforme au critère de suscription déjà validé par l''audit sur « absol^{t} » (l. 4 : pied à ~0,49 œil, tête plus haute). Suscription « ent^{t} » confirmée.'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 3
+    avant: Averses, ds la journée. Plateaux et routes,
+    apres: Averses, ds la journée. Plateau et routes,
+  - ligne: 4
+    avant: absol^{t} impraticables. Lacs de boue —
+    apres: absol^{t} impraticables. Lacs de boue. —
+    preuve: 'passe finale du 23 décembre : Un point court, un peu allongé, est nettement encré entre « boue » et le long tiret, séparé des deux et sans lien avec la ligne du dessous.'
+  - ligne: 6
+    avant: Aucune occupation comme interprete Libre
+    apres: Aucune occupation come interprète. Libre
+  - ligne: 11
+    avant: '[ — Hair cut, par un R.F. : 50c'
+    apres: '\crochet{1}— Hair cut, par un R.F. : 50c'
+  - ligne: 12
+    avant: \ind[3] Encore temps pluvieux —
+    apres: \sl{Sam. 28} \hfill Encore temps pluvieux –
+  - ligne: 13
+    avant: \sl{Sam. 28} — Tjours gros nuages
+    apres: \ind[2] – Tjours gros nuages
+  - ligne: 18
+    avant: cotés, maisons vides et endommagées par
+    apres: côtés, maisons vides et endommagées par
+  - ligne: 19
+    avant: obus. Long arret devant eglise.
+    apres: obus. Long arret devant église.
+    preuve: 'passe finale du 23 décembre : Un croissant montant s''intercale entre le e et le g, dont la panse et la boucle sont complètes à droite ; ce trait en surplus a la forme de l''accent soudé, même si le g de l''auteur s''ouvre parfois ain'
+  - ligne: 20
+    avant: \ind Journée & nuit ent^{t} calmes. Aucune \trait
+    apres: \ind Journée & nuit ext^{t} calmes. Aucune
+  - ligne: 21
+    avant: canonnade — Silence complet \trait
+    apres: canonnade — Silence complet

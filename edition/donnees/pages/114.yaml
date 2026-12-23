@@ -3,13 +3,13 @@ fichier: 20251126_105239.jpg
 date: Lundi 25 décembre 1916
 mois: Décembre 1916
 lieux: Acheux-en-Amiénois (Somme)
-titre: 'Noël à Acheux : insomnie et doutes après le propos du capitaine ; concerts'
+titre: 'Noël à Acheux : nuit sans sommeil, concerts, puis le calme retrouvé'
 transcription: |
-  \sl{25 Lundi.} \hfill \sl{Dec^{b} 1916}
+  \sl{25 Lundi.} \hfill \sl{Déc^{bre} 1916}
   Nuit mauvaise. Insomnie.
-  \inc{Tjours} sous l'impression propos fâcheux de
+  Tjours sous l'impression propos fâcheux de
   mon cap. à Louvencourt, hier après-midi
-  Dois je faire 1 rapport à Mission Fr^{se} ? \inc{?!}
+  Dois je faire 1 rapport à Mission Fr^{se} ? ?!
   \ind Hanté aussi par lettre de Margte du
   17 ct. Pires pensées traversent mon esprit. Ne
   puis oublier. Cruelle perplexité. —
@@ -22,48 +22,50 @@ transcription: |
   \crochet{1}— Washing : 80c.
   Fin journée, retrouvé comp^{t} calme d'esprit
   & parfait équilibre. —
-  Vers 9^{H} s., quitté Cap. William & regagné
+  Vers 9^{H} s., quitté Cap. Williams & regagné
   chambre. Entré qq minutes Y.M.C.A hut
   où concert recommencé –
   Ciel merveillt étoilé.
   Temps doux, pas froid –
   gd silence nuit. Nul écho de canonnade
   \blanc{2}
+lecture: |
+  = Lundi 25 décembre 1916
+  Nuit mauvaise. Insomnie. Toujours sous l'impression des propos fâcheux de mon capitaine, à Louvencourt, hier après-midi. Dois-je faire un rapport à la Mission française ??!
+  Hanté aussi par la lettre de Marguerite du 17 courant. Les pires pensées traversent mon esprit. Ne puis oublier. Cruelle perplexité.
+  Temps affreux. Averses. Vent souffle en tempête.
+  Journée de repos. Chambre… Peu à peu, rasséréné et pris le dessus.
+  Après-midi, dans la baraque de la Y.M.C.A., concert. Chansons comiques et saynètes.
+  $ Blanchissage : 80 c.
+  Fin de journée, retrouvé complètement calme d'esprit et parfait équilibre.
+  Vers 9 heures du soir, quitté le capitaine Williams et regagné ma chambre. Entré quelques minutes à la baraque de la Y.M.C.A., où concert recommencé.
+  Ciel merveilleusement étoilé. Temps doux, pas froid. Grand silence, la nuit. Nul écho de canonnade.
 apparat:
 - ligne: 3
-  lemme: \inc{Tjours}
-  type: lecture
-  note: lecture incertaine ; mot en partie masqué
+  lemme: Tjours
+  type: autre
+  note: mot noirci par l'encre, non rayé
 - ligne: 4
   lemme: cap.
   type: abreviation
-  note: capitaine (Williams, cf. l.~18)
-- ligne: 5
-  lemme: \inc{?!}
-  type: lecture
-  note: 'lecture incertaine ; autre lecture : « ni »'
-- ligne: 6
-  lemme: Margte
-  type: abreviation
-  note: Marguerite (Calmels)
+  note: capitaine (Williams)
 - ligne: 7
   lemme: ct.
   type: abreviation
   note: courant (le 17~décembre)
+- ligne: 13
+  lemme: Y.M.C.A. hut
+  type: emprunt
+  note: baraque de la Y.M.C.A., association chrétienne qui tient des foyers pour les soldats
 - ligne: 16
   lemme: comp^{t}
   type: abreviation
-  note: 'complètement ; autre lecture, moins probable : compl.'
-- ligne: 18
-  lemme: William
-  type: graphie
-  note: pour Williams
+  note: complètement
 - ligne: 21
   lemme: merveillt
   type: abreviation
   note: merveilleusement
 historique: |
-  Le « propos fâcheux » est le « Bloody France » de la veille, à Louvencourt (voir f.~56~v\textsuperscript{o}). La Mission française a son bureau au XIII~Corps, à Acheux (f.~56~r\textsuperscript{o}). Le carnet ne mentionne aucun rapport ; le 30, après un nouveau mot, Hippolyte Combes s'explique avec le capitaine et obtient des excuses (voir f.~58~v\textsuperscript{o}). Les concerts de la hutte de la Y.M.C.A. étaient donnés par des soldats amateurs (Fernand-Laurent 1917, p.~94--95). Si la nuit est calme, c'est que pluie et boue arrêtent les opérations depuis la mi-novembre (OH~\mbox{1917-I}, p.~65). La lettre de Marguerite du 17 ouvre une crise dans les fiançailles, inconnue de la tradition familiale ; elle s'efface à la permission de janvier (f.~66~v\textsuperscript{o}).
+  Le « propos fâcheux » est le « Bloody France » (maudite France) du capitaine Williams, la veille, à Louvencourt (voir f.~56~v\textsuperscript{o}). Le carnet ne mentionne aucun rapport à la Mission française ; le 30, après un nouveau mot, Hippolyte s'explique avec le capitaine et obtient des excuses (voir f.~58~v\textsuperscript{o}). La lettre de Marguerite du 17 ouvre une crise dans les fiançailles, inconnue de la tradition familiale ; elle s'efface à la permission de janvier (voir f.~66~v\textsuperscript{o}). Les concerts de la Y.M.C.A. étaient donnés par des soldats amateurs (Fernand-Laurent 1917, p.~94--95).
 sources:
-- Fernand-Laurent, Chez nos alliés britanniques. Notes et souvenirs d'un interprète, préface de F. de Tessan, Paris, Boivin, 1917, p. 94-95.
-- Falls, C., Military Operations, France and Belgium, 1917, vol. I, Londres, Macmillan, 1940, p. 65.
+- Fernand-Laurent, Chez nos alliés britanniques, préface de F. de Tessan, Paris, Boivin, 1917, p. 94-95.

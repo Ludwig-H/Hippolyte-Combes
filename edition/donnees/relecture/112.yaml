@@ -276,3 +276,55 @@ collation_2026_12:
   avant: rupture — g^{des} appréhensions pour l'avenir
   apres: rupture — gdes appréhensions pour l'avenir
   justification: 'Vérifié sur zooms natif et rehaussé et contrôle géométrique à grille horizontale sur toute la l. 23 : la ligne monte légèrement de gauche à droite (« rupture » sur grille 12, « gdes » sur 10,5, « appréhensions » de 11 à 9,5, « pour » sur 10, « l''avenir » sur 9). La base du « d » de « gdes » est exactement au même niveau (grille 10,5) que le bas de la panse ovale du « g », et « d-e-s » sont tracés en plein module de minuscules sur la ligne de base, sans aucune surélévation (contrairement à la vraie suscription « p^{les} » juste au-dessous l. 24). La mise en exposant ajoutée par collation_2026_11 est une illusion d''optique due au jambage descendant du « g » et à la pente de la ligne.'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: \sl{22 Ven.} \hfill Dec \sl{1916}
+    apres: \sl{22 Ven.} \hfill Déc. \sl{1916}
+    preuve: 'passe finale du 23 décembre : Grand crochet d''accent soudé à la tête du c, et point épais au bout du délié final.'
+  - ligne: 2
+    avant: \ind Degel rapide. Routes, très
+    apres: \ind Dégel rapide. Routes, très
+    preuve: 'passe finale du 23 décembre : Crochet courbe bien visible à gauche de la tête du g et au-dessus d''elle, distinct de la lettre.'
+  - ligne: 3
+    avant: \inc{mauvaises}. Pluie fine matinée, à Senlis.
+    apres: mauvaises. Pluie fine matinée, à Senlis.
+  - ligne: 4
+    avant: Après-midi, à Rubempré & Quesnoy —
+    apres: \ind Après-midi, à Rubempré + Quesnoy. –
+  - ligne: 5
+    avant: Fait réparer lorgnon par horloger à
+    apres: Fait réparer lorgnon par horloger de
+  - ligne: 6
+    avant: Lealvillers.
+    apres: Léalvillers.
+    preuve: 'passe finale du 23 décembre : Trait courbe fin qui dépasse à gauche de la tête de l''a, juste après l''e : accent glissé et soudé.'
+  - ligne: 7
+    avant: Soir Cap. allé diner à Beauquesne Rentré
+    apres: Soir, Cap. allé diner à Beauquesne Rentré
+  - ligne: 8
+    avant: \inc{+} tot billet.
+    apres: \ind[2] tôt billet..
+    preuve: 'passe finale du 23 décembre : Point d''encre épais et net à droite du t, isolé, à peu près sur la ligne de base du mot.'
+  - ligne: 9
+    avant: '\equerre{1}— Lorgnon : 20c.'
+    apres: '\equerre{1}— Lorgnon : 20 c.'
+  - ligne: 10
+    avant: Lettre de M^{te}, m'a bp déplu. Très affecte
+    apres: Lettre de M^{te}, m'a bp déplu. Très affecté
+    preuve: 'passe finale du 23 décembre : Un trait courbe dépasse nettement au-dessus de l''e final et se soude à son délié de sortie : c''est l''accent.'
+  - ligne: 13
+    avant: intermittentes et aussi très violentes rafale de vent
+    apres: intermittentes et aussi très violentes rafales de vent
+  - ligne: 15
+    avant: à St-Leger + Orville & Authie. Après-midi
+    apres: à St-Léger + Orville & Authie. Après-midi
+    preuve: 'passe finale du 23 décembre : Long crochet courbe entre e et g, soudé à gauche du g et dépassant sa tête.'
+  - ligne: 22
+    avant: la suite lettre de Mte du 17 ct — — velleités de
+    apres: la suite lettre de Mte du 17 ct — — velléités de
+    preuve: 'passe finale du 23 décembre : Un trait oblique épais part du sommet de l''e et descend se souder à la tête de l''i : accent glissé, distinct de celui de la finale.'
+  - ligne: 24
+    avant: '\equerre{1}— Authie : 2 oeufs s/plat : 70c. — Cartes p^{les} : 30c'
+    apres: '\equerre{1}— Authie : 2 œufs s/plat : 70 c. — Cartes p^{les} : 30 c'

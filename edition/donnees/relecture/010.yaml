@@ -173,3 +173,46 @@ collation_2026_12:
   avant: silence —
   apres: silence
   justification: 'Zoom natif et contrasté (zoom HD) : le trait horizontal qui prolonge le « e » final de « silence » est un délié final continu tracé sans aucune levée de plume et arrêté vers x ≈ 0,24 (loin de la marge droite) ; il ne s''agit ni d''un tiret « — » détaché ni d''un `\trait`.'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: \sl{4 Ve.} Après qq hesitation, decidé \hfill Août \sl{1916}
+    apres: 4 \sl{Ve.} Après qq hésitations, décidé \hfill Août \sl{1916}
+  - ligne: 2
+    avant: me rendre ce matin à La Croix du Bac, où \inc{bureau}
+    apres: me rendre ce matin à La Croix du Bac, où \inc{mangé}
+  - ligne: 3
+    avant: mission f^{se}. Parti à cheval \inc{par} 10^{H} – mis pres
+    apres: mission fr^{se}. Parti à cheval vers 10^{H} – mis près
+  - ligne: 5
+    avant: environ. Passé par Bailleul et Steenwerke
+    apres: environ. Passé par Bailleul et Steenberke
+  - ligne: 6
+    avant: Cette dernière localité, gros village – — autour
+    apres: Cette dernière localité, gros village . — autour
+  - ligne: 7
+    avant: eglise très gde —
+    apres: église très gde —
+    preuve: 'passe finale du 23 décembre : Un crochet net s''élève au-dessus de la tête du g, à droite de l''e, sans rôle dans le tracé du g : accent glissé.'
+  - ligne: 9
+    avant: au retour. Puis vent dissipe nuages et soleil
+    apres: au retour. Puis vent dissipé nuages et soleil
+  - ligne: 10
+    avant: ardent des jours precedents
+    apres: ardent des jours précédents
+    preuve: 'passe finale du 23 décembre : Deux crochets sont visibles, l''un soudé au sommet du c, l''autre entre le second e et la panse du d.'
+  - ligne: 11
+    avant: \ind Tout laprès-midi et fin journee, reposé garret.
+    apres: \ind Tout l'après-midi et fin journée, reposé garret.
+  - ligne: 13
+    avant: 'La Croix du Bac : 80^{f} \inc{30} c (y compris 8^{f} /'
+    apres: 'La Croix du Bac : 80^{f} 20 c (y compris 1^{f} 45'
+    preuve: 4 ouvert puis 5 à longue haste ; 78,75 + 1,45 = 80,20
+  - ligne: 14
+    avant: supplément 1 \inc{de} juillet / —
+    apres: supplément 14 juillet / –
+  - ligne: 15
+    avant: \equerre{1}\ind Ferme autour de l. notre Coy est cantonnée
+    apres: \equerreb{1}\ind Ferme autour de l. notre Coy est cantonnée
+    preuve: disposition vue sur la photographie (blanc, crochet ou équerre)

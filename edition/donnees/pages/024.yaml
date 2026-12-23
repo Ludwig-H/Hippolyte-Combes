@@ -3,32 +3,34 @@ fichier: 20251126_093941.jpg
 date: Mardi 22 août 1916
 mois: Août 1916
 lieux: La Croix-du-Bac (Steenwerck, Nord) ; Bac-Saint-Maur (Sailly-sur-la-Lys, Pas-de-Calais)
-titre: Steenwerck à pied ; bière avec Maurin à Bac-Saint-Maur ; linge envoyé à Nogent
+titre: À pied à Steenwerck ; bière avec Monin à Bac-Saint-Maur ; linge envoyé à Nogent
 transcription: |
   \sl{22 Ma} \hfill \sl{Août /16}
-  \ind Ciel nuageux – s'est tt à fait eclairci –
-  après-midi et très beau soleil
-  \ind Venu à pied à Steenwerk : 55 m.
+  \ind Ciel nuageux – s'est tt à fait éclairci –
+  après-midi et très beau soleil.
+  \ind Venu à pied à Steenwerck : 55 m.
   Promenade lente, très agréable
-  \ind Vers 5^{H}\fr{1}{2}, retrouvé Maurin, et allés
+  \ind Vers 5^{H} \fr{1}{2}, retrouvé Monin, et allés
   ensemble à Bac St-Maur. En savourant
   bonne bière ds coquette salle à manger
-  chz 1 charcutier, causé Provence. Maurin
-  m'a decrit avec lyrisme beautés d'Antibes
+  chz 1 charcutier, causé Provence. Monin
+  m'a décrit avec lyrisme beautés d'Antibes
   \ind[2] Magnifique sunset
   \filet[c]{0.22}
-  — Fait expédier par 1 comm^{re} d'Erquinghem
+  — Fait expédier par 1 comm^{re} de Erquinghem
   \crochet{6}1 sac linge à Nogent, par gare de
-  Steenwerck : 13 kos ; 3^{f}80 ; factage à l'arrivée
+  Steenwerck : 13 kos ; 3^{f}80, factage à l'arrivée
   compris (40c). – Factage au départ : 50c —
   \ind Cartes ples à Steenwerck : 30c
   Varia : 10c
-  \ind[2] Bain : 1^{25}
+  \ind[2] Bain : 1^{f}25
+lecture: |
+  = Mardi 22 août 1916
+  Ciel nuageux, s'est tout à fait éclairci l'après-midi, et très beau soleil.
+  Venu à pied à Steenwerck : 55 minutes. Promenade lente, très agréable.
+  Vers 5 heures et demie, retrouvé Monin, et allés ensemble à Bac-Saint-Maur. En savourant une bonne bière dans la coquette salle à manger d'un charcutier, causé de la Provence. Monin m'a décrit avec lyrisme les beautés d'Antibes. Magnifique coucher de soleil.
+  $ Fait expédier par un commissionnaire d'Erquinghem un sac de linge à Nogent, par la gare de Steenwerck : 13 kilos ; 3,80 F, factage à l'arrivée compris (40 c). Factage au départ : 50 c. Cartes postales à Steenwerck : 30 c. Divers : 10 c. Bain : 1,25 F.
 apparat:
-- ligne: 4
-  lemme: Steenwerk
-  type: graphie
-  note: pour Steenwerck (l.~14 et 16)
 - ligne: 4
   lemme: 55 m.
   type: abreviation
@@ -41,11 +43,10 @@ apparat:
   lemme: kos
   type: abreviation
   note: kilos
-- ligne: 18
-  lemme: 1^{25}
-  type: lecture
-  note: 1,25~F
+- ligne: 14
+  lemme: factage
+  type: autre
+  note: transport d'un colis entre la gare et le domicile
 historique: |
-  Le bourg de Steenwerck est à 3~km à vol d'oiseau de La Croix-du-Bac, ce qui s'accorde avec les 55~minutes de marche ; sa gare est sur la ligne de Lille à Hazebrouck. Bac-Saint-Maur, hameau de Sailly-sur-la-Lys sur l'autre rive de la Lys, est la tête de ligne des vivres du secteur (voir f.~7~r\textsuperscript{o}). Maurin, sans doute interprète lui aussi et provençal (voir f.~7~r\textsuperscript{o}), n'est pas identifié. Le sac part pour Nogent-le-Rotrou (voir f.~12~r\textsuperscript{o}) ; le factage est le port à domicile depuis la gare d'arrivée. Vers le 22~août, la 34\textsuperscript{th} Division reprend le front de la 18\textsuperscript{th} Division jusqu'au saillant de Bridoux inclus, et son état-major retrouve « their old quarters in Croix du Bac » (Shakespear 1921, p.~74--75). C'est la relève qui précède le départ du 25~août.
-sources:
-- Shakespear, J., The Thirty-Fourth Division, 1915–1919. The Story of its Career from Ripon to the Rhine, Londres, H. F. & G. Witherby, 1921, p. 74-75.
+  Hippolyte loge à La Croix-du-Bac, à 3~km du bourg de Steenwerck. Bac-Saint-Maur est un hameau de Sailly-sur-la-Lys, sur l'autre rive de la Lys ; il y était déjà passé le 6~août (voir f.~7~r\textsuperscript{o}). Monin, qui lui parle de la Provence, est peut-être provençal. Le sac part pour Nogent-le-Rotrou, où Hippolyte habitait avant la guerre (voir f.~12~r\textsuperscript{o}). C'est sans doute le second en deux jours : il allège ses bagages avant le départ du 25 (voir f.~14~r\textsuperscript{o}).
+sources: []

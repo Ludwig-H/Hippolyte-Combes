@@ -147,3 +147,43 @@ collation_2026_12:
   avant: comme \inc{soeur} neo-\inc{latine} \trait
   apres: \inc{comme soeur neo latine} \trait
   justification: 'CONFIRME aux zooms 2× et 3× brut et contrasté : toute la ligne 24, coincée au ras du bord inférieur tronqué et chevauchée par les jambages de la l. 23, est très conjecturale : le premier mot (« comme » ? empâté et traversé d''une haste) et le troisième (« neo » ? tronqué sous « nouvelle ») ne sont pas certains et doivent être englobés dans \inc{} ; de plus, aucun trait d''union détaché n''apparaît entre « neo » (suivi du seul court délié du « o », puis d''un espace blanc et de la grande parenthèse ouvrante de « (Roumanie » l. 23) et le dernier mot. Penser à resynchroniser le lemme d''apparat ligne 24.'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 2
+    avant: \ind Aujd'hui encore, giboulées & eclairci —
+    apres: \ind Aujd'hui encore, giboulées & éclaircies \trait
+  - ligne: 3
+    avant: Cme au mois de mars
+    apres: Come au mois de mars
+  - ligne: 7
+    avant: On ne sort que par necessite
+    apres: On ne sort que par nécessité
+    preuve: 'passe finale du 23 décembre : Crochet net à gauche du sommet du c (tête en « x ») après le premier e, et haute virgule soudée au e final, du même tracé que dans « logé » l. 11.'
+  - ligne: 8
+    avant: Matin & soir, dû aller champs pour \inc{green}
+    apres: Matin & soir, dû aller champs pour q^{on} de
+  - ligne: 9
+    avant: fourrage \trait
+    apres: fourrage
+  - ligne: 12
+    avant: Vie vegetative déprimante & abrutissante
+    apres: Vie végétative déprimante & abrutissante
+    preuve: 'passe finale du 23 décembre : Deux crochets distincts de la lettre : l''un soudé à gauche de la tête du g, l''autre bien visible en haut à gauche du t.'
+  - ligne: 13
+    avant: \ind[2] Diné tot. puis promené ds la campagne
+    apres: \ind[2] Diné tôt. puis promené ds la campagne
+    preuve: 'passe finale du 23 décembre : Chevron à gauche du second t (trait montant, puis retour en barre), même enchaînement circonflexe + barre que dans « Août » l. 1 ; le premier t n''a qu''une barre simple.'
+  - ligne: 14
+    avant: Regardé paysans travailler champs – machine
+    apres: Regardé paysans travailler champs – machines
+  - ligne: 17
+    avant: cet idiot de Curt^{is} – à travers champs
+    apres: cet idiot de Curt^{is} – \sur{d}{à} travers champs
+  - ligne: 23
+    avant: Confirmations nouvelle (Roumanie déclare \inc{guerre}
+    apres: \ind Confirmation nouvelle (Roumanie déclaré guerre)
+    preuve: 'passe finale du 23 décembre : Crochet épais soudé à gauche du sommet du c, comme dans les autres é + c de la page ; l''accent final est isolé au-dessus du p de « puis ».'
+  - ligne: 24
+    avant: \inc{comme soeur neo latine} \trait
+    apres: \ind[2] cause joie très vive \trait

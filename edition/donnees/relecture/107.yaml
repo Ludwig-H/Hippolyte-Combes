@@ -179,3 +179,44 @@ collation_2026_12:
   avant: \sl{5 Mardi.} \hfill Dec^{bre} \sl{1916}
   apres: 5 \sl{Mardi.} \hfill Dec^{bre} \sl{1916}
   justification: Aux zooms couleur et contrasté (c107_l1_2_mardi_matinee), le trait horizontal de soulignement commence strictement sous l'attaque du « M » de « Mardi. » et se termine exactement sous le point final, laissant le quantième « 5 » entièrement à gauche hors du trait (papier vierge sous le « 5 »), conformément à « 3 \sl{Dim.} » (106 l. 1), « 4 \sl{L} » (106 l. 18) et « 7 \sl{Jeudi}. » (108 l. 1).
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: 5 \sl{Mardi.} \hfill Dec^{bre} \sl{1916}
+    apres: 5 \sl{Mardi.} \hfill Déc^{bre} \sl{1916}
+    preuve: 'passe finale du 23 décembre : Crochet d''accent bien visible au-dessus du c et soudé à sa tête, alors que le c n''a pas d''attaque haute de ce genre.'
+  - ligne: 2
+    avant: Matinée, liberté complete \trait
+    apres: Matinée, liberté complète \trait
+    preuve: 'passe finale du 23 décembre : Le t de la finale porte à gauche de son sommet un crochet courbe soudé (forme en Y), distinct de la barre : accent glissé du e.'
+  - ligne: 4
+    avant: Bayencourt, près \inc{d'}Hebuterne, à 3 kilometre
+    apres: Bayencourt, près d'Hébuterne, à 3 kilomètres
+  - ligne: 5
+    avant: de Gommecourt (Boches). Depassé le village. Champs
+    apres: de Gommecourt (Boches). Dépassé le village. Champs
+    preuve: 'passe finale du 23 décembre : La tête du p porte à gauche un renflement en crochet soudé à la haste, absent d''un p ordinaire : accent glissé, empâté par l''encre.'
+  - ligne: 6
+    avant: devastés. obus non éclatés . – Village de \inc{Coigneux}
+    apres: dévastés. obus non éclatés . – Village de Coigneux
+    preuve: 'passe finale du 23 décembre : Crochet courbe distinct entre le e et le v, au-dessus de la ligne et soudé à l''attaque du v : c''est l''accent.'
+  - ligne: 8
+    avant: suite de bombardement
+    apres: suite de bombardements
+  - ligne: 13
+    avant: \sl{6 merc} \hfill Levé 6^{H} m. \hfill – Lt Curtis, parti vers
+    apres: \sl{6 merc.} \hfill Levé 6^{H} m. \hfill – L^{t} Curtis, parti vers
+  - ligne: 14
+    avant: 7^{H} \inc{1/2} m — & sans laisser de regret – A brainless
+    apres: 7^{H}15 m — & sans laisser de regret – A brainless
+  - ligne: 17
+    avant: nouvel off., Cap. Williams, 20 ans ! apres
+    apres: \ind Nouvel off^{r}, Cap. Williams, 20 ans ! après
+  - ligne: 18
+    avant: repas soir, s'est 1 peu raconté avant
+    apres: repas soir, s'est 1 peu raconté. Avant
+  - ligne: 19
+    avant: la guerre., Etait office boy à 50 £ a year
+    apres: la guerre, était office boy à 50 £ a year
+    preuve: 'passe finale du 23 décembre : Grand e minuscule à œil bouclé, dont le sommet porte un crochet d''accent qui file à droite et se soude au t ; ce n''est pas le tracé en epsilon de la majuscule.'

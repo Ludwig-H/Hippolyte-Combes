@@ -5,12 +5,12 @@ mois: Août 1916
 lieux: La Croix-du-Bac (Steenwerck, Nord)
 titre: Canicule ; repos dans la nouvelle chambre ; route poussiéreuse et moustiques
 transcription: |
-  \sl{Mardi 8.} \hfill \sl{Aout 1916} –
-  \ind[2] Tjours tempér^{re} – ext^{t} chaude —
-  Bien, reposé nouvelle chambre \trait
+  \sl{Mardi 8.} \hfill \sl{Août 1916} –
+  \ind[2] Tjours tempér – ext^{t} chaude –
+  Bien reposé nouvelle chambre \trait
   Acheve de m'installer et le mieux possible
   Journée entière de liberté.
-  Resté chambre \inc{à} me reposer \trait
+  Resté chambre à me reposer \trait
   \blanc{5}
   \filet
   \ind Food : eggs : 50 c
@@ -18,15 +18,26 @@ transcription: |
   \filet
   \sl{Mercredi 9.}
   \ind[2] Encore chal^{r} accablante \trait
-  Reste le + possible ds ma chambre
+  Resté le + possible ds ma chambre
   \ind Route si poussiéreuse que impossible
-  tenir ma fenetre ouverte \trait
+  tenir ma fenêtre ouverte \trait
   \ind Nuit, dévoré par les moustiques
+lecture: |
+  = Mardi 8 août 1916
+  Toujours température extrêmement chaude. Bien reposé dans ma nouvelle chambre. Achevé de m'installer, et le mieux possible. Journée entière de liberté. Resté dans ma chambre à me reposer.
+  $ Nourriture : œufs, 50 c.
+  = Mercredi 9 août 1916
+  Encore chaleur accablante. Resté le plus possible dans ma chambre. Route si poussiéreuse qu'impossible de tenir ma fenêtre ouverte.
+  Nuit : dévoré par les moustiques.
 apparat:
-- ligne: 6
-  lemme: \inc{à}
-  type: lecture
-  note: lecture incertaine, d'après le sens ; signe proche de « = »
+- ligne: 2
+  lemme: tempér
+  type: abreviation
+  note: température
+- ligne: 2
+  lemme: ext^{t}
+  type: abreviation
+  note: extrêmement
 - ligne: 7
   lemme: eggs
   type: emprunt
@@ -36,7 +47,6 @@ apparat:
   type: abreviation
   note: chaleur
 historique: |
-  La chaleur est aussi notée dans le journal du 7\textsuperscript{th} Bedfordshire : « Fine hot day » du 29~juillet au 4~août, et encore le 10~août (JMO~7/Bedf, juill.--août 1916). Le 9, « about 50 heavy shells » tombent sur Armentières, à 6,5~km de là (JMO~7/Bedf, 9~août 1916). La poussière vient sans doute des convois de la route de Bac-Saint-Maur, vers la tête de ligne des vivres (voir f.~7~r\textsuperscript{o}). Les moustiques tiennent à la plaine de la Lys, gorgée d'eau : en 1916, le génie australien dut abaisser de 2~pieds 6~pouces la nappe du secteur avant, derrière Fleurbaix (Ellis [1920], p.~119).
+  La nouvelle chambre est au-dessus de la poste, sur la route de Bac-Saint-Maur (voir f.~7~v\textsuperscript{o}). La poussière vient sans doute des convois : les vivres du secteur arrivent par le train à Bac-Saint-Maur (Ellis [1920], p.~119--120). Les moustiques tiennent à la plaine de la Lys, gorgée d'eau : en 1916, près du front, le génie australien doit y faire baisser l'eau de 2~pieds 6~pouces, environ 75~cm (Ellis [1920], p.~119).
 sources:
-- Bedfordshire Archives Service, X550/8/1/1607b et 1608, War Diary, 7th (Service) Battalion Bedfordshire Regiment, juillet-août 1916.
-- Ellis, A. D., The Story of the Fifth Australian Division, Londres, Hodder & Stoughton, [1920], p. 119.
+- Ellis, A. D., The Story of the Fifth Australian Division, Londres, Hodder & Stoughton, [1920], p. 119-120.

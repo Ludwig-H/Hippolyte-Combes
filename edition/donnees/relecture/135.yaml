@@ -179,3 +179,47 @@ collation_2026_12:
   avant: (n^{o} de janvier)
   apres: (no de janvier)
   justification: 'Zoom 4× brut et contrasté [0.42, 0.88, 0.68, 0.97] : le « o » de « no » est de plein module (même calibre que le « o » de « Modes » juste avant) et son pied repose intégralement sur la ligne de base, légèrement plus bas encore que le pied du « n » qui précède et au niveau exact de « de ». Aucune surélévation : normalisation typographique fautive introduite par collation_2026_11.'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 3
+    avant: chambre. Me suis prelassé s/ fauteuil. Joui
+    apres: chambre. Me suis prélassé s/ fauteuil. Joui
+    preuve: 'passe finale du 23 décembre : Crochet net au-dessus du e, dont la queue rejoint la haste du l.'
+  - ligne: 5
+    avant: Evoqué passé sans melancolie
+    apres: Evoqué passé sans mélancolie
+    preuve: 'passe finale du 23 décembre : Crochet d''accent bien tracé à gauche du sommet du l, juste après le e.'
+  - ligne: 8
+    avant: Monté, cme d'habitude, à S^{te} Marie pour
+    apres: Monté, come d'habitude, à S^{te} Marie pour
+  - ligne: 9
+    avant: dejeuner
+    apres: déjeuner
+    preuve: 'passe finale du 23 décembre : Deux signes distincts au-dessus de « ej » : un crochet d''accent, puis le point rond du j.'
+  - ligne: 12
+    avant: '& de Lamennais). Admirab^{t} écrite. Passages'
+    apres: '& de Lamennais). Admir^{t} écrite. Passages'
+  - ligne: 13
+    avant: remarquables pr fond et forme. Vrai
+    apres: remarquables \add{pr} fond et forme. Vrai
+  - ligne: 14
+    avant: regal littéraire.
+    apres: régal littéraire.
+    preuve: 'passe finale du 23 décembre : Long arc courbe entre e et g, soudé à la gauche de la tête du g et distinct de l''ouverture de cette lettre : accent glissé, qui touche presque la ligne du dessus.'
+  - ligne: 16
+    avant: '\crochet{5}Cartes ples : 10c.'
+    apres: '\crochet{6}Cartes ples : 10c.'
+  - ligne: 17
+    avant: '— 1 ramette papier vélin : 1^{f} 25 \add{(moyen format)}'
+    apres: '— 1 ramette papier vélin : 1^{f}25'
+  - ligne: 18
+    avant: null
+    apres: \droite (moyen format)
+  - ligne: 19
+    avant: '2 paquets d''enveloppes : .80c.'
+    apres: '\ind[2] 2 paquets d''enveloppes : 80c.'
+  - ligne: 20
+    avant: 'Trams : 10c. 60c, 10c.'
+    apres: 'Trams : 10c. 60c., 10c.'
+    preuve: 'passe finale du 23 décembre : Un point net suit le c de 60c, puis vient une virgule séparée, plus basse, avant 10c.'

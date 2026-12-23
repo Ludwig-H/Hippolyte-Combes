@@ -2,24 +2,24 @@ cliche: 109
 fichier: 20251126_105057.jpg
 date: Samedi 9 – lundi 11 décembre 1916
 mois: Décembre 1916
-lieux: Acheux-en-Amiénois et Authie (Somme) ; Orville, Saulty et L'Arbret (Bavincourt, Pas-de-Calais)
+lieux: Acheux-en-Amiénois, Belle-Église (Arquèves) et Authie (Somme) ; Orville, Saulty et L'Arbret (Bavincourt, Pas-de-Calais)
 titre: Pluie, d'Authie à Saulty-L'Arbret ; « ce gosse de Williams » ; malade le 11
 transcription: |
-  9 \sl{Samedi} \hfill Dec^{b} \sl{1916}
-  \ind Tout le jour, pluie, et \trait
-  parfois averse \trait
-  Partis en autos vers 9^{H} m. Venus à \del{Belle-Eglise} Orville
-  Dejeuné à Authie, au mess de no 3 Coy 81^{st} div
-  av \inc{1} L^{t} \inc{Croughton}
-  \ind Apres dejeuner, venus à Orville, puis
+  9 \sl{Samedi} \hfill Déc^{b} \sl{1916}
+  \ind Tout le jour, pluie, et
+  parfois averse
+  \ind Partis en auto, vers 9^{h} m. Venus à \add{Belle-Eglise,} Orville
+  Déjeuné à Authie, au mess de no 3 Coy 81^{st} div
+  av s-L^{t} Crougton.
+  \ind Après déjeuner, \add{re}venus à Orville, puis
   continué route j-à Saulty-Larbret —
-  Rentrés nuit noire. Temps affreux \trait
-  \ind Très fatigué et tout mouillé. Mange de
-  suite et venu chambre — Extremt \inc{Autoritaire}
+  Rentrés nuit noire. Temps affreux
+  \ind Très fatigué et tout mouillé. Mangé en
+  hâte et venu chambre. Petit incident av
   \ind ce gosse de Williams . – —
   \blanc{1}
   \filet
-  11 L – Hier & aujdhui, inoccupé, mais
+  11 L – Hier & aujd'hui, inoccupé, mais
   resté office matin & soir
   Tjours temps affreux. Pluie & boue
   Nuit de dimanche à lundi, mauvaise
@@ -29,47 +29,46 @@ transcription: |
   ou au bureau . – .
   \blanc{2}
   \equerre{1}Tin of Wren's Dubbin : 30c \trait
+lecture: |
+  = Samedi 9 décembre 1916
+  Tout le jour, pluie, et parfois averse.
+  Partis en auto, vers 9 heures du matin. Venus à Belle-Église, Orville. Déjeuné à Authie, au mess de la 3e compagnie de la 81e [31e ?] division, avec le sous-lieutenant Croughton.
+  Après déjeuner, revenus à Orville, puis continué la route jusqu'à Saulty-L'Arbret. Rentrés nuit noire. Temps affreux.
+  Très fatigué et tout mouillé. Mangé en hâte et venu dans ma chambre. Petit incident avec ce gosse de Williams.
+  = Lundi 11 décembre 1916
+  Hier et aujourd'hui, inoccupé, mais resté au bureau matin et soir. Toujours temps affreux. Pluie et boue.
+  Nuit de dimanche à lundi, mauvaise digestion. Dysenterie durant toute la journée de lundi. N'ai pris aucun aliment.
+  Tout le jour, langui dans ma chambre ou au bureau.
+  $ Boîte de graisse à chaussures Wren's Dubbin : 30 c.
 apparat:
 - ligne: 4
-  lemme: \del{Belle-Eglise} Orville
-  type: rature
-  note: Orville écrit à travers ; ordre des deux leçons incertain
+  lemme: Belle-Eglise,
+  type: ajout
+  note: ajouté au-dessus de la ligne ; mots noircis par l'encre, non rayés
+- ligne: 5
+  lemme: no 3 Coy
+  type: abreviation
+  note: compagnie n\textsuperscript{o}~3
 - ligne: 5
   lemme: 81^{st}
   type: lecture
-  note: 8 net ; lapsus probable pour 31\textsuperscript{st}
-- ligne: 5
-  lemme: div
+  note: le 8 est net ; sans doute un lapsus pour 31\textsuperscript{e}
+- ligne: 6
+  lemme: s-L^{t}
   type: abreviation
-  note: division
+  note: sous-lieutenant
 - ligne: 6
-  lemme: \inc{1}
-  type: lecture
-  note: 'lecture incertaine ; autre lecture : le'
-- ligne: 6
-  lemme: \inc{Croughton}
-  type: lecture
-  note: 'lecture incertaine ; autre lecture : Crampton'
+  lemme: Crougton
+  type: graphie
+  note: sans doute pour « Croughton », nom anglais
 - ligne: 8
   lemme: Saulty-Larbret
   type: graphie
   note: Saulty et L'Arbret (Pas-de-Calais)
-- ligne: 11
-  lemme: Extremt
-  type: abreviation
-  note: Extrêmement
-- ligne: 11
-  lemme: \inc{Autoritaire}
-  type: lecture
-  note: 'lecture incertaine ; autre lecture : hautain'
-- ligne: 13
-  lemme: aujdhui
-  type: abreviation
-  note: aujourd'hui
 - ligne: 17
   lemme: Dyssenterie
-  type: lecture
-  note: sic, deux s
+  type: graphie
+  note: pour « dysenterie »
 - ligne: 21
   lemme: Tin of Wren's Dubbin
   type: emprunt
@@ -77,10 +76,4 @@ apparat:
 critique: |
   Le dimanche 10 n'a pas d'entrée propre : il est résumé le lundi 11.
 historique: |
-  La « no 3 Coy » est une compagnie du train de la 31\textsuperscript{st} Division, écrite « 81\textsuperscript{st} » par lapsus probable, aucune division britannique ne portant ce numéro ; la 31\textsuperscript{st} tient le secteur d'Hébuterne (voir f.~53~v\textsuperscript{o}) et son train compte les compagnies 221, 222, 223 et 279 de l'A.S.C. (LLT). Le lieutenant Croughton, revu le 9~février 1917 (voir f.~75~r\textsuperscript{o}), n'est pas identifié ; un homonyme sert dans les volontaires de Londres (LG suppl. 29787, 18~oct. 1916, p.~10039). Saulty et L'Arbret (Pas-de-Calais), sur la route Doullens--Arras, sont à l'arrière de la Third Army, dont le front commence à Hébuterne (OH~\mbox{1916-II}, p.~543, n.~3) ; deux hôpitaux d'évacuation (\textit{Casualty Clearing Stations}) y soignent les blessés de juin 1916 à mai 1917 (CWGC). La marque Wren's, de Northampton, date de 1889 (Ward~2022).
-sources:
-- Baker, C., The Long, Long Trail, « 31st Division » (longlongtrail.co.uk, consulté le 18 oct. 2026).
-- Supplement to the London Gazette, n° 29787, 18 octobre 1916, p. 10039.
-- Commonwealth War Graves Commission, notice historique « Warlincourt Halte British Cemetery, Saulty » (cwgc.org).
-- Miles, W., Military Operations, France and Belgium, 1916, vol. II, Londres, Macmillan, 1938, p. 543, n. 3.
-- Ward, G., « Wren's Shoe Polish and Northampton », Miscellanea Edintone, 2022 (mis à jour en 2024).
+  La « Coy » est une compagnie du train, le service qui ravitaille une division. Aucune division britannique ne porte le numéro 81 : c'est sans doute la 31\textsuperscript{e}, qui tient alors le secteur d'Hébuterne, où Hippolyte est passé le 5 (voir f.~53~v\textsuperscript{o}). Croughton est sans doute l'officier qui emmène Hippolyte à Toutencourt le 9~février (voir f.~75~r\textsuperscript{o}). Saulty et L'Arbret sont voisins, sur la route de Doullens à Arras. Le « gosse », chef d'Hippolyte, a vingt ans (voir f.~53~v\textsuperscript{o}). Une première « dyssenterie » date du 22~novembre (voir f.~51~r\textsuperscript{o}).

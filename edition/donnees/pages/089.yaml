@@ -3,33 +3,41 @@ fichier: 20251126_104547.jpg
 date: Mercredi 1er novembre 1916
 mois: Novembre 1916
 lieux: Albert (Somme)
-titre: 'Toussaint à Albert : cimetière dévasté, prise d''armes ; départ prévu pour Acheux'
+titre: 'Toussaint à Albert : cimetière dévasté, remise de décorations ; départ prévu pour Acheux'
 transcription: |
   \sl{1^{er} Me.} Toussaint. \hfill – \sl{Novembre 1916} –
   \ind ciel bas et couleur de cendre.
   Bise froide. Pluie menaçante –
   \ind Matin, visite au cimetière d'Albert gros
   nuages assombrissant l'air. Allées jonchées de
-  feuilles mortes. Tombes devastées par obus. Pierres
-  brisées. Caveaux beants. Croix renversées au \fr{1}{2} de
+  feuilles mortes. Tombes dévastées par obus. Pierres
+  brisées. Caveaux béants. Croix renversées au \fr{1}{2} de
   pierres effondrées . . .
   \ind à côté, champ tt rempli de croix blanches &
   jaunes : anglais killed in action. –
   \ind après-midi, 3^{H}, place du monument
   prise d'armes. Devant pl. bataillons rassemblés,
-  gen^{l} ecossais épinglé div. décorations s/ tuniques
+  gen^{l} Maxie épinglé div. décorations s/ tuniques
   de tommies & N.C.O's qui se sont distingués offensive
   s/ la Somme. Pluie fine. Défilé admirable.
   Derrière moi, jardin public, non entretenu.
-  Feuilles seches Arbres roussis par l'automne
+  Feuilles sèches Arbres roussis par l'automne
   \blanc{1}
   Soir, venu à Church meeting, route
-  d'Amiens. Rues de l'obscurité complète.
+  d'Amiens. Rues ds l'obscurité complète.
   Çà et là, qq falots & lanternes de M.P.s
   aux carrefours \trait
   \ind[2] — A 9^{H} soir, L^{t} Curtis, venu m'apporter
   ordres. Demain matin, devrai partir avec lui
-  à Acheux. Ns sommes détachés de la Coy Transport –
+  à Acheux. Ns sommes détachés de la Coy transport –
+lecture: |
+  = Mercredi 1er novembre 1916
+  Toussaint. Ciel bas et couleur de cendre. Bise froide. Pluie menaçante.
+  Matin, visite au cimetière d'Albert. Gros nuages assombrissant l'air. Allées jonchées de feuilles mortes. Tombes dévastées par les obus. Pierres brisées. Caveaux béants. Croix renversées au milieu de pierres effondrées…
+  À côté, champ tout rempli de croix blanches et jaunes : Anglais tués au combat.
+  Après-midi, 3 heures, place du Monument, prise d'armes. Devant plusieurs bataillons rassemblés, le général Maxse [a] épinglé diverses décorations sur les tuniques de tommies et de sous-officiers qui se sont distingués dans l'offensive sur la Somme. Pluie fine. Défilé admirable. Derrière moi, jardin public, non entretenu. Feuilles sèches. Arbres roussis par l'automne.
+  Soir, venu à une réunion religieuse, route d'Amiens. Rues dans l'obscurité complète. Çà et là, quelques falots et lanternes de la police militaire aux carrefours.
+  À 9 heures du soir, le lieutenant Curtis, venu m'apporter des ordres. Demain matin, devrai partir avec lui à Acheux. Nous sommes détachés de la compagnie de transport.
 apparat:
 - ligne: 7
   lemme: au \fr{1}{2} de
@@ -44,9 +52,9 @@ apparat:
   type: abreviation
   note: plusieurs
 - ligne: 13
-  lemme: gen^{l}
-  type: abreviation
-  note: général
+  lemme: Maxie
+  type: graphie
+  note: pour Maxse
 - ligne: 13
   lemme: div.
   type: abreviation
@@ -59,20 +67,15 @@ apparat:
   lemme: Church meeting
   type: emprunt
   note: office, réunion religieuse
-- ligne: 19
-  lemme: de
-  type: lecture
-  note: lecture sûre ; on attendrait ds (dans)
 - ligne: 20
   lemme: M.P.s
   type: abreviation
   note: 'Military Police : police militaire britannique'
 - ligne: 24
-  lemme: Coy Transport
-  type: emprunt
-  note: compagnie du train (la 152\textsuperscript{nd} Company A.S.C.)
+  lemme: Coy transport
+  type: abreviation
+  note: la compagnie de transport d'Hippolyte, la 152\textsuperscript{e}~compagnie
 historique: |
-  Le champ de croix voisin du cimetière communal est l'Albert Communal Cemetery Extension. Ouvert en août 1915, il sert surtout à partir de septembre 1916, quand les ambulances de campagne se regroupent à Albert ; la 5\textsuperscript{th} Casualty Clearing Station l'utilise deux mois à partir de novembre 1916 (CWGC). Le général écossais n'est pas identifié. Le jardin public, rue Jules-Ferry, est inscrit monument historique depuis le 16~février 2009 (Mérimée PA80000063). On ignore qui organise le \textit{Church meeting} de la route d'Amiens. L'ordre apporté par Curtis fait suite à l'enquête sur la paille et le foin d'Acheux et de Senlis, le 29~octobre (voir f.~44~r\textsuperscript{o}).
+  Le champ de croix est le cimetière militaire britannique, ouvert en août 1915 à côté du cimetière de la ville (CWGC). Le général Maxse commande la 18\textsuperscript{e}~division, celle d'Hippolyte (voir f.~8~v\textsuperscript{o}). On ignore qui organise le \textit{Church meeting} ; en septembre, Hippolyte avait déjà assisté à un office méthodiste (voir f.~22~v\textsuperscript{o}). L'ordre qu'apporte Curtis fait suite à l'enquête sur la paille et le foin (voir f.~44~r\textsuperscript{o}) : depuis Acheux, les deux hommes iront en acheter (voir f.~47~v\textsuperscript{o}).
 sources:
-- Commonwealth War Graves Commission, « Albert Communal Cemetery Extension », notice historique, https://www.cwgc.org/visit-us/find-cemeteries-memorials/cemetery-details/61300/albert-communal-cemetery-extension/.
-- Ministère de la Culture, base Mérimée, PA80000063, « Jardin public », Albert (Somme), inscription par arrêté du 16 février 2009.
+- CWGC, notice « Albert Communal Cemetery Extension » (cwgc.org).

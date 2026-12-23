@@ -3,12 +3,12 @@ fichier: 20251126_105908.jpg
 date: Samedi 6 – mardi 9 janvier 1917
 mois: Janvier 1917
 lieux: Acheux-en-Amiénois, Louvencourt, Bertrancourt, Authie, Arquèves, Raincheval, Saint-Léger-lès-Authie et Hédauville (Somme)
-titre: Courses autour d'Acheux ; routes encombrées ; 150\textsuperscript{th} Company à Hédauville
+titre: Routes encombrées ; la 150\textsuperscript{th} Company retrouvée à Hédauville
 transcription: |
   6 \sl{Sam} \hfill Janv. \sl{1917}
-  \ind Très belle journée ensoleillee,
+  \ind Très belle journée ensoleillée,
   mais 1 peu froide
-  \ind Matinée course en auto à Louvencourt,
+  \ind Matinée, course en auto à Louvencourt,
   Bertrancourt et authie
   après-midi, liberté entière —
   Soir, au concert Y.M.C.A. Programme
@@ -20,45 +20,56 @@ transcription: |
   \blanc{2}
   \sl{9 Ma} —
   \ind[2] Hier & avant-hier, courses en auto
-  matin & soir, Arquèves, Raincheval, St. \inc{Leg}
+  matin & soir, Arquèves, Raincheval, St. Léger \inc{&c}
   \ind aujourdhui, pareillement. Matinée
-  vu M. Guibet, à Raincheval...
-  \ind Après-midi, à Hedauville, route de
+  avec M. \inc{Guihet}, à Raincheval...
+  \ind Après-midi, à Hédauville, route de
   Varennes, où retrouvé 150 Coy, 18^{th} div^{on}
   ds 1 terrain fangeux, à 50 m. de la route
-  \ind Morris, était out riding —
+  \ind Monin, était out riding –
   Temps + froid, neigé 1 peu, puis pluie
-  fine — Toute la nuit & durant journée
+  fine — Toute la nuit & durant journée,
   très violente canonnade
   \ind — Avis de réception pour Imbert : 15c —
+lecture: |
+  = Samedi 6 janvier 1917
+  Très belle journée ensoleillée, mais un peu froide.
+  Matinée, course en auto à Louvencourt, Bertrancourt et Authie. Après-midi, liberté entière.
+  Soir, au concert Y.M.C.A. Programme des deux fois précédentes. Chants du jour.
+  Matinée, routes encombrées : déplacement de troupes, convois d'artillerie, de l'Army Service Corps, etc.
+  $ Blanchissage : 70 c. Concert Y.M.C.A. : 30 c.
+  = Mardi 9 janvier 1917
+  Hier et avant-hier, courses en auto, matin et soir : Arquèves, Raincheval, Saint-Léger, etc.
+  Aujourd'hui, pareillement. Matinée avec M. Guihet (?), à Raincheval…
+  Après-midi, à Hédauville, route de Varennes, où retrouvé la 150e compagnie, 18e division, dans un terrain fangeux, à 50 mètres de la route. Monin était sorti à cheval.
+  Temps plus froid, neigé un peu, puis pluie fine. Toute la nuit et durant la journée, très violente canonnade.
+  $ Avis de réception pour Imbert : 15 c.
 apparat:
 - ligne: 10
   lemme: A.S.C.
   type: abreviation
-  note: Army Service Corps (train des équipages britannique)
+  note: '\textit{Army Service Corps} : transports et ravitaillement de l''armée britannique'
 - ligne: 11
   lemme: '70.'
   type: compte
   note: 70~centimes, unité omise
 - ligne: 14
-  lemme: St. \inc{Leg}
+  lemme: \inc{&c}
   type: lecture
-  note: lecture incertaine ; Saint-Léger(-lès-Authie), fin du mot écrasée
-- ligne: 18
-  lemme: 18^{th} div^{on}
-  type: abreviation
-  note: 18\textsuperscript{th} Division (dix-huitième division britannique)
-- ligne: 19
-  lemme: 50 m.
-  type: abreviation
-  note: 50~mètres
+  note: « etc. » ; signe incertain, serré au bord de la page
+- ligne: 16
+  lemme: \inc{Guihet}
+  type: lecture
+  note: 'lecture incertaine ; autre lecture : Guibet'
 - ligne: 20
   lemme: out riding
   type: emprunt
   note: sorti à cheval
+- ligne: 22
+  lemme: la nuit
+  type: autre
+  note: mots noircis par l'encre, non rayés
 historique: |
-  Les routes encombrées annoncent les relèves du 7 au 21~janvier : le V~Corps reprend le secteur du XIII, et les 2\textsuperscript{nd} et 18\textsuperscript{th} Divisions remplacent les 51\textsuperscript{st} et 61\textsuperscript{st} (OH~\mbox{1917-I}, p.~66, 69--70). La 18\textsuperscript{th}, au repos près d'Abbeville, revient le 16 (Nichols 1922, p.~139) ; la 150\textsuperscript{th} Company de son train la précède sans doute. Morris, vu le 5 (f.~60~r\textsuperscript{o}), y sert vraisemblablement ; Hippolyte Combes l'appelle « mon vieux Morris » le lendemain (f.~61~r\textsuperscript{o}). La « très violente canonnade » prépare l'attaque de « The Triangle », à l'est de Beaumont-Hamel, le 10 à 2~h (OH~\mbox{1917-I}, p.~67--69). L'avis de réception est celui de la boîte envoyée le 28~décembre à l'opticien Imbert (f.~58~r\textsuperscript{o}).
+  La 150\textsuperscript{e}~compagnie est, comme la 152\textsuperscript{e} où Hippolyte servait jusqu'en novembre, une des compagnies qui ravitaillent la 18\textsuperscript{e}~division. Son ami Monin en est sans doute l'interprète ; Hippolyte le retrouvera le lendemain (voir f.~61~r\textsuperscript{o}). Les routes encombrées annoncent sans doute une relève : du 7 au 21~janvier, de nouvelles divisions remplacent les anciennes (OH~\mbox{1917-I}, p.~66, 69--70). M.~Guihet est sans doute celui du 26~décembre (voir f.~57~v\textsuperscript{o}). L'avis de réception est celui de la boîte envoyée le 28~décembre à Imbert, opticien à Paris (voir f.~58~r\textsuperscript{o}).
 sources:
-- Falls, C., Military Operations, France and Belgium, 1917, vol. I, Londres, Macmillan, 1940, p. 66-70.
-- Nichols, G. H. F., The 18th Division in the Great War, Édimbourg et Londres, Blackwood, 1922, p. 139.
-critique: Pas d'entrée propre pour les 7 et 8~janvier, évoqués par « Hier & avant-hier » sous la date du 9.
+- Falls, C., Military Operations, France and Belgium, 1917, vol. I, Londres, Macmillan, 1940, p. 66, 69-70.

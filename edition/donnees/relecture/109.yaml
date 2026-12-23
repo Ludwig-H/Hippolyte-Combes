@@ -190,3 +190,42 @@ collation_2026_12:
   avant: 9 \sl{Samedi} \hfill Decb \sl{1916}
   apres: 9 \sl{Samedi} \hfill Dec^{b} \sl{1916}
   justification: 'Vérifié sur zooms natif et rehaussé et contrôle géométrique à grille horizontale : la ligne de base de « D-e-c » et de « 1916 » passe aux lignes de grille 12–13,5, tandis que le pied de la haste du « b » (tracé en « h ») repose à la ligne 9,5 (et sa chute droite à 10,5), soit ~30 px natifs au-dessus de la ligne de base, avec un blanc net dessous. La surélévation est rigoureusement identique (voire légèrement plus haute) aux « Dec^{b} » des clichés 110 (l. 1) et 114 (l. 1) comparés côte à côte.'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: 9 \sl{Samedi} \hfill Dec^{b} \sl{1916}
+    apres: 9 \sl{Samedi} \hfill Déc^{b} \sl{1916}
+    preuve: 'passe finale du 23 décembre : Un crochet épais s''élève au-dessus du c et se soude à sa tête, ce qui lui donne un aspect de ε : accent du e glissé à droite.'
+  - ligne: 2
+    avant: \ind Tout le jour, pluie, et \trait
+    apres: \ind Tout le jour, pluie, et
+  - ligne: 3
+    avant: parfois averse \trait
+    apres: parfois averse
+  - ligne: 4
+    avant: Partis en autos vers 9^{H} m. Venus à \del{Belle-Eglise} Orville
+    apres: \ind Partis en auto, vers 9^{h} m. Venus à \add{Belle-Eglise,} Orville
+  - ligne: 5
+    avant: Dejeuné à Authie, au mess de no 3 Coy 81^{st} div
+    apres: Déjeuné à Authie, au mess de no 3 Coy 81^{st} div
+    preuve: 'passe finale du 23 décembre : Un trait courbe distinct est accolé à gauche de la tête du j, en plus de sa hampe et de son point ; on le retrouve dans « déjeuner » deux lignes plus bas, mais pas au j de « jour ».'
+  - ligne: 6
+    avant: av \inc{1} L^{t} \inc{Croughton}
+    apres: av s-L^{t} Crougton.
+    preuve: C, r, o, u, g à longue descente, t barré, o, n ; aucun troisième jambage de m ; même tracé aux cl. 109 et 150
+  - ligne: 7
+    avant: \ind Apres dejeuner, venus à Orville, puis
+    apres: \ind Après déjeuner, \add{re}venus à Orville, puis
+  - ligne: 9
+    avant: Rentrés nuit noire. Temps affreux \trait
+    apres: Rentrés nuit noire. Temps affreux
+  - ligne: 10
+    avant: \ind Très fatigué et tout mouillé. Mange de
+    apres: \ind Très fatigué et tout mouillé. Mangé en
+  - ligne: 11
+    avant: suite et venu chambre — Extremt \inc{Autoritaire}
+    apres: hâte et venu chambre. Petit incident av
+  - ligne: 13
+    avant: 11 L – Hier & aujdhui, inoccupé, mais
+    apres: 11 L – Hier & aujd'hui, inoccupé, mais

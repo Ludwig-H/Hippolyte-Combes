@@ -8,50 +8,48 @@ transcription: |
   2 \sl{Vendredi}.
   Tjours même temps, très froid. – \hfill \sl{Février} 1917 –
   neigé abondamment durant matinee.
-  Matin & soir, venu chz dentiste, M. de Lersay,
-  rue \inc{La} Fayette. Très bien soigné par j. dame,
-  operatrice
+  Matin & soir, venu chz dentiste, M. de \inc{Sevray},
+  rue La Fayette. Très bien soigné par j. dame,
+  opératrice
   Après-midi, visite à Mme de Labarthe. Puis
-  monté chz Henriette : y retrouvé Marg^{te} \inc{etc}
+  monté chz Henriette : y retrouvé Marg^{te} etc
   Descendu à pied de S^{te} Marie, vers 10^{H} s.
   Froid piquant. Sol durci.
   \blanc{3}
   \crochet{5}chz Pfister, remontoir or mat Louis XVI
-  105 fr. – Petit anneau pour attacher pendantif
-  à sautoir, free. — \inc{1} boite pastilles de
+  105 fr. – Petit anneau pour attacher pendentif
+  à sautoir : free. — 4 boîtes pastilles de
   Chlorate de Potasse : 1^{f} 30c – Trams : 20c., 10c
   Bain, Place Belfort : 1^{f} —
   \blanc{2}
-  Quitte à regret Tl^{s}, sacrifiant 3 jours entiers
+  Quitté à regret T^{se}, sacrifiant 3 jours entiers
   pour aller à Millau. . . . Aurais preféré rester
   encore ici, afin de jouir + lgs de mon
   appart^{t}, rempli de souvenirs.
+lecture: |
+  = Vendredi 2 février 1917
+  Toujours même temps, très froid. Neigé abondamment durant la matinée.
+  Matin et soir, venu chez le dentiste, M. de Sevray (?), rue La Fayette. Très bien soigné par une jeune dame, opératrice.
+  Après-midi, visite à Mme de Labarthe. Puis monté chez Henriette : y retrouvé Marguerite, etc. Descendu à pied de Sainte-Marie, vers 10 heures du soir. Froid piquant. Sol durci.
+  $ Chez Pfister, remontoir or mat Louis XVI : 105 F. Petit anneau pour attacher pendentif à sautoir : gratis. 4 boîtes de pastilles de chlorate de potasse : 1,30 F. Trams : 20 c, 10 c. Bain, place Belfort : 1 F.
+  Quitté à regret Toulouse, sacrifiant 3 jours entiers pour aller à Millau… Aurais préféré rester encore ici, afin de jouir plus longtemps de mon appartement, rempli de souvenirs.
 apparat:
-- ligne: 5
-  lemme: \inc{La}
+- ligne: 4
+  lemme: \inc{Sevray}
   type: lecture
-  note: 'lecture incertaine ; autre lecture : Le'
+  note: 'nom peu lisible ; autres lectures : Levray, Lersay'
 - ligne: 5
   lemme: j.
   type: abreviation
   note: jeune
-- ligne: 8
-  lemme: \inc{etc}
-  type: lecture
-  note: 'lecture incertaine ; autres lectures : &c, do'
 - ligne: 13
   lemme: free
   type: emprunt
   note: gratuit
-- ligne: 13
-  lemme: \inc{1}
-  type: lecture
-  note: 'lecture incertaine ; autre lecture : d'''
 - ligne: 16
-  lemme: Tl^{s}
+  lemme: T^{se}
   type: abreviation
   note: Toulouse
 historique: |
-  Le jour même, la mairie demande aux habitants de balayer leur trottoir et de casser la glace des caniveaux (\textit{La Dépêche}, 2~févr. 1917, p.~4) ; sur l'hiver, voir f.~68~r\textsuperscript{o}. Le dentiste « de Lersay » n'est pas identifié ; sa note est payée le lendemain (f.~70~r\textsuperscript{o}). La montre à remontoir est sans doute celle choisie la veille (f.~68~v\textsuperscript{o}) ; l'anneau doit la suspendre au sautoir acheté en septembre 1916 (f.~28~v\textsuperscript{o}), peut-être un cadeau pour Marguerite. Les pastilles de chlorate de potasse se prenaient contre les maux de gorge. Les « 3 jours » sont ceux du séjour à Millau (ff.~69~v\textsuperscript{o}--71~v\textsuperscript{o}).
-sources:
-- La Dépêche (Toulouse), 2 févr. 1917, p. 4, « Neiges et glaces. Note de la mairie » (Rosalis, ark:/12148/bpt6k4146925x).
+  Le dentiste, au nom peu lisible, n'est pas identifié ; Hippolyte y retourne et le paie le lendemain (voir f.~70~r\textsuperscript{o}). Un remontoir est une montre qui se remonte sans clef : sans doute celle qu'il a choisie la veille (voir f.~68~v\textsuperscript{o}). Le petit anneau servira à suspendre un pendentif au sautoir, longue chaîne de cou achetée en septembre 1916, sans doute pour Marguerite (voir f.~28~v\textsuperscript{o}). Les pastilles se prenaient contre les maux de gorge. La veille, il se disait prêt à quitter Toulouse « sans regret ».
+sources: []

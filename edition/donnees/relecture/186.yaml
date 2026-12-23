@@ -172,3 +172,22 @@ collation_2026_12:
   avant: \sl{Avril 1917} —
   apres: — Avril \sl{1917} —
   justification: 'Confirmé aux zooms natif et contrasté ×2 : 1° un long tiret horizontal droit et appuyé précède « Avril » à gauche du « A » (effleurant le pied de la boucle du « A », lettre qui ne comporte jamais une telle attaque horizontale sur les cl. 175–185), en pendant exact du tiret fermant « — » après « 1917 » (même encadrement « — Avril 1917 — » qu''aux cl. 179–181 et 184–185, cf. en particulier cl. 185 l. 1) ; 2° le soulignement proprement dit laisse « Avr » entièrement vierge, ne commence que sous « i/l » et court sous tout « 1917 » jusqu''au pied du « 7 », étendue strictement identique à « — Avril \sl{1917} — » au cl. 181 l. 1 et au cl. 182 l. 2.'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 6
+    avant: Millencourt & Lavieville \trait
+    apres: Millencourt & Laviéville \trait
+    preuve: 'passe finale du 23 décembre : Un crochet est soudé à gauche du sommet du second v, juste après le e, alors que le premier v du mot n''en a pas ; le point du i est distinct.'
+  - ligne: 12
+    avant: Apres tea-\inc{dinner}, rentré chambre où me
+    apres: Après tea-dinner, rentré chambre où me
+    preuve: 'passe finale du 23 décembre : Un trait horizontal épais croise au-dessus du e le bas du jambage du g de la ligne supérieure et le déborde des deux côtés, comme l''accent voisin de « très ».'
+  - ligne: 15
+    avant: Nuit très belle, merv^{t} eclairée. Lune superbe
+    apres: Nuit très belle, merv^{t} éclairée. Lune superbe
+    preuve: 'passe finale du 23 décembre : Un crochet est soudé à gauche du sommet du c, après le e initial, ce qui lui donne l''aspect d''un r : accent glissé à droite.'
+  - ligne: 17
+    avant: 'A Henencourt, miroir de poche : 50c'
+    apres: 'A Hénencourt, miroir de poche : 50c'
+    preuve: 'passe finale du 23 décembre : Un crochet épais surmonte la gauche de la tête du premier n, après le e, comme dans « Hénencourt » à la ligne 5.'

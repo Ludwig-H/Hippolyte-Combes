@@ -176,3 +176,24 @@ collation_2026_12:
   avant: salon — vieille gd-mère, ext^{t} sympathique
   apres: salon — vieille gd. mère, ext^{t} sympathique
   justification: 'Zooms natif et contrasté comparés à « Cap. » l. 15 sur le même feuillet : le signe au pied du « d » de « gd » est posé sur la ligne de base (et non à mi-hauteur) sous la forme d''un court point-trait oblique montant (~45°), strictement identique de forme, d''inclinaison et de hauteur au point abréviatif de « Cap. » (l. 15) et bien distinct du tiret horizontal à mi-hauteur de « salon — » sur la même ligne.'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: \sl{Sam. 7.} \hfill \sl{Oct^{bre} 1916}
+    apres: \sl{Sam. 7.} \hfill \sl{Oct.^{re} 1916}
+  - ligne: 3
+    avant: Levé vers 6^{H} \fr{1}{2} et commencé à m'installer. \inc{Ouvert} sacs
+    apres: Levé vers 6^{h}1/2 et commencé à m'installer. Brossé sacs
+  - ligne: 6
+    avant: tourmentées par le vent, bruissaient plaintivt
+    apres: tourmentées par le vent, bruissaient plaintiv^{t}
+  - ligne: 14
+    avant: chargés de fruit Au delà, g^{d} bois. –
+    apres: chargés de fruit. Au delà, gd bois. –
+  - ligne: 15
+    avant: Au Cap. Pant payé ma part dépenses
+    apres: \ind Au Cap. Pant, payé ma part dépenses
+  - ligne: 16
+    avant: 'mess en sept, pour – – jours : 29^{f} —'
+    apres: '\ind mess en Sept^{bre}, pour – – jours : 29^{f} —'

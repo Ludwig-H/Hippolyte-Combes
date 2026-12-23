@@ -234,3 +234,40 @@ collation_2026_12:
   avant: 'Tempér^{re} très basse, nuit & matinée : gelé très'
   apres: 'Temper^{re} très basse, nuit & matinée : gelé très'
   justification: 'Zooms HD brut et contrasté [0.00, 0.79, 0.26, 0.93] + comparaison avec « Tempér^{re} » en 125 l. 10 ([0.42, 0.39, 0.78, 0.50]) : en 126 l. 19 figure uniquement l''ondulation suscrite ^{re} à droite du r (identique à ^{ne} dans « Cap^{ne} » l. 18), tandis que tout l''interligne au-dessus de T-e-m-p-e-r est vierge (à la différence de 125 l. 10 où accent aigu et ^{re} sont distinctement tracés).'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 3
+    avant: 'Chambre ou office : lu \inc{à} toilette.'
+    apres: 'Chambre ou office : lu, à satiété.'
+  - ligne: 8
+    avant: null
+    apres: 21 \sl{Dim.}
+  - ligne: 9
+    avant: 21 \sl{Dim.} Nuit, gelé très fort. Froid sec –
+    apres: \ind[2] Nuit, gelé très fort. Froid sec –
+  - ligne: 11
+    avant: vu Mme Cuis^{r}. Sur ma demande, retour
+    apres: vu Mme Cuis^{ir}. Sur ma demande, retour
+  - ligne: 12
+    avant: à pied. Sol durci. Route excellente. 2 \inc{kil'g.}
+    apres: à pied. Sol durci. Route excellente. 2 Kil^{s} 9.
+  - ligne: 15
+    avant: '\ind[2] [— Canteen : Wren''s Dubbin : 3 tins : 30c'
+    apres: '\crochet{1}— Canteen : Wren''s Dubbin : 3 tins : 30c'
+  - ligne: 18
+    avant: \sl{23 Mardi} [ Hier & aujdhui, liberté entière
+    apres: \sl{23 Mardi} / Hier & aujd'hui, liberté entière
+  - ligne: 19
+    avant: \ind[3] Hier, Cap^{ne} W, à Amiens — seul.
+    apres: \ind[3] Hier, Cap^{ne} W^{m}, à Amiens – seul.
+  - ligne: 20
+    avant: 'Temper^{re} très basse, nuit & matinée : gelé très'
+    apres: Tempér^{re} très basse, nuit & matinée. Gelé très
+  - ligne: 21
+    avant: fort. Vitres, complèt^{t} mates de glace
+    apres: fort. Vitres, complèt^{t} mates p^{r} glace
+  - ligne: 23
+    avant: soleil. Neige etincelle sous ses rayons
+    apres: soleil. Neige étincelle sous ses rayons
+    preuve: 'passe finale du 23 décembre : À gauche du sommet du t, un trait épais au départ et effilé vers la droite se soude à la haste ; la barre du t (fine, à droite) et le point de l''i sont tracés à part.'

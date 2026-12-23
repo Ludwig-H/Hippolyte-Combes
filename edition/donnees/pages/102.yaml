@@ -5,74 +5,74 @@ mois: Novembre 1916
 lieux: Acheux-en-Amiénois, Authieule et Authie (Somme) ; Amplier (Pas-de-Calais)
 titre: Diarrhée et diète ; culottes élargies par le logeur ; course à Amplier et Authie
 transcription: |
-  \droite \sl{Novembre 1916} —
-  \sl{22 Me} Hier soir, indigestion & dérangement
-  d'entrailles. Ni thé, ni supper. 7 selles
-  liquides. dans la nuit. dû me lever
-  Chaque fois
-  \inc{Auj'd'hui} léger mieux. Mais dysenterie
-  \inc{Nombreuses} selles \ill clair — 1 peu de
+  \sl{22 Mer} \hfill – \sl{Novembre 1916} –
+  \ind[2] Hier soir, indigestion & dérangement
+  d'entrailles. Ni thé, ni supper. + selles
+  liquides. Dans la nuit. dû me lever
+  Couché tôt
+  \ind aujd'hui, léger mieux. Mais dyssenterie
+  Nombreuses selles jaune clair — 1 peu de
   fièvre. Me suis ménagé. Mangé très
-  peu – Fin jour, amelioration très sensible
+  peu –
+  \ind[2] Fin jour, amélioration très sensible
   – presque guéri –
-  \crochet{2}A propr^{e} M. \inc{Carlumont}, tailleur : 75c
+  \crochet{2} A propr^{e} M. Carlumont, tailleur : 75 c
   (élargi culottes neuves par derrière)
   Nuit très noire – dès 5^{H} \fr{1}{2} s. — Rue
   boueuse & impraticable
   \filet
-  23 \sl{Jeudi}. Enfin 1 très belle journée.
+  23 \sl{Jeudi}. Enfin, très belle journée.
   \ind[2] mais temps 1 peu froid –
-  Sol Tjours spongieux & mou. seche
+  Sol Tjours spongieux & mou. sèche
   très lentement
-  matinée, reposé \add{\inc{assis}} s/ lit du clerk à
+  matinée, reposé \add{assis} s/ lit du clerk à
   l'office. Après-midi, course en auto
   Amplier – Authieule et Authie – Rentré pour
   le thé –
-  Nuit ext^{t} obscure – Difficile marche rue
-  tout à fait rétabli légère indisposition
-  \equerre{1}Washing : 1 \inc{25}. —
+  \ind Nuit \inc{est} ext^{t} obscure – Difficile marcher rue
+  Tout à fait rétabli de légère indisposition
+  \equerre{1} Washing : 1 25. –
+lecture: |
+  = Mercredi 22 novembre 1916
+  Hier soir, indigestion et dérangement d'entrailles. Ni thé, ni souper. Plusieurs selles liquides. Dans la nuit, dû me lever. Couché tôt.
+  Aujourd'hui, léger mieux. Mais dysenterie. Nombreuses selles jaune clair. Un peu de fièvre. Me suis ménagé. Mangé très peu.
+  Fin du jour, amélioration très sensible : presque guéri.
+  $ Au propriétaire, M. Carlumont, tailleur : 75 c (élargi culottes neuves par derrière).
+  Nuit très noire dès 5 heures et demie du soir. Rue boueuse et impraticable.
+  = Jeudi 23 novembre 1916
+  Enfin, très belle journée, mais temps un peu froid. Sol toujours spongieux et mou. Sèche très lentement.
+  Matinée, reposé, assis sur le lit du commis, au bureau. Après-midi, course en auto : Amplier, Authieule et Authie. Rentré pour le thé.
+  Nuit extrêmement obscure. Difficile de marcher dans la rue. Tout à fait rétabli d'une légère indisposition.
+  $ Blanchissage : 1,25 F.
 apparat:
 - ligne: 3
-  lemme: supper
-  type: emprunt
-  note: souper, repas du soir
-- ligne: 3
-  lemme: 7 selles
-  type: lecture
-  note: 7 barré, d'aspect +
+  lemme: + selles
+  type: signe
+  note: + pour « plusieurs », comme au f.~13~r\textsuperscript{o}
 - ligne: 6
-  lemme: \inc{Auj'd'hui}
-  type: abreviation
-  note: 'aujourd''hui ; lecture incertaine : sous un pâté d''encre, seuls j, d et hui se lisent'
+  lemme: aujd'hui
+  type: autre
+  note: mot noirci par l'encre, non rayé
+- ligne: 6
+  lemme: dyssenterie
+  type: graphie
+  note: ancienne orthographe de « dysenterie »
 - ligne: 7
-  lemme: \inc{Nombreuses}
-  type: lecture
-  note: 'autre lecture : Nouvelles'
-- ligne: 7
-  lemme: \ill
+  lemme: jaune
   type: surcharge
-  note: mot repassé sur un premier tracé ; jaune ? glaireuses ?
-- ligne: 11
+  note: récrit sur un premier mot, illisible
+- ligne: 12
   lemme: propr^{e}
   type: abreviation
   note: propriétaire
-- ligne: 11
-  lemme: \inc{Carlumont}
-  type: lecture
-  note: 'lecture incertaine ; autres lectures : Corlumont, Carlymont ; même nom ff.~59~r\textsuperscript{o} et 73~r\textsuperscript{o}--74~r\textsuperscript{o}'
-- ligne: 19
-  lemme: \inc{assis}
-  type: lecture
-  note: 'autre lecture : aussi'
+- ligne: 20
+  lemme: clerk
+  type: emprunt
+  note: commis, secrétaire militaire
 - ligne: 24
-  lemme: rétabli légère
+  lemme: \inc{est}
   type: lecture
-  note: 'autre lecture : rétabli de légère'
-- ligne: 25
-  lemme: 1 \inc{25}
-  type: compte
-  note: '1,25~F ; autre lecture : 1 2 f.'
+  note: lecture incertaine ; peut-être un mot commencé, puis abandonné
 historique: |
-  Le tailleur Carlumont [?] est sans doute le logeur du 1, route de Léalvillers, où Hippolyte Combes loge depuis le 5~novembre (voir f.~47~r\textsuperscript{o}) ; il annoncera le 1\textsuperscript{er}~janvier 1917 devoir quitter la maison (voir f.~59~r\textsuperscript{o}). La course du 23 mène au nord-ouest, vers la vallée de l'Authie : Amplier (Pas-de-Calais) est à une douzaine de kilomètres d'Acheux, Authieule aux portes de Doullens. Authie avait abrité au 1\textsuperscript{er}~juillet l'un des deux centres opératoires avancés de la bataille (OH~\mbox{1916-I}, p.~282). Il s'agit sans doute de chercher la paille et le fourrage des fermes, sa mission depuis le 2~novembre.
-sources:
-- Edmonds, J. E., Military Operations, France and Belgium, 1916, vol. I, Londres, Macmillan, 1932, p. 282.
+  Le « propriétaire » est ici le logeur : le tailleur Carlumont loge Hippolyte à Acheux, sans doute depuis le 5~novembre, au n\textsuperscript{o}~1 de la route de Léalvillers (voir f.~47~r\textsuperscript{o}). La course du 23 mène au nord-ouest, vers la vallée de l'Authie : Amplier est à une douzaine de kilomètres d'Acheux, Authieule aux portes de Doullens. Il s'agit sans doute de chercher la paille et le fourrage des fermes, sa mission depuis le 2~novembre. La dysenterie reviendra en décembre (voir f.~54~v\textsuperscript{o}).
+sources: []

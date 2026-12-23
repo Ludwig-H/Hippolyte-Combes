@@ -15,7 +15,7 @@ INLINE = {
     "fr": 2,
 }
 SANS_ARGUMENT = {"hfill", "trait", "ill", "lac", "ind", "centre", "droite"}
-MULTILIGNES = {"crochet", "crochetd", "accolade", "accoladeg", "barre", "equerre", "equerred"}
+MULTILIGNES = {"crochet", "crochetd", "accolade", "accoladeg", "barre", "equerre", "equerreb", "equerred"}
 TECHNIQUES = {"filet", "blanc"}
 
 SPECIAUX = {
@@ -221,7 +221,7 @@ def _rendre_commande(nom: str, args: list[str], notes: list | None) -> str:
 
 
 _PREFIXES = re.compile(
-    r"^\\(ind|centre|droite|crochet|crochetd|accolade|accoladeg|barre|equerre|equerred)\b"
+    r"^\\(ind|centre|droite|crochet|crochetd|accolade|accoladeg|barre|equerre|equerreb|equerred)\b"
 )
 
 

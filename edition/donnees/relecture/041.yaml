@@ -155,3 +155,36 @@ collation_2026_12:
   avant: '\crochet{3}— Tip au groom Connelly : 1^{f} —'
   apres: '\crochet{3}— Tip au groom Connelly : 1^{f}. —'
   justification: 'Zoom 2x natif couleur et contrasté : un point abréviatif rond et net de la même encre noir-charbon que « 1^{f} » et « — » est posé sur la ligne de base directement sous le f suscrit, juste avant le tiret long « — » (comme « 50c. — » l. 20). Il est entièrement distinct du point du i de « Raincheval » (l. 20), bien visible plus bas dans l''encre brun clair de la l. 20 directement au-dessus de i-n.'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: \sl{Lundi 11 —} Sur pied, \inc{dès} 5^{H} — \hfill \sl{Sept^{bre} /16}
+    apres: \sl{Lundi 11 —} Sur pied, dès 5^{H} — \hfill \sl{Sept^{bre}/16}
+  - ligne: 2
+    avant: \ind[2] Derangé sur matin
+    apres: \ind[2] Dérangé sur matin
+    preuve: 'passe finale du 23 décembre : Un trait vertical descend d''au-dessus de la ligne jusque sur la tête du r, bien plus haut que cette lettre : c''est l''accent du premier é ; celui de l''é final est tracé à part.'
+  - ligne: 7
+    avant: \inc{At} 11^{H} m., soleil perce nuages – et
+    apres: Dès 11^{H} m., soleil perce nuages – et
+  - ligne: 9
+    avant: 'Traversé regions pittoresques : coteaux'
+    apres: 'Traversé régions pittoresques : coteaux'
+    preuve: 'passe finale du 23 décembre : Malgré la bavure, une pointe effilée dépasse nettement au-dessus du g, juste à droite de l''e, distincte du point de l''i : accent soudé au g.'
+  - ligne: 10
+    avant: boisés, petite vallée verdoyante,
+    apres: boisés, petites vallées verdoyantes,
+  - ligne: 11
+    avant: 'Arrêt a Lucheux : Edit de \inc{Ls} XI, \add{des postes} 1464'
+    apres: 'Arrêt à Lucheux : Edit \add{des postes} de Ls XI, 1464'
+  - ligne: 12
+    avant: \ind Raincheval, très gros village ( aux
+    apres: \ind Raincheval, très gros village, aux
+  - ligne: 18
+    avant: mangé tjs au mes offs \trait
+    apres: mangé tjs avec mes offs \trait
+    preuve: même tracé que « avec mes offs », cl. 40, l. 17
+  - ligne: 20
+    avant: 'Oeufs : 3 à Thièvres : 50c. — 4 à Raincheval : 70c'
+    apres: 'Œufs : 3 à Thièvres : 50 c. — 4 à Raincheval : 70 c'

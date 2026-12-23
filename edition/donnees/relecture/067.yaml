@@ -154,3 +154,27 @@ collation_2026_12:
   avant: 'A Doullens, Cartes ples: 50 c'
   apres: '\ind A Doullens, Cartes ples: 50 c'
   justification: 'Zoom contrasté : sous le filet des comptes, le « A » de « A Doullens » (l. 14) attaque à x≈0,10, dans l''alignement vertical exact des deux lignes déjà balisées \ind (« \ind A " » l. 15 et « \ind Gift » l. 18, toutes deux à x≈0,10), alors que « A Bernaville » (l. 16) et « A Barlette » (l. 17) attaquent tout à gauche à x≈0,02. Retrait d''alinéa \ind indubitable (Guide § 3).'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 4
+    avant: qq maisons. Population, très symphe
+    apres: qq maisons. Population, très symph
+  - ligne: 8
+    avant: permission au bureau de la Mission Fse
+    apres: permission au bureau de la Mission Fçse.
+  - ligne: 9
+    avant: Bientot trouvé 1 billet = gde
+    apres: Bientôt trouvé 1 billet = gde
+  - ligne: 10
+    avant: chambre, chz Mme Vve – —
+    apres: chambre, chez Mme V^{ve} – –
+  - ligne: 14
+    avant: '\ind A Doullens, Cartes ples: 50 c'
+    apres: '\ind A Doullens, Cartes ples : 20 c'
+  - ligne: 17
+    avant: 'A Barlette : Tip au driver du lorry — 1^{f} –'
+    apres: 'A Barlette : Tip au driver du lorry — 1^{fr} –'
+  - ligne: 18
+    avant: '\ind Gift au Q.M.S Tait : 5 fr. —'
+    apres: '\ind gift au q. m. S^{t} \inc{Reid} : 5 fr. —'

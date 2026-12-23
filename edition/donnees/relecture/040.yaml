@@ -131,3 +131,38 @@ collation_2026_12:
   avant: Tout jour, mangé au mes off
   apres: Tout jour, mangé au mes offs
   justification: 'Zoom 2x natif et contrasté comparé à « offs » en 039 l. 19 et « mes offs » en 041 l. 18 : après o et les deux f plongeants, le trait remonte nettement former un s final en barre verticale appuyée (strictement identique au s final de « mes » juste à gauche et aux deux parallèles de 039 l. 19 et 041 l. 18) avant de s''achever en délié.'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: \sl{Dim. 10.} \hfill \sl{Sept /16}
+    apres: \sl{Dim. 10.} \hfill \sl{Sept^{re} /16}
+  - ligne: 6
+    avant: Voyage très agreable – paysages très
+    apres: Voyage très agréable – paysages très
+    preuve: 'passe finale du 23 décembre : Un crochet net, concave, part au-dessus du e et vient se souder au sommet gauche du a : c''est l''accent glissé à droite, sans fonction dans le tracé du a.'
+  - ligne: 7
+    avant: variés – d'abord plaines. puis coteaux
+    apres: variés – d'abord plaines, puis coteaux
+    preuve: 'passe finale du 23 décembre : Le signe est un petit trait courbe et allongé, en forme de virgule, bien distinct des points ronds de la page (après « boisées », « fertiles »).'
+  - ligne: 8
+    avant: et peu à peu hauteurs boisees.
+    apres: et peu à peu hauteurs boisées.
+    preuve: 'passe finale du 23 décembre : Un trait oblique distinct coiffe le second e et monte jusqu''au bas de « coteaux », mot dont aucune lettre n''a de jambage : c''est l''accent, soudé à l''e.'
+  - ligne: 9
+    avant: \ind A 1^{H} \inc{s}., arrivés à Oppy
+    apres: \ind A 1^{H} s., arrivés à Oppy
+  - ligne: 10
+    avant: Campagne verdoyte ; regions fertiles.
+    apres: Campagne verdoyte ; régions fertiles.
+    preuve: 'passe finale du 23 décembre : Une petite virgule courbe, de la même encre brun clair que « régions », est tracée entre e et g, accolée au jambage plus noir du p d''« Oppy » mais étrangère à celui-ci.'
+  - ligne: 11
+    avant: Oppy, situé tt en haut cote. De ce
+    apres: Oppy, situé tt en haut côte. De ce
+    preuve: 'passe finale du 23 décembre, cas faible revu : Deux signes sont tracés : un trait à crochet au-dessus de l''o, qui touche la hampe du t, et un second crochet concave à droite de l''e final, de même forme que l''accent de « couché '
+  - ligne: 12
+    avant: plateau, très b. vue. Ptit hameau
+    apres: plateau, très b. vue. Petit hameau
+  - ligne: 17
+    avant: Tout jour, mangé au mes offs
+    apres: Tout jour, mangé avec mes offs

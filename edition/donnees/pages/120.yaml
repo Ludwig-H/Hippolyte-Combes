@@ -3,34 +3,46 @@ fichier: 20251126_105848.jpg
 date: Jeudi 4 – vendredi 5 janvier 1917
 mois: Janvier 1917
 lieux: Acheux-en-Amiénois, Septenville (Rubempré) et Beauquesne (Somme)
-titre: Repos et concert Y.M.C.A. à Acheux ; à Beauquesne, contrat de batteuse ; solde
+titre: Concert à Acheux ; à Beauquesne, contrat pour une batteuse ; clair de lune
 transcription: |
   4 \sl{Jeudi} \hfill — \sl{Janvier /17.}
   \ind[2] Tout le jour, repos
   matinée, fortes ondées. après-midi, ciel s'est
-  eclairci et tout ensoleillé –
-  Nuit, merv^{x} clair de lune (entiêre) et
+  éclairci et tout ensoleillé –
+  Nuit, merv^{x} clair de lune (entière) et
   qq étoiles –
-  \ind Resté ds chambre, matin & surtout après-
+  \ind Resté lgs chambre, matin & surtout après-
   midi, à ranger affaires, ou regarder \add{spectacle} mouvement
-  rue, très animé
+  rue, très animé –
   \ind Soir, concert des XIII corps Archie, à la
-  Y.M.C.A. Hut. 2^{e} partie progro—, n^{os} excellents
+  Y.M.C.A. Hut. 2^{e} partie programme, n^{os} excellents
   chants – duos très \inc{f.}
-  \crochet{2}— Hair cut : \inc{15}c
+  \crochet{2}— Hair cut : 15c
   — Concert Y.M.C.A : 30c
   \filet
   5 \sl{Ven} – Tout le jour., en course
   Septenville, ferme Moulard. —
-  Beauquesne : dejeuné av L^{t} Walsh, L^{t} Morris
+  Beauquesne : déjeuné avec L^{t} Walsh, L^{t} \inc{Molloy}
   & son interprète au Café Continental.
   Puis passé contrat location batteuse a
-  Mme \inc{Copin}
+  Mme Copin.
   \ind Rentré, nuit tombante. Merv^{x} clair
-  de lune. Routes boueuses co—e ruisselantes
+  de lune. Routes boueuses comme ruisselantes
   de lumière –
   \blanc{3}
-  \equerre{1}Bureau Mission F^{r} XIIIe Corps \inc{Achx} : 78^{f} 75
+  \equerre{1} Bureau Mission F^{se} XIIIe Corps Achx : 78^{f}75
+lecture: |
+  = Jeudi 4 janvier 1917
+  Tout le jour, repos. Matinée, fortes ondées. Après-midi, le ciel s'est éclairci et tout ensoleillé.
+  Nuit, merveilleux clair de lune (entière) et quelques étoiles.
+  Resté longtemps dans ma chambre, matin et surtout après-midi, à ranger mes affaires, ou à regarder le spectacle du mouvement de la rue, très animé.
+  Soir, concert des « Archie » du XIIIe corps, à la baraque de la Y.M.C.A. Deuxième partie du programme, numéros excellents : chants, duos très fins (?).
+  $ Coupe de cheveux : 15 c. Concert Y.M.C.A. : 30 c.
+  = Vendredi 5 janvier 1917
+  Tout le jour, en course. Septenville, ferme Moulard. Beauquesne : déjeuné avec le lieutenant Walsh, le lieutenant Molloy (?) et son interprète, au Café Continental.
+  Puis passé contrat de location d'une batteuse à Mme Copin.
+  Rentré, nuit tombante. Merveilleux clair de lune. Routes boueuses, comme ruisselantes de lumière.
+  $ Bureau de la Mission française du XIIIe corps, Acheux [solde reçue] : 78,75 F.
 apparat:
 - ligne: 5
   lemme: merv^{x}
@@ -39,15 +51,11 @@ apparat:
 - ligne: 8
   lemme: \add{spectacle} mouvement
   type: ajout
-  note: « mouvement » non biffé
+  note: « spectacle » ajouté au-dessus de « mouvement », non rayé
 - ligne: 10
-  lemme: XIII corps Archie
+  lemme: Archie
   type: emprunt
-  note: troupe de concert du XIII\textsuperscript{e} corps (voir f.~58~r\textsuperscript{o})
-- ligne: 11
-  lemme: progro—
-  type: abreviation
-  note: programme
+  note: 'les chanteurs « Archie » (argot : canon antiaérien)'
 - ligne: 11
   lemme: n^{os}
   type: abreviation
@@ -55,37 +63,23 @@ apparat:
 - ligne: 12
   lemme: très \inc{f.}
   type: lecture
-  note: 'abréviation non résolue ; autres lectures : s., g.'
+  note: 'mot abrégé, incertain : « fins » ou « forts » ?'
 - ligne: 13
-  lemme: \inc{15}c
+  lemme: Hair cut
+  type: emprunt
+  note: coupe de cheveux
+- ligne: 17
+  lemme: \inc{Molloy}
   type: lecture
-  note: '15~centimes ; autre lecture : 75'
-- ligne: 19
-  lemme: batteuse a
-  type: lecture
-  note: 'a pour à ; autre lecture : av.'
-- ligne: 20
-  lemme: \inc{Copin}
-  type: lecture
-  note: 'lecture incertaine, comme au f.~57~v\textsuperscript{o} ; autre lecture : Capin'
-- ligne: 22
-  lemme: co—e
-  type: abreviation
-  note: comme
+  note: 'autres lectures : Mossoy, Motley'
 - ligne: 24
-  lemme: F^{r}
+  lemme: F^{se}
   type: abreviation
   note: française
 - ligne: 24
-  lemme: XIIIe
+  lemme: Achx
   type: abreviation
-  note: treizième
-- ligne: 24
-  lemme: \inc{Achx}
-  type: lecture
-  note: lecture incertaine ; Acheux
+  note: Acheux
 historique: |
-  Le XIII~Corps, à Acheux depuis le 29~novembre, part pour Doullens le 12~janvier (LLT) : les 78,75~F sont son dernier versement à Hippolyte Combes, payé ensuite par le V~Corps (f.~62~v\textsuperscript{o}). Beauquesne avait abrité depuis juin 1916 le QG avancé de Haig (OH~\mbox{1916-I}, p.~304). Le lieutenant Walsh, d'Hérissart, est connu depuis novembre (f.~49~v\textsuperscript{o}) ; Morris est sans doute l'officier de la 150\textsuperscript{th} Company, manqué le 9 à Hédauville (f.~60~v\textsuperscript{o}). Le contrat conclut l'affaire du 26~décembre (f.~57~v\textsuperscript{o}).
-sources:
-- Baker, C., The Long, Long Trail, « The British XIII Corps in France and Flanders » et « The British V Corps in France and Flanders » (longlongtrail.co.uk, consultés le 18 oct. 2026).
-- Edmonds, J. E., Military Operations, France and Belgium, 1916, vol. I, Londres, Macmillan, 1932, p. 304.
+  Hippolyte avait déjà entendu les chanteurs « Archie » le 28~décembre (voir f.~58~r\textsuperscript{o}). Le lieutenant Walsh, cantonné à Hérissart, l'a déjà reçu deux fois à déjeuner (voir ff.~49~v\textsuperscript{o} et 53~r\textsuperscript{o}). Le contrat conclut l'affaire commencée le 26~décembre avec la « charmante » M\textsuperscript{me}~Copin (voir f.~57~v\textsuperscript{o}). Les 78,75~F sont sa solde, versée par la Mission française, soit quinze jours à 5,25~F (voir f.~23~v\textsuperscript{o}).
+sources: []

@@ -94,3 +94,22 @@ collation_2026_12:
   avant: Impression solitude & d'abandon. Ns sommes
   apres: Impression solitude & d'abandon. Ns \inc{trouvons}
   justification: 'Zooms 4x-5x natif et contrasté comparés à « vert » (l. 6) et « Sommes » (006 l. 4) (zoom HD, dd_02_16_c011_lines56, dd_02_16_c006_Sommes) : la lecture « sommes » est graphiquement réfutée — l''initiale est un « t » indubitable à haste droite barrée horizontalement des deux côtés (identique au « t » de « vert » juste au-dessous), suivi de « r », « o » fermé, « u », puis d''une finale contractée à pointe montante et « s » final plongeant (au contact de la barre déportée du « t » d''« intense » l. 6). Les tracés et la syntaxe (« Ns [nous] trouvons loin, de la ville ») appuient « \inc{trouvons} » (ou forme abrégée « trouvs »), le balisage `\inc{}` rendant exactement compte de la contraction finale.'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 4
+    avant: feuillages g^{ds} arbres & me plaisais à l'écouter
+    apres: \ind feuillages g^{ds} arbr^{es} – me plaisais à l'écouter
+  - ligne: 5
+    avant: Impression solitude & d'abandon. Ns \inc{trouvons}
+    apres: Impression solitude & d'abandon. Ns trouvons
+  - ligne: 6
+    avant: loin, de la ville – N'etait le vert intense
+    apres: loin, de tte ville – N'était le vert intense
+  - ligne: 9
+    avant: \ind De mon garret (où suis remonté) la
+    apres: \ind De mon garret, où suis remonté, la
+    preuve: 'passe finale du 23 décembre : Les deux signes sont de petits traits courbes bas, identiques entre eux et aux autres virgules de la page ; le second ne se referme pas en parenthèse.'
+  - ligne: 12
+    avant: monotone du père ( \inc{gémit} en \ill \inc{lug}
+    apres: monocorde du père, géant aux gestes longs

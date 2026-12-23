@@ -164,3 +164,47 @@ collation_2026_11:
   avant: après lunch, à Toutencourt., pour trouver
   apres: après lunch, à Toutencourt, pour trouver
   justification: 'Seule la virgule verticale figure après « Toutencourt » : la minuscule moucheture à sa gauche est une micro-projection d''encre ou impureté du papier (identique à celles visibles sous « C''est » l. 9 et après « lunch » l. 11), dix fois plus petite que les vrais points de Combes (« beau. » l. 9, « Toutencourt. » l. 6).'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: 27 \sl{Ma}. Même temps, très couvert \hfill — \sl{Fevrier 1917}
+    apres: 27 \sl{Ma}. Même temps, très sombre — \hfill \sl{Février 1917}
+  - ligne: 2
+    avant: Tout le jour ciel nuageux – Air asz doux
+    apres: Tout le jour, ciel nuageux – Air asz doux
+    preuve: 'passe finale du 23 décembre : Un trait oblique isolé, sur et sous la ligne, sépare « jour » de « ciel » ; il ne se rattache à aucune hampe voisine.'
+  - ligne: 3
+    avant: Cap^{t} W., tooth ache, au lit j-à 1^{H} après-midi.
+    apres: Cap^{tn} W^{m}., tooth-ache, au lit j-à 1^{H} après-midi.
+  - ligne: 4
+    avant: D'où journée entière de liberte
+    apres: D'où journée entière de liberté
+    preuve: 'passe finale du 23 décembre : Un grand accent courbe, à attaque distincte au-dessus de la ligne, suit immédiatement l''e final.'
+  - ligne: 6
+    avant: de Toutencourt. Champs couverts de reseaux de
+    apres: de Toutencourt. Champs couverts de réseaux de
+    preuve: 'passe finale du 23 décembre : Un trait épais oblique est nettement posé sur la tête de l''s, à droite du premier e.'
+  - ligne: 7
+    avant: barbed wire & creusés de tranchées –
+    apres: barbed wire & creusés de tranchées – –
+    preuve: 'passe finale du 23 décembre : Deux traits courts et distincts : l''un tout contre l''s final, l''autre plus loin à droite.'
+  - ligne: 10
+    avant: \ind matinée, liberte
+    apres: \ind matinée, liberté
+    preuve: 'passe finale du 23 décembre : Au bout de l''e final, un crochet repart de plus haut puis file en longue courbe à droite, comme l''accent de « liberté » à la ligne 4, mais soudé à la lettre.'
+  - ligne: 15
+    avant: indienne, traversé village d'Herissart. Ces
+    apres: indienne, traversé village d'Hérissart. Ces
+    preuve: 'passe finale du 23 décembre : Un trait courbe descend entre l''e et l''r et se soude à la tête de l''r ; il est distinct du point de l''i, visible plus à droite.'
+  - ligne: 16
+    avant: \inc{hindoues}, très curieux à regarder. Beaux
+    apres: hindoues, très curieux à regarder. Beaux
+  - ligne: 17
+    avant: chevaux. lances, à letrier. turbans etc.
+    apres: chevaux. lances, à l'étrier. Turbans etc.
+    preuve: 'passe finale du 23 décembre : L''initiale est un T capital à barre posée au sommet et à petit pied, comme celui de « Tout » et de « Temps », et non un t à hampe traversée.'
+  - ligne: 18
+    avant: '— Mess, pour fevrier (depuis le 8) : 33^{f} –'
+    apres: '— Mess, pour février (depuis le 8) : 33^{f} –'
+    preuve: 'passe finale du 23 décembre : Un petit crochet épais, surmonté d''une pointe, est soudé à gauche du sommet du v, comme dans le « Février » de l''en-tête.'

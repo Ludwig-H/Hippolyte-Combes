@@ -203,3 +203,33 @@ collation_2026_12:
   avant: d'écluse – Promené campagne à la
   apres: d'ecluse – Promené campagne à la
   justification: Sur les zooms brut et contrasté, l'interligne au-dessus du e initial et du c jusqu'à « au » (l. 6) est totalement vierge de tout accent aigu. Le trait à gauche entre d et e est l'apostrophe ; le crochet haut sur le c est le ductus normal de « e-c » chez Combes, identique dans « ecouté » sur la même page et dans « Insecurité » (017 l. 12).
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: \sl{Dim – 6.} \hfill Aout \sl{1916}
+    apres: \sl{Dim – 6.} \hfill Août \sl{1916}
+    preuve: 'passe finale du 23 décembre : Le trait commence par une tête épaisse au-dessus du u, puis fait un ressaut distinct avant de devenir la barre du t : circonflexe soudé à la barre.'
+  - ligne: 2
+    avant: \ind Leve dès 7^{H} \fr{1}{2} –
+    apres: \ind Levé dès 7^{H} \fr{1}{2} –
+    preuve: 'passe finale du 23 décembre : La tête du e final porte un trait oblique à attaque propre, qui file à droite au-delà de la lettre : accent soudé à la finale.'
+  - ligne: 5
+    avant: Venu me prendre – Ensemble allés à pied
+    apres: venu me prendre – Ensemble allés à pied
+  - ligne: 7
+    avant: d'ecluse – Promené campagne à la
+    apres: l'écluse – Promené campagne à la
+  - ligne: 10
+    avant: '& visité eglise, à côté usine'
+    apres: '& repassé église, à côté usine'
+  - ligne: 11
+    avant: \ind Après-midi, retrouvé Maurin.
+    apres: \ind Après-midi, retrouvé Monin.
+  - ligne: 12
+    avant: Avec lui, assis sur l'herbe, ecouté
+    apres: Avec lui, assis sur l'herbe, écouté
+    preuve: 'passe finale du 23 décembre : Un crochet haut est soudé à gauche du sommet du c, exactement comme dans « écluse » à la ligne 7 de la même page.'
+  - ligne: 13
+    avant: musique mil^{re} anglse —
+    apres: musique mil^{re} anglaise –

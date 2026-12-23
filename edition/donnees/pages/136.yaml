@@ -8,85 +8,51 @@ transcription: |
   \sl{Mercredi 31.} — \hfill \sl{Janvier 1917}
   Nuit, gelé très fort. Ds la journée, neige 1 peu,
   et soufflé bise glaciale
-  matinée, venu rejoindre M^{te} \inc{p su} tram à St Ser.
-  ver 10^{H}. Ensemble, fait marché à V. Hugo
+  matinée, venu rejoindre M^{te} & sa sœur à St Jérôme
+  vers 10^{H}. Ensemble, fait marché à V. Hugo
   Après-midi, descendus en ville. Promené
-  rues bien abritées. Visité Hotel d'assezat,
+  rues bien abritées. Visité Hotel d'assézat,
   Daurade & Dalbade
-  Puis montés mon appart^{t} et y reposé 2 long^{ues}
-  heures. Evité troubler qq grandes precieuses
-  A S^{te} Marie, ver 6^{H}\fr{1}{2}. Retour à pied, ver
-  9^{H}. Legers flocons neige tombaient sur le sol
+  Puis montés mon appart^{t} et y reposé 2 longues
+  heures. Etalé tables qq gravures précieuses
+  A S^{te} Marie, vers 6^{H}\fr{1}{2}. Retour à pied, vers
+  9^{H}. Légers flocons neige tombaient sur le sol
   durci.
-  \crochet{8}— Halles Victor Hugo : Gigot d'agneau : 5^{f} —
+  \equerre{8}— Halles Victor Hugo : Gigot d'agneau : 5^{f} —
   Petits fromages (gervais & blancs) : 90. —
-  \fr{1}{2} beurre : 60c. — Boite sardines : \inc{2^{f}} —
+  \fr{1}{4} beurre : 60c. – Boîte sardines : 2^{f} –
   gâteaux : 20c. — 1 livre de dattes : 1^{f} — id. de
-  figues : 1^{f} — gâteau aux noix : 1^{f} 25 c —
-  gâteau des allées : 1 \inc{90}. — chez \inc{Henry} \inc{Testex}
+  figues : 1^{f}. – gâteau aux noix : 1^{f}25c
+  gâteau des alliés : 1^{f}50. – chez Heinz Testex
   \ind Trams : 30c., 30c.
   Télégramme à Mme Spagnol, Nice : 2^{f} —
+lecture: |
+  = Mercredi 31 janvier 1917
+  Nuit, gelé très fort. Dans la journée, neigé un peu, et soufflé bise glaciale.
+  Matinée, venu rejoindre Marguerite et sa sœur à Saint-Jérôme, vers 10 heures. Ensemble, fait le marché à Victor-Hugo.
+  Après-midi, descendus en ville. Promené dans des rues bien abritées. Visité l'hôtel d'Assézat, la Daurade et la Dalbade.
+  Puis montés à mon appartement et y reposé 2 longues heures. Étalé sur les tables quelques gravures précieuses.
+  À Sainte-Marie, vers 6 heures et demie. Retour à pied, vers 9 heures. De légers flocons de neige tombaient sur le sol durci.
+  $ Halles Victor-Hugo : gigot d'agneau, 5 F ; petits fromages (gervais et blancs), 90 c ; un quart de livre de beurre, 60 c ; boîte de sardines, 2 F ; gâteaux, 20 c ; 1 livre de dattes, 1 F ; 1 livre de figues, 1 F ; gâteau aux noix, 1,25 F ; gâteau des Alliés, 1,50 F, chez Heinz Testex (?). Trams : 30 c, 30 c. Télégramme à Mme Spagnol, à Nice : 2 F.
 apparat:
-- ligne: 4
-  lemme: \inc{p su}
-  type: lecture
-  note: 'lecture incertaine : pour son ? ; autre lecture : à son ?'
-- ligne: 4
-  lemme: St Ser.
-  type: abreviation
-  note: Saint-Sernin
-- ligne: 5
-  lemme: ver
-  type: graphie
-  note: vers (de même l.~11)
-- ligne: 5
-  lemme: V. Hugo
-  type: abreviation
-  note: (marché) Victor-Hugo
 - ligne: 7
-  lemme: d'assezat
+  lemme: d'assézat
   type: graphie
-  note: hôtel d'Assézat
-- ligne: 9
-  lemme: long^{ues}
-  type: abreviation
-  note: longues
-- ligne: 10
-  lemme: grandes precieuses
-  type: lecture
-  note: « précieuses » employé comme nom
+  note: pour « d'Assézat »
 - ligne: 15
   lemme: '90.'
-  type: abreviation
-  note: 90~centimes
-- ligne: 16
-  lemme: \fr{1}{2} beurre
   type: compte
-  note: demi-livre de beurre
+  note: 90~centimes, unité omise
 - ligne: 16
-  lemme: \inc{2^{f}}
-  type: lecture
-  note: 'lecture incertaine ; autre lecture : 9 f'
-- ligne: 17
-  lemme: id.
+  lemme: \fr{1}{4} beurre
   type: abreviation
-  note: idem (une livre)
+  note: un quart de livre de beurre
 - ligne: 19
-  lemme: \inc{Henry}
+  lemme: Heinz Testex
   type: lecture
-  note: 'lecture incertaine ; autre lecture : Henri'
-- ligne: 19
-  lemme: \inc{Testex}
-  type: lecture
-  note: 'lecture incertaine ; autre lecture : Tester'
-- ligne: 19
-  lemme: \inc{90}
-  type: lecture
-  note: 'lecture incertaine : un seul signe plongeant entre 1 et 0 mêlant un 9 et une boucle de f ; autres lectures : 1~f~0, 1~f~10'
+  note: 'nom peu sûr ; autres lectures : Henry, Tester'
 historique: |
-  Pendant la vague de froid (mi-janvier -- mi-février), Toulouse a onze jours de neige et vingt-cinq de gelée, avec −8,3~°C le 4~février (Barbé 1917, p.~182). La halle métallique de la place Victor-Hugo était le plus grand des trois marchés couverts de la ville (Archives municipales de Toulouse) ; Combes y avait fait le marché avec Marguerite en octobre (voir f.~30~v\textsuperscript{o}). L'hôtel d'Assézat, « construit en 1555 sur les plans de N. Bachelier », abrite depuis 1895 l'Académie des Jeux floraux ; la Daurade a été « rebâtie de 1773 à 1790 » (Baedeker 1912, p.~303--305). Le clocher de la Dalbade, le plus haut de Toulouse, s'effondrera le 11~avril 1926 (Office de tourisme de Toulouse). Le télégramme à M\textsuperscript{me} Spagnol concerne sans doute le panier de fleurs de Nice (voir f.~67~r\textsuperscript{o}).
+  Saint-Jérôme est une église proche du marché Victor-Hugo ; les fiancés avaient déjà fait ce marché en octobre (voir f.~30~v\textsuperscript{o}). La sœur de Marguerite est sans doute Madeleine (voir f.~66~v\textsuperscript{o}). L'hôtel d'Assézat est une demeure de 1555 ; la Daurade et la Dalbade sont deux églises (Baedeker 1912, p.~303--305). De la mi-janvier à la mi-février, Toulouse a onze jours de neige et vingt-cinq de gelée (Barbé 1917, p.~182). Le télégramme à M\textsuperscript{me} Spagnol concerne sans doute le panier de fleurs de Nice, retiré en gare le 29 (voir f.~67~r\textsuperscript{o}).
 sources:
-- Barbé, G., « L'hiver 1916-1917 », Journal d'agriculture pratique, n. s., t. 30, 1917, p. 181-182.
-- Archives municipales de Toulouse, Histoire des marchés toulousains et Marchés dans la ville (archives.mairie-toulouse.fr).
-- Baedeker, K., Le Sud-Ouest de la France, de la Loire à la frontière d'Espagne. Manuel du voyageur, Leipzig, K. Baedeker, 1912, p. 303-305.
-- Office de tourisme de Toulouse, notice « Notre-Dame de la Dalbade » (toulouse-tourisme.com), consultée le 18 oct. 2026.
+- Barbé, G., « L'hiver 1916-1917 », Journal d'agriculture pratique, t. 30, 1917, p. 181-182.
+- Baedeker, K., Le Sud-Ouest de la France, de la Loire à la frontière d'Espagne, Leipzig, Baedeker, 1912, p. 303-305.

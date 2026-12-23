@@ -2,16 +2,16 @@ cliche: 82
 fichier: 20251126_104331.jpg
 date: Samedi 21 octobre 1916
 mois: Octobre 1916
-lieux: Albert et Aveluy (Somme)
-titre: Gelée ; rues bombardées d'Albert ; l'ordonnance à Aveluy ; veillée avec Abel
+lieux: Albert (Somme)
+titre: Gelée ; promenade dans les rues bombardées d'Albert ; soirée avec Abel
 transcription: |
-  Same\sl{di 21} \hfill \sl{Oct^{b}/16}
+  \sl{Samedi 21} \hfill \sl{Oct^{br}/16}
   \ind nuit très froide. gelé fortement
   Ds la journée, soleil réchauffé 1 peu température
   Matinée, promenade de reconnaissce en ville
   le long rues dont les maisons atteintes par
-  obus. Venu à l'ordonnance, \inc{Aveluy}
-  \ind Tout l'après-midi, ds ma chambre. achevé
+  obus. Venu à l'Ordnance, Dados
+  \ind Tout l'après-midi, ds ma chambre. Achevé
   de m'installer pour le mieux.
   \ind Après lunch, me suis attardé sur le
   plateau où notre camp dressé : toute la
@@ -23,6 +23,14 @@ transcription: |
   du + jeune fils maison, Abel. – —
   \ind[2] Canonnade Tjours très violente \trait
   \blanc{4}
+lecture: |
+  = Samedi 21 octobre 1916
+  Nuit très froide. Gelé fortement. Dans la journée, soleil [a] réchauffé un peu la température.
+  Matinée, promenade de reconnaissance en ville, le long des rues aux maisons atteintes par les obus. Venu au service du matériel, [chez] le chef de ce service à la division.
+  Tout l'après-midi, dans ma chambre. Achevé de m'installer pour le mieux.
+  Après le déjeuner, me suis attardé sur le plateau où notre camp est dressé : toute la colline couverte de troupes au bivouac.
+  Très beau soleil, mais froid piquant. Pas ressorti, une fois rentré à la maison après le thé. Lu dans ma chambre, puis resté longtemps devant la cuisinière, en bas, en compagnie du plus jeune fils de la maison, Abel.
+  Canonnade toujours très violente.
 apparat:
 - ligne: 4
   lemme: reconnaissce
@@ -33,18 +41,19 @@ apparat:
   type: syntaxe
   note: pour « le long des rues »
 - ligne: 6
-  lemme: l'ordonnance
-  type: lecture
-  note: 'peut-être l''Ordnance (service du matériel) : voir le commentaire'
+  lemme: l'Ordnance
+  type: emprunt
+  note: service du matériel
 - ligne: 6
-  lemme: \inc{Aveluy}
-  type: lecture
-  note: lecture incertaine ; finale peu lisible
+  lemme: Dados
+  type: abreviation
+  note: '\textit{Deputy Assistant Director of Ordnance Services} : chef du service du matériel à la division'
 - ligne: 13
   lemme: home
   type: emprunt
   note: chez soi ; ici, son logement
 historique: |
-  Ce samedi, à 12~h~06, le II~Corps attaque Regina et Stuff Trenches (voir f.~41~r\textsuperscript{o}) ; la journée « se leva belle et froide » (OH~\mbox{1916-II}, p.~462). Aveluy (Somme) est à 2,5~km au nord d'Albert, dans la vallée de l'Ancre, sur la ligne Albert--Arras, où l'on prolonge à l'automne 1916 la voie normale Candas--Acheux (OH~\mbox{1916-II}, p.~543). « L'ordonnance » y est peut-être un dépôt de l'Army Ordnance Department, le service du matériel ; la lecture du nom de lieu n'est pas sûre. Abel serait le plus jeune fils des Duchâteau, famille d'Albert chez qui loge sans doute Hippolyte Combes. Le fils aîné, maréchal des logis dans l'artillerie belge, vient en permission le 29~octobre (voir f.~44~r\textsuperscript{o}).
+  L'\textit{Ordnance}, le service du matériel, fournit de tout, des canons aux brosses à dents (Fraser et Gibbons 1925). Le carnet ne dit pas ce qu'Hippolyte vient y chercher. Abel serait le plus jeune fils des Duchâteau, famille d'Albert chez qui loge sans doute Hippolyte ; le fils aîné, sous-officier dans l'artillerie belge, vient en permission le 29~octobre (voir f.~44~r\textsuperscript{o}). La canonnade accompagne l'attaque contre Regina Trench, lancée ce samedi à 12~h~06 (OH~\mbox{1916-II}, p.~463 ; voir f.~41~r\textsuperscript{o}).
 sources:
-- Miles, W., Military Operations, France and Belgium, 1916, vol. II, Londres, Macmillan, 1938, p. 462, 543.
+- Miles, W., Military Operations, France and Belgium, 1916, vol. II, Londres, Macmillan, 1938, p. 463.
+- Fraser, E., et Gibbons, J., Soldier and Sailor Words and Phrases, Londres, Routledge, 1925, s.v. « DADOS ».

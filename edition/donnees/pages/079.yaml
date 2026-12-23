@@ -3,26 +3,30 @@ fichier: 20251126_104222.jpg
 date: Mercredi 18 octobre 1916 (suite)
 mois: Octobre 1916
 lieux: Bouzincourt, Hédauville et Albert (Somme)
-titre: Flot de camions et de caissons nuit et jour ; seul au mess ; solde de 84~F
+titre: Flot de camions nuit et jour ; seul, le soir, au mess
 transcription: |
   sur l. nuit & jour, flot ininterrompu de véhicules de
   ttes sortes : lorries, caissons de munitions etc . Autant de
   mouvement que le long d'1 g^{de} artère de capitale
   \blanc{1}
-  Quand, après dinner, les offs partis, enfin seul
+  \ind Quand, après dinner, les offs partis, enfin seul
   ds la mess-tent –
   \blanc{6}
   \filet
-  \barre{2}merc-\sl{18} Albert : cartes ples : 40c \hfill \sl{oct 16}
-  \ind[2] Albert, mission frse : 84 fr – —
+  \sl{merc-18} | Albert : cartes ples : 40c \hfill \sl{oct^{bre} 16}
+  \ind[2] | Albert, mission frse : 84 fr – —
+lecture: |
+  + sur laquelle, nuit et jour, flot ininterrompu de véhicules de toutes sortes : lorries, caissons de munitions, etc. Autant de mouvement que le long d'une grande artère de capitale.
+  Quand, après dîner, les officiers partis, enfin seul dans la tente du mess.
+  $ Albert : cartes postales, 40 c. Albert, Mission française : 84 F.
 apparat:
 - ligne: 1
   lemme: sur l.
   type: abreviation
   note: sur laquelle (la route nommée au bas de la page précédente)
-critique: Page écrite en travers ; fin du récit du 18~octobre commencé f.~39~v\textsuperscript{o}.
+critique: Fin du récit du 18~octobre, commencé au f.~39~v\textsuperscript{o}.
 historique: |
-  La route qui longe le camp (voir f.~39~r\textsuperscript{o}) est sans doute celle d'Albert à Doullens, qui passe à Hédauville (CWGC, Hedauville Communal Cemetery Extension). Le trafic est celui de la préparation de l'attaque du II~Corps sur Regina et Stuff Trenches, alors prévue pour le 20~octobre (OH~\mbox{1916-II}, p.~461). Les 84~F touchés à la Mission française d'Albert sont la « solde \& indemnité de fonctions » de l'interprète (voir f.~11~r\textsuperscript{o}). La plupart des soldes se comptent à 5,25~F par jour : 78,75~F la quinzaine, 84~F pour les seize derniers jours des mois de 31~jours (18~août, 19~décembre, 19~janvier : ff.~11~r\textsuperscript{o}, 56~r\textsuperscript{o}, 62~v\textsuperscript{o}), 68,25~F pour les treize derniers jours de février (f.~78~r\textsuperscript{o}). Ces 84~F paient donc sans doute les jours du 16 au 31~octobre. La paie du 3~novembre confirme la règle (48,75~F versés et 30~F retenus font exactement 78,75~F, f.~46~r\textsuperscript{o}). Le compte ne vaut cependant pas toujours : 80,30~F le 4~août, 88~F (ou « 88 + 4f ») le 18~novembre, 82~F le 18~mars (ff.~5~r\textsuperscript{o}, 50~r\textsuperscript{o}, 85~r\textsuperscript{o}).
+  La route qui longe le camp (voir f.~39~r\textsuperscript{o}) est sans doute celle d'Albert à Doullens, qui passe à Hédauville (CWGC). Une attaque se prépare au nord-est d'Albert, alors prévue pour le 20~octobre (OH~\mbox{1916-II}, p.~461). Les 84~F ne sont pas une dépense : c'est la solde d'Hippolyte, versée par la Mission française. À 5,25~F par jour, ils font seize jours, sans doute du 16 au 31~octobre. Hippolyte avait déjà touché la même somme le 27~juillet et le 18~août (voir ff.~2~r\textsuperscript{o} et 11~r\textsuperscript{o}).
 sources:
 - Miles, W., Military Operations, France and Belgium, 1916, vol. II, Londres, Macmillan, 1938, p. 461.
-- Commonwealth War Graves Commission, notice « Hedauville Communal Cemetery Extension », cwgc.org, consultée le 18 oct. 2026.
+- CWGC, notice « Hedauville Communal Cemetery Extension » (cwgc.org).

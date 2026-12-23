@@ -237,3 +237,44 @@ collation_2026_12:
   avant: Raincheval, Beauquesne, où déjeuné au
   apres: Raincheval, Beauquesne, où dejeuné au
   justification: 'Zooms HD [0.55, 0.78, 0.94, 0.93] et comparatif [0.05, 0.77, 0.98, 0.92] + [0.10, 0.54, 0.90, 0.68] : (1) le premier e est indubitablement sans accent — au-dessus de d-e monte seulement la hampe du d vers « Louvencourt », et le seul point rond au-dessus de j-e est le point du j (identique à « jour » l. 14) ; l''ajout de collation_2026_11 est donc erroné. (2) En revanche, le retrait du second accent (-é -> -e) est réfuté : contrairement à l''affirmation du premier lecteur, un arc courbé « ( » bien encré figure immédiatement en haut à droite de la grande boucle du e final, au-dessus de la ligne de base de la l. 21 entre « Louvencourt » et « St-Léger », exactement dans la forme et la position des accents aigus finaux de « diné » (l. 15) et « neigé » (l. 16) (les virgules après « Raincheval, » et « Beauquesne, » étant droites et posées sur la ligne de base). Ne retenir que « dejeuné ».'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: \sl{10 Me} \hfill — \sl{Janvier 1917} —
+    apres: 10 \sl{Mer} \hfill — \sl{Janvier 1917} —
+  - ligne: 5
+    avant: où rencontré, enfin mon vieux Morris.
+    apres: où rencontré, enfin, mon vieux Monin.
+  - ligne: 7
+    avant: Morris à mon billet. Causé de tt 1 peu
+    apres: Monin à mon billet. Causé de tt 1 peu
+  - ligne: 10
+    avant: Paris, pour réparatn pince-nez et pour
+    apres: Paris, pour réparation pince-nez et pour
+  - ligne: 14
+    avant: Mis à jour correspce \inc{moult} en arriéré.
+    apres: Mis à jour, corresp^{ce} nouvel an arriérées.
+  - ligne: 15
+    avant: Soir, diné \del{seul}. Rentré tot chambre
+    apres: Soir, diné seul. Rentré tôt chambre
+    preuve: 'passe finale du 23 décembre : Un crochet épais descend au-dessus de l''intervalle o-t et forme un ressaut avant la hampe, puis se prolonge en barre ; les t de « Durant » et « nuit » sur la page ont une barre simple sans ce crochet.'
+  - ligne: 18
+    avant: grésil & neige Surpris par tempête au
+    apres: grêle & neige. Surpris par tempête au
+  - ligne: 19
+    avant: retour d'Authie & sur la route d'Arqueves,
+    apres: retour d'Authie & sur la route d'Arquèves,
+    preuve: 'passe finale du 23 décembre : Le v porte à gauche de son sommet un crochet à extrémité libre, alors que la liaison du e arrive par le bas : c''est l''accent soudé à la tête du v.'
+  - ligne: 21
+    avant: '\ind Courses en auto : Louvencourt, St-Léger'
+    apres: '\ind Courses en auto : Louvencourt, St-Léger,'
+    preuve: 'passe finale du 23 décembre : Au bout du délié du r, un trait oblique net descend vers la gauche sous la ligne : une virgule soudée à la finale.'
+  - ligne: 22
+    avant: Raincheval, Beauquesne, où dejeuné au
+    apres: Raincheval, Beauquesne, où déjeuné au
+    preuve: 'passe finale du 23 décembre : La tête du j est en Y, avec une branche gauche fine et courbe qui monte plus haut que la hampe (accent soudé) ; la grande boucle finale porte l''accent du dernier é.'
+  - ligne: 24
+    avant: \ind Après-midi, à Septenville & Rubempré
+    apres: \ind Après-midi, à Septenville & Rubempré,
+    preuve: 'passe finale du 23 décembre : Après l''accent lié au é final, la plume rebrousse en angle aigu et trace un trait oblique descendant sous la ligne, comme la virgule soudée de « St-Léger, ».'

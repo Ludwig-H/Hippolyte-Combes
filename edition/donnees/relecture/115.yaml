@@ -218,3 +218,24 @@ collation_2026_12:
   avant: Matinée, course à Beauquesne. Puis
   apres: Matinée, course à Beauquesne Puis
   justification: 'Confirmé sur zoom natif 2× et ultra-serré (0.55–0.86, 0.48–0.545) : le « e » final de « Beauquesne » se prolonge sans levée de plume en un long délié horizontal pâle achevé par un infime crochet de relevé de plume, suivi de papier vierge avant « Puis ». Aucun point rond détaché n''est tracé (contraste net avec le gros point rond après « journée. » juste au-dessus à la l. 10, et le point du « i » de « mais » au-dessous à la l. 12).'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 3
+    avant: Matin, à Raincheval & Arqueves, vu
+    apres: Matin, à Raincheval & Arquèves, avec
+  - ligne: 4
+    avant: M – Guibet – . .
+    apres: M. \inc{Guihet} – . .
+  - ligne: 6
+    avant: A Beauquesne, charmante Mme \inc{Copin},
+    apres: A Beauquesne, \add{vu} charmante Mme Copin,
+  - ligne: 11
+    avant: Matinée, course à Beauquesne Puis
+    apres: Matinée, course à Beauquesne. Puis
+  - ligne: 13
+    avant: 20 m – à peine ds cette ville (hélas!
+    apres: 20 m. à peine ds cette ville, hélas !
+  - ligne: 14
+    avant: '\equerre{3}A Doullens : 1 ramette papier à l – : 1^{f} 25 c'
+    apres: '\equerre{3} A Doullens : ramette papier à l – : 1^{f} 25 c'

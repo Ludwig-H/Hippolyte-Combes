@@ -5,69 +5,70 @@ mois: Février 1917
 lieux: Hérissart, Doullens, Puchevillers et Molliens-au-Bois (Somme) ; Auxi-le-Château (Pas-de-Calais)
 titre: Course à Auxi-le-Château par Doullens ; mandat à M\textsuperscript{me} Spagnol ; Molliens-au-Bois
 transcription: |
-  21 \sl{Merc.} Temps nuageux \hfill \sl{Février 1917}
-  Brume penetrante Bruine
-  intermittente. Degel, transformé
-  routes en fondrières veritables Très profondes ornières
-  \ind Matin, course à Auxi-le-Chateau. Audelà
-  de Doullens, campagne asz pittoresque mais
-  brouillard et pluie, \inc{rendent} paysages banals
-  \ind Arret à Doullens, à 1^{H} \fr{1}{2} pour lunch
-  Retour par Puchevillers routes \inc{abomibles}
-  Impressions de solitude & detresse morale
+  21 \sl{Merc.} \hfill \sl{Février 1917}
+  \ind[2] Temps nuageux
+  Brume pénétrante Bruine
+  intermittente. Dégel, transformé
+  routes en fondrières véritables Très profondes ornières
+  \ind Matin, course à Auxi-le-Château. Au-delà
+  de Doullens, campagne assz pittoresque mais
+  brouillard et pluie, rendu paysages banals
+  \ind Arrêt à Doullens, à 1^{H} \fr{1}{2} pour lunch
+  Retour par Puchevillers, routes abominables
+  Impressions de solitude & détresse morale
   \blanc{1}
   \crochet{4}A Doullens, mandat de 42^{f} pour Mme
   Spagnol, Nice – –
   A Doullens : 2 oeufs & café : 1^{f}. –
-  \ind[3] de semelles liège : 0^{f}80
-  Après-midi, à Herissart Village à peu
-  près désert, presque funebre
+  \ind[2] " 4 semelles liège : 0^{f}80
+  Après-midi, à Hérissart Village à peu
+  près désert, presque funèbre
   \filet
-  22 \sl{Jeudi} – Journée d'1 monotonie \inc{extre}
+  22 \sl{Jeudi} – Journée d'1 monotonie extrême
   \ind Temps couvert – Matin & soir, épais
   brouillard
   \ind Liberté entière tt le jour. Resté office, ou
-  avec proprios, à lire, causer etc —
+  avec proprios, à lire, causer etc –
   \blanc{2}
   \filet
   23 \sl{Vendredi} – Encore = temps, brouillard & bruine
-  \ind matinee, à Molliens-au-Bois, pour trouver
+  \ind matinée, à Molliens-au-Bois, pour trouver
   fourrage Petit village au fond d'1 vallon,
-  à côt de Montigny
-  \ind Après-midi liberté. Resté office et
+  à l'est de Montigny
+  \ind Après-midi, liberté. Resté office et
   \ind rangé paquets —
+lecture: |
+  = Mercredi 21 février 1917
+  Temps nuageux. Brume pénétrante. Bruine intermittente. Le dégel [a] transformé les routes en fondrières véritables. Très profondes ornières.
+  Matin, course à Auxi-le-Château. Au-delà de Doullens, campagne assez pittoresque, mais brouillard et pluie [ont] rendu les paysages banals.
+  Arrêt à Doullens, à 1 heure et demie, pour déjeuner. Retour par Puchevillers, routes abominables. Impressions de solitude et de détresse morale.
+  $ À Doullens, mandat de 42 F pour Mme Spagnol, à Nice. À Doullens : 2 œufs et café, 1 F ; 4 semelles de liège, 80 c.
+  Après-midi, à Hérissart. Village à peu près désert, presque funèbre.
+  = Jeudi 22 février 1917
+  Journée d'une monotonie extrême. Temps couvert. Matin et soir, épais brouillard.
+  Liberté entière tout le jour. Resté au bureau, ou avec les propriétaires, à lire, causer, etc.
+  = Vendredi 23 février 1917
+  Encore même temps, brouillard et bruine.
+  Matinée, à Molliens-au-Bois, pour trouver du fourrage. Petit village au fond d'un vallon, à l'est de Montigny.
+  Après-midi, liberté. Resté au bureau et rangé des paquets.
 apparat:
-- ligne: 7
-  lemme: \inc{rendent}
-  type: lecture
-  note: 'lecture incertaine ; autre lecture : rendt'
-- ligne: 9
-  lemme: \inc{abomibles}
-  type: lecture
-  note: 'abominables ; lecture incertaine ; autre lecture : abom^{les}'
-- ligne: 14
-  lemme: 0^{f}80
-  type: lecture
-  note: '80~centimes ; autre lecture : 0''80'
-- ligne: 17
-  lemme: \inc{extre}
-  type: lecture
-  note: 'extrême ; lecture incertaine ; autre lecture : extra (extraordinaire)'
-- ligne: 21
+- ligne: 15
+  lemme: '"'
+  type: signe
+  note: répète « A Doullens »
+- ligne: 22
   lemme: proprios
   type: abreviation
-  note: propriétaires
-- ligne: 22
+  note: propriétaires (ses logeurs)
+- ligne: 23
   lemme: '='
   type: signe
   note: même
-- ligne: 25
-  lemme: côt
-  type: abreviation
-  note: côté
+- ligne: 26
+  lemme: à l'est de Montigny
+  type: correction
+  note: 'inadvertance : Molliens-au-Bois est à l''ouest de Montigny'
 historique: |
-  Le dégel commencé le 16~février défonce les routes de l'arrière (OH~\mbox{1917-I}, p.~76 ; voir f.~78~r\textsuperscript{o}). Auxi-le-Château (Pas-de-Calais), sur l'Authie, est à 18~km à l'ouest-nord-ouest de Doullens ; Combes y va pour la troisième fois (voir ff.~62~r\textsuperscript{o} et 76~r\textsuperscript{o}). Puchevillers, à 3~km au nord d'Hérissart, abrite deux \textit{Casualty Clearing Stations} (LLT). Le mandat de 42~F paie sans doute le panier de fleurs envoyé de Nice par M\textsuperscript{me} Spagnol, non identifiée (voir ff.~67~r\textsuperscript{o} et 68~r\textsuperscript{o}). Combes rachète des semelles de liège le 11~avril (f.~89~v\textsuperscript{o}). Molliens-au-Bois est à 5~km au sud-sud-ouest d'Hérissart.
+  Le dégel, commencé le 16~février, défonce les routes (OH~\mbox{1917-I}, p.~76 ; voir f.~78~r\textsuperscript{o}). Hippolyte va à Auxi-le-Château pour la troisième fois (voir ff.~62~r\textsuperscript{o} et 76~r\textsuperscript{o}). M\textsuperscript{me}~Spagnol n'est pas identifiée. Le mandat de 42~F lui paie sans doute le panier de fleurs arrivé de Nice à Toulouse pendant la permission d'Hippolyte, fin janvier (voir ff.~67~r\textsuperscript{o} et 68~r\textsuperscript{o}).
 sources:
-- Falls, C., Military Operations, France and Belgium, 1917, vol. I, The German Retreat to the Hindenburg Line and the Battles of Arras, Londres, Macmillan, 1940, p. 76.
-- The Long, Long Trail (C. Baker), « Locations of British Casualty Clearing Stations », copie Wayback du 13 janv. 2018.
-- Géo API (geo.api.gouv.fr), coordonnées des chefs-lieux de communes (distances à vol d'oiseau).
+- Falls, C., Military Operations, France and Belgium, 1917, vol. I, Londres, Macmillan, 1940, p. 76.

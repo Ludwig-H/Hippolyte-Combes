@@ -3,43 +3,30 @@ fichier: 20251126_093332.jpg
 date: Vendredi 4 août 1916 (soir)
 mois: Août 1916
 lieux: Saint-Jans-Cappel (Nord)
-titre: Soir à la ferme de Saint-Jans-Cappel ; prière en commun de la famille du fermier
+titre: Soir à la ferme de Saint-Jans-Cappel ; la famille du fermier dit la prière en commun
 transcription: |
   \sl{Ve 4} – Avant & après diner, assis &
   promené sur pâtures ferme où je loge \trait
   Ciel nuageux. Vent bruissement à travers
-  feuillages g^{ds} arbres & me plaisais à l'écouter
-  Impression solitude & d'abandon. Ns \inc{trouvons}
-  loin, de la ville – N'etait le vert intense
+  \ind feuillages g^{ds} arbr^{es} – me plaisais à l'écouter
+  Impression solitude & d'abandon. Ns trouvons
+  loin, de tte ville – N'était le vert intense
   & l'épaisseur des frondaisons, on se
   croirait dejà en automne \trait
-  \ind De mon garret (où suis remonté) la
+  \ind De mon garret, où suis remonté, la
   nuit tombée, \add{pu} entendre famille ferme
   en commun prière du soir : voix grave &
-  monotone du père ( \inc{gémit} en \ill \inc{lug}
+  monocorde du père, géant aux gestes longs
   \blanc{18}
+lecture: |
+  + Avant et après dîner, assis et promené sur les pâtures de la ferme où je loge. Ciel nuageux. Vent : bruissement à travers les feuillages des grands arbres ; me plaisais à l'écouter. Impression de solitude et d'abandon. Nous nous trouvons loin de toute ville. N'était le vert intense et l'épaisseur des frondaisons, on se croirait déjà en automne.
+  De mon grenier (où suis remonté), la nuit tombée, pu entendre la famille de la ferme [dire] en commun la prière du soir : voix grave et monocorde du père, géant aux gestes longs.
 apparat:
-- ligne: 4
-  lemme: g^{ds}
-  type: abreviation
-  note: grands
-- ligne: 5
-  lemme: \inc{trouvons}
-  type: lecture
-  note: lecture incertaine (ou forme abrégée trouvs, pour « nous [nous] trouvons »)
 - ligne: 12
-  lemme: \inc{gémit}
-  type: lecture
-  note: 'lecture incertaine ; autre lecture : géant'
-- ligne: 12
-  lemme: \ill
-  type: lecture
-  note: illisible ; peut-être patois ou gutt. (guttural)
-- ligne: 12
-  lemme: \inc{lug}
-  type: lecture
-  note: lecture incertaine ; sans doute lug. pour lugubre
+  lemme: gestes
+  type: autre
+  note: mot noirci par l'encre, non rayé
 historique: |
-  Saint-Jans-Cappel, au nord de Bailleul et contre la frontière belge, est en pays flamand. En 1906, Raoul Blanchard fait de Bailleul « la citadelle de la langue tudesque en France », tout en notant que dans ces communes « le français est compris et parlé de tous sauf quelques vieillards » (Blanchard 1906, p.~482--483). La prière du soir était donc sans doute dite en flamand ; le mot illisible de la dernière ligne nommait peut-être la langue. Le \textit{garret} est le grenier où Hippolyte Combes loge depuis son arrivée, faute de chambre (voir f.~2~v\textsuperscript{o}).
+  Saint-Jans-Cappel, au nord de Bailleul et contre la frontière belge, est en pays flamand. En 1906, un géographe appelle Bailleul « la citadelle de la langue tudesque en France », c'est-à-dire du flamand, tout en notant que presque tous y comprennent et parlent aussi le français (Blanchard 1906, p.~482--483). La prière du soir est donc sans doute dite en flamand. Hippolyte l'entend du grenier où il loge depuis son arrivée, faute de chambre (voir f.~2~v\textsuperscript{o}).
 sources:
-- Blanchard, Raoul, La Flandre. Étude géographique de la plaine flamande en France, Belgique et Hollande, Paris, Armand Colin, 1906, p. 482-483.
+- Blanchard, R., La Flandre, Paris, Armand Colin, 1906, p. 482-483.

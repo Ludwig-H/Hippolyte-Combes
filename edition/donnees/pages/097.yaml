@@ -5,67 +5,71 @@ mois: Novembre 1916
 lieux: Acheux-en-Amiénois, Raincheval, Léalvillers et Varennes (Somme)
 titre: Seul au bureau ; Raincheval, Léalvillers ; paille à Varennes ; Acheux bombardé
 transcription: |
-  \sl{Ven– 10} Très belle journée. Chaud \hfill \sl{Novembre 1916}
+  \ind \sl{Ven. 10} \hfill \sl{Novembre 1916}
+  \ind[2] Très belle journée. Chaud
   soleil. Enfin!
   \ind matinée, au bureau, en l'absence du Lt Curtis
-  & du clerk. Lu, ecrit reflechi, devant bon feu
-  Impression toute nouvelle —
+  & du clerk. Lu, écrit, refléchi, devant bon feu
+  Impressions toutes nouvelles
   \ind Tout l'après-midi, courses en auto : Raincheval
   et Léalvillers. Pu regarder à loisir campagne
-  ensoleillée – et remarqué \inc{le} – détails du paysage \trait
-  Nuit ext^{t} belle, ciel eclairé par pleine lune \trait
+  ensoleillée – et remarqué les – détails du paysage
+  Nuit ext^{t} belle, ciel éclairé par pleine lune \trait
   \blanc{3}
   \filet
   \sl{Sam. 11}– matin, dû me rendre à Varennes pour
   1 question de paille à acheter. Aller & retour à pied –
-  Pour trouver, \add{\inc{Venu voir}} Bat^{t} F.A–, B Battery, \inc{marched}
+  Venu \add{Pour} voir \add{Trimmer}, lieut^{t} F.A. –, B Battery, marché
   terrain mou, vrai cloaque où les pieds
   enfoncaient et se collaient. Affreux
-  Interprète de cette unité, M. \inc{Sorgues}, prof
+  Interprète de cette unité, M. Lorgues, prof^{r}
   au lycée de Toulon
   Soir, \fr{1}{2} repas, sifflement obus. Acheux
-  bombardé à intervalles rapprochés. Refugiés cave
-  [– C^{tes} p^{les}. à Varennes : 75 c —
+  bombardé à intervalles rapprochés. Réfugiés cave
+  \crochet{1}– C^{tes} p^{les}. à Varennes : 75 c —
   \blanc{6}
+lecture: |
+  = Vendredi 10 novembre 1916
+  Très belle journée. Chaud soleil. Enfin !
+  Matinée au bureau, en l'absence du lieutenant Curtis et du commis. Lu, écrit, réfléchi, devant un bon feu. Impressions toutes nouvelles.
+  Tout l'après-midi, courses en auto : Raincheval et Léalvillers. Pu regarder à loisir la campagne ensoleillée, et remarqué les détails du paysage.
+  Nuit extrêmement belle, ciel éclairé par la pleine lune.
+  = Samedi 11 novembre 1916
+  Matin, dû me rendre à Varennes pour une question de paille à acheter. Aller et retour à pied. Venu pour voir Trimmer (?), lieutenant d'artillerie de campagne, B Battery ; marché [sur un] terrain mou, vrai cloaque où les pieds enfonçaient et se collaient. Affreux.
+  Interprète de cette unité : M. Lorgues (?), professeur au lycée de Toulon.
+  Soir, à moitié du repas, sifflement d'obus. Acheux bombardé à intervalles rapprochés. Réfugiés à la cave.
+  $ Cartes postales à Varennes : 75 c.
 apparat:
-- ligne: 7
+- ligne: 5
+  lemme: clerk
+  type: emprunt
+  note: commis, secrétaire militaire
+- ligne: 8
   lemme: Léalvillers
   type: surcharge
-  note: début du nom repassé ; leçon recouverte illisible
-- ligne: 8
-  lemme: \inc{le}
+  note: début du nom repassé ; dessous, illisible
+- ligne: 13
+  lemme: Venu \add{Pour} voir \add{Trimmer}
   type: lecture
-  note: 'lecture incertaine ; autre lecture : les'
-- ligne: 12
-  lemme: \inc{Venu voir}
-  type: ajout
-  note: 'ajouté dans l''interligne, sous « Pour trouver », non biffé ; lecture incertaine ; autre lecture : Venir voir'
-- ligne: 12
-  lemme: Bat^{t} F.A–
+  note: « Pour Trimmer » écrit au-dessus de « Venu voir » ; ordre et nom incertains ; « Pour » est peut-être un prénom
+- ligne: 13
+  lemme: F.A.
   type: abreviation
-  note: 'Battery, Field Artillery : batterie d''artillerie de campagne'
-- ligne: 12
+  note: 'Field Artillery : artillerie de campagne'
+- ligne: 13
   lemme: B Battery
   type: emprunt
   note: batterie B
-- ligne: 12
-  lemme: \inc{marched}
+- ligne: 16
+  lemme: Lorgues
   type: lecture
-  note: 'lecture incertaine ; emprunt ou lapsus anglais (marched) ; autre lecture : marché'
-- ligne: 15
-  lemme: \inc{Sorgues}
-  type: lecture
-  note: 'lecture incertaine ; autre lecture : Lorgues'
-- ligne: 15
-  lemme: prof
-  type: abreviation
-  note: professeur
-- ligne: 17
+  note: 'autre lecture : Sorgues'
+- ligne: 18
   lemme: \fr{1}{2} repas
-  type: lecture
-  note: 'au milieu du repas ; autre lecture : & repas'
+  type: abreviation
+  note: au milieu du repas
 historique: |
-  Raincheval est le siège de l'Army Purchase Board du major Levy (voir f.~46~r\textsuperscript{o}) ; Léalvillers est une halte de la voie métrique Albert--Doullens (OH~\mbox{1916-I}, p.~273). Varennes est à 3~km au sud d'Acheux (voir f.~48~r\textsuperscript{o}). La batterie B, sans doute de la Royal Field Artillery, et son interprète, M. Sorgues [?], ne sont pas identifiés. Les professeurs abondent parmi les interprètes : en juin 1917, leur association réclamera les deux tiers des postes (\textit{Les Langues modernes}, 1918, p.~5--6). Acheux, tête de ligne des vivres et du génie (OH~\mbox{1916-I}, p.~274), est bombardé deux jours avant l'assaut du 13 ; les sources consultées n'en disent rien.
+  Varennes est à 3~km au sud d'Acheux. Ni le lieutenant Trimmer ni l'interprète Lorgues ne sont identifiés. Hippolyte connaissait Toulon : il y avait fait ses classes d'artilleur au printemps 1915 (en annexe, p.~\pageref{annexe:doc6-ii}). Beaucoup d'interprètes sont professeurs : en juin 1917, leur association réclamera les deux tiers des postes (\textit{Les Langues modernes}, 1918, p.~5--6). Acheux, où les trains apportent vivres et matériel (OH~\mbox{1916-I}, p.~274), est bombardé deux jours avant l'attaque du 13, sur l'Ancre (voir f.~49~r\textsuperscript{o}). Hippolyte s'était déjà réfugié dans une cave le 11~août (voir f.~9~r\textsuperscript{o}).
 sources:
-- Edmonds, J. E., Military Operations, France and Belgium, 1916, vol. I, Londres, Macmillan, 1932, p. 273-274.
+- Edmonds, J. E., Military Operations, France and Belgium, 1916, vol. I, Londres, Macmillan, 1932, p. 274.
 - Les Langues modernes, bulletin de l'Association des professeurs de langues vivantes, XVI, 1918, p. 5-6.

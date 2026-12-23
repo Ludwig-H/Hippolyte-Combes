@@ -8,35 +8,33 @@ transcription: |
   \sl{Ven. 6} \hfill \sl{oct^{bre} /16}
   Ma Coy, cantonnée au hameau
   de Barlette, près de Ribeaucourt
-  qq maisons. Population, très symphe
+  qq maisons. Population, très symph
   Région très boisée, ext^{t} pittoresque \trait
   Après lunch, venu sur 1 lorry
   à Bernaville et remis mon titre de
-  permission au bureau de la Mission Fse
+  permission au bureau de la Mission Fçse.
   \blanc{1}
-  Bientot trouvé 1 billet = gde
-  chambre, chz Mme Vve – —
+  Bientôt trouvé 1 billet = gde
+  chambre, chez Mme V^{ve} – –
   à 900 mètres de Barlette \trait
   Ameublement très sommaire, mais
   chambre très belle & spacieuse \trait
   \blanc{2}
   \filet
-  \ind A Doullens, Cartes ples: 50 c
+  \ind A Doullens, Cartes ples : 20 c
   \ind A ", canteen. 20, 20, 20, 20c
   A Bernaville, cartes ples: 10c
-  A Barlette : Tip au driver du lorry — 1^{f} –
-  \ind Gift au Q.M.S Tait : 5 fr. —
+  A Barlette : Tip au driver du lorry — 1^{fr} –
+  \ind gift au q. m. S^{t} \inc{Reid} : 5 fr. —
+lecture: |
+  + Ma compagnie, cantonnée au hameau de Barlette, près de Ribeaucourt. Quelques maisons. Population très sympathique. Région très boisée, extrêmement pittoresque.
+  Après le déjeuner, venu sur un lorry à Bernaville et remis mon titre de permission au bureau de la Mission française.
+  Bientôt trouvé un billet : grande chambre, chez Mme Veuve [nom laissé en blanc], à 900 mètres de Barlette. Ameublement très sommaire, mais chambre très belle et spacieuse.
+  $ À Doullens, cartes postales : 20 c. À Doullens, cantine : 20 c, 20 c, 20 c, 20 c. À Bernaville, cartes postales : 10 c.
+  $ À Barlette, pourboire au conducteur du lorry : 1 F. Cadeau au sergent fourrier Reid (?) : 5 F.
 apparat:
-- ligne: 4
-  lemme: symphe
-  type: abreviation
-  note: sympathique
-- ligne: 8
-  lemme: Fse
-  type: abreviation
-  note: française
 - ligne: 10
-  lemme: Vve – —
+  lemme: V^{ve} – –
   type: abreviation
   note: veuve ; nom laissé en blanc
 - ligne: 17
@@ -44,18 +42,17 @@ apparat:
   type: emprunt
   note: conducteur
 - ligne: 18
-  lemme: Q.M.S
+  lemme: q. m. S^{t}
   type: abreviation
-  note: 'Quartermaster-Serjeant : sergent fourrier'
+  note: '\textit{quartermaster-serjeant} : sous-officier chargé des vivres et du matériel'
 - ligne: 18
-  lemme: Tait
+  lemme: \inc{Reid}
   type: lecture
-  note: 'lecture probable ; autre lecture : Taït'
+  note: 'lecture incertaine, nom empâté ; autres lectures : Rait, Tait'
 critique: Suite de la journée du 6~octobre commencée f.~33~v\textsuperscript{o}.
 historique: |
-  Barlette, hameau au sud de Ribeaucourt, ne comptait que 29~habitants en 1906 ; il dépendait autrefois de Franqueville (Inventaire Hauts-de-France, IA80009826). Les bataillons de la 54\textsuperscript{th} Brigade sont à quelques kilomètres (voir f.~33~v\textsuperscript{o}). Le bureau de la Mission française auprès de la 18\textsuperscript{th} Division, à Acheux en septembre (voir f.~23~v\textsuperscript{o}), est passé à Bernaville. La « canteen » de Doullens est sans doute une des Expeditionary Force Canteens (Fortescue 1928, p.~52--53), qui vendaient « à un prix sensiblement voisin du prix coûtant » (Fernand-Laurent 1917, p.~82--83). Le \textit{Quartermaster-Serjeant} Tait (vivres et matériel de la compagnie : FSPB 1914) n'est pas identifié.
+  Hippolyte rentre de permission et rend son titre au bureau de la Mission française, dont dépendent les interprètes. Ce bureau, à Acheux en septembre (voir f.~23~v\textsuperscript{o}), est passé à Bernaville. Barlette est un hameau au sud de Ribeaucourt : 29~habitants en 1906 (Inventaire Hauts-de-France). La « canteen » de Doullens est sans doute une cantine de l'armée britannique, où l'on vendait presque au prix coûtant (Fernand-Laurent 1917, p.~82--83). Le sous-officier chargé des vivres (FSPB 1914), à qui il offre 5~F, n'est pas identifié.
 sources:
-- Inventaire général du patrimoine culturel, Région Hauts-de-France, dossier IA80009826, « Hameau de Barlette » (Ribeaucourt), 2010, inventaire.hautsdefrance.fr.
-- Fortescue, Sir J. W., A Short Account of Canteens in the British Army, Cambridge, Cambridge University Press, 1928, p. 52-53.
-- Fernand-Laurent, Chez nos alliés britanniques. Notes et souvenirs d'un interprète, Paris, Boivin, 1917, p. 82-83.
+- Inventaire général du patrimoine culturel, Région Hauts-de-France, dossier « Hameau de Barlette », Ribeaucourt (inventaire.hautsdefrance.fr).
+- Fernand-Laurent, Chez nos alliés britanniques, préface de F. de Tessan, Paris, Boivin, 1917, p. 82-83.
 - Field Service Pocket Book, 1914, Londres, HMSO, 1914, « Abbreviations ».

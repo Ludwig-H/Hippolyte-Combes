@@ -274,3 +274,60 @@ collation_2026_12:
   avant: 'Carte de Verdun : \inc{10 c} – \inc{Entretien} souliers : 30 c'
   apres: 'Carte de Verdun : 50 c – \inc{Entretien} souliers : 30 c'
   justification: 'Zoom ×3 natif et contrasté comparé à tous les 5 et 1 de la page (12^{f} 50 l. 14, 3^{f} 50 l. 16, 8^{f} 50 l. 18, 8^{f} 75 l. 19 vs 10 c l. 12, 15 c l. 21) : le premier chiffre est sans aucune ambiguïté un 5 bouclé en ℓ (grande boucle supérieure ovale fermée, distincte du M de Marché l. 19 qui effleure seulement son sommet, et longue haste droite plongeante), totalement opposé aux 1 courts et non bouclés du feuillet. Lecture certaine « 50 c ».'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: mardi – \sl{26} \hfill \sl{Sept /16}
+    apres: mardi \sl{26} \hfill \sl{Sept /16}
+  - ligne: 2
+    avant: Dejeun – B^{d} St-Germain
+    apres: Déjeuné B^{d} St-Germain
+  - ligne: 5
+    avant: \inc{Lgs} assis banc ds le square de la
+    apres: Lgs assis banc ds le square de la
+  - ligne: 6
+    avant: tour St-Jacques – grd mouvt rue de
+    apres: tour St-Jacques – grds mouvemts rue de
+    preuve: grds à s final droit ; finale -ts comme « epanchts » (cl. 56) et « différents » (cl. 57)
+  - ligne: 8
+    avant: Après diner, venu lentemt, par le
+    apres: Après diner, venu lentem^{t}, par les
+  - ligne: 10
+    avant: Depart train vers 8^{H} s
+    apres: \ind Départ train vers 8^{H} s
+  - ligne: 11
+    avant: 'Tramway : Bourget - gare du nord : 50 c'
+    apres: 'Tramway : Bourget - gare du nord : 50 c. –'
+  - ligne: 12
+    avant: 'Metro : 1 f.   \inc{Envois} : 10 c, 1 f, 2 f, 2 f (\inc{Therese})'
+    apres: 'Métro : 15. – Food : 10 c, 15 c, 25 c, 20 c (bananes, \add{café, lait})'
+  - ligne: 13
+    avant: 'Billet 2e cl. Toulouse \fr{1}{4} place : 15^{f} \add{(Coupe chvx} 1 f'
+    apres: 'Billet 2^{e} cl. Toulouse \fr{1}{4} place : 15^{f} 15'
+  - ligne: 14
+    avant: 'Christofle : 12^{f} 50, remise, une \ill : 10^{f}50'
+    apres: 'Christus : 12^{f} 50, remise, cme univ^{re} : 10^{f} 50'
+  - ligne: 15
+    avant: 'Zyromski : Lorgueil humain : 4^{f}. net : 3^{f}20'
+    apres: 'Zyromski : Lorgueil humain : 4^{f}. net : 3^{f} 20'
+  - ligne: 16
+    avant: 'Maeterlink : Les Debris : 3^{f}50. – Cirage : 25 c'
+    apres: 'Maeterlink : Les Débris : 3^{f} 50. – Cirage : 25 c'
+    preuve: 'passe finale du 23 décembre : Un crochet fin et concave descend entre e et b et se soude à gauche de la hampe du b, qui prend l''aspect d''un y ; le b ordinaire de l''auteur (« sensiblement ») n''a pas ce trait.'
+  - ligne: 17
+    avant: 'Dejeun : 1^{f}60. – Diner : 1^{f}60. – C^{tes} p^{les} : 15 c'
+    apres: 'Déjeuné : 1^{f} 60. – Diner : 1^{f} 60. – C^{tes} p^{les} : 15 c'
+  - ligne: 18
+    avant: 'Fleurs artif^{lles}, Hotel de Ville : 8^{f}50 & couronne \trait'
+    apres: 'Fleurs artif^{lles}, Hotel de Ville : 8^{f} 50 & mousse'
+  - ligne: 19
+    avant: 'Kepi (au Bon Marché : 8^{f}75. – Consigne : \inc{15 c}'
+    apres: 'Képi, au Bon Marché : 8^{f} 75. – Consigne : 15 c'
+    preuve: 'passe finale du 23 décembre : Un trait courbe descend au-dessus de l''e et se soude à gauche de la tête du p, au bout de la barre du K ; il est distinct de la hampe du p et du point de l''i, rejeté à droite.'
+  - ligne: 20
+    avant: 'Carte de Verdun : 50 c – \inc{Entretien} souliers : 30 c'
+    apres: 'Carte de Verdun : 50 c – Fait cirer souliers : 30 c'
+  - ligne: 21
+    avant: 'Carte Roumanie : 30 c – \inc{Divers} : W.C : 15 c'
+    apres: 'Cartes Roumanie : 30 c – Orsay : W.C : 15 c'

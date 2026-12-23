@@ -243,3 +243,46 @@ collation_2026_12:
   avant: Maison luxueuse. Au 4^{me} etage, à g.
   apres: Maison luxueuse. Au 4^{me} étage, à g.
   justification: 'Confirmé sur zoom 2× natif et contrasté (zoom HD) et par paire minimale avec « Par métro » (cl. 131 l. 10, ctrl_131_metro) : dans un interligne entièrement vierge, pour un mot sans « i » ni « j », deux diacritiques distincts en pleine encre violette sont tracés : 1° un court crochet courbe « ( » appuyé sur le flanc supérieur gauche de la haste du « t » (accent aigu du « é », décalé de ~0,5 lettre) ; 2° une barre horizontale amorcée en crochet « ╰─ » décalée à droite au-dessus de « g-e » (barre du « t », tracé rigoureusement jumeau de la barre du « t » décalée sur le « o » dans « métro » 131 l. 10).'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 3
+    avant: Amiens, vers 2^{H} matin
+    apres: Amiens, vers 2^{H} matin.
+    preuve: 'passe finale du 23 décembre : Un point violet net et isolé se trouve sur la ligne de base après « matin », distinct du point du i et de la hampe de la ligne suivante.'
+  - ligne: 5
+    avant: Boilly, est prof^{r} à Pont-à-Mousson),
+    apres: Bailly, est prof^{r} à Pont-à-Mousson),
+  - ligne: 6
+    avant: sorti gare, et allé à l'abri du soldat,
+    apres: sortis gare, et allés à l'abri du soldat,
+  - ligne: 8
+    avant: Entré à la Y.M.C.A. Hut, à coté gare
+    apres: Entré à la Y.M.C.A. Hut, à côté gare
+    preuve: 'passe finale du 23 décembre : Un crochet courbe est soudé à gauche du haut du t, sans traverser la haste (accent du o), et un second trait détaché suit pour l''accent du é.'
+  - ligne: 11
+    avant: de Boulogne. Paris. Froid très vif
+    apres: de Boulogne-Paris. Froid très vif
+  - ligne: 12
+    avant: Enfin vers 5^{H} \fr{1}{2} \add{(2^{H} de retard)}, train arrivé. Monté
+    apres: Enfin vers 5^{H} \fr{1}{2} \add{(4^{H} de retard)}, train arrivé. Montés
+  - ligne: 13
+    avant: compartiment 2e cl, très confortable, mais
+    apres: compartiment 2e cl., très confortable, mais
+    preuve: 'passe finale du 23 décembre : Un petit point violet pâle, à mi-hauteur entre « cl » et la virgule, a la teinte de l''encre, non celle des fibres brunes ; il est toutefois bien plus faible que les autres points de la page.'
+  - ligne: 17
+    avant: Pris 1 fiacre et venu gare de Orsay
+    apres: Pris 1 fiacre et venu gare de Orsay \add{en 15 minutes}
+  - ligne: 18
+    avant: où billet et fait \add{en 10 minutes} enregistrer mes bagages
+    apres: où billet et fait enregistrer mes bagages
+  - ligne: 19
+    avant: \ind Me suis rendu par le metro à
+    apres: \ind Me suis rendu par le métro à
+    preuve: 'passe finale du 23 décembre : Un crochet courbe est soudé à gauche du haut du t, nettement distinct de la barre plus basse qui part à droite.'
+  - ligne: 22
+    avant: rue d'Armenonville, no \inc{4}6
+    apres: rue d'Armenonville, no 26
+  - ligne: 23
+    avant: Maison luxueuse. Au 4^{me} étage, à g.
+    apres: \ind Maison luxueuse. Au 4^{ème} étage, à g.

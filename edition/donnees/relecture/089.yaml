@@ -175,3 +175,27 @@ collation_2026_12:
   avant: 'gén^{l} '
   apres: 'gen^{l} '
   justification: 'Zooms 2× natif et contrasté sur « gen^{l} » (l. 13) : sur-correction avérée de collation_2026_11. Le papier au-dessus de « g-e-n » et du « l » suscrit est intégralement vierge (seul le jambage du « p » de « prise » l. 12 descend à gauche du « g »). Aucun accent aigu n''est tracé : « gen^{l} ».'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 6
+    avant: feuilles mortes. Tombes devastées par obus. Pierres
+    apres: feuilles mortes. Tombes dévastées par obus. Pierres
+    preuve: 'passe finale du 23 décembre : Un crochet épais descend à gauche de la tête du v, juste après le e ; le v de « renversées » l. 7 n''a pas cette attaque : accent soudé.'
+  - ligne: 7
+    avant: brisées. Caveaux beants. Croix renversées au \fr{1}{2} de
+    apres: brisées. Caveaux béants. Croix renversées au \fr{1}{2} de
+    preuve: 'passe finale du 23 décembre : Un trait distinct part au-dessus de la boucle du e et redescend à droite vers le a, en plus de la liaison basse : accent soudé.'
+  - ligne: 13
+    avant: gen^{l} ecossais épinglé div. décorations s/ tuniques
+    apres: gen^{l} Maxie épinglé div. décorations s/ tuniques
+  - ligne: 17
+    avant: Feuilles seches Arbres roussis par l'automne
+    apres: Feuilles sèches Arbres roussis par l'automne
+    preuve: 'passe finale du 23 décembre : La tête du c est double et monte bien au-dessus de la ligne : un petit trait oblique à gauche rejoint le crochet du c, c''est l''accent glissé.'
+  - ligne: 19
+    avant: d'Amiens. Rues de l'obscurité complète.
+    apres: d'Amiens. Rues ds l'obscurité complète.
+  - ligne: 24
+    avant: à Acheux. Ns sommes détachés de la Coy Transport –
+    apres: à Acheux. Ns sommes détachés de la Coy transport –

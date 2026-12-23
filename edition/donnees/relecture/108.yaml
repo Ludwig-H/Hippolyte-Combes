@@ -252,3 +252,45 @@ collation_2026_12:
   avant: sous la pluie
   apres: sous la pluie.
   justification: Au super-zoom 4× couleur et contrasté (s108_l25_pluie_4x) comparé à « temps. » l. 21 et « brouillard. » l. 22 (c108_l21_cmp_temps), un petit point d'encre noir-gris bien net (légèrement ovale vertical, même encre de surface que « pluie », sans halo de transparence et nettement séparé des fibres du papier ainsi que de « course » l. 24 et « midi » l. 26) suit immédiatement le « e » final à mi-hauteur dans un espace totalement vierge, identique en taille, hauteur et facture aux points finaux de « temps. » et « brouillard. ». Confirmé.
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: 7 \sl{Jeudi}. \hfill — \sl{Dec^{bre} 1916} —
+    apres: 7 \sl{Jeudi}. \hfill — \sl{Déc^{bre} 1916} —
+    preuve: 'passe finale du 23 décembre : Un crochet descendant, distinct de la lettre, coiffe la tête du c : accent de l''é glissé à droite.'
+  - ligne: 2
+    avant: \ind[2] Matin & apres-midi en
+    apres: \ind[2] Matin & après-midi, en
+    preuve: 'passe finale du 23 décembre : Un petit trait en coin est placé juste sous la ligne entre « midi » et « en » ; il est séparé de la tête de l''E de la ligne du dessous.'
+  - ligne: 3
+    avant: auto. – Matin à Belle-Eglise, arqueves
+    apres: auto. – Matin à Belle-Eglise, arquèves
+    preuve: 'passe finale du 23 décembre : Un crochet à tête épaisse est soudé en haut à gauche du v, au-dessus du niveau des lettres ; le même signe se voit dans « arquèves » à la dernière ligne de la page.'
+  - ligne: 6
+    avant: enfants de la fermière belge, Mme \inc{Houtteman}
+    apres: enfants de la fermière belge, Mme Houtteman
+  - ligne: 12
+    avant: Town Major et lu Daily Mail. a peu de
+    apres: Town major et lu Daily mail. A peu de
+  - ligne: 14
+    avant: 'de tonner : après coup, vibrations metalliques'
+    apres: de tonner. après coup, vibrations métalliques
+  - ligne: 15
+    avant: repercutées à travers l'espace – cme gémisst
+    apres: répercutées à travers l'espace. – cme 1 gémiss^{t}
+  - ligne: 16
+    avant: \ind Diné seul, off. allé à Herissart Rentré
+    apres: \ind Diné seul, off. allé à Hérissart Rentré
+    preuve: 'passe finale du 23 décembre : Un trait fin et oblique s''élève au-dessus de la tête du r, juste après l''e ; il occupe la même place que l''accent de « Hérissart » au cliché 99.'
+  - ligne: 17
+    avant: tot ds ma chambre – Rue silencieuse
+    apres: tôt ds ma chambre – Rue silencieuse
+    preuve: 'passe finale du 23 décembre : Le trait court et épais en haut à gauche du second t n''est pas dans l''alignement de la barre, qui part plus bas à droite de la hampe : deux traits, donc un accent sur l''o.'
+  - ligne: 22
+    avant: brouillard. Bruine intermittente – Routes, etat
+    apres: brouillard. Bruine intermittente – Routes, état
+    preuve: 'passe finale du 23 décembre : Un crochet épais et descendant se trouve à gauche du sommet du t, alors que la barre est un trait fin qui monte à droite : deux traits distincts.'
+  - ligne: 24
+    avant: \ind Matinée, course à St-Léger-le-Authie,
+    apres: \ind Matinée, course à St-Léger-les-Authie,

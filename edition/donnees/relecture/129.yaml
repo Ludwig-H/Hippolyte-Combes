@@ -141,3 +141,16 @@ collation_2026_12:
   avant: 'A Gezaincourt : enregt bag. : \hfill 10c'
   apres: 'A Gézaincourt : enregt bag. : \hfill 10c'
   justification: 'Confirmé sur zoom 2× natif et contrasté (zoom HD) : dans un interligne totalement vierge sous « Voiturier », un grand croissant courbe « ( » net, entièrement détaché du « G » comme du « e », coiffe le haut du « z » (3e lettre). L''ancienne interprétation (« tête du G ») est réfutée : le « G » initial est déjà complet (identique à « Gzaincourt » 051 l. 7 et « Germaine » 131 l. 5, sans jamais d''arc détaché sur la 3e lettre), et les « z » sans « é » (« Gzaincourt » 051 l. 7, « horizon » 128 l. 14, « chz » 131 l. 10) sont nus, tandis que les trois « Gézaincourt » de janvier 1917 (128 l. 20, 128 l. 24, 129 l. 7) portent tous ce même croissant d''accent aigu.'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 3
+    avant: Froid penetrant gelé très dur
+    apres: Froid pénétrant gelé très dur
+  - ligne: 4
+    avant: au ciel sombre, qq etoiles très brillantes
+    apres: au ciel sombre, qq étoiles très brillantes
+    preuve: 'passe finale du 23 décembre : Un petit crochet se soude à gauche du sommet du t, entre lui et le jambage du g de « gelé », tandis que la barre du t est détachée plus à droite.'
+  - ligne: 8
+    avant: \droite 27 kos. – 2 sacs
+    apres: \droite 27 kos – 2 sacs

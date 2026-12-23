@@ -3,44 +3,44 @@ fichier: 20251126_110753.jpg
 date: Dimanche 11 février 1917
 mois: Février 1917
 lieux: Hérissart, Toutencourt et Doullens (Somme) ; Auxi-le-Château (Pas-de-Calais)
-titre: 'Dimanche 11 : Toutencourt, Doullens, Auxi-le-Château chez M. Romert (?)'
+titre: Doullens, puis Auxi-le-Château, chez un vieux célibataire fortuné
 transcription: |
-  \sl{Dim. 11} — Tout le jour, \hfill — \sl{Février 1917} —
+  \sl{Dim. 11} — \hfill — \sl{Février 1917} —
+  \ind[2] Tout le jour,
   en course
   Matinée, à Toutencourt
-  Dejeuné à Doullens, où arret de 3 h
+  Déjeuné à Doullens, où arrêt de 3 h
   Promenade solitaire à travers campagne, autour
   de la ville, le long d'1 petit ruisseau
   Temps très doux.
-  Continué, 3^{H} s., jusqu'à Auxi-le-Chateau
-  Vu M. \inc{Romert}. Ma offert café et excellent
-  rhum (1870) et kirsch Forêt Noire. Causé de
+  Continué, 3^{H}. s., jusqu'à Auxi-le-Château.
+  Vu M. Romart. Ns a offert café et excellent
+  rhum (1850) et kirsch Forêt Noire. Causé de
   tout un peu. Vieux célib^{re}, héritier de 3
   générations, laissera fortune à des étrangers
   Au retour, soleil disparu, air de + en +
-  glacé. Commence à geler très durement
-  Nuit obscure, ciel etoilé (mais sans lune
+  glacé. Commença à geler très durement
+  Nuit obscure, ciel étoilé, mais sans lune
   Il semble pourtant qu'il fasse un peu
   moins froid.
   \blanc{2}
   \crochet{3}\sl{Doullens} : Papeterie : 2^{f}10. —
-  Cartes p^{les} : 45
+  \ind Cartes p^{les} : 75
   Chocolat : 60c. — Biscuits Petit Beurre : 50c
+lecture: |
+  + Tout le jour en course. Matinée à Toutencourt. Déjeuné à Doullens, où arrêt de 3 heures. Promenade solitaire à travers la campagne, autour de la ville, le long d'un petit ruisseau. Temps très doux.
+  Continué, à 3 heures du soir, jusqu'à Auxi-le-Château. Vu M. Romart. Nous a offert café et excellent rhum (1850) et kirsch de la Forêt-Noire. Causé de tout un peu. Vieux célibataire, héritier de trois générations, laissera sa fortune à des étrangers.
+  Au retour, soleil disparu, air de plus en plus glacé. Commença à geler très durement. Nuit obscure, ciel étoilé, mais sans lune. Il semble pourtant qu'il fasse un peu moins froid.
+  $ Doullens. Papeterie : 2,10 F. Cartes postales : 75 c. Chocolat : 60 c. Biscuits Petit Beurre : 50 c.
 apparat:
-- ligne: 9
-  lemme: \inc{Romert}
+- ligne: 10
+  lemme: Romart
   type: lecture
-  note: 'lecture incertaine ; autres lectures : Romart, Rouart'
-- ligne: 11
+  note: 'lecture probable ; autre lecture : Romert'
+- ligne: 12
   lemme: célib^{re}
   type: abreviation
   note: célibataire
-critique: La journée du dimanche 11, amorcée au bas du f.~75~v\textsuperscript{o}, est reprise ici sous une nouvelle date.
+critique: La journée du dimanche 11, commencée au bas du f.~75~v\textsuperscript{o}, continue ici sous une date répétée.
 historique: |
-  Toutencourt est le QG de la Fifth Army (voir f.~75~r\textsuperscript{o}). Doullens abrite depuis le 12~janvier 1917 le QG du XIII~Corps (LLT) ; la citadelle y est un hôpital militaire français (CWGC ; OH~\mbox{1916-II}, p.~541). Auxi-le-Château (Pas-de-Calais) est à une vingtaine de kilomètres en aval sur l'Authie ; Hippolyte Combes y était venu le 17~janvier chez M.~Renard (voir f.~62~r\textsuperscript{o}). M.~Romert n'est pas identifié. Le froid du retour appartient au grand gel commencé vers le 14~janvier, qui ne cède que le 16~février (OH~\mbox{1917-I}, p.~66, 76). Le 15~janvier, à Doullens, une plaque de chocolat avait coûté 65~c (lecture incertaine ; voir f.~61~v\textsuperscript{o}). Le Petit Beurre est le biscuit créé à Nantes en 1886 par Louis Lefèvre-Utile (Musée d'histoire de Nantes).
-sources:
-- Baker, C., The Long, Long Trail, « The British XIII Corps in France and Flanders » (longlongtrail.co.uk, consulté le 18 oct. 2026).
-- Commonwealth War Graves Commission, Doullens Communal Cemetery Extension No. 1, notice historique (cwgc.org).
-- Miles, W., Military Operations, France and Belgium, 1916, vol. II, Londres, Macmillan, 1938, p. 541.
-- Falls, C., Military Operations, France and Belgium, 1917, vol. I, Londres, Macmillan, 1940, p. 66, 76.
-- Château des ducs de Bretagne – Musée d'histoire de Nantes, « LU, a Nantes story », exposition en ligne, Google Arts & Culture (https://artsandculture.google.com/exhibit/lu-a-nantes-story/YwJSmyHH3im9Kg).
+  Auxi-le-Château, dans le Pas-de-Calais, est à une vingtaine de kilomètres au-delà de Doullens. Hippolyte y avait déjeuné le 17~janvier chez un M.~Renard, amateur d'objets d'art (voir f.~62~r\textsuperscript{o}). M.~Romart n'est pas identifié ; les deux noms se ressemblent, et c'est peut-être le même homme. La Forêt-Noire, d'où vient son kirsch, est en Allemagne.

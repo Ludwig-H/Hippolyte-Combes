@@ -3,49 +3,55 @@ fichier: 20251126_103146.jpg
 date: Mercredi 27 septembre 1916
 mois: Septembre 1916
 lieux: Toulouse (Haute-Garonne)
-titre: Arrivée à Toulouse ; déjeuner chez les Crouzet ; Marguerite à la Côte-Pavée
+titre: Arrivée à Toulouse ; déjeuner avec les Crouzet ; Marguerite à la Côte-Pavée
 transcription: |
   \sl{27 mer.} \hfill Sept^{r} \sl{1916}
-  nuit passé très rap^{t}. Dormi 1 peu
-  A 7^{H} 30 m., arrivé a Toulouse
+  \ind nuit passé très rap^{t}. Dormi 1 peu
+  A 7^{H} 30 m., arrivé à Toulouse
   Pris tram et vers 8^{H}, ds mon appartement
-  A 11^{Hm} – monté à S^{te} Marie-des-Champs Les dames
+  A 11^{H} m., monté à S^{te} Marie-des-Champs Les dames
   Calmels, pas e. arrivées, ne seront là que ce soir –
-  Dejeuné chz les Crouzet, ds la + gd intimité
-  Redescendu apres-midi en ville et fait courses
+  \ind Déjeuné avec les Crouzet, ds la + gd intimité
+  Redescendu après-midi en ville et fait courses
   diverses
   \blanc{2}
   A 5^{H}, remonté Cote-Pavée. Enfin, revu
-  Margte. Charmante de simplicité & de tendresse
+  Marg^{te}. Charmante de simplicité & de tendresse
   confiante.
   \blanc{7}
   \filet
   Trams : 10, 10, 20 c..
   Bain, aux Thermes du Languedoc : 90 c – + 15 c
   Cartes ples :
+lecture: |
+  = Mercredi 27 septembre 1916
+  Nuit passée très rapidement. Dormi un peu. À 7 h 30 du matin, arrivé à Toulouse. Pris le tram et, vers 8 heures, dans mon appartement.
+  À 11 heures du matin, monté à Sainte-Marie-des-Champs. Les dames Calmels, pas encore arrivées, ne seront là que ce soir. Déjeuné avec les Crouzet, dans la plus grande intimité.
+  Redescendu l'après-midi en ville et fait courses diverses.
+  À 5 heures, remonté à la Côte-Pavée. Enfin, revu Marguerite. Charmante de simplicité et de tendresse confiante.
+  $ Trams : 10 c, 10 c, 20 c. Bain, aux Thermes du Languedoc : 90 c + 15 c. Cartes postales : [somme non indiquée].
 apparat:
+- ligne: 2
+  lemme: nuit passé
+  type: graphie
+  note: pour « passée »
 - ligne: 2
   lemme: rap^{t}
   type: abreviation
   note: rapidement
-- ligne: 5
-  lemme: 11^{Hm}
-  type: abreviation
-  note: 11~heures du matin
 - ligne: 6
   lemme: e.
   type: abreviation
   note: encore
-- ligne: 14
-  lemme: 15 c
-  type: lecture
-  note: 'autre lecture, moins probable : 1 f'
+- ligne: 15
+  lemme: 'Cartes ples :'
+  type: compte
+  note: somme laissée en blanc
 historique: |
-  Son appartement est au 24, rue de Languedoc (lettre du 25~nov. 1918) ; les Thermes du Languedoc sont au 1~bis de la même rue (\textit{Le Télégramme}, 31~mars 1911, p.~4). Sainte-Marie-des-Champs, à la Côte-Pavée, est au terminus d'un tram parti du Capitole (Baedeker 1912, p.~298) ; la presse y signale une « villa Sainte-Marie-des-Champs » (\textit{La Dépêche}, 27~juin 1914, p.~4), où logent probablement les Crouzet. Émile Crouzet (v.~1842--1926), ancien agent de change à Millau, et sa femme, sœur du docteur Gabriel Calmels, sont l'oncle et la tante de Marguerite (PC-2020, p.~106 ; \textit{L'Express du Midi}, 23~déc. 1926, p.~5). « Les dames Calmels » sont Marguerite (voir f.~1~r\textsuperscript{o}) et sa mère, née Valentine Cartairade.
+  Hippolyte a gardé son appartement, au 24, rue de Languedoc (lettre du 25~nov. 1918) ; les Thermes du Languedoc sont dans la même rue (\textit{Le Télégramme}, 31~mars 1911, p.~4). « Les dames Calmels » sont Marguerite, sa fiancée, et la mère de celle-ci (voir f.~30~r\textsuperscript{o}). Les Crouzet sont l'oncle et la tante de Marguerite : Émile a épousé une sœur de son père (PC-2020, p.~106 ; \textit{L'Express du Midi}, 23~déc. 1926, p.~5). Ils logent probablement à la villa Sainte-Marie-des-Champs, dans le quartier de la Côte-Pavée (\textit{La Dépêche}, 27~juin 1914, p.~4).
 sources:
-- Baedeker, K., Le Sud-Ouest de la France, de la Loire à la frontière d'Espagne, Leipzig, Baedeker, 1912, p. 298.
 - Lettre d'Hippolyte Combes à sa femme, Paris, 25 novembre 1918 (archives familiales ; en annexe).
 - La Dépêche (Toulouse), 27 juin 1914, p. 4.
-- Combes, P., étude familiale (arbres généalogiques), 2020, p. 106 (archives familiales).
-- L'Express du Midi (Toulouse), 23 décembre 1926, p. 5 (faire-part de décès d'Émile Crouzet).
+- Combes, P., étude familiale illustrée, 2020-2021, p. 106 (PC-2020 ; archives familiales).
+- L'Express du Midi (Toulouse), 23 décembre 1926, p. 5 (faire-part d'Émile Crouzet).
 - Le Télégramme (Toulouse), 31 mars 1911, p. 4.

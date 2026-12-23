@@ -147,3 +147,49 @@ collation_2026_12:
   avant: Magnifique nuit etoilée —
   apres: Magnifique nuit etoilee —
   justification: Sur les zooms brut et rehaussé, le crochet en U en tête du « t » est la barre de « t » (même ductus que « nuit » à gauche et « devant » l. 16), confirmant l'absence d'accent initial ; quant à la finale « -lee », tout l'interligne au-dessus et à droite jusqu'au tiret « — » est rigoureusement vierge, sans aucune trace d'accent aigu sur le second « e » (« etoilee »).
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: \sl{Dim. 24} Levé 7^{H} \fr{1}{2} \hfill \sl{Sept 16}
+    apres: \sl{Dim. 24} Levé 7^{H} \fr{1}{2} \hfill \sl{Sept^{bre} 16}
+  - ligne: 2
+    avant: Après 8^{H}, épais brouillard. A 11^{H} seulemt,
+    apres: Après 8^{H}, épais brouillard. A 11^{H} seule^{t},
+  - ligne: 6
+    avant: haie d'aubépine Plus spacieuse et haute
+    apres: haie d'aubépine Plus spacieuse & + haute
+  - ligne: 9
+    avant: village .
+    apres: village –
+    preuve: sondage du 23 décembre, confirmé par un second lecteur
+  - ligne: 11
+    avant: Lunch pris (cap \inc{Newton} invité), me suis
+    apres: Lunch pris (cap \inc{Hewson} invité), me suis
+    preuve: H à barre médiane filant dans le e, s final du premier groupe sans barre de t ; un capitaine H. H. Hewson commande la 151st Company A.S.C.
+  - ligne: 12
+    avant: retiré sous ma tente et fait ts mes \ill \inc{bagages}
+    apres: retiré sous ma tente et fait ts mes sacs lentemt
+    preuve: 'passe finale du 23 décembre : La fin du mot plonge sous la ligne au bord du feuillet et le t final suit le m au même niveau, voire plus bas : rien n''est suscrit.'
+  - ligne: 13
+    avant: en 2 h., tout était prêt
+    apres: En 2 h., tout était prêt
+    preuve: 'passe finale du 23 décembre : Initiale haute à tête crochetée, environ deux fois plus haute que le n : E majuscule arrondi en début de ligne.'
+  - ligne: 15
+    avant: Acheux. Musique mil^{re}, jouait \inc{sur} la
+    apres: Acheux. Musique mil^{re}, jouait sur la
+  - ligne: 16
+    avant: place, à g. de l'eglise et devant entrée du
+    apres: place, à g. de l'église et devant entrée du
+    preuve: 'passe finale du 23 décembre : Petit crochet détaché du e et soudé à gauche de la tête du g, en plus de la grande apostrophe.'
+  - ligne: 17
+    avant: Château
+    apres: Château.
+    preuve: 'passe finale du 23 décembre : Point d''encre violette franc à droite du mot, près de la ligne de base, séparé du jambage du g de la ligne supérieure ; il est cependant assez éloigné du mot.'
+  - ligne: 19
+    avant: Mieux dormi ds ma hutte \trait
+    apres: Mieux dormi ds ma hutte
+  - ligne: 20
+    avant: Magnifique nuit etoilee —
+    apres: Magnifique nuit étoilee —
+    preuve: sondage du 23 décembre, confirmé par un second lecteur

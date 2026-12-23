@@ -6,52 +6,54 @@ lieux: Paris
 titre: 'Paris sous la pluie : Saint-Vincent-de-Paul, Grands Magasins du Louvre'
 transcription: |
   \sl{Jeudi 5} \hfill \sl{oct^{bre} /16}
-  Le jour \inc{parut} peu à peu
+  \ind Le jour paru peu à peu
   A 8^{H} m., gare d'Orsay \trait
   Sous pluie fine & serrée, venu à pied
-  métro Tuileries. Changé au Chatelet pr
+  métro Tuileries. Changé au Châtelet pr
   \addm{station} gare du Nord
-  Laissé paquets consigne gare du Nord
-  Descendu en flânant rue \inc{La} Fayette
-  Entré et repos \inc{egl St}-Vincent-de-Paul.
+  \ind Laissé paquets consigne gare du Nord.
+  Descendu en flânant rue La Fayette
+  Entré et repos église S^{t}-Vincent-de-Paul.
   admiré lentement peintures murales
   et rangées superposées de belles colonnes
-  de marbre marron
-  Continué promenade j-aux Mag
+  de marbre marron.
+  Continué promenade j-aux Mag.
   du Louvre. Monté au salon de
-  \inc{Correspce} – et ecrit 2 lettres \trait
+  Corresp^{ce} – et écrit 2 lettres \trait
   Pluie cesse. Soleil \add{commence} briller 1 peu
-  Trop long arret au Louvre. Pas
-  assez temps pr dejeuner restaurant
+  \ind Trop long arrêt au Louvre. Pas
+  assez temps pr déjeuner restaurant
   Dû revenir \add{par} métro à gare du Nord
+lecture: |
+  = Jeudi 5 octobre 1916
+  Le jour paru peu à peu. À 8 heures du matin, gare d'Orsay. Sous pluie fine et serrée, venu à pied au métro Tuileries. Changé au Châtelet pour station gare du Nord.
+  Laissé paquets à la consigne, gare du Nord. Descendu en flânant rue La Fayette. Entré, et repos, à l'église Saint-Vincent-de-Paul. Admiré lentement peintures murales et rangées superposées de belles colonnes de marbre marron.
+  Continué promenade jusqu'aux Magasins du Louvre. Monté au salon de correspondance et écrit deux lettres.
+  Pluie cesse. Soleil commence à briller un peu.
+  Trop long arrêt au Louvre. Pas assez de temps pour déjeuner au restaurant. Dû revenir par métro à la gare du Nord.
 apparat:
-- ligne: 2
-  lemme: \inc{parut}
-  type: lecture
-  note: 'lecture incertaine ; autres lectures : paru, paraît'
-- ligne: 8
-  lemme: \inc{La}
-  type: lecture
-  note: 'lecture incertaine ; autre lecture : de'
 - ligne: 9
-  lemme: \inc{egl St}
-  type: abreviation
-  note: église Saint ; lecture incertaine
+  lemme: église S^{t}
+  type: autre
+  note: mots noircis par l'encre, non rayés
+- ligne: 12
+  lemme: marron.
+  type: autre
+  note: mot noirci par l'encre, non rayé
 - ligne: 13
-  lemme: Mag
+  lemme: Mag.
   type: abreviation
-  note: Magasins (Grands Magasins du Louvre)
+  note: Magasins
 - ligne: 15
-  lemme: \inc{Correspce}
+  lemme: Corresp^{ce}
   type: abreviation
-  note: 'Correspondance (salon de correspondance du magasin) ; lecture incertaine ; autre lecture : Corresp'
+  note: Correspondance
 - ligne: 16
   lemme: commence
   type: ajout
   note: ajouté sous la ligne ; un r final a été ajouté après « brille »
 historique: |
-  Le train de nuit arrive à la gare d'Orsay, terminus de la Compagnie d'Orléans. Pour gagner la gare du Nord, Hippolyte Combes refait en sens inverse le trajet de l'aller (voir f.~26~v\textsuperscript{o}) : ligne 1 des Tuileries au Châtelet, puis ligne 4, ouverte en 1908 (RATP). L'église Saint-Vincent-de-Paul (X\textsuperscript{e} arr.) a été bâtie par Lepère et Hittorff de 1824 à 1844 ; ses deux étages de colonnes encadrent la frise peinte de la nef, œuvre d'Hippolyte Flandrin (1850--1854) (Mérimée PA00086489 ; Baedeker 1913). Les Grands Magasins du Louvre font face au palais, rue de Rivoli (Baedeker 1913, p.~51) ; ils offraient à leurs clients un salon de correspondance.
+  Hippolyte passe d'une gare à l'autre : il arrive de Toulouse à la gare d'Orsay et repart vers la Somme par la gare du Nord. C'est, en sens inverse, le trajet de l'aller (voir f.~26~v\textsuperscript{o}). Dans l'église Saint-Vincent-de-Paul, bâtie de 1824 à 1844, deux étages de colonnes encadrent la frise peinte par Hippolyte Flandrin (base Mérimée). Les Grands Magasins du Louvre, rue de Rivoli, font face au palais (Baedeker 1913, p.~51) ; leurs clients y trouvaient un salon pour écrire leur courrier.
 sources:
-- Baedeker, K., Paris and Environs, with Routes from London to Paris, 18e éd., Leipzig, K. Baedeker, 1913, p. 28-30, 51-52.
-- Ministère de la Culture, base Mérimée, notice PA00086489 (église Saint-Vincent-de-Paul, Paris Xe), consultée via monumentum.fr.
-- RATP, « Histoire de la ligne 4 », ratp.fr/decouvrir/patrimoine/histoire-metro-ligne-4, consulté le 18 oct. 2026.
+- Baedeker, K., Paris and Environs, 18e éd., Leipzig, Baedeker, 1913, p. 51.
+- Ministère de la Culture, base Mérimée, notice PA00086489 (église Saint-Vincent-de-Paul, Paris Xe).

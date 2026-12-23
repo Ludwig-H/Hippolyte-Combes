@@ -203,3 +203,37 @@ collation_2026_12:
   avant: environs du village \trait
   apres: environs du village —
   justification: Sur le zoom pleine largeur et le zoom brut (cl. 159 l. 23), le trait horizontal appuyé après « village » s'étend seulement de x ≈ 0,39 à x ≈ 0,45 (~6 % de la largeur), s'arrêtant avant le milieu de la page et laissant toute la moitié droite vide. Sa longueur est identique aux tirets longs « — » des l. 17 (« \sl{26 L} — ») et l. 19 (« 6^{H} \inc{s} — »), et ne correspond pas à un trait de remplissage tiré jusqu'au bout de la ligne (\trait, BALISAGE.md § 2).
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 8
+    avant: 100ne d'habitants. Silence & solitude funebre
+    apres: 100ine d'habitants. Silence & solitude funèbre
+  - ligne: 9
+    avant: \ind enfin, durant qq heure, soleil brille ciel
+    apres: \ind Enfin, durant qq heures, soleil brille ciel
+  - ligne: 10
+    avant: bleu. 1^{ère} \inc{sensations} de printemps proche
+    apres: bleu. – 1^{ère} sensations de printemps proche
+  - ligne: 15
+    avant: \ind Village où ns sommes exilé, absolt
+    apres: \ind Village où ns sommes exilés, absolt
+  - ligne: 17
+    avant: \sl{26 L} — Jour entier de liberté. Cap. W^{–}, seul
+    apres: \sl{26 L} — Jour entier de liberté. Cap. W^{m}, seul
+  - ligne: 19
+    avant: ne rentré qu'à 6^{H} \inc{s} —
+    apres: ne rentré qu'à 6^{H} s
+  - ligne: 20
+    avant: Temps beau, soleil très agreable \fr{1}{2} journée.
+    apres: Temps beau, soleil très agréable \fr{1}{2} journée.
+    preuve: 'passe finale du 23 décembre : Un trait fin et courbe, à extrémité libre, coupe à gauche la tête du a après le e : accent glissé et soudé au a.'
+  - ligne: 21
+    avant: Ecrit bp et lu English novel
+    apres: Ecrit bp et lu English novels
+  - ligne: 22
+    avant: après tea, promenade autour & \inc{ds} les
+    apres: après tea, promenade autour & ds les
+  - ligne: 24
+    avant: \ind De nouveau, après diner. Nuit étoilée, et
+    apres: \ind De même, après diner. Nuit étoilée, et

@@ -248,3 +248,38 @@ collation_2026_12:
   avant: Soir, température s'est radoucie consid^{t}
   apres: Soir, température s'est radoucie considt
   justification: 'Zooms HD brut et contrasté [0.74, 0.84, 1.00, 0.98] + comparaison avec « abond^{t} » (124 l. 12, [0.40, 0.41, 0.78, 0.51]) : le t final est accolé au d au même niveau vertical (sommet égal à la haste du d, barre à hauteur du corps de c-o-n-s-i-d, pied presque sur la ligne de base légèrement montante en fin de ligne), sans aucune surélévation de suscription comparable à « abond^{t} ». Retour justifié sur collation_2026_11.'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: 16 Mardi \hfill — \sl{Janvier 1917}
+    apres: 16 \sl{Mardi} \hfill — \sl{Janvier 1917}
+  - ligne: 3
+    avant: Durant journée, ciel nuageux. Temps froid, mais \inc{sec}
+    apres: Durant journée, ciel nuagex. Temps froid, mais sec –
+  - ligne: 4
+    avant: après-midi, course en auto (Sunbeam) à
+    apres: Après-midi, courses en auto (Sunbeam) à
+  - ligne: 8
+    avant: Herissart à Toutencourt. Coteaux et champs
+    apres: Hérissart à Toutencourt. Coteaux et champs
+    preuve: 'passe finale du 23 décembre : Un trait courbe descend de bien au-dessus de la ligne et se soude à la tête du r, à droite de l''e ; il est distinct du point de l''i, visible plus loin.'
+  - ligne: 9
+    avant: 'encore couverts neige : gdes & mornes étendues'
+    apres: 'encore – couverts neige : gdes & mornes étendues'
+    preuve: 'passe finale du 23 décembre : Un petit tiret pâle, de la même encre brune que « encore », est isolé au milieu du blanc entre les deux mots.'
+  - ligne: 11
+    avant: '\ind[2] — C^{tes} ples : 35 c.'
+    apres: '\ind[2] – C^{tes} p^{les} : 35 c.'
+  - ligne: 15
+    avant: Auxi-le-Château, chz M. Renard. Jusq'à Doullens
+    apres: Auxi-le-Château, chz Mr. Renard. Jsqà Doullens,
+  - ligne: 18
+    avant: M. Renard ns a invités à déjeuner.
+    apres: Mr Renard ns a invités à déjeuner.
+  - ligne: 20
+    avant: notam et surtout \inc{un} coffret en paille
+    apres: notament 1 chef d'œuvre de coffret en paille
+  - ligne: 22
+    avant: Matinée entière, neige fine \sl{tourmente} \ill
+    apres: Matinée entière, \sl{neige fine} \add{2} \sl{tourmente} \add{1} de

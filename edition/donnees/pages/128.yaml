@@ -5,79 +5,55 @@ mois: Janvier 1917
 lieux: Acheux-en-Amiénois, Varennes et Gézaincourt (Somme)
 titre: Départ en permission par Acheux-Varennes ; six heures d'attente à Gézaincourt
 transcription: |
-  \sl{26 Vendredi} – \hfill \sl{Janvier /17}
-  \ind Levé 8^{H}\inc{30} m
-  nuit extt froide, gelé très fort. \fr{1}{2} jour, soleil
-  brillé et très vif eclat
+  \sl{26 Vendredi} – \hfill \sl{Janvier /17} –
+  \ind Levé 8^{H}10 m
+  nuit extt froide. gelé très fort. \fr{1}{2} jour, soleil
+  brillé et très vif éclat
   Matinée, achevé ranger mes affaires.
-  A midi, fait prendre à gare 2 sacs par voiture
-  qui \inc{fait} service poste \trait
-  \ind après dejeun, venu à pied station, vers 2^{H}
-  Attendu patiemment départ train – installé 2e cl. \add{compartiment}
-  Soleil brûlant s/ les vitres, du coté de Varennes
+  A midi, fait prendre à gare 2 sacs par \inc{voiturier}
+  qui \sur{f}{a}ssure service postal
+  \ind après déjeuner, venu à pied station, vers 2^{H}.
+  Attendu patiemment départ train – installé 2^{e} cl. \add{compartiment}
+  Soleil brûlant s/ les vitres, du côté de Varennes
   \ind Champs tt couverts couche neige durcie
-  dont les particules, cme des grains de diam
-  etincellent sous les rayons solaires
+  dont les particules, cme des grains de sucre,
+  étincellent sous les rayons solaires
   \ind A la ligne de l'horizon, légère buée
   blanchâtre, confondant terre & ciel.
-  \ind 1 interp^{te}, monté compart^{t}. Entré en
-  Conver^{\inc{it}}. Echangé nos impressions & jugements
+  \ind 1 interpr^{te}, monté compart^{t}. Entrés en
+  convers^{on}. Echangé nos impressions & jugements
   \ind sur les English.
   \ind Enfin, train démarré après 3^{H} s –
-  A Gézaincourt, a 4^{H}30
-  Là, dû attendre correspce, ds salle surchauff
-  au \fr{1}{2} de voy^{rs}, soldats permiss^{re} ou paysans, \inc{foule}
-  très bruyante. Train de Doullens, 3^{H} de
-  retard. Quitté Gézaincourt, à 10^{H}30. s.
+  A Gézaincourt, à 4^{H}30
+  Là, dû attendre corresp^{ce}, ds salle surchauffée,
+  au \fr{1}{2} de voy^{rs}, soldats permiss^{res} ou paysans,
+  très bruyants. Train de Doullens, 3^{H} de
+  retard. Quitté Gézaincourt, à 10^{H}30. s –
+lecture: |
+  = Vendredi 26 janvier 1917
+  Levé à 8 h 10 du matin. Nuit extrêmement froide, gelé très fort. Au milieu du jour, soleil a brillé, et d'un très vif éclat.
+  Matinée, achevé de ranger mes affaires. À midi, fait prendre [et porter] à la gare 2 sacs par le voiturier qui assure le service postal.
+  Après déjeuner, venu à pied à la station, vers 2 heures. Attendu patiemment le départ du train, installé dans un compartiment de 2e classe. Soleil brûlant sur les vitres, du côté de Varennes.
+  Champs tout couverts d'une couche de neige durcie dont les particules, comme des grains de sucre, étincellent sous les rayons solaires. À la ligne de l'horizon, légère buée blanchâtre, confondant terre et ciel.
+  Un interprète, monté dans le compartiment. Entrés en conversation. Échangé nos impressions et jugements sur les Anglais.
+  Enfin, train démarré après 3 heures du soir. À Gézaincourt, à 4 h 30. Là, dû attendre la correspondance, dans une salle surchauffée, au milieu de voyageurs, soldats permissionnaires ou paysans, très bruyants. Train de Doullens, 3 heures de retard. Quitté Gézaincourt à 10 h 30 du soir.
 apparat:
-- ligne: 1
-  lemme: /17
+- ligne: 3
+  lemme: extt
   type: abreviation
-  note: '1917'
-- ligne: 2
-  lemme: 8^{H}\inc{30}
+  note: extrêmement
+- ligne: 3
+  lemme: \fr{1}{2} jour
+  type: abreviation
+  note: milieu du jour
+- ligne: 6
+  lemme: \inc{voiturier}
   type: lecture
-  note: 'lecture incertaine ; autre lecture : 8~h 10'
+  note: 'fin du mot serrée contre le bord ; autre lecture : voiturin (même sens)'
 - ligne: 7
-  lemme: \inc{fait}
-  type: lecture
-  note: 'lecture incertaine ; autres lectures : faisait, fait le'
-- ligne: 8
-  lemme: dejeun
-  type: abreviation
-  note: déjeuner
-- ligne: 9
-  lemme: cl.
-  type: abreviation
-  note: classe
-- ligne: 12
-  lemme: diam
-  type: abreviation
-  note: diamant
-- ligne: 16
-  lemme: 1 interp^{te}
-  type: abreviation
-  note: un interprète
-- ligne: 16
-  lemme: compart^{t}
-  type: abreviation
-  note: compartiment
-- ligne: 17
-  lemme: Conver^{\inc{it}}.
-  type: lecture
-  note: conversation ; finale incertaine (it ?)
-- ligne: 18
-  lemme: English
-  type: emprunt
-  note: les Anglais
-- ligne: 21
-  lemme: correspce
-  type: abreviation
-  note: correspondance
-- ligne: 21
-  lemme: surchauff
-  type: abreviation
-  note: surchauffée
+  lemme: \sur{f}{a}ssure
+  type: surcharge
+  note: « a » écrit sur un « f », sans doute le début de « fait »
 - ligne: 22
   lemme: au \fr{1}{2} de
   type: abreviation
@@ -87,16 +63,10 @@ apparat:
   type: abreviation
   note: voyageurs
 - ligne: 22
-  lemme: permiss^{re}
+  lemme: permiss^{res}
   type: abreviation
   note: permissionnaires
-- ligne: 22
-  lemme: \inc{foule}
-  type: lecture
-  note: lecture incertaine, retenue d'après le sens
 historique: |
-  Le voyage suit l'itinéraire de la permission de septembre (voir f.~25~v\textsuperscript{o}). La gare d'Acheux-Varennes est sur la voie métrique d'Albert à Doullens, qui rejoint à Gézaincourt la ligne du Nord d'Amiens à Frévent (Wikipédia, « Chemins de fer départementaux de la Somme » ; OH~\mbox{1916-I}, p.~273). Varennes et Gézaincourt abritent alors des hôpitaux d'évacuation de la Fifth Army, trois et deux en novembre 1916 (OH~\mbox{1916-II}, p.~541). Le « train de Doullens » va à Amiens (arrivée vers 2~h, f.~64~v\textsuperscript{o}). L'interprète du compartiment est peut-être l'un des deux qui accompagnent Hippolyte Combes à Amiens (f.~65~r\textsuperscript{o}).
+  Hippolyte part en permission pour Toulouse, par le même chemin qu'en septembre (voir f.~25~v\textsuperscript{o}). La gare d'Acheux-Varennes est sur la petite ligne à voie étroite d'Albert à Doullens ; à Gézaincourt, près de Doullens, on change pour la grande ligne d'Amiens (Wikipédia, « Chemins de fer départementaux de la Somme »). En septembre, il n'y avait attendu qu'une demi-heure (voir f.~26~r\textsuperscript{o}). L'interprète du compartiment est peut-être l'un des deux qui sont avec lui à Amiens, dans la nuit (voir f.~65~r\textsuperscript{o}).
 sources:
-- Wikipédia, « Chemins de fer départementaux de la Somme », § « Ligne d'Albert à Doullens », consulté le 17 oct. 2026.
-- Edmonds, J. E., Military Operations, France and Belgium, 1916, vol. I, Londres, Macmillan, 1932, p. 273.
-- Miles, W., Military Operations, France and Belgium, 1916, vol. II, Londres, Macmillan, 1938, p. 541.
+- Wikipédia, « Chemins de fer départementaux de la Somme », § « Ligne d'Albert à Doullens ».

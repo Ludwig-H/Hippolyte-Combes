@@ -8,11 +8,11 @@ transcription: |
   \sl{23 Ven.} \hfill — \sl{Mars 1917} —
   nuit gelé très fort.
   Vitres fenêtre, couvertes de glace
-  Sol durci.    Froid très vif
+  Sol durci.    Froid, très vif
   très beau ciel bleu, tout ensoleillé. Chants d'oiseaux
   notre auto, aux workshops. Matin & soir,
   liberté complète
-  Lu et ecrit, office & chamb
+  Lu et écrit, office & chambre
   Fait démarches pour qu'on me laisse au billet (220.
   Ds la journée, et afternoon, promené
   un peu campagne
@@ -22,24 +22,38 @@ transcription: |
   Tout le jour, soleil brillé, très vif. Ciel d'un
   bleu profond. Vent soufflé avec violence \trait
   \ind après-midi, venus à pied à Rubempré
-  et j chemin Puchevillers
+  et \fr{1}{2} chemin Puchevillers
   Fin de journée magnifique. Superbe sunset.
   \blanc{1}
-  \sl{25 D.} matin & soir, Temps nuageux \trait
+  \sl{25 D.}
+  \ind[2] matin & soir, Temps nuageux
   Ds la journée, soleil ardent, ciel bleu – .
-  Course à pied à Rubempré, tt l'après-midi.
-  Pas pris pardessus. Promenade fort agreable
+  Course à pied à Rubempré, l'après-midi.
+  Pas pris pardessus. Promenade fort agréable
+lecture: |
+  = Vendredi 23 mars 1917
+  Nuit : gelé très fort. Vitres de la fenêtre couvertes de glace. Sol durci. Froid très vif. Très beau ciel bleu, tout ensoleillé. Chants d'oiseaux.
+  Notre auto aux ateliers. Matin et soir, liberté complète. Lu et écrit, au bureau et dans ma chambre.
+  Fait démarches pour qu'on me laisse au billet 220.
+  Dans la journée, et l'après-midi, promené un peu dans la campagne. Nuit très étoilée, mais froide.
+  = Samedi 24 mars 1917
+  Nuit froide. Gelé assez fortement. Sol durci. Tout le jour, soleil brillé, très vif. Ciel d'un bleu profond. Vent soufflé avec violence.
+  Après-midi, venus à pied à Rubempré et à mi-chemin de Puchevillers. Fin de journée magnifique. Superbe coucher de soleil.
+  = Dimanche 25 mars 1917
+  Matin et soir, temps nuageux. Dans la journée, soleil ardent, ciel bleu.
+  Course à pied à Rubempré, l'après-midi. Pas pris de pardessus. Promenade fort agréable.
 apparat:
+- ligne: 6
+  lemme: workshops
+  type: emprunt
+  note: 'ateliers : la voiture est en réparation'
 - ligne: 10
   lemme: afternoon
   type: emprunt
   note: après-midi
-- ligne: 17
-  lemme: j
-  type: abreviation
-  note: jusqu'au
+- ligne: 18
+  lemme: sunset
+  type: emprunt
+  note: coucher de soleil
 historique: |
-  Le « billet (220 » est la chambre qu'Hippolyte Combes occupe depuis le 11~mars, après le départ de l'interprète Valet (voir f.~83~r\textsuperscript{o}) ; le 19, il a dû en céder un lit (voir f.~85~r\textsuperscript{o}). Les logements chez l'habitant sont répartis par le \textit{Town Major} (Fernand-Laurent 1917, p.~227), qui peut reprendre un billet, comme à Acheux en novembre (voir f.~47~r\textsuperscript{o}). Ces gelées tardives prolongent un hiver très dur pour les chevaux, dont la ration d'avoine était tombée à 6~livres (OH~\mbox{1917-I}, p.~65--66). Dans la nuit du 24 au 25, l'heure d'été entre en vigueur dans les armées britanniques (OH~\mbox{1917-I}, p.~147, n.~1) ; le carnet n'en dit rien.
-sources:
-- Falls, C., Military Operations, France and Belgium, 1917, vol. I, The German Retreat to the Hindenburg Line and the Battles of Arras, Londres, Macmillan, 1940, p. 65-66, 147, n. 1.
-- Fernand-Laurent, Chez nos alliés britanniques (With our British Allies in the Field). Notes et souvenirs d'un interprète, Paris, Boivin, 1917, p. 227.
+  Le billet~220 est la chambre qu'Hippolyte occupe à Hérissart depuis le 11~mars (voir f.~83~r\textsuperscript{o}) ; c'est sans doute là qu'il a dû, le 19, laisser un lit à un officier de passage (voir f.~85~r\textsuperscript{o}). Le \textit{Town Major}, qui répartit les logements, peut les reprendre : à Acheux, en novembre, Hippolyte avait été délogé ainsi (voir f.~47~r\textsuperscript{o}). Privé d'auto, il va à pied à Rubempré, comme le 8~février (voir f.~74~v\textsuperscript{o}).

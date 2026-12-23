@@ -205,3 +205,40 @@ collation_2026_12:
   avant: \inc{Tt a fait bien} reçu — qq froid
   apres: \inc{Tt a fait bien} reçu — qq froid,
   justification: 'Zoom natif ×3 et contrasté : immédiatement à droite du « d » final de « froid », une virgule verticale appuyée et courbée est nettement tracée, parfaitement détachée par du papier blanc de « corps » (l. 16 au-dessus) comme du « d » de « divers » (l. 18 au-dessous, dont la hampe inclinée est distincte à droite) et du point du « i » de « divers ».'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: \sl{Dim. 5} \hfill \sl{Nov^{b} /16}
+    apres: \sl{Dim. 5} \hfill \sl{Nov^{bre} /16}
+  - ligne: 4
+    avant: \ind Delogé de mon billet (59) par le
+    apres: \ind Délogé de mon billet (59) par le
+  - ligne: 6
+    avant: trouvé bientot 1 autre chambre — et
+    apres: trouvé bientôt 1 autre chambre — et
+    preuve: 'passe finale du 23 décembre : Un petit crochet se dresse au-dessus de la barre du t, entre l''o et la haste, distinct de cette barre et du point de l''i.'
+  - ligne: 10
+    avant: \ind[2] après-midi, liberté entiere.
+    apres: \ind[2] après-midi, liberté entière.
+    preuve: 'passe finale du 23 décembre, cas faible revu : Un seul trait, long et plat, posé au-dessus de è-r et détaché du t ; il pourrait être la barre du t, mais il occupe la même place dans « entière » des clichés 158 et 180, et le t d'
+  - ligne: 12
+    avant: connaissance \inc{av} propre, très sympathique
+    apres: connaissance avec prop^{res}, très sympathiques
+  - ligne: 13
+    avant: \ind A 6^{H} soir, l'interprète de la V^{th}
+    apres: \ind A 6^{H} soir, 1 interprète de la V^{th}
+  - ligne: 14
+    avant: 'Army troops, \inc{venu} me chercher : cap'
+    apres: 'Army troops, venu me chercher : cap.'
+  - ligne: 15
+    avant: Huguet, du \add{\ill} corps, désire me voir.
+    apres: Huguet, du \hfill ^{ème} corps, désiré me voir.
+    preuve: 'passe finale du 23 décembre : Un crochet est soudé au sommet du s (premier é) ; après le point de l''i, un second signe oblique détaché suit l''e final (second é).'
+  - ligne: 16
+    avant: Venu aussitot bureau mission du corps
+    apres: Venu aussitôt bureau mission du corps
+    preuve: 'passe finale du 23 décembre : Un empâtement en crochet coiffe l''o à l''attaque de la barre du t et s''y soude ; le signe à gauche du premier t est le point de l''i.'
+  - ligne: 17
+    avant: \inc{Tt a fait bien} reçu — qq froid,
+    apres: Enfin cap. \hfill reçu – g^{d} blond,

@@ -3,16 +3,17 @@ fichier: 20251126_104728.jpg
 date: Mercredi 8 – jeudi 9 novembre 1916
 mois: Novembre 1916
 lieux: Acheux-en-Amiénois, Forceville, Albert, Varennes, Warloy-Baillon, Senlis-le-Sec et Léalvillers (Somme)
-titre: Forceville, Albert, Varennes en auto ; thé à la 152\textsuperscript{nd} Company ; Albert bombardé
+titre: Courses en auto ; thé à son ancienne compagnie ; Albert bombardé
 transcription: |
-  \sl{8 me} matin course en \hfill \sl{Nov^{bre} 1916}
-  auto à Forceville – avec major \inc{Hughs} & Curtis
+  \ind \sl{8 me} \hfill \sl{Novbre 1916}
+  \ind[2] matin course en
+  auto à Forceville – avec major Hughes & Curtis
   \ind Après lunch, venu en auto à Albert – en
   passant par Varennes – Warloy – Senlis.
   Soleil, brillé 1 peu. Délicieuse promenade
-  \ind Venu bureau mission fr^{se} et demander
+  \ind Venu bureau mission fr^{se} et demandé
   renseignements
-  Retourné s/ 1 lorry \trait
+  Retour s/ 1 lorry
   \blanc{2}
   \sl{9 J.} matin & soir, temps couvert
   \ind \fr{1}{2} jour, enfin, soleil brillé – durant
@@ -24,27 +25,39 @@ transcription: |
   affreust boueuses
   \ind Resté pour le thé au mess-hut
   de la 152 Coy, s/ plateau au sol
-  transforme en marécage — Alors, ciel
-  eclairci, qq étoiles, pleine lune magnifique
-  \ind Bombardement commence sur Albert \trait
+  transformé en marécage — Alors, ciel
+  éclairci, qq étoiles, pleine lune magnifique
+  \ind Bombardement commencé sur Albert \trait
+lecture: |
+  = Mercredi 8 novembre 1916
+  Matin, course en auto à Forceville, avec le major Hughes et Curtis.
+  Après le déjeuner, venu en auto à Albert, en passant par Varennes, Warloy, Senlis. Soleil brillé un peu. Délicieuse promenade.
+  Venu au bureau de la Mission française et demandé des renseignements.
+  Retour sur un lorry.
+  = Jeudi 9 novembre 1916
+  Matin et soir, temps couvert.
+  À la mi-journée, enfin, soleil brillé durant quelques heures.
+  Après-midi, course en auto à Varennes, par Léalvillers, et dû revenir par Acheux. Puis continué jusqu'à Albert.
+  Campagne ensoleillée, mais routes affreusement boueuses.
+  Resté pour le thé à la baraque du mess de la 152e compagnie, sur un plateau au sol transformé en marécage. Alors, ciel éclairci, quelques étoiles, pleine lune magnifique.
+  Bombardement commencé sur Albert.
 apparat:
-- ligne: 2
+- ligne: 3
   lemme: major
   type: emprunt
   note: 'grade britannique : commandant'
-- ligne: 2
-  lemme: \inc{Hughs}
-  type: lecture
-  note: 'lecture incertaine ; pour Hughes ; autre lecture : Hugha'
-- ligne: 16
+- ligne: 11
+  lemme: \fr{1}{2} jour
+  type: abreviation
+  note: au milieu du jour
+- ligne: 17
   lemme: affreust
   type: abreviation
   note: affreusement
+- ligne: 18
+  lemme: mess-hut
+  type: emprunt
+  note: baraque du mess
 historique: |
-  Forceville, à 2~km à l'est d'Acheux, abrite alors des brigades de la 51\textsuperscript{st} (Highland) Division, dont la 152\textsuperscript{nd} partira le 12 au soir pour l'assaut de Beaumont-Hamel (OH~\mbox{1916-II}, p.~480--491). La route d'Albert traverse Varennes, où sont installées depuis octobre les 4\textsuperscript{th} et 11\textsuperscript{th} Casualty Clearing Stations (LLT), et Senlis-le-Sec, QG du II~Corps (LLT). La Mission d'Albert paiera encore Hippolyte Combes le 18 (f.~50~r\textsuperscript{o}). La 152\textsuperscript{nd} Company cantonne toujours sur le plateau d'Albert ; la 18\textsuperscript{th} Division tient le secteur de Regina Trench (Nichols 1922, p.~133--136). La pleine lune tombe le 9 (Espenak). Albert est bombardé, comme les 24 et 31~octobre (voir f.~43~r\textsuperscript{o} et f.~44~v\textsuperscript{o}), alors que le guide Michelin le dit hors de portée dès octobre 1916 (Michelin 1919, p.~31--35).
-sources:
-- Miles, W., Military Operations, France and Belgium, 1916, vol. II, Londres, Macmillan, 1938, p. 480-491.
-- Baker, C., The Long, Long Trail, « Locations of British Casualty Clearing Stations » (copie Wayback Machine du 13 janvier 2018) et « The British II Corps in France and Flanders » (copie Wayback Machine du 6 novembre 2024).
-- Nichols, G. H. F., The 18th Division in the Great War, Édimbourg et Londres, Blackwood, 1922, p. 133-136.
-- 'Espenak, F., Six Millennium Catalog of Phases of the Moon, table « Phases of the Moon : 1901 to 2000 » (astropixels.com).'
-- Michelin, The Somme, vol. I, The First Battle of the Somme (1916-1917), Clermont-Ferrand, Michelin, 1919, p. 31-35.
+  Le major Hughes, du bureau du train de la division, avait « tempêté » le 2~novembre, au départ d'Hippolyte (voir f.~45~v\textsuperscript{o}). Forceville est à 2~km à l'est d'Acheux. La « 152 Coy » est l'ancienne compagnie d'Hippolyte, restée sur le plateau d'Albert ; il y est déjà retourné le 3 et le 4 (voir ff.~46~r\textsuperscript{o} et 46~v\textsuperscript{o}). Albert avait déjà reçu des obus les 24 et 31~octobre (voir ff.~43~r\textsuperscript{o} et 44~v\textsuperscript{o}).
+sources: []

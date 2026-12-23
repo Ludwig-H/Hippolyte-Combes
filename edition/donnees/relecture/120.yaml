@@ -216,3 +216,40 @@ collation_2026_12:
   avant: clair de lune (entière) et
   apres: clair de lune (entiêre) et
   justification: 'Confirmé sur zoom natif 2× et contrasté (0.58–0.92, 0.09–0.22) : un grand accent circonflexe symétrique à deux pans très appuyé (« ^ », montée gauche franche, sommet net, descente droite avec queue) surmonte « ê-r » dans « (entiêre) », entièrement dégagé des lignes 4 et 6, même graphie à circonflexe que « complête » au cl. 119 l. 12.'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 4
+    avant: eclairci et tout ensoleillé –
+    apres: éclairci et tout ensoleillé –
+    preuve: 'passe finale du 23 décembre : Accent isolé, bien encré, au-dessus du c et à gauche de la boucle du l.'
+  - ligne: 5
+    avant: Nuit, merv^{x} clair de lune (entiêre) et
+    apres: Nuit, merv^{x} clair de lune (entière) et
+    preuve: 'passe finale du 23 décembre, cas faible revu : Le signe a une attaque montante puis un long trait descendant vers la droite : accent grave à crochet d''attaque habituel, bien que sa forme approche ici du circonflexe.'
+  - ligne: 7
+    avant: \ind Resté ds chambre, matin & surtout après-
+    apres: \ind Resté lgs chambre, matin & surtout après-
+  - ligne: 9
+    avant: rue, très animé
+    apres: rue, très animé –
+  - ligne: 11
+    avant: Y.M.C.A. Hut. 2^{e} partie progro—, n^{os} excellents
+    apres: Y.M.C.A. Hut. 2^{e} partie programme, n^{os} excellents
+  - ligne: 13
+    avant: '\crochet{2}— Hair cut : \inc{15}c'
+    apres: '\crochet{2}— Hair cut : 15c'
+  - ligne: 17
+    avant: 'Beauquesne : dejeuné av L^{t} Walsh, L^{t} Morris'
+    apres: 'Beauquesne : déjeuné avec L^{t} Walsh, L^{t} \inc{Molloy}'
+    preuve: 'passe finale du 23 décembre : Crochet courbe soudé à gauche du sommet du j, en plus du point du j et de l''accent final isolé.'
+  - ligne: 20
+    avant: Mme \inc{Copin}
+    apres: Mme Copin.
+    preuve: 'passe finale du 23 décembre : Petite marque d''encre sombre isolée à droite du n, vers le bas de la ligne, plus dense que les fibres voisines.'
+  - ligne: 22
+    avant: de lune. Routes boueuses co—e ruisselantes
+    apres: de lune. Routes boueuses comme ruisselantes
+  - ligne: 24
+    avant: '\equerre{1}Bureau Mission F^{r} XIIIe Corps \inc{Achx} : 78^{f} 75'
+    apres: '\equerre{1} Bureau Mission F^{se} XIIIe Corps Achx : 78^{f}75'

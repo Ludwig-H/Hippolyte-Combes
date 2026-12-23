@@ -185,3 +185,33 @@ collation_2026_12:
   avant: tt jeune off^{r}, charmant.
   apres: tt jeune off^{r}, charmant . – .
   justification: 'Zoom natif et contrasté serré (0.28-0.75, 0.52-0.65 et 0.35-0.72, 0.545-0.62) : trois signes d''encre violette parfaitement alignés, équidistants et indubitables suivent « charmant » sur la ligne de base dans un blanc vierge au-dessus de « Toutencourt vers » (sans aucun « i ») : un point rond, un tiret court horizontal, puis un second point rond (« . – . », notation attestée sous cette forme espacée aux cl. 043, 106, 109, 118, 174).'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 3
+    avant: Bientot terminé ts mes paquets.
+    apres: Bientôt terminé ts mes paquets.
+  - ligne: 4
+    avant: Temps ext^{t} doux. Soleil pâle tiédit \inc{l'air}.
+    apres: Temps ext^{t} doux. Soleil pâle tiédit l'air.
+  - ligne: 5
+    avant: Maintenant, \inc{quitterai} sans regrets ce petit
+    apres: Maintenant, quitterai sans regrets ce petit
+  - ligne: 7
+    avant: Après breakfast, 9^{H} m. , parti \inc{en}. auto pour
+    apres: Après breakfast, 9^{H} m., parti a. auto pour
+  - ligne: 9
+    avant: sacs au mess des interprètes, no , rue
+    apres: sacs au mess des interprètes, no \hfill , rue
+    preuve: disposition vue sur la photographie (blanc, crochet ou équerre)
+  - ligne: 11
+    avant: no , rue \trait
+    apres: no \hfill , rue \trait
+    preuve: disposition vue sur la photographie (blanc, crochet ou équerre)
+  - ligne: 20
+    avant: suis installé definitivement, après départ
+    apres: suis installé définitivement, après départ
+    preuve: 'passe finale du 23 décembre : Un crochet épais est soudé à gauche de la hampe du f, vers le haut, bien au-dessus de la ligne d''écriture et distinct du point du i : même accent glissé que dans « défilé ».'
+  - ligne: 24
+    avant: chambre Y suis rentré aussitot après dinner.
+    apres: chambre. Y suis rentré aussitôt après dinner.

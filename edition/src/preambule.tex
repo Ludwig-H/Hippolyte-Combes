@@ -37,9 +37,14 @@
 \frenchsetup{StandardItemLabels=true}
 \babelhyphenation{Hippolyte d'Hippolyte d’Hippolyte} % jamais coupé, même après l'élision
 \usepackage{microtype}
-\usepackage{needspace}
+% Réserve de place : change de page seulement si la place manque. (Le paquet needspace pose une pénalité négative qui, avec
+% \raggedbottom, fait couper la page à cet endroit même quand elle est à moitié vide.)
+\newcommand{\needspace}[1]{\par\penalty0\relax
+  \ifdim\pagegoal=\maxdimen\else\ifdim\dimexpr\pagegoal-\pagetotal\relax<\dimexpr#1\relax\newpage\fi\fi}
 \usepackage{placeins}
+\usepackage[strict]{changepage}
 \usepackage{graphicx}
+\usepackage{adjustbox}
 \usepackage[table]{xcolor}
 \usepackage{tikz}
 \usetikzlibrary{decorations.pathreplacing,calc,positioning,arrows.meta}
@@ -216,7 +221,7 @@
 % Rangées de la colonne de transcription. Hauteur d'une ligne de texte = \LJpitch (contenu « écrasé »
 % pour que la géométrie reste exacte : la position verticale de chaque ligne est connue du générateur).
 % #1 numéro (vide si non imprimé) ; #2 retrait (em) ; #3 alignement g/c/d ; #4 signes (TikZ) ; #5 texte
-\newcommand{\LJnum}[1]{\llap{\LJchiffres\fontsize{6pt}{6pt}\selectfont\color{LJgris}#1\hspace{3.0mm}}}
+\newcommand{\LJnum}[1]{\llap{\LJchiffres\fontsize{6pt}{6pt}\selectfont\color{LJgris}#1\hspace{2.3mm}}}
 \newcommand{\LJt}[5]{%
   \setbox\LJboxN\hbox{\LJtaille\LJpolice\NoAutoSpacing\hskip#2em\relax#5}%
   \ifdim\wd\LJboxN>\LJcol \setbox\LJboxN\hbox{\resizebox{\LJcol}{!}{\box\LJboxN}}\fi
@@ -242,7 +247,7 @@
 
 % Signes couvrant plusieurs lignes (dessinés en surimpression) ; #1 = hauteur totale en interlignes
 \newcommand{\LJcrochet}[1]{\rlap{\begin{tikzpicture}[overlay,line width=0.5pt,color=LJencre]
-  \draw (-0.6mm,0.74\LJpitch) -- ++(-0.9mm,0) -- ($(-1.5mm,-#1\LJpitch+0.74\LJpitch+0.06\LJpitch)$) -- ++(0.9mm,0);
+  \draw (-0.3mm,0.74\LJpitch) -- ++(-0.8mm,0) -- ($(-1.1mm,-#1\LJpitch+0.74\LJpitch+0.06\LJpitch)$) -- ++(0.8mm,0);
   \end{tikzpicture}}}
 \newcommand{\LJcrochetd}[1]{\rlap{\hskip\LJcol\begin{tikzpicture}[overlay,line width=0.5pt,color=LJencre]
   \draw (0.6mm,0.74\LJpitch) -- ++(0.9mm,0) -- ($(1.5mm,-#1\LJpitch+0.74\LJpitch+0.06\LJpitch)$) -- ++(-0.9mm,0);
@@ -252,6 +257,9 @@
   \end{tikzpicture}}}
 \newcommand{\LJequerre}[1]{\rlap{\begin{tikzpicture}[overlay,line width=0.5pt,color=LJencre]
   \draw (0.2mm,0.74\LJpitch) -- (-1.4mm,0.74\LJpitch) -- ($(-1.4mm,-#1\LJpitch+0.74\LJpitch+0.06\LJpitch)$);
+  \end{tikzpicture}}}
+\newcommand{\LJequerreb}[1]{\rlap{\begin{tikzpicture}[overlay,line width=0.5pt,color=LJencre]
+  \draw (-1.4mm,1.45\LJpitch) -- (-1.4mm,0.82\LJpitch) -- (3.4mm,0.86\LJpitch);
   \end{tikzpicture}}}
 \newcommand{\LJequerred}[1]{\rlap{\hskip\LJcol\begin{tikzpicture}[overlay,line width=0.5pt,color=LJencre]
   \draw (-0.2mm,0.74\LJpitch) -- (1.4mm,0.74\LJpitch) -- ($(1.4mm,-#1\LJpitch+0.74\LJpitch+0.06\LJpitch)$);
@@ -355,64 +363,122 @@
   \renewcommand{\LJmois}{#3}\renewcommand{\LJfolio}{Chapitre~#1}%
   \chapter{#2}%
   \begin{center}\small\itshape #3\end{center}\vspace{1mm}}
-% Ouverture de chapitre (page paire, en regard du début de l'introduction) : #1 numéro ; #2 titre ; #3 période ;
-% #4 carte (PDF) ; #5 illustrations sous la carte
+% Ouverture de chapitre (page de gauche) : #1 numéro ; #2 titre ; #3 période ; #4 carte(s) ; #5 étapes (\LJetape)
+\newlength{\LJhauteurcarte}\setlength{\LJhauteurcarte}{104mm}
 \newcommand{\LJouverture}[5]{%
   \LJpagepaire
   \renewcommand{\LJmois}{#3}\renewcommand{\LJfolio}{Chapitre~#1}%
   \thispagestyle{plain}%
-  \refstepcounter{chapter}\phantomsection
+  \refstepcounter{chapter}\phantomsection\label{chap:#1}%
   \addcontentsline{toc}{chapter}{\protect\numberline{\thechapter}#2}%
   \begin{center}
     {\small\scshape chapitre~#1}\par\vspace{0.8mm}
     {\Large\scshape #2}\par\vspace{0.8mm}
     {\small\itshape #3}\par
   \end{center}\vspace{-1mm}
-  \noindent\includegraphics[width=\textwidth]{#4}\par
-  \vfill
-  \noindent #5\par
+  \noindent #4\par\vspace{2.5mm}
+  \begin{multicols}{2}\setlength{\columnseprule}{0pt}\fontsize{9.6pt}{11.9pt}\selectfont\raggedright\setlength{\parindent}{0pt}#5\end{multicols}
   \clearpage}
-% Photographie légendée (ouverture de chapitre) ; #1 (facultatif) hauteur ; #2 largeur maximale ; #3 fichier ; #4 légende
-\newlength{\LJlegende}
-\newcommand{\LJphoto}[4][44mm]{%
-  \setbox\LJboxN\hbox{\includegraphics[width=#2,height=#1,keepaspectratio]{#3}}%
-  \setlength{\LJlegende}{\wd\LJboxN}\ifdim\LJlegende<48mm \setlength{\LJlegende}{48mm}\fi
-  \begin{minipage}[t]{\LJlegende}\centering
-    \box\LJboxN\par\vspace{0.8mm}
-    {\scriptsize\raggedright #4\par}
-  \end{minipage}}
-% Photographie seule sur une page (illustration de fin) : #1 fichier ; #2 légende
-\newcommand{\LJphotofin}[2]{%
-  \setbox\LJboxN\hbox{\includegraphics[width=\textwidth,height=0.5\textheight,keepaspectratio]{#1}}%
-  \begin{minipage}{\wd\LJboxN}\centering
-    \box\LJboxN\par\vspace{1.2mm}
-    {\footnotesize\raggedright #2\par}
-  \end{minipage}}
-% Fin d'une introduction : si la page suivante est impaire (la double page de transcription ne pourrait pas
-% commencer), elle reçoit l'illustration #1 au lieu de rester blanche ; le nom de l'image (#2) est noté dans le
-% fichier .aux, pour que l'annexe des sources ne crédite que les illustrations imprimées (\LJsiimprimee).
-\newcommand{\LJfinintro}[2]{\clearpage\ifodd\value{page}%
-  \if\relax\detokenize{#2}\relax\thispagestyle{empty}\mbox{}%
-  \else\thispagestyle{plain}\vspace*{\fill}#1\vspace*{\fill}%
-    \immediate\write\csname @auxout\endcsname{\string\LJfinimprimee{#2}}\fi
-  \clearpage\fi}
-\long\def\LJpremier#1{#1}\long\def\LJrien#1{}
-\newcommand{\LJfinimprimee}[1]{\expandafter\gdef\csname LJfin@#1\endcsname{}}
-\newcommand{\LJsiimprimee}[1]{\ifcsname LJfin@#1\endcsname\expandafter\LJpremier\else\expandafter\LJrien\fi}
+% Étape numérotée, comme sur la carte : \LJetape{numéro ou lettre}{texte}
+\newcommand{\LJpastille}[1]{\tikz[baseline=(n.base)]\node[circle,fill=LJbleu,text=white,inner sep=0pt,minimum size=3.7mm,
+  font=\fontsize{7pt}{7pt}\selectfont\bfseries\LJchiffres](n){#1};}
+\newcommand{\LJetape}[2]{\par\hangindent=5.4mm\hangafter=1\noindent\makebox[5.4mm][l]{\LJpastille{#1}}#2\par\vspace{1.1mm}}
+% Photographie pleine page : [largeur] ; #2 fichier ; #3 légende. Elle ne paraît que si une page impaire resterait blanche avant la
+% première double page (l'introduction du chapitre a alors un nombre impair de pages après la carte).
+\newcommand{\LJphotofin}[3][\textwidth]{%
+  \setbox\LJboxN\hbox{\includegraphics[width=#1,height=0.80\textheight,keepaspectratio]{#2}}%
+  \begin{minipage}{\ifdim\wd\LJboxN<90mm 90mm\else\wd\LJboxN\fi}\centering
+    \box\LJboxN\par\vspace{2mm}{\small\centering #3\par}\end{minipage}}
+\newcommand{\LJpleinepage}[3][\textwidth]{\clearpage\ifodd\value{page}\thispagestyle{plain}\vspace*{\fill}\begin{center}\LJphotofin[#1]{#2}{#3}\end{center}%
+  \vspace*{\fill}\clearpage\fi}
 
+% ---------------------------------------------------------------------------
+% Lecture suivie (annexe) : le carnet en français courant
+% ---------------------------------------------------------------------------
+\newcommand{\LJmarquefolio}[2]{\leavevmode\marginpar[{\raggedleft\fontsize{7pt}{8pt}\selectfont\leavevmode\textcolor{LJgris}{\hyperref[#2]{#1}}}]{\raggedright\fontsize{7pt}{8pt}\selectfont\leavevmode\textcolor{LJgris}{\hyperref[#2]{#1}}}\ignorespaces}
+% justification réduite pour laisser la place des feuillets dans la marge extérieure
+\makeatletter
+\newcommand{\LJreperesadroite}{\@mparswitchfalse}% repères de marge toujours à droite, page paire ou impaire
+\makeatother
+\newcommand{\LJdebutlecture}{\begingroup\LJreperesadroite\setlength{\marginparwidth}{11mm}\setlength{\marginparsep}{-10.7mm}% à la place libérée par adjustwidth
+  \begin{adjustwidth}{0mm}{12.5mm}\fontsize{9.6pt}{11.85pt}\selectfont}
+\newcommand{\LJfinlecture}{\par\end{adjustwidth}\endgroup\clearpage}
+\newcommand{\LJlecturechapitre}[3]{\par\needspace{8\baselineskip}\vspace{4mm}{\centering{\small\scshape chapitre~#1}\par{\large\scshape #2}\par{\small\itshape #3}\par}\vspace{2mm}\nopagebreak}
+\newcommand{\LJlecturejour}[2]{\par\needspace{3\baselineskip}\vspace{1.45mm}\noindent\textbf{\color{LJbleu}#1.}#2\enspace\ignorespaces\LJapresjourtrue}
+\newif\ifLJapresjour
+\newcommand{\LJlecturepar}[1]{\ifLJapresjour\global\LJapresjourfalse\else\par\fi #1}
+\newcommand{\LJlecturesuite}[1]{\unskip\ #1}
+\newcommand{\LJlecturecomptes}[1]{\par\nobreak{\footnotesize\itshape\raggedright\setlength{\leftskip}{4mm}\noindent #1\par}\global\LJapresjourfalse}
+
+% Pièces en annexe : ce que raconte le document, avant la notice
+\newcommand{\LJresume}[1]{\par\vspace{0.5mm}{\noindent{\color{LJbleu}\scshape En bref.}\enspace #1\par}\vspace{1.5mm}}
 % Transcription d'une lettre en annexe (paragraphes de l'original ; police de la transcription)
 \newenvironment{LJlettre}{\par\vspace{1mm}\begingroup\LJpolice\small
   \setlength{\leftskip}{4mm}\setlength{\rightskip}{2mm plus 1fil}\setlength{\parindent}{1.2em}%
   \setlength{\parskip}{0.4mm}\emergencystretch=2em}{\par\endgroup\vspace{1mm}}
 
 % ---------------------------------------------------------------------------
+% Pages de présentation : chapeau, album de famille, jalons, encadrés
+% ---------------------------------------------------------------------------
+\definecolor{LJbleu}{HTML}{2F4B6E}   % encre du carnet : filets et repères des pages de présentation
+\definecolor{LJrouge}{HTML}{A2321F}  % rouge des cartes et de la reliure
+\definecolor{LJfond}{HTML}{F4F1EA}   % fond des encadrés (ton du papier)
+% Corps des jalons, encadrés et clés : petit dans l'introduction, plus grand dans les ouvertures de chapitre
+\newcommand{\LJpetit}{\small}
+\newenvironment{LJgrandcorps}{\renewcommand{\LJpetit}{\normalsize}\fontsize{10.6pt}{13.4pt}\selectfont}{\par}
+% Chapeau d'une section : l'essentiel en une ou deux phrases
+\newcommand{\LJchapeau}[1]{{\par\vspace{0.5mm}\noindent\large\itshape #1\par}\vspace{2.5mm}}
+% Rangée de photographies justifiée (textes/album.tex) : \LJalbum{id}
+\newcommand{\LJlegendepolice}{\fontsize{7.6pt}{9.1pt}\selectfont\raggedright\hyphenpenalty=2000 }
+\newcommand{\LJvignette}[4]{\begin{minipage}[t]{#1}\vspace{0pt}\includegraphics[width=#1,height=#2]{#3}\par\vspace{0.9mm}%
+  {\LJlegendepolice #4\par}\end{minipage}}
+\newcommand{\LJrangee}[1]{\noindent\makebox[\textwidth][c]{\csname LJalbum@#1\endcsname}\par}
+\newcommand{\LJalbum}[1]{\par\setbox\LJboxN\vbox{\LJrangee{#1}}\needspace{\dimexpr\ht\LJboxN+\dp\LJboxN+6mm\relax}%
+  \vspace{1.5mm}\LJrangee{#1}\vspace{2.5mm}}
+% Rubrique illustrée : le titre, la rangée de photographies et le début du texte restent ensemble
+\newcommand{\LJrubrique}[2]{\par\setbox\LJboxN\vbox{\LJrangee{#2}}%
+  \needspace{\dimexpr\ht\LJboxN+\dp\LJboxN+24mm\relax}\subsection{#1}\nopagebreak\vspace{1mm}\LJrangee{#2}\nopagebreak\vspace{2.5mm}}
+% Jalons datés le long d'un filet : \begin{LJjalons} \LJjalon{date}{texte} … \end{LJjalons}
+\newlength{\LJjaldate}\setlength{\LJjaldate}{27mm}
+\newbox\LJboxJ
+\newenvironment{LJjalons}[1][27mm]{\par\vspace{1mm}\begingroup\setlength{\LJjaldate}{#1}\LJpetit\offinterlineskip}%
+  {\par\endgroup\vspace{2mm}}
+\newcommand{\LJjalon}[2]{\par
+  \setbox\LJboxJ\vtop{\hsize\dimexpr\textwidth-\LJjaldate-6mm\relax\normalbaselines\LJpetit\raggedright\strut #2\strut\par}%
+  \noindent\hbox to \textwidth{\vtop{\hsize\LJjaldate\normalbaselines\LJpetit\raggedleft\strut\textbf{#1}\strut\par}%
+    \hskip3mm\textcolor{LJbleu}{\vrule width 0.5pt height \ht\LJboxJ depth \dimexpr\dp\LJboxJ+1.3mm\relax}%
+    \hskip-0.5pt\raisebox{0.55ex}[0pt][0pt]{\makebox[0pt][c]{\textcolor{LJbleu}{\rule{0pt}{0pt}\tikz[baseline=-0.5ex]\fill (0,0) circle (0.9mm);}}}%
+    \hskip3mm\box\LJboxJ\hss}\par}
+% Proches du carnet, sur deux colonnes : portrait rond, nom, forme écrite dans le carnet, identité, premier renvoi
+\newcommand{\LJproches}[1]{\par\vspace{1mm}{\setlength{\parindent}{0pt}\raggedright #1\par}\vspace{1mm}}
+\newcommand{\LJproche}[5]{\begin{minipage}[t]{69mm}\vspace{0pt}%
+  \begin{minipage}[t]{17.5mm}\vspace{0pt}\tikz{\clip (0,0) circle (8mm);\node[inner sep=0pt] at (0,0) {\includegraphics[width=16.2mm]{illustrations/medaillons/#1.jpg}};}\end{minipage}%
+  \hspace{1.5mm}\begin{minipage}[t]{49mm}\vspace{0.5mm}\fontsize{8.6pt}{10.4pt}\selectfont\raggedright
+  \textbf{#2}\\{\itshape\color{LJbleu}#3}\\#4\ {\color{LJgris}(#5)}\end{minipage}\vspace{3.2mm}\end{minipage}\hspace{1mm}}
+% Clés du chapitre, sur deux colonnes : \LJcles{gens}{mots}, chaque entrée par \LJcle{nom}{explication}
+\newcommand{\LJcle}[2]{\par\hangindent=3mm\hangafter=1\noindent\textbf{#1}\enspace #2\par\vspace{0.9mm}}
+\newcommand{\LJcles}[2]{\par\vspace{1mm}{\LJpetit\setlength{\parindent}{0pt}\raggedright
+  \noindent\begin{minipage}[t]{\dimexpr0.53\textwidth-3mm\relax}\raggedright{\color{LJbleu}\scshape\normalsize Qui croise-t-on~?}\par\vspace{1mm}#1\end{minipage}\hfill
+  \begin{minipage}[t]{\dimexpr0.47\textwidth-3mm\relax}\raggedright{\color{LJbleu}\scshape\normalsize Les mots du chapitre}\par\vspace{1mm}#2\end{minipage}\par}}
+% Lire sa main : #1 cliché ; #2 part coupée en haut ; #3 part coupée en bas (0 à 1) ; #4 ce qu'on lit ; #5 ce que cela veut dire
+\newcommand{\LJmain}[5]{\par\vspace{3.5mm}{\LJpetit\setlength{\parindent}{0pt}\raggedright
+  {\color{LJbleu}\scshape\normalsize Lire sa main}\par\vspace{1.2mm}%
+  \adjincludegraphics[trim={0 {#3\height} 0 {#2\height}},clip,width=\textwidth]{fac-similes/#1.jpg}\par\vspace{1.4mm}%
+  {\LJpolice #4\par}\vspace{0.8mm}#5\par}}
+% Encadré : \begin{LJencadre}{titre} … \end{LJencadre}
+\newsavebox{\LJboxE}
+\newenvironment{LJencadre}[1]{\par\vspace{2mm}\begin{lrbox}{\LJboxE}\begin{minipage}{\dimexpr\textwidth-4.75mm\relax}%
+    \LJpetit\setlength{\parindent}{0pt}\setlength{\parskip}{1mm}{\textcolor{LJbleu}{\scshape\normalsize #1}\par}}%
+  {\end{minipage}\end{lrbox}\noindent\fcolorbox{LJbleu!45}{LJfond}{\hspace{1.2mm}\usebox{\LJboxE}\hspace{1.2mm}}\par\vspace{2.5mm}}
+
+% ---------------------------------------------------------------------------
 % Index
 % ---------------------------------------------------------------------------
-\newcommand{\LJindex}[2]{%
-  \LJpageimpaire\renewcommand{\LJmois}{Index}\renewcommand{\LJfolio}{#1}%
-  \chapter*{#1}\addcontentsline{toc}{chapter}{#1}%
+\newcommand{\LJindex}[3][index]{%
+  \LJpageimpaire\renewcommand{\LJmois}{Index}\renewcommand{\LJfolio}{#2}%
+  \chapter*{#2}\phantomsection\label{#1}\addcontentsline{toc}{chapter}{#2}%
   {\footnotesize\setlength{\parindent}{0pt}\setlength{\parskip}{0.6pt}%
-   \begin{multicols}{2}\raggedright #2\end{multicols}}}
+   \begin{multicols}{2}\raggedright #3\end{multicols}}}
 \newcommand{\LJentree}[2]{\hangindent=1em\hangafter=1 #1 : {\LJchiffres #2}\par}
 
 % ---------------------------------------------------------------------------

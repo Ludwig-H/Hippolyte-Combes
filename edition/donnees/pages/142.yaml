@@ -5,51 +5,49 @@ mois: Février 1917
 lieux: Millau (Aveyron)
 titre: Après-midi avec Marguerite ; visite aux Layral ; soirée avec Mimi
 transcription: |
-  \sl{Dim. 4 (Suite)} \hfill \sl{Fev. '17}
-  plus clair & plus \inc{beau}
-  Tout l'après-midi, av M^{te}. Elle m'a
+  \sl{Dim. 4 (Suite)} \hfill \sl{Fév. '17}
+  plus clair & plus beau
+  – Tout l'après-midi, av M^{te}. Elle m'a
   joué qq morceaux et chanté 1 peu.
   a 6^{H}15, cédant aux instances de tous,
-  visite à l'oncle & \inc{tantes} Therèse (Layral)
+  visite à l'oncle & tantes \sur{L}{T}herèse (Layral).
   \blanc{1}
   Temps très sec. Rue déserte
   \blanc{1}
   Après diner, prolongé causerie j-à
-  11^{H}30 – av Mimi, arrivée train 6^{H} –
+  11^{H}30 – av Mimi, arrivé train 6^{H} –
   \blanc{1}
-  Ds ma chambre, à 11^{H} \inc{40}.
+  Ds ma chambre, à 11^{H} 40.
   ciel nuageux. Nuit très froide
   \blanc{2}
-  – Ce Matin, en m'eveillant, charmé
+  – \add{Ce} Matin, en m'éveillant, charmé
   par sonneries cloches, églises et
   chapelles ville. –
   \droite (Cf. Journal,)
   \droite \sl{feuille} spéciale)
+lecture: |
+  + plus clair et plus beau.
+  Tout l'après-midi avec Marguerite. Elle m'a joué quelques morceaux et chanté un peu. À 6 h 15, cédant aux instances de tous, visite à l'oncle et à la tante Thérèse (Layral). Temps très sec. Rue déserte.
+  Après dîner, prolongé la causerie jusqu'à 11 heures et demie avec Mimi, arrivée par le train de 6 heures.
+  Dans ma chambre à 11 h 40. Ciel nuageux. Nuit très froide.
+  Ce matin, en m'éveillant, charmé par les sonneries des cloches, églises et chapelles de la ville. (Voir Journal, feuille spéciale.)
 apparat:
-- ligne: 1
-  lemme: '''17'
-  type: abreviation
-  note: '1917'
-- ligne: 2
-  lemme: \inc{beau}
-  type: lecture
-  note: 'lecture incertaine ; autre lecture : gai'
 - ligne: 6
-  lemme: \inc{tantes}
-  type: lecture
-  note: 'lecture incertaine ; autre lecture : tante'
-- ligne: 10
-  lemme: \inc{40}
-  type: lecture
-  note: 'lecture incertaine ; autres lectures : 50, 30'
-- ligne: 15
-  lemme: Cf.
-  type: abreviation
-  note: 'confer : voir'
+  lemme: tantes
+  type: graphie
+  note: 'sans doute pour « tante » : un seul prénom suit'
+- ligne: 6
+  lemme: Therèse
+  type: surcharge
+  note: T écrit sur un L, peut-être le début de « Layral »
+- ligne: 9
+  lemme: arrivé
+  type: graphie
+  note: pour « arrivée »
 historique: |
-  L'« oncle » et la tante « Thérèse » sont M\textsuperscript{e} Charles Layral, notaire à Millau, et sa femme Thérèse Cartairade, sœur de Valentine Cartairade, la mère de Marguerite (faire-part de décès d'Émilie Noel, M\textsuperscript{me} Guillaume Cartairade, 1889 ; PC-Annexe). « Mimi » est sans doute Anne-Marie Calmels (1888--1975), sœur aînée de Marguerite, future épouse de l'avoué Joseph Delcamps (PC-Annexe). Le temps sec et la nuit froide sont ceux de la vague de froid de l'hiver 1916--1917 : −15,4~°C à Paris ce 4~février (Barbé 1917, p.~181--182). Le « Journal » sur « feuille spéciale » est un écrit distinct du \textit{Livre-Journal}, comparable aux feuillets détachés des \textit{Feuillets de Route} (en annexe) ; la plupart des autres papiers d'Hippolyte Combes ont été détruits en 1970--1971 (PC-Livre).
+  L'« oncle » et la tante Thérèse sont Charles Layral, notaire à Millau, et sa femme, sœur de la mère de Marguerite (faire-part de décès, 1889 ; PC-Annexe). Mimi est sans doute Anne-Marie Calmels, une sœur aînée de Marguerite (PC-Annexe). L'hiver est très rude : −15,4~°C à Paris ce 4~février (Barbé 1917, p.~181--182). Le « Journal » sur « feuille spéciale » est un autre écrit, comparable aux feuillets détachés des \textit{Feuillets de Route} (en annexe). La plupart des autres papiers d'Hippolyte ont été détruits en 1970--1971 (PC-Livre).
 sources:
 - Faire-part de décès d'Émilie Noel, Mme Guillaume Cartairade, Lisside (Gard), 4 mars 1889 (archives familiales).
-- Combes, Pierre, livre familial dactylographié, annexe généalogique (PC-Annexe), archives familiales.
-- Barbé, G., « L'hiver 1916-1917 », Journal d'agriculture pratique, n. s., t. 30, 1917, p. 181-182.
-- Combes, Pierre, Une étude de la famille Combes de Castelnau-Pégayrols, dactylographie, version du 19 mars 2023 (PC-Livre), archives familiales.
+- Combes, P., Une étude de la famille Combes de Castelnau-Pégayrols, annexe 2, « Les Calmels » (PC-Annexe ; archives familiales).
+- Barbé, G., « L'hiver 1916-1917 », Journal d'agriculture pratique, t. 30, 1917, p. 181-182.
+- Combes, P., Une étude de la famille Combes de Castelnau-Pégayrols, version du 19 mars 2023 (PC-Livre ; archives familiales).

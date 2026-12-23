@@ -2,7 +2,7 @@ personnes:
 - id: abel
   nom: Abel
   court: Abel
-  notice: plus jeune fils de la maison où loge Hippolyte Combes à Albert (famille Duchâteau ?)
+  notice: plus jeune fils de la maison où loge Hippolyte à Albert (famille Duchâteau ?)
   formes: []
   attestations:
   - - 82
@@ -36,31 +36,26 @@ personnes:
   formes: []
   attestations: []
   renvoi: Faure, André
-- id: auriol
-  nom: Auriol
-  court: Auriol
-  notice: joaillier à Toulouse ; lecture incertaine
-  formes: []
-  attestations:
-  - - 139
-    - 4
-- id: xr_b_mm
-  nom: B. Mm
-  formes: []
-  attestations: []
-  renvoi: Bonne-Maman (?)
 - id: backer
   nom: Backer (M\textsuperscript{me})
   court: M\textsuperscript{me}~Backer
-  notice: a fourni repas et œufs ; lecture incertaine
+  notice: a fourni repas et œufs
   formes: []
   attestations:
   - - 2
     - 21
+- id: boilly
+  nom: Bailly
+  court: Bailly
+  notice: interprète, professeur à Pont-à-Mousson
+  formes: []
+  attestations:
+  - - 130
+    - 5
 - id: barbry
   nom: Barbry
   court: Barbry
-  notice: «~propre~» (propriétaire) chez qui Hippolyte Combes prend café et rhum le 20~août 1916, sans doute pas son logeur ; blanchisserie Barbry, sans doute à Sailly-sur-la-Lys
+  notice: «~propri~» (propriétaire) chez qui Hippolyte prend café et rhum le 20~août 1916, sans doute pas son logeur ; blanchisserie Barbry, sans doute à Sailly-sur-la-Lys
   formes: []
   attestations:
   - - 17
@@ -69,14 +64,21 @@ personnes:
     - 2
   - - 23
     - 6
+- id: xr_belle_maman
+  nom: Belle-Maman
+  formes: []
+  attestations: []
+  renvoi: Calmels, Valentine, née Cartairade
 - id: barning
-  nom: Barning
-  court: Barning
-  notice: militaire de la compagnie (?) ; lecture incertaine
+  nom: Berning
+  court: Berning
+  notice: sans doute un militaire de la compagnie ; peut-être aussi celui pour qui Hippolyte achète un chapelet à Toulouse le 2~octobre 1916 ; lecture incertaine
   formes: []
   attestations:
   - - 14
     - 8
+  - - 59
+    - 20
 - id: bienaime
   nom: Bienaimé, Jules
   court: M\textsuperscript{e}~Bienaimé
@@ -87,38 +89,22 @@ personnes:
     - 19
   - - 178
     - 6
-- id: boilly
-  nom: Boilly
-  court: Boilly
-  notice: interprète, professeur à Pont-à-Mousson
-  formes: []
-  attestations:
-  - - 130
-    - 5
 - id: bon_papa
   nom: Bon Papa
   court: Bon Papa
-  notice: surnom familial d'Hippolyte Combes auprès de ses petits-enfants
+  notice: surnom familial d'Hippolyte auprès de ses petits-enfants
   formes: []
   attestations: []
   refs_extra:
   - introd., p.~\pageref{intro:bon-papa}
-- id: bonne_maman
-  nom: Bonne-Maman (?)
-  court: B. Mm
-  notice: «~B. Mm~», peut-être M\textsuperscript{me}~Calmels, mère de Marguerite ; lecture incertaine
+- id: donse
+  nom: Boucher (M\textsuperscript{me})
+  court: M\textsuperscript{me}~Boucher
+  notice: logeuse d'Hippolyte à Lynde
   formes: []
   attestations:
-  - - 60
-    - 9
-- id: bonny
-  nom: Bonny
-  court: Bonny
-  notice: destinataire d'un chapelet ; lecture incertaine
-  formes: []
-  attestations:
-  - - 59
-    - 19
+  - - 5
+    - 20
 - id: bradfield
   nom: Bradfield (lieutenant)
   court: Bradfield
@@ -128,29 +114,13 @@ personnes:
   - - 151
     - 4
 - id: brammas
-  nom: Brammas
-  court: Brammas
-  notice: compagnon de route ; lecture incertaine (Drammas ?)
+  nom: Brammar
+  court: Brammar
+  notice: compagnon de route, d'Acheux à Raincheval ; lecture incertaine (Brammas ? Reaumar ?) ; non identifié
   formes: []
   attestations:
   - - 45
     - 12
-- id: bresson
-  nom: Bresson (capitaine)
-  court: Bresson
-  notice: officier de la Mission militaire française auprès de la V\textsuperscript{e} armée britannique
-  formes: []
-  attestations:
-  - - 105
-    - 8
-- id: calmels_mlle
-  nom: Calmels (M\textsuperscript{lle})
-  court: M\textsuperscript{lle}~Calmels
-  notice: défunte de la famille Calmels (messe anniversaire) ; peut-être Anne Calmels, sœur du D\textsuperscript{r} Gabriel Calmels
-  formes: []
-  attestations:
-  - - 60
-    - 3
 - id: calmels_anne_marie
   nom: Calmels, Anne-Marie, dite Mimi
   court: Mimi
@@ -170,7 +140,7 @@ personnes:
 - id: calmels_marguerite
   nom: Calmels, Marguerite
   court: Marguerite
-  notice: Marie Marguerite Calmels (1892--1974), fiancée d'Hippolyte Combes ; désignée aussi «~ma fiancée~», «~ma Femme~»
+  notice: Marie Marguerite Calmels (1892--1974), fiancée d'Hippolyte ; désignée aussi «~ma fiancée~»
   formes: []
   attestations:
   - - 2
@@ -187,6 +157,8 @@ personnes:
     - 6
   - - 55
     - 8
+  - - 55
+    - 10
   - - 56
     - 6
   - - 56
@@ -200,25 +172,25 @@ personnes:
   - - 58
     - 10
   - - 59
-    - 8
-  - - 59
-    - 11
+    - 9
   - - 59
     - 12
-  - - 60
-    - 3
+  - - 59
+    - 13
   - - 60
     - 4
   - - 60
-    - 9
+    - 5
   - - 60
-    - 13
+    - 10
+  - - 60
+    - 14
   - - 62
     - 8
   - - 62
     - 14
   - - 62
-    - 17
+    - 16
   - - 64
     - 1
   - - 64
@@ -267,10 +239,18 @@ personnes:
     - 17
   - - 143
     - 18
+- id: calmels_mlle
+  nom: Calmels (M\textsuperscript{lle})
+  court: M\textsuperscript{lle}~Calmels
+  notice: défunte de la famille Calmels (messe anniversaire) ; peut-être Anne Calmels, sœur du D\textsuperscript{r} Gabriel Calmels
+  formes: []
+  attestations:
+  - - 60
+    - 4
 - id: calmels_pierre
   nom: Calmels, Pierre
   court: Pierre
-  notice: frère de Marguerite Calmels (?), à Millau
+  notice: sans doute le frère de Marguerite Calmels, médecin
   formes: []
   attestations:
   - - 139
@@ -280,7 +260,7 @@ personnes:
 - id: calmels_mme
   nom: Calmels, Valentine, née Cartairade
   court: M\textsuperscript{me}~Calmels
-  notice: mère de Marguerite ; «~Mme C\textsuperscript{h}~» (f.~28~r\textsuperscript{o}) et «~Mme Cl~» (f.~30~v\textsuperscript{o}), lecture et identification incertaines
+  notice: mère de Marguerite ; désignée aussi «~Mes C\textsuperscript{ls}~», avec sa fille (f.~28~r\textsuperscript{o}), et «~Mme C\textsuperscript{ls}~» (f.~30~v\textsuperscript{o})
   formes: []
   attestations:
   - - 54
@@ -288,19 +268,21 @@ personnes:
   - - 55
     - 10
   - - 59
-    - 12
+    - 13
   - - 60
-    - 4
+    - 5
+  - - 60
+    - 10
   - - 139
     - 20
 - id: carlumont
   nom: Carlumont (M. et M\textsuperscript{me})
   court: Carlumont
-  notice: tailleur, logeur d'Hippolyte Combes à Acheux ; lecture incertaine (Corlumont ? Carlymont ?)
+  notice: tailleur, logeur d'Hippolyte à Acheux
   formes: []
   attestations:
   - - 102
-    - 11
+    - 12
   - - 118
     - 8
   - - 146
@@ -312,30 +294,31 @@ personnes:
 - id: casteljau
   nom: Casteljau (capitaine de)
   court: Casteljau
-  notice: officier de la Mission militaire française auprès du II~Corps britannique ; lecture incertaine (Castelyau ?)
+  notice: officier de la Mission française auprès du II\textsuperscript{e}~corps britannique ; non identifié
   formes: []
   attestations:
   - - 151
     - 13
-- id: xr_mme_ch_cl
-  nom: C\textsuperscript{h}, Cl (M\textsuperscript{me})
-  formes: []
-  attestations: []
-  renvoi: Calmels, Valentine, née Cartairade
 - id: cliquennois
   nom: Cliquennois (M\textsuperscript{me})
   court: M\textsuperscript{me}~Cliquennois
-  notice: sans doute la logeuse d'Hippolyte Combes à La Croix-du-Bac (Steenwerck), août 1916
+  notice: sans doute la logeuse d'Hippolyte à La Croix-du-Bac (Steenwerck), août 1916
   formes: []
   attestations:
   - - 23
     - 23
   - - 26
     - 17
+- id: xr_mme_ch_cl
+  nom: C\textsuperscript{ls} (M\textsuperscript{me})
+  formes: []
+  attestations: []
+  renvoi: Calmels, Valentine, née Cartairade
+  court: M\textsuperscript{me}~C\textsuperscript{ls}
 - id: colart
   nom: Colart (famille)
   court: Colart
-  notice: habitants de Ribemont, sans doute anciens hôtes d'Hippolyte Combes
+  notice: habitants de Ribemont, sans doute anciens hôtes d'Hippolyte
   formes: []
   attestations:
   - - 181
@@ -348,6 +331,16 @@ personnes:
   attestations:
   - - 52
     - 21
+- id: combes_josephine
+  nom: Combes, Joséphine
+  court: Josèphe
+  notice: sœur aînée d'Hippolyte, morte à Nogent-le-Rotrou en octobre 1914 (tradition familiale)
+  formes: []
+  attestations:
+  - - 57
+    - 23
+  - - 132
+    - 15
 - id: combes_mere
   nom: Combes (mère d'Hippolyte)
   court: Maman
@@ -372,22 +365,12 @@ personnes:
   notice: Maria (morte à Carthage en 1903) et Joséphine (\emph{voir} Combes, Joséphine)
   formes: []
   attestations:
-  - - 132
-    - 15
   - - 141
     - 10
-- id: combes_josephine
-  nom: Combes, Joséphine
-  court: Josèphe
-  notice: sœur aînée d'Hippolyte Combes, morte à Nogent-le-Rotrou en octobre 1914 (tradition familiale)
-  formes: []
-  attestations:
-  - - 57
-    - 23
 - id: connelly
   nom: Connelly
   court: Connelly
-  notice: \emph{groom} (palefrenier) d'Hippolyte Combes à la 152\textsuperscript{nd} Company A.S.C.
+  notice: \emph{groom} (palefrenier) d'Hippolyte à la 152\textsuperscript{e}~compagnie
   formes: []
   attestations:
   - - 5
@@ -411,7 +394,7 @@ personnes:
 - id: copin
   nom: Copin (M\textsuperscript{me})
   court: M\textsuperscript{me}~Copin
-  notice: habitante de Beauquesne ; lecture incertaine (Capin ?)
+  notice: habitante de Beauquesne ; contrat de location d'une batteuse (janvier 1917)
   formes: []
   attestations:
   - - 115
@@ -429,13 +412,29 @@ personnes:
 - id: croughton
   nom: Croughton (lieutenant)
   court: Croughton
-  notice: officier britannique, rencontré au mess de la No.~3 Company du train divisionnaire (31\textsuperscript{st} Division ?) ; lecture incertaine au f.~54~v\textsuperscript{o} (Crampton ?)
+  notice: officier du train britannique ; son nom est écrit « Crougton »
   formes: []
   attestations:
   - - 109
     - 6
   - - 150
     - 2
+- id: crouzet_emile
+  nom: Crouzet, Émile (oncle)
+  court: oncle Crouzet
+  notice: ancien agent de change à Millau (v.~1842--1926), oncle par alliance de Marguerite Calmels, demeurant à Toulouse, sans doute à Sainte-Marie-des-Champs
+  formes: []
+  attestations:
+  - - 55
+    - 11
+  - - 62
+    - 17
+  - - 62
+    - 20
+  - - 132
+    - 20
+  - - 139
+    - 7
 - id: crouzet_famille
   nom: Crouzet (famille)
   court: les Crouzet
@@ -446,6 +445,22 @@ personnes:
     - 7
   - - 64
     - 13
+- id: crouzet_jean
+  nom: Crouzet, Jean (abbé) ?
+  court: Jean
+  notice: «~Jean~», proche d'Hippolyte, sans doute l'abbé Jean Crouzet ; à Carcassonne (f.~69~v\textsuperscript{o}), peut-être le même
+  formes: []
+  attestations:
+  - - 58
+    - 12
+  - - 58
+    - 13
+  - - 59
+    - 18
+  - - 133
+    - 8
+  - - 139
+    - 9
 - id: crouzet_tante
   nom: Crouzet (M\textsuperscript{me}~Émile), née Calmels
   court: tante
@@ -454,38 +469,6 @@ personnes:
   attestations:
   - - 133
     - 4
-- id: crouzet_emile
-  nom: Crouzet, Émile (oncle)
-  court: oncle Crouzet
-  notice: ancien agent de change à Millau (v.~1842--1926), oncle par alliance de Marguerite Calmels, demeurant à Toulouse, sans doute à Sainte-Marie-des-Champs
-  formes: []
-  attestations:
-  - - 55
-    - 11
-  - - 62
-    - 18
-  - - 62
-    - 21
-  - - 132
-    - 20
-  - - 139
-    - 7
-- id: crouzet_jean
-  nom: Crouzet, Jean (abbé) ?
-  court: Jean
-  notice: «~Jean~», proche d'Hippolyte Combes, sans doute l'abbé Jean Crouzet ; à Carcassonne (f.~69~v\textsuperscript{o}), peut-être le même
-  formes: []
-  attestations:
-  - - 58
-    - 12
-  - - 58
-    - 13
-  - - 59
-    - 17
-  - - 133
-    - 8
-  - - 139
-    - 9
 - id: cuisinier
   nom: Cuisinier (M\textsuperscript{me})
   court: M\textsuperscript{me}~Cuisinier
@@ -497,11 +480,11 @@ personnes:
   - - 118
     - 14
   - - 126
-    - 10
+    - 11
 - id: curtis
-  nom: Curtis (lieutenant)
+  nom: Curtis, R. V. (lieutenant)
   court: Curtis
-  notice: officier de la 152\textsuperscript{nd} Company A.S.C. (18\textsuperscript{th} Division)
+  notice: officier de la 152\textsuperscript{e}~compagnie
   formes: []
   attestations:
   - - 2
@@ -525,7 +508,7 @@ personnes:
   - - 30
     - 17
   - - 37
-    - 5
+    - 6
   - - 89
     - 22
   - - 90
@@ -535,9 +518,9 @@ personnes:
   - - 91
     - 9
   - - 96
-    - 2
-  - - 97
     - 3
+  - - 97
+    - 4
   - - 101
     - 24
   - - 104
@@ -553,17 +536,17 @@ personnes:
   - - 107
     - 13
 - id: delille
-  nom: Delille (M\textsuperscript{me})
-  court: M\textsuperscript{me}~Delille
-  notice: employée au guichet (de la poste ?) à Acheux
+  nom: Delitte (M\textsuperscript{me})
+  court: M\textsuperscript{me}~Delitte
+  notice: habitante d'Acheux, non identifiée ; lecture incertaine (Delille ?)
   formes: []
   attestations:
   - - 147
     - 3
 - id: deloney
-  nom: Deloney
-  court: Deloney
-  notice: directeur d'usine, interprète du lieutenant Walsh ; lecture incertaine
+  nom: Delovecque
+  court: Delovecque
+  notice: directeur d'usine près de Paris, interprète du lieutenant Walsh ; lecture incertaine (Delonecque ?)
   sans_loci: true
   formes: []
   attestations:
@@ -571,10 +554,12 @@ personnes:
     - 21
   - - 103
     - 20
+  - - 106
+    - 25
 - id: delsol
   nom: Delsol (dames)
   court: dames Delsol
-  notice: voisines d'Hippolyte Combes à Toulouse
+  notice: voisines d'Hippolyte à Toulouse
   formes: []
   attestations:
   - - 56
@@ -582,11 +567,16 @@ personnes:
   - - 137
     - 5
   - - 137
-    - 19
+    - 20
+- id: xr_bte_denis
+  nom: Denis, B\textsuperscript{te} (?)
+  formes: []
+  attestations: []
+  renvoi: Denis (famille)
 - id: denis
   nom: Denis (famille)
   court: Denis
-  notice: famille d'Hérissart chez qui Hippolyte Combes passe ses soirées (dont «~B\textsuperscript{te} Denis~», f.~91~r\textsuperscript{o})
+  notice: famille d'Hérissart chez qui Hippolyte passe ses soirées (dont «~B\textsuperscript{te} Denis~», f.~91~r\textsuperscript{o})
   formes: []
   attestations:
   - - 178
@@ -599,39 +589,28 @@ personnes:
     - 24
   - - 184
     - 16
-- id: xr_bte_denis
-  nom: Denis, B\textsuperscript{te} (?)
-  formes: []
-  attestations: []
-  renvoi: Denis (famille)
-- id: donse
-  nom: Donse (M\textsuperscript{me})
-  court: M\textsuperscript{me}~Donse
-  notice: logeuse d'Hippolyte Combes à Lynde ; lecture incertaine (Donze, Douse ?)
+- id: denise
+  nom: Denise
+  court: Denise
+  notice: nommée avec M\textsuperscript{me}~Miquel, de Pierregot
   formes: []
   attestations:
-  - - 5
-    - 20
-- id: dubois_dr
-  nom: Dubois (docteur)
-  court: D\textsuperscript{r} Dubois
-  notice: de Montigny, sans doute parent du maire Paul Dubois
-  formes: []
-  attestations:
-  - - 161
-    - 20
+  - - 183
+    - 23
 - id: dubois_paul
-  nom: Dubois, Paul
-  court: Paul Dubois
-  notice: maire de Montigny
+  nom: Dubois, Paul (docteur)
+  court: D\textsuperscript{r} Dubois
+  notice: docteur, maire de Montigny-sur-l'Hallue (sans doute)
   formes: []
   attestations:
   - - 119
     - 7
+  - - 161
+    - 20
 - id: duchateau
   nom: Duchâteau (M.)
   court: M.~Duchâteau
-  notice: habitant d'Albert, père de Victor
+  notice: habitant d'Albert, sans doute le logeur d'Hippolyte et le père de Victor
   formes: []
   attestations:
   - - 87
@@ -639,7 +618,7 @@ personnes:
 - id: duchateau_victor
   nom: Duchâteau, Victor
   court: Victor Duchâteau
-  notice: fils aîné de M.~Duchâteau, maréchal des logis dans l'artillerie belge
+  notice: d'Albert ; peut-être le fils aîné de M.~Duchâteau, maréchal des logis dans l'artillerie belge
   formes: []
   attestations:
   - - 87
@@ -647,9 +626,9 @@ personnes:
   - - 91
     - 4
 - id: dupuich
-  nom: Dupuich
-  court: Dupuich
-  notice: habitant de Marquay ; lecture incertaine (Dupuis ?)
+  nom: Dupuis
+  court: Dupuis
+  notice: habitant de Marquay, sans doute logeur d'Hippolyte
   formes: []
   attestations:
   - - 39
@@ -659,24 +638,24 @@ personnes:
   formes: []
   attestations: []
   renvoi: Crouzet, Émile (oncle)
+- id: auriol
+  nom: Escribe
+  court: Escribe
+  notice: joaillier à Toulouse ; lecture incertaine (Escrite ?)
+  formes: []
+  attestations:
+  - - 139
+    - 4
 - id: evar
-  nom: Evar
-  court: Evar
-  notice: interprète militaire ; lecture incertaine (Evan ?)
+  nom: Evan
+  court: Evan
+  notice: interprète militaire de la 2\textsuperscript{e}~division australienne ; lecture incertaine (Evar ?)
   formes: []
   attestations:
   - - 164
     - 6
   - - 164
     - 8
-- id: faure_mme
-  nom: Faure (M\textsuperscript{me})
-  court: M\textsuperscript{me}~Faure
-  notice: à Neuilly-sur-Seine, rue d'Armenonville ; sans doute Marguerite Barnerot (1874--1954), veuve de Camille Faure
-  formes: []
-  attestations:
-  - - 131
-    - 2
 - id: faure_andre
   nom: Faure, André
   court: André Faure
@@ -709,6 +688,14 @@ personnes:
   attestations:
   - - 131
     - 5
+- id: faure_mme
+  nom: Faure (M\textsuperscript{me})
+  court: M\textsuperscript{me}~Faure
+  notice: à Neuilly-sur-Seine, rue d'Armenonville ; sans doute Marguerite Barnerot (1874--1954), veuve de Camille Faure
+  formes: []
+  attestations:
+  - - 131
+    - 2
 - id: xr_femme_fiancee
   nom: Femme (ma) ; Fiancée (ma)
   formes: []
@@ -717,21 +704,13 @@ personnes:
 - id: fisher
   nom: Fisher
   court: Fisher
-  notice: soldat de la 152\textsuperscript{nd} Company A.S.C.
+  notice: soldat de la 152\textsuperscript{e}~compagnie
   formes: []
   attestations:
   - - 26
     - 9
   - - 26
     - 16
-- id: flutre
-  nom: Flutre (M. et M\textsuperscript{me})
-  court: Flutre
-  notice: instituteurs au Mesnil, parents d'un élève de l'École normale supérieure (Louis-Fernand Flutre ?)
-  formes: []
-  attestations:
-  - - 168
-    - 8
 - id: flutre_fils
   nom: Flutre, Louis-Fernand ?
   court: le fils Flutre
@@ -740,6 +719,14 @@ personnes:
   attestations:
   - - 168
     - 9
+- id: flutre
+  nom: Flutre (M. et M\textsuperscript{me})
+  court: Flutre
+  notice: instituteurs au Mesnil, parents d'un élève de l'École normale supérieure (Louis-Fernand Flutre ?)
+  formes: []
+  attestations:
+  - - 168
+    - 8
 - id: ford
   nom: Ford (lieutenant)
   court: Ford
@@ -748,6 +735,16 @@ personnes:
   attestations:
   - - 50
     - 8
+- id: bresson
+  nom: Fresson (capitaine)
+  court: Fresson
+  notice: officier de la Mission française auprès de la V\textsuperscript{e} armée britannique
+  formes: []
+  attestations:
+  - - 105
+    - 8
+  - - 119
+    - 13
 - id: xr_gaby
   nom: Gaby
   formes: []
@@ -761,7 +758,7 @@ personnes:
 - id: gilbert
   nom: Gilbert (sous-lieutenant)
   court: Gilbert
-  notice: officier britannique «~de Jersey~», poète, peut-être collègue d'Hippolyte Combes au Purchase Board
+  notice: officier britannique «~de Jersey~», poète, peut-être collègue d'Hippolyte au Purchase Board
   formes: []
   attestations:
   - - 179
@@ -785,16 +782,6 @@ personnes:
   formes: []
   attestations: []
   renvoi: Adhémar de Cransac, Alfred d' (le Père)
-- id: spanger
-  nom: Spanger (maréchal des logis)
-  court: Spanger
-  notice: de la Mission militaire française à Toutencourt ; lecture incertaine (Spauger, Spranger ?)
-  formes: []
-  attestations:
-  - - 163
-    - 9
-  - - 163
-    - 11
 - id: xr_groom
   nom: Groom (mon)
   formes: []
@@ -803,7 +790,7 @@ personnes:
 - id: grose
   nom: Grose, Daniel Charles Evans (lieutenant-colonel)
   court: Grose
-  notice: commandant le train de la 18\textsuperscript{th} Division
+  notice: commandant le train de la 18\textsuperscript{e}~division
   formes: []
   attestations:
   - - 90
@@ -817,25 +804,17 @@ personnes:
   - - 135
     - 11
 - id: guerle
-  nom: Guerle (M\textsuperscript{me})
-  court: M\textsuperscript{me}~Guerle
-  notice: propriétaire d'une grange où Hippolyte Combes passe la matinée du 4~décembre 1916
+  nom: Guerley (M\textsuperscript{me})
+  court: M\textsuperscript{me}~Guerley
+  notice: propriétaire de champs où Hippolyte passe la matinée du 4~décembre 1916 ; lecture incertaine (Guerle ?)
   formes: []
   attestations:
   - - 106
     - 20
-- id: guetin
-  nom: Guetin (M.)
-  court: M.~Guetin
-  notice: commerçant à Bailleul ; lecture incertaine
-  formes: []
-  attestations:
-  - - 8
-    - 16
 - id: guibet
-  nom: Guibet (M.)
-  court: M.~Guibet
-  notice: habitant de Raincheval
+  nom: Guihet (M.)
+  court: M.~Guihet
+  notice: vu à Raincheval et à Arquèves ; lecture incertaine (Guibet ?)
   formes: []
   attestations:
   - - 115
@@ -845,7 +824,7 @@ personnes:
 - id: guilhem
   nom: Guilhem (M\textsuperscript{lle})
   court: M\textsuperscript{lle}~Guilhem
-  notice: propriétaire de l'appartement d'Hippolyte Combes à Toulouse
+  notice: propriétaire de l'appartement d'Hippolyte à Toulouse
   formes: []
   attestations:
   - - 61
@@ -888,10 +867,18 @@ personnes:
     - 8
   - - 138
     - 8
+- id: newton
+  nom: Hewson (capitaine)
+  court: Hewson
+  notice: officier britannique ; peut-être le capitaine H. H. Hewson, qui commande une autre compagnie de ravitaillement de la division ; lecture incertaine (Newton ?)
+  formes: []
+  attestations:
+  - - 49
+    - 11
 - id: hippolyte
   nom: Hippolyte (saint)
   court: saint Hippolyte
-  notice: patron d'Hippolyte Combes ; relique à Steenwerck
+  notice: patron d'Hippolyte ; relique à Steenwerck
   formes: []
   attestations:
   - - 26
@@ -899,7 +886,7 @@ personnes:
 - id: houtteman
   nom: Houtteman (M. et M\textsuperscript{me})
   court: Houtteman
-  notice: fermiers belges de la ferme de Belle-Église, à Arquèves (lecture assurée au f.~85~v\textsuperscript{o})
+  notice: fermiers belges de la ferme de Belle-Église, à Arquèves
   formes: []
   attestations:
   - - 108
@@ -915,17 +902,15 @@ personnes:
   - - 90
     - 9
   - - 96
-    - 2
+    - 3
 - id: huguet
   nom: Huguet (capitaine)
   court: Huguet
-  notice: officier de la Mission militaire française auprès du V~Corps britannique
+  notice: officier de la Mission française auprès du V~Corps britannique
   formes: []
   attestations:
   - - 94
     - 15
-  - - 105
-    - 26
   - - 123
     - 7
 - id: imbert
@@ -958,9 +943,13 @@ personnes:
 - id: jessie
   nom: Jessie
   court: Jessie
-  notice: lié à la voiture Vauxhall, non identifié ; lecture incertaine (Jellie ?)
+  notice: sans doute un chauffeur ; son nom revient trois fois, toujours à propos d'une auto
   formes: []
   attestations:
+  - - 48
+    - 9
+  - - 113
+    - 15
   - - 167
     - 14
 - id: xr_josephe
@@ -971,7 +960,7 @@ personnes:
 - id: labarthe
   nom: Labarthe (M\textsuperscript{me} de)
   court: M\textsuperscript{me} de Labarthe
-  notice: amie toulousaine d'Hippolyte Combes
+  notice: amie toulousaine d'Hippolyte
   formes: []
   attestations:
   - - 56
@@ -979,7 +968,7 @@ personnes:
   - - 57
     - 3
   - - 60
-    - 12
+    - 13
   - - 61
     - 8
   - - 135
@@ -1005,13 +994,13 @@ personnes:
   - - 135
     - 12
 - id: laudet
-  nom: Laudet (M\textsuperscript{me})
-  court: M\textsuperscript{me}~Laudet
-  notice: Toulousaine ; lecture incertaine (Lamolet ?)
+  nom: Lamolet (M\textsuperscript{me})
+  court: M\textsuperscript{me}~Lamolet
+  notice: Toulousaine, non identifiée
   formes: []
   attestations:
   - - 60
-    - 16
+    - 17
 - id: layrals_charles
   nom: Layral, Charles (oncle)
   court: oncle Layral
@@ -1037,52 +1026,23 @@ personnes:
   - - 154
     - 21
 - id: leonard
-  nom: Leonard (capitaine)
+  nom: Leonard (caporal ?)
   court: Leonard
-  notice: officier britannique ; lecture incertaine (Lemard ?)
+  notice: 'sans doute caporal britannique, vu à Hérissart ; autre lecture du grade : capitaine'
   formes: []
   attestations:
   - - 157
     - 8
-- id: lepin
-  nom: Lépin ou Lupin (adjudant)
-  court: Lépin
-  notice: interprète de la Mission militaire française (18\textsuperscript{th} Division) ; lecture incertaine
-  sans_loci: true
-  formes: []
-  attestations:
-  - - 23
-    - 7
-  - - 85
-    - 9
-  - - 90
-    - 6
-- id: lereux
-  nom: Lereux
-  court: Lereux
-  notice: compagnon de route, militaire ou interprète français ; lecture incertaine
-  formes: []
-  attestations:
-  - - 43
-    - 7
 - id: leroux
   nom: Leroux
   court: Leroux
-  notice: personne rencontrée près de Saint-Jans-Cappel, peut-être un vicaire ; lecture incertaine ; non identifié
+  notice: sans doute un interprète, rencontré près de Saint-Jans-Cappel, puis sur la route d'Acheux
   formes: []
   attestations:
   - - 6
     - 6
-- id: lersay
-  nom: Lersay (M. de)
-  court: M. de Lersay
-  notice: dentiste rue La Fayette, à Toulouse ; lecture incertaine (de Lezay ?)
-  formes: []
-  attestations:
-  - - 138
-    - 4
-  - - 140
-    - 2
+  - - 43
+    - 7
 - id: levy
   nom: Levy (major)
   court: Levy
@@ -1097,6 +1057,14 @@ personnes:
     - 19
   - - 166
     - 13
+- id: sorgues
+  nom: Lorgues
+  court: Lorgues
+  notice: interprète d'une batterie, professeur au lycée de Toulon ; lecture incertaine (Sorgues ?)
+  formes: []
+  attestations:
+  - - 97
+    - 16
 - id: louis_xi
   nom: Louis XI, roi de France
   court: Louis~XI
@@ -1105,27 +1073,6 @@ personnes:
   attestations:
   - - 41
     - 11
-- id: louise
-  nom: Louise
-  court: Louise
-  notice: de Pierregot, proche de M\textsuperscript{me}~Miquel
-  formes: []
-  attestations:
-  - - 183
-    - 23
-- id: lovet
-  nom: Lovet (capitaine)
-  court: Lovet
-  notice: officier rencontré au \emph{refilling point} ; lecture incertaine
-  formes: []
-  attestations:
-  - - 151
-    - 11
-- id: xr_lupin
-  nom: Lupin (adjudant)
-  formes: []
-  attestations: []
-  renvoi: Lépin ou Lupin (adjudant)
 - id: xr_madeleine
   nom: Madeleine
   formes: []
@@ -1163,20 +1110,14 @@ personnes:
   refs_extra:
   - annexe, p.~\pageref{annexe:doc5-margueritou}
   renvoi: Calmels, Marguerite
-- id: maria
-  nom: Maria
-  court: Maria
-  notice: bonne de la famille Crouzet
+- id: marie
+  nom: Marie
+  court: Marie
+  notice: bonne des Crouzet, à Toulouse
   formes: []
   attestations:
   - - 64
     - 12
-- id: marie
-  nom: Marie
-  court: Marie
-  notice: domestique à Toulouse (Maria ?)
-  formes: []
-  attestations:
   - - 140
     - 7
 - id: marie_antoine
@@ -1195,39 +1136,37 @@ personnes:
   attestations:
   - - 182
     - 13
-- id: maurin
-  nom: Maurin
-  court: Maurin
-  notice: interprète ou militaire français, sans doute provençal, camarade d'Hippolyte Combes
-  formes: []
-  attestations:
-  - - 13
-    - 11
-  - - 14
-    - 15
-  - - 19
-    - 6
-  - - 21
-    - 8
-  - - 24
-    - 6
-  - - 24
-    - 9
-  - - 26
-    - 8
 - id: maxse
   nom: Maxse, Ivor (général)
   court: Maxse
-  notice: \emph{Major-General} Frederick Ivor Maxse, commandant la 18\textsuperscript{th} (Eastern) Division
+  notice: \emph{Major-General} Frederick Ivor Maxse, commandant la 18\textsuperscript{e}~division
   formes: []
   attestations:
   - - 16
     - 15
+  - - 89
+    - 13
+- id: meaulte_leandre
+  nom: Méaulte, Léandre
+  court: Méaulte
+  notice: réfugié de Martinsart à Franvillers, sans doute l'un du «~trio de vieux~»
+  formes: []
+  attestations:
+  - - 117
+    - 5
 - id: xr_mere
   nom: Mère
   formes: []
   attestations: []
   renvoi: Calmels, Valentine, née Cartairade
+- id: mortreux
+  nom: Mertreux (famille)
+  court: Mertreux
+  notice: famille de Varennes ; lecture incertaine (Mortreux ?)
+  formes: []
+  attestations:
+  - - 184
+    - 11
 - id: michel
   nom: Michel (lieutenant)
   court: Michel
@@ -1244,51 +1183,63 @@ personnes:
 - id: miquel
   nom: Miquel (M\textsuperscript{me})
   court: M\textsuperscript{me}~Miquel
-  notice: habitante de Pierregot ; lecture incertaine (Mignot ?)
+  notice: habitante de Pierregot
   formes: []
   attestations:
   - - 183
     - 23
-- id: monin
-  nom: Monin
-  court: Monin
-  notice: camarade d'Hippolyte Combes, interprète d'une compagnie de passage (?)
-  formes: []
-  attestations:
-  - - 173
-    - 5
-- id: morris
-  nom: Morris (lieutenant)
-  court: Morris
-  notice: officier britannique, de la 150\textsuperscript{th} Company A.S.C. (?), ancien camarade d'Hippolyte Combes ; «~Cap. Morris~» (?) au f.~82~v\textsuperscript{o}
+- id: molloy_lieutenant
+  nom: Molloy (lieutenant)
+  court: Molloy
+  notice: officier britannique, à table à Beauquesne avec Hippolyte le 5~janvier 1917 ; lecture incertaine (Mossoy ? Motley ?)
   formes: []
   attestations:
   - - 120
     - 17
+- id: monin
+  nom: Monin
+  court: Monin
+  notice: sans doute interprète, peut-être provençal ; ami d'Hippolyte et compagnon de ses promenades d'août 1916, «~mon vieux Monin~» en janvier 1917
+  formes: []
+  attestations:
+  - - 13
+    - 11
+  - - 14
+    - 15
+  - - 19
+    - 6
+  - - 21
+    - 8
+  - - 24
+    - 6
+  - - 24
+    - 9
+  - - 26
+    - 8
   - - 121
     - 20
   - - 122
     - 5
   - - 122
     - 7
+  - - 173
+    - 5
+- id: morris
+  nom: Morris (capitaine)
+  court: Morris
+  notice: officier, sans doute britannique, parti d'Hérissart le 10~mars 1917, en même temps que le capitaine Williams ; lecture probable
+  formes: []
+  attestations:
   - - 165
     - 8
-- id: mortreux
-  nom: Mortreux (famille)
-  court: Mortreux
-  notice: famille de Varennes
+- id: myer
+  nom: Myer
+  court: Myer
+  notice: réveille Hippolyte au camp, le 19 octobre 1916 ; lecture incertaine (Myers ?)
   formes: []
   attestations:
-  - - 184
-    - 11
-- id: newton
-  nom: Newton (capitaine)
-  court: Newton
-  notice: officier britannique invité au déjeuner ; lecture incertaine
-  formes: []
-  attestations:
-  - - 49
-    - 11
+  - - 80
+    - 3
 - id: xr_oncle
   nom: Oncle
   formes: []
@@ -1297,7 +1248,7 @@ personnes:
 - id: panton
   nom: Pant (capitaine)
   court: Pant
-  notice: officier de la 152\textsuperscript{nd} Company A.S.C., sans doute chef du mess ; non identifié (nom peut-être abrégé)
+  notice: officier de la 152\textsuperscript{e}~compagnie, sans doute chef du mess ; non identifié
   formes: []
   attestations:
   - - 47
@@ -1308,6 +1259,8 @@ personnes:
     - 15
   - - 90
     - 5
+  - - 151
+    - 11
 - id: xr_papa
   nom: Papa
   formes: []
@@ -1330,7 +1283,7 @@ personnes:
 - id: petitou
   nom: Petitou
   court: Petitou
-  notice: surnom affectueux que se donne Hippolyte Combes dans une lettre à sa femme
+  notice: surnom affectueux que se donne Hippolyte dans une lettre à sa femme
   formes: []
   attestations: []
   refs_extra:
@@ -1344,7 +1297,7 @@ personnes:
   - - 56
     - 20
   - - 137
-    - 10
+    - 11
   - - 138
     - 11
 - id: xr_pierre
@@ -1352,14 +1305,20 @@ personnes:
   formes: []
   attestations: []
   renvoi: Calmels, Pierre
-- id: pizzi
-  nom: Pizzi (lieutenant)
-  court: Pizzi
-  notice: officier interprète de la Mission militaire française (18\textsuperscript{th} Division) ; «~Pozzi~» au f.~46~v\textsuperscript{o}
+- id: pigne
+  nom: Pigné
+  court: Pigné
+  notice: au bureau de la Mission française (18\textsuperscript{e}~division)
   formes: []
   attestations:
-  - - 48
-    - 9
+  - - 90
+    - 6
+- id: pizzi
+  nom: Pozzi (lieutenant)
+  court: Pozzi
+  notice: officier interprète, dirige le bureau de la Mission française (18\textsuperscript{e}~division)
+  formes: []
+  attestations:
   - - 85
     - 9
   - - 90
@@ -1368,15 +1327,18 @@ personnes:
     - 8
   - - 92
     - 15
-- id: xr_pozzi
-  nom: Pozzi (lieutenant)
+- id: tait
+  nom: Reid (\textit{quartermaster-serjeant})
+  court: Reid
+  notice: sous-officier de la 152\textsuperscript{e}~compagnie ; lecture incertaine (Rait, Tait ?)
   formes: []
-  attestations: []
-  renvoi: Pizzi (lieutenant)
+  attestations:
+  - - 67
+    - 18
 - id: renard
   nom: Renard (M.)
   court: M.~Renard
-  notice: habitant d'Auxi-le-Château, collectionneur d'objets d'art
+  notice: habitant d'Auxi-le-Château, collectionneur d'objets d'art ; peut-être le même homme que M.~Romart
   formes: []
   attestations:
   - - 124
@@ -1384,47 +1346,61 @@ personnes:
   - - 124
     - 18
 - id: renouleau
-  nom: Renouleau (capitaine)
-  court: Renouleau
-  notice: officier de la Mission militaire française à Toutencourt ; lecture incertaine (Raucoule ?)
+  nom: Renondeau (capitaine)
+  court: Renondeau
+  notice: officier de la Mission française à Toutencourt ; lecture incertaine (Renouleau ?)
   formes: []
   attestations:
   - - 163
     - 10
 - id: romert
-  nom: Romert (M.)
-  court: M.~Romert
-  notice: habitant d'Auxi-le-Château ; lecture incertaine (Romart, Rouart ?)
+  nom: Romart (M.)
+  court: M.~Romart
+  notice: vieux célibataire d'Auxi-le-Château ; peut-être le même homme que M.~Renard ; lecture probable (Romert ?)
   formes: []
   attestations:
   - - 152
+    - 10
+- id: xr_soeurs
+  nom: Sœurs
+  formes: []
+  attestations: []
+  renvoi: Combes (sœurs d'Hippolyte) ; Vincens, Madeleine, née Calmels ?
+- id: lepin
+  nom: Sapin (adjudant)
+  court: Sapin
+  notice: adjudant à la Mission française (18\textsuperscript{e}~division)
+  sans_loci: true
+  formes: []
+  attestations:
+  - - 23
+    - 7
+  - - 85
     - 9
+  - - 90
+    - 6
 - id: schumacher
   nom: Schumacher (adjudant)
   court: Schumacher
-  notice: interprète militaire ; vraisemblablement le «~Schuhmacher~» de la 53\textsuperscript{rd} Brigade
+  notice: interprète militaire ; vraisemblablement le «~Schuhmacher~» de la 53\textsuperscript{e}~brigade
   formes: []
   attestations:
   - - 23
     - 7
   - - 83
     - 10
-- id: serpin
-  nom: Serpin
-  court: Serpin
-  notice: du bureau de la Mission militaire française (18\textsuperscript{th} Division)
+- id: lersay
+  nom: Sevray (M. de)
+  court: M.~de Sevray
+  notice: dentiste rue La Fayette, à Toulouse ; lecture incertaine (de Levray ? de Lersay ?)
   formes: []
   attestations:
-  - - 90
-    - 6
-- id: sorgues
-  nom: Sorgues
-  court: Sorgues
-  notice: interprète d'une batterie, professeur au lycée de Toulon ; lecture incertaine (Lorgues ?)
-  formes: []
-  attestations:
-  - - 97
-    - 15
+  - - 138
+    - 4
+  - - 139
+    - 4
+  - - 140
+    - 2
 - id: spagnol
   nom: Spagnol (M\textsuperscript{me})
   court: M\textsuperscript{me}~Spagnol
@@ -1434,53 +1410,42 @@ personnes:
   - - 136
     - 21
   - - 158
-    - 12
-- id: xr_soeurs
-  nom: Sœurs
-  formes: []
-  attestations: []
-  renvoi: Combes (sœurs d'Hippolyte) ; Vincens, Madeleine, née Calmels ?
-- id: tait
-  nom: Tait (\textit{quartermaster-serjeant})
-  court: Tait
-  notice: sous-officier de la 152\textsuperscript{nd} Company A.S.C.
+    - 13
+- id: spanger
+  nom: Spanger (maréchal des logis)
+  court: Spanger
+  notice: de la Mission française à Toutencourt ; lecture incertaine (Spauger, Spranger ?)
   formes: []
   attestations:
-  - - 67
-    - 18
+  - - 163
+    - 9
+  - - 163
+    - 11
 - id: xr_tante
   nom: Tante
   formes: []
   attestations: []
   renvoi: Crouzet (M\textsuperscript{me}~Émile), née Calmels ; Layral, Thérèse, née Cartairade (tante)
 - id: terrier
-  nom: Terrier
-  court: Terrier
-  notice: fermier des environs de Bailleul ; lecture incertaine (Terrien, Texier ?)
+  nom: Tersier
+  court: Tersier
+  notice: fermier des environs de Bailleul ; lecture incertaine (Terrier ?)
   formes: []
   attestations:
   - - 7
     - 21
 - id: testex
-  nom: Testex, Henry
+  nom: Testex, Heinz
   court: Testex
-  notice: commerçant (pâtissier ?) à Toulouse ; lecture incertaine (Tester ? Henri ?)
+  notice: commerçant (pâtissier ?) à Toulouse ; lecture incertaine (Henry ? Tester ?)
   formes: []
   attestations:
   - - 136
     - 19
-- id: therese
-  nom: Thérèse (?)
-  court: Thérèse
-  notice: destinataire d'un envoi (tante Thérèse Layral ?) ; lecture incertaine
-  formes: []
-  attestations:
-  - - 53
-    - 12
 - id: therese_sainte
-  nom: Thérèse (sainte)
-  court: sainte Thérèse
-  notice: images pieuses
+  nom: Thérèse (sœur)
+  court: Thérèse
+  notice: très probablement Thérèse de l'Enfant-Jésus, carmélite de Lisieux, béatifiée en 1923 ; images pieuses
   formes: []
   attestations:
   - - 64
@@ -1490,18 +1455,18 @@ personnes:
   formes: []
   attestations: []
   renvoi: Layral, Thérèse, née Cartairade (tante)
-- id: trefton
-  nom: Trefton (capitaine)
-  court: Trefton
-  notice: rencontré à Amiens ; lecture incertaine (Trefcon ?)
+- id: trimmer_lieutenant
+  nom: Trimmer (lieutenant)
+  court: Trimmer
+  notice: officier de l'artillerie de campagne britannique, B Battery ; lecture incertaine
   formes: []
   attestations:
-  - - 119
+  - - 97
     - 13
 - id: valet
   nom: Valet
   court: Valet
-  notice: interprète militaire de la 2\textsuperscript{nd} Australian Division
+  notice: interprète militaire de la 2\textsuperscript{e}~division australienne
   formes: []
   attestations:
   - - 164
@@ -1510,32 +1475,24 @@ personnes:
     - 9
   - - 166
     - 21
+- id: vauchel
+  nom: Vandal (M\textsuperscript{me})
+  court: M\textsuperscript{me}~Vandal
+  notice: propriétaire d'une ferme voisine de Marquay
+  formes: []
+  attestations:
+  - - 37
+    - 8
 - id: vasse
-  nom: Vasse [Vasset] (M. et M\textsuperscript{me})
-  court: Vasse [Vasset]
-  notice: châtelains de Martinsart ; lecture incertaine (Vali, Vahi ?), probablement la famille Chevy-Vasset (AD Somme, 10~R~853)
+  nom: Vasse (M. et M\textsuperscript{me})
+  court: Vasse
+  notice: châtelains de Martinsart, écrits aussi «~Vassé~» ; probablement la famille Chevy-Vasset (AD Somme, 10~R~853)
   formes: []
   attestations:
   - - 104
     - 5
-- id: vauchel
-  nom: Vauchel (M\textsuperscript{me})
-  court: M\textsuperscript{me}~Vauchel
-  notice: propriétaire d'une ferme voisine du cantonnement
-  formes: []
-  attestations:
-  - - 37
-    - 7
-- id: veuve_barlette
-  nom: V\textsuperscript{ve} — (M\textsuperscript{me})
-  court: M\textsuperscript{me}~V\textsuperscript{ve} —
-  notice: logeuse d'Hippolyte Combes près de Barlette, nom laissé en blanc
-  formes: []
-  attestations:
-  - - 67
-    - 10
-  - - 68
-    - 12
+  - - 150
+    - 20
 - id: xr_victor
   nom: Victor
   formes: []
@@ -1560,7 +1517,7 @@ personnes:
 - id: vincens_germaine
   nom: Vincens, Germaine ?
   court: Germaine
-  notice: enfant de la famille Calmels-Vincens, à Millau (?)
+  notice: sans doute nièce de Marguerite Calmels, fille de Madeleine et du D\textsuperscript{r} Fernand Vincens
   formes: []
   attestations:
   - - 141
@@ -1575,6 +1532,8 @@ personnes:
     - 4
   - - 134
     - 10
+  - - 136
+    - 4
   - - 137
     - 7
 - id: xr_voisines
@@ -1582,14 +1541,16 @@ personnes:
   formes: []
   attestations: []
   renvoi: Delsol (dames)
-- id: votte
-  nom: Votté (général)
-  court: Votté
-  notice: reçu au château de Martinsart ; lecture incertaine (Volké ?)
+- id: veuve_barlette
+  nom: V\textsuperscript{ve} — (M\textsuperscript{me})
+  court: M\textsuperscript{me}~V\textsuperscript{ve} —
+  notice: logeuse d'Hippolyte près de Barlette, nom laissé en blanc
   formes: []
   attestations:
-  - - 150
-    - 20
+  - - 67
+    - 10
+  - - 68
+    - 12
 - id: walsh
   nom: Walsh (lieutenant)
   court: Walsh
@@ -1609,7 +1570,7 @@ personnes:
 - id: wentworth
   nom: Wentworth (lieutenant)
   court: Wentworth
-  notice: officier sans doute australien, collègue d'Hippolyte Combes ; peut-être Henry Coates Wentworth (A.I.F.)
+  notice: officier sans doute australien, collègue d'Hippolyte ; peut-être Henry Coates Wentworth (A.I.F.)
   formes: []
   attestations:
   - - 169
@@ -1621,7 +1582,7 @@ personnes:
 - id: west
   nom: West, Edward Maurice (capitaine)
   court: West
-  notice: commandant la 152\textsuperscript{nd} Company A.S.C.
+  notice: commandant la 152\textsuperscript{e}~compagnie
   formes: []
   attestations:
   - - 39
@@ -1635,7 +1596,7 @@ personnes:
 - id: williams
   nom: Williams (capitaine)
   court: Williams
-  notice: officier britannique, chef d'Hippolyte Combes du 2~décembre 1916 au 10~mars 1917
+  notice: officier britannique, chef d'Hippolyte du 2~décembre 1916 au 10~mars 1917
   formes: []
   attestations:
   - - 105
@@ -1655,7 +1616,7 @@ personnes:
   - - 117
     - 8
   - - 126
-    - 18
+    - 19
   - - 147
     - 4
   - - 147
@@ -1699,6 +1660,25 @@ lieux:
   formes: []
   attestations: []
   renvoi: Amiens, Abri du Soldat
+- id: acheux_cafe_hdv
+  nom: Acheux-en-Amiénois, café de l'Hôtel de Ville
+  court: café de l'Hôtel de Ville (Acheux)
+  formes: []
+  attestations:
+  - - 154
+    - 18
+- id: acheux_chateau
+  nom: Acheux-en-Amiénois, château
+  court: château d'Acheux
+  sans_loci: true
+  formes: []
+  attestations:
+  - - 43
+    - 5
+  - - 46
+    - 9
+  - - 49
+    - 17
 - id: acheux
   nom: Acheux-en-Amiénois (Somme)
   court: Acheux
@@ -1741,9 +1721,9 @@ lieux:
   - - 91
     - 14
   - - 96
-    - 13
+    - 14
   - - 97
-    - 17
+    - 18
   - - 99
     - 10
   - - 101
@@ -1800,25 +1780,6 @@ lieux:
     - 4
   - - 183
     - 21
-- id: acheux_cafe_hdv
-  nom: Acheux-en-Amiénois, café de l'Hôtel de Ville
-  court: café de l'Hôtel de Ville (Acheux)
-  formes: []
-  attestations:
-  - - 154
-    - 18
-- id: acheux_chateau
-  nom: Acheux-en-Amiénois, château
-  court: château d'Acheux
-  sans_loci: true
-  formes: []
-  attestations:
-  - - 43
-    - 5
-  - - 46
-    - 9
-  - - 49
-    - 17
 - id: achiet_le_petit
   nom: Achiet-le-Petit (Pas-de-Calais)
   court: Achiet-le-Petit
@@ -1826,6 +1787,60 @@ lieux:
   attestations:
   - - 170
     - 25
+- id: albert_basilique
+  nom: Albert, basilique Notre-Dame-de-Brebières
+  court: basilique d'Albert
+  notice: la «~Vierge penchée~» du clocher
+  formes: []
+  attestations:
+  - - 78
+    - 7
+  - - 83
+    - 6
+  - - 86
+    - 19
+  - - 87
+    - 14
+  - - 169
+    - 7
+- id: albert_briqueteries
+  nom: Albert, briqueteries
+  court: briqueteries d'Albert
+  notice: secteur des briqueteries («~\emph{brickfield area}~»)
+  formes: []
+  attestations:
+  - - 80
+    - 11
+- id: albert_cimetiere
+  nom: Albert, cimetière
+  court: cimetière d'Albert
+  formes: []
+  attestations:
+  - - 89
+    - 4
+- id: albert_jardin_public
+  nom: Albert, jardin public
+  court: jardin public (Albert)
+  notice: ''
+  formes: []
+  attestations:
+  - - 89
+    - 16
+- id: albert_place_du_monument
+  nom: Albert, place du Monument
+  court: place du Monument (Albert)
+  notice: ''
+  formes: []
+  attestations:
+  - - 89
+    - 11
+- id: albert_route_amiens
+  nom: Albert, route d'Amiens
+  court: route d'Amiens (Albert)
+  formes: []
+  attestations:
+  - - 89
+    - 19
 - id: albert
   nom: Albert (Somme)
   court: Albert
@@ -1860,11 +1875,11 @@ lieux:
   - - 95
     - 19
   - - 96
-    - 3
+    - 4
   - - 96
-    - 14
+    - 15
   - - 96
-    - 21
+    - 22
   - - 99
     - 5
   - - 100
@@ -1885,77 +1900,6 @@ lieux:
     - 18
   - - 182
     - 8
-- id: albert_basilique
-  nom: Albert, basilique Notre-Dame-de-Brebières
-  court: basilique d'Albert
-  notice: la «~Vierge penchée~» du clocher
-  formes: []
-  attestations:
-  - - 78
-    - 7
-  - - 83
-    - 6
-  - - 86
-    - 19
-  - - 87
-    - 14
-  - - 169
-    - 7
-- id: albert_briqueteries
-  nom: Albert, briqueteries
-  court: briqueteries d'Albert
-  notice: secteur des briqueteries («~\emph{brickfield area}~»)
-  formes: []
-  attestations:
-  - - 80
-    - 11
-- id: albert_cimetiere
-  nom: Albert, cimetière
-  court: cimetière d'Albert
-  formes: []
-  attestations:
-  - - 89
-    - 4
-- id: albert_route_amiens
-  nom: Albert, route d'Amiens
-  court: route d'Amiens (Albert)
-  formes: []
-  attestations:
-  - - 89
-    - 19
-- id: amiens
-  nom: Amiens (Somme)
-  court: Amiens
-  formes: []
-  attestations:
-  - - 51
-    - 9
-  - - 51
-    - 13
-  - - 65
-    - 3
-  - - 119
-    - 2
-  - - 119
-    - 9
-  - - 119
-    - 20
-  - - 126
-    - 18
-  - - 129
-    - 2
-  - - 130
-    - 3
-  - - 146
-    - 5
-  - - 148
-    - 8
-  - - 153
-    - 21
-  - - 171
-    - 22
-  - - 182
-    - 12
 - id: amiens_abri
   nom: Amiens, Abri du Soldat
   court: Abri du Soldat (Amiens)
@@ -2018,6 +1962,39 @@ lieux:
   attestations:
   - - 119
     - 13
+- id: amiens
+  nom: Amiens (Somme)
+  court: Amiens
+  formes: []
+  attestations:
+  - - 51
+    - 9
+  - - 51
+    - 13
+  - - 65
+    - 3
+  - - 119
+    - 2
+  - - 119
+    - 9
+  - - 119
+    - 20
+  - - 126
+    - 19
+  - - 129
+    - 2
+  - - 130
+    - 3
+  - - 146
+    - 5
+  - - 148
+    - 8
+  - - 153
+    - 21
+  - - 171
+    - 22
+  - - 182
+    - 12
 - id: amplier
   nom: Amplier (Pas-de-Calais)
   court: Amplier
@@ -2026,7 +2003,7 @@ lieux:
   - - 100
     - 8
   - - 102
-    - 21
+    - 22
 - id: antibes
   nom: Antibes (Alpes-Maritimes)
   court: Antibes
@@ -2109,7 +2086,7 @@ lieux:
   - - 100
     - 6
   - - 102
-    - 21
+    - 22
   - - 107
     - 3
   - - 109
@@ -2134,12 +2111,13 @@ lieux:
   formes: []
   attestations:
   - - 102
-    - 21
+    - 22
 - id: xr_automate
-  nom: Automate (restaurant L')
+  nom: Automatic (L')
   formes: []
   attestations: []
-  renvoi: Toulouse, restaurant L'Automate
+  renvoi: Toulouse, L'Automatic
+  court: Automatic (L')
 - id: auxi
   nom: Auxi-le-Château (Pas-de-Calais)
   court: Auxi-le-Château
@@ -2148,16 +2126,14 @@ lieux:
   - - 124
     - 15
   - - 152
-    - 8
+    - 9
   - - 158
-    - 5
+    - 6
 - id: aveluy
   nom: Aveluy (Somme)
   court: Aveluy
   formes: []
   attestations:
-  - - 82
-    - 6
   - - 151
     - 2
 - id: bac_saint_maur
@@ -2171,6 +2147,33 @@ lieux:
   - - 14
     - 13
   - - 24
+    - 7
+- id: bailleul_aux_cornailles
+  nom: Bailleul-aux-Cornailles (Pas-de-Calais)
+  court: Bailleul-aux-Cornailles
+  formes: []
+  attestations:
+  - - 29
+    - 8
+- id: bailleul_saint_vaast
+  nom: Bailleul, église Saint-Vaast
+  court: Saint-Vaast (Bailleul)
+  formes: []
+  attestations:
+  - - 8
+    - 11
+  - - 9
+    - 7
+  - - 9
+    - 21
+- id: bailleul_hdv
+  nom: Bailleul, hôtel de ville
+  court: hôtel de ville de Bailleul
+  formes: []
+  attestations:
+  - - 8
+    - 11
+  - - 9
     - 7
 - id: bailleul
   nom: Bailleul (Nord)
@@ -2201,24 +2204,6 @@ lieux:
     - 2
   - - 28
     - 22
-- id: bailleul_saint_vaast
-  nom: Bailleul, église Saint-Vaast
-  court: Saint-Vaast (Bailleul)
-  formes: []
-  attestations:
-  - - 9
-    - 7
-  - - 9
-    - 21
-- id: bailleul_hdv
-  nom: Bailleul, hôtel de ville
-  court: hôtel de ville de Bailleul
-  formes: []
-  attestations:
-  - - 8
-    - 11
-  - - 9
-    - 7
 - id: bailleul_rue_ypres
   nom: Bailleul, rue d'Ypres
   court: rue d'Ypres (Bailleul)
@@ -2233,17 +2218,10 @@ lieux:
   attestations:
   - - 9
     - 20
-- id: bailleul_aux_cornailles
-  nom: Bailleul-aux-Cornailles (Pas-de-Calais)
-  court: Bailleul-aux-Cornailles
-  formes: []
-  attestations:
-  - - 29
-    - 8
 - id: barlette
   nom: Barlette (Somme)
   court: Barlette
-  notice: hameau de Ribeaucourt ; cantonnement de la 152\textsuperscript{nd} Company en octobre 1916
+  notice: hameau de Ribeaucourt ; cantonnement de la 152\textsuperscript{e}~compagnie en octobre 1916
   formes: []
   attestations:
   - - 67
@@ -2259,6 +2237,8 @@ lieux:
   court: Bavelincourt
   formes: []
   attestations:
+  - - 101
+    - 12
   - - 157
     - 5
 - id: bayencourt
@@ -2268,12 +2248,22 @@ lieux:
   attestations:
   - - 107
     - 4
+- id: beaucourt_sur_l_ancre_somme
+  nom: Beaucourt-sur-l'Ancre (Somme)
+  court: Beaucourt-sur-l'Ancre
+  notice: village du front, pris par les Britanniques le 14~novembre 1916
+  formes: []
+  attestations:
+  - - 99
+    - 3
 - id: beaucourt
   nom: Beaucourt-sur-l'Hallue (Somme)
   court: Beaucourt
   notice: identification probable (plutôt que Beaucourt-sur-l'Ancre)
   formes: []
   attestations:
+  - - 98
+    - 7
   - - 123
     - 4
   - - 155
@@ -2294,21 +2284,26 @@ lieux:
 - id: beaumont_hamel
   nom: Beaumont-Hamel (Somme)
   court: Beaumont-Hamel
-  notice: «~Beaumont s/ Ancre~»
+  notice: «~Beaumont~»
   formes: []
   attestations:
   - - 98
     - 15
-  - - 99
-    - 3
+- id: beauquesne_continental
+  nom: Beauquesne, café Continental
+  court: café Continental (Beauquesne)
+  formes: []
+  attestations:
+  - - 120
+    - 18
+  - - 122
+    - 23
 - id: beauquesne
   nom: Beauquesne (Somme)
   court: Beauquesne
   formes: []
   attestations:
   - - 75
-    - 7
-  - - 98
     - 7
   - - 112
     - 7
@@ -2330,15 +2325,6 @@ lieux:
     - 16
   - - 178
     - 7
-- id: beauquesne_continental
-  nom: Beauquesne, café Continental
-  court: café Continental (Beauquesne)
-  formes: []
-  attestations:
-  - - 120
-    - 18
-  - - 122
-    - 23
 - id: beauval
   nom: Beauval (Somme)
   court: Beauval
@@ -2378,6 +2364,8 @@ lieux:
     - 3
   - - 108
     - 26
+  - - 109
+    - 4
   - - 110
     - 12
   - - 111
@@ -2423,6 +2411,8 @@ lieux:
     - 6
   - - 69
     - 10
+  - - 185
+    - 5
 - id: bertrancourt
   nom: Bertrancourt (Somme)
   court: Bertrancourt
@@ -2441,6 +2431,13 @@ lieux:
     - 10
   - - 92
     - 12
+- id: beziers_cathedrale
+  nom: Béziers, cathédrale Saint-Nazaire
+  court: cathédrale de Béziers
+  formes: []
+  attestations:
+  - - 139
+    - 11
 - id: beziers
   nom: Béziers (Hérault)
   court: Béziers
@@ -2453,13 +2450,6 @@ lieux:
   - - 140
     - 9
   - - 143
-    - 11
-- id: beziers_cathedrale
-  nom: Béziers, cathédrale Saint-Nazaire
-  court: cathédrale de Béziers
-  formes: []
-  attestations:
-  - - 139
     - 11
 - id: blagnac
   nom: Blagnac (Haute-Garonne)
@@ -2475,14 +2465,6 @@ lieux:
   attestations:
   - - 130
     - 11
-- id: bournemouth
-  nom: Bournemouth (Angleterre)
-  court: Bournemouth
-  notice: station balnéaire du Hampshire (auj. Dorset)
-  formes: []
-  attestations:
-  - - 185
-    - 5
 - id: bouzincourt
   nom: Bouzincourt (Somme)
   court: Bouzincourt
@@ -2490,8 +2472,6 @@ lieux:
   attestations:
   - - 77
     - 2
-  - - 101
-    - 12
   - - 124
     - 5
 - id: bresle
@@ -2544,13 +2524,14 @@ lieux:
   attestations:
   - - 92
     - 9
-- id: cambrai
-  nom: Cambrai (Nord)
-  court: Cambrai
+- id: castanet
+  nom: Cabatié (?)
+  court: Cabatié (?)
+  notice: près de Toulouse, sans doute la propriété de M\textsuperscript{me} de Labarthe ; lecture incertaine, lieu non identifié
   formes: []
   attestations:
-  - - 185
-    - 7
+  - - 60
+    - 11
 - id: canada
   nom: Canada
   court: Canada
@@ -2570,8 +2551,8 @@ lieux:
   court: Candas
   formes: []
   attestations:
-  - - 167
-    - 16
+  - - 185
+    - 7
 - id: xr_capitole
   nom: Capitole
   formes: []
@@ -2584,19 +2565,6 @@ lieux:
   attestations:
   - - 139
     - 9
-- id: castanet
-  nom: Castanet-Tolosan (Haute-Garonne) ?
-  court: Castanet
-  notice: lecture incertaine
-  formes: []
-  attestations:
-  - - 60
-    - 10
-- id: xr_change
-  nom: Change (restaurant du)
-  formes: []
-  attestations: []
-  renvoi: Toulouse, restaurant du Change
 - id: clermont
   nom: Clermont-Ferrand (Puy-de-Dôme)
   court: Clermont-Ferrand
@@ -2605,13 +2573,13 @@ lieux:
   - - 144
     - 12
 - id: coigneux
-  nom: Coigneux (Somme) ?
+  nom: Coigneux (Somme)
   court: Coigneux
   formes: []
   attestations:
   - - 107
     - 6
-  notice: lecture incertaine
+  notice: village voisin de Bayencourt, aux toits détruits par les obus
 - id: coisy
   nom: Coisy (Somme)
   court: Coisy
@@ -2624,6 +2592,15 @@ lieux:
   formes: []
   attestations: []
   renvoi: Toulouse, Compagnie Française
+- id: englebelmer_chateau
+  nom: Contay, château
+  court: château de Contay
+  sans_loci: true
+  formes: []
+  attestations:
+  - - 101
+    - 15
+  notice: sans doute le château de Contay
 - id: contay
   nom: Contay (Somme)
   court: Contay
@@ -2683,7 +2660,7 @@ lieux:
 - id: couin
   nom: Couin (Pas-de-Calais)
   court: Couin
-  notice: lecture probable ; quartier général du XIII~Corps britannique en octobre--novembre 1916
+  notice: écrit «~Gouin~» ; identification probable
   formes: []
   attestations:
   - - 154
@@ -2739,17 +2716,17 @@ lieux:
   - - 146
     - 9
   - - 152
-    - 4
+    - 5
   - - 152
-    - 18
+    - 19
   - - 158
-    - 6
+    - 7
   - - 158
-    - 8
+    - 9
   - - 158
-    - 11
+    - 12
   - - 158
-    - 13
+    - 14
   - - 163
     - 6
   - - 163
@@ -2769,28 +2746,35 @@ lieux:
     - 7
   - - 110
     - 11
-- id: englebelmer_chateau
-  nom: Englebelmer, château
-  court: château d'Englebelmer
-  sans_loci: true
-  formes: []
-  attestations:
-  - - 101
-    - 15
 - id: erquinghem
   nom: Erquinghem-Lys (Nord)
   court: Erquinghem-Lys
   formes: []
   attestations:
   - - 22
-    - 20
+    - 21
   - - 24
     - 12
+- id: esbart
+  nom: Esbart
+  court: Esbart
+  notice: lieu non identifié, sans doute près d'Hérissart
+  formes: []
+  attestations:
+  - - 182
+    - 21
 - id: xr_esquirol
   nom: Esquirol (place)
   formes: []
   attestations: []
   renvoi: Toulouse, place Esquirol
+- id: estaires_hdv
+  nom: Estaires, hôtel de ville
+  court: hôtel de ville d'Estaires
+  formes: []
+  attestations:
+  - - 25
+    - 10
 - id: estaires
   nom: Estaires (Nord)
   court: Estaires
@@ -2802,13 +2786,6 @@ lieux:
     - 6
   - - 25
     - 20
-- id: estaires_hdv
-  nom: Estaires, hôtel de ville
-  court: hôtel de ville d'Estaires
-  formes: []
-  attestations:
-  - - 25
-    - 10
 - id: flandre
   nom: Flandre
   court: Flandre
@@ -2845,7 +2822,9 @@ lieux:
   - - 50
     - 8
   - - 96
-    - 2
+    - 3
+  - - 103
+    - 10
 - id: foret_noire
   nom: Forêt-Noire (Allemagne)
   court: Forêt-Noire
@@ -2853,7 +2832,7 @@ lieux:
   formes: []
   attestations:
   - - 152
-    - 10
+    - 11
 - id: france
   nom: France
   court: France
@@ -2885,6 +2864,14 @@ lieux:
     - 20
   - - 180
     - 22
+- id: frevent_hotel_amiens
+  nom: Frévent, hôtel d'Amiens
+  court: hôtel d'Amiens
+  notice: sans doute l'hôtel de ce nom à Frévent (Baedeker 1909, p.~22)
+  formes: []
+  attestations:
+  - - 98
+    - 25
 - id: frevent
   nom: Frévent (Pas-de-Calais)
   court: Frévent
@@ -2894,14 +2881,6 @@ lieux:
     - 17
   - - 98
     - 21
-- id: frevent_hotel_amiens
-  nom: Frévent, hôtel d'Amiens
-  court: hôtel d'Amiens
-  notice: sans doute l'hôtel de ce nom à Frévent (Baedeker 1909, p.~22)
-  formes: []
-  attestations:
-  - - 98
-    - 25
 - id: gannat
   nom: Gannat (Allier)
   court: Gannat
@@ -3015,10 +2994,30 @@ lieux:
     - 5
   - - 186
     - 17
+- id: herissart_chatelain
+  nom: Hérissart, café Chatellain
+  court: café Chatellain (Hérissart)
+  notice: Hippolyte y loge, au premier étage, du 7 au 19~février 1917
+  formes: []
+  attestations:
+  - - 147
+    - 18
+- id: herissart_cimetiere
+  nom: Hérissart, cimetière
+  court: cimetière d'Hérissart
+  sans_loci: true
+  formes: []
+  attestations:
+  - - 163
+    - 26
+  - - 176
+    - 16
+  - - 183
+    - 6
 - id: herissart
   nom: Hérissart (Somme)
   court: Hérissart
-  notice: cantonnement d'Hippolyte Combes à partir du 7~février 1917
+  notice: cantonnement d'Hippolyte à partir du 7~février 1917
   formes: []
   attestations:
   - - 95
@@ -3046,11 +3045,11 @@ lieux:
   - - 153
     - 19
   - - 156
-    - 22
+    - 23
   - - 157
     - 25
   - - 158
-    - 15
+    - 16
   - - 160
     - 15
   - - 162
@@ -3069,8 +3068,6 @@ lieux:
     - 15
   - - 177
     - 9
-  - - 182
-    - 21
   - - 183
     - 24
   - - 184
@@ -3079,26 +3076,6 @@ lieux:
     - 8
   - - 185
     - 16
-- id: herissart_chatelain
-  nom: Hérissart, café Châtelain ?
-  court: café Châtelain (Hérissart)
-  notice: nom de lecture incertaine
-  formes: []
-  attestations:
-  - - 147
-    - 18
-- id: herissart_cimetiere
-  nom: Hérissart, cimetière
-  court: cimetière d'Hérissart
-  sans_loci: true
-  formes: []
-  attestations:
-  - - 163
-    - 26
-  - - 176
-    - 16
-  - - 183
-    - 6
 - id: jersey
   nom: Jersey (îles Anglo-Normandes)
   court: Jersey
@@ -3134,6 +3111,14 @@ lieux:
     - 13
   - - 12
     - 12
+- id: la_manche_nord
+  nom: La Manche (Nord)
+  court: La Manche
+  notice: hameau, près de Saint-Jans-Cappel ; non situé
+  formes: []
+  attestations:
+  - - 6
+    - 5
 - id: xr_lardenne
   nom: Lardenne
   formes: []
@@ -3156,6 +3141,14 @@ lieux:
     - 8
   - - 186
     - 6
+- id: paris_rue_flandre
+  nom: Le Bourget, rue de Flandre
+  court: rue de Flandre (Le Bourget)
+  notice: sans doute la grand-rue du Bourget, sur la route de Flandre, auj. avenue de la Division-Leclerc
+  formes: []
+  attestations:
+  - - 52
+    - 7
 - id: le_bourget
   nom: Le Bourget (Seine-Saint-Denis)
   court: Le Bourget
@@ -3168,14 +3161,6 @@ lieux:
     - 7
   - - 53
     - 11
-- id: paris_rue_flandre
-  nom: Le Bourget, rue de Flandre
-  court: rue de Flandre (Le Bourget)
-  notice: sans doute la grand-rue du Bourget, sur la route de Flandre, auj. avenue de la Division-Leclerc
-  formes: []
-  attestations:
-  - - 52
-    - 7
 - id: lealvillers
   nom: Léalvillers (Somme)
   court: Léalvillers
@@ -3188,9 +3173,9 @@ lieux:
   - - 95
     - 22
   - - 96
-    - 13
+    - 14
   - - 97
-    - 7
+    - 8
   - - 101
     - 23
   - - 112
@@ -3225,6 +3210,14 @@ lieux:
   attestations:
   - - 51
     - 14
+- id: louvencourt_cuisinier
+  nom: Louvencourt, ferme Cuisinier
+  court: ferme Cuisinier
+  notice: ferme de M\textsuperscript{me}~Cuisinier
+  formes: []
+  attestations:
+  - - 118
+    - 14
 - id: louvencourt
   nom: Louvencourt (Somme)
   court: Louvencourt
@@ -3257,16 +3250,8 @@ lieux:
   - - 123
     - 12
   - - 126
-    - 9
+    - 10
   - - 146
-    - 14
-- id: louvencourt_cuisinier
-  nom: Louvencourt, ferme Cuisinier
-  court: ferme Cuisinier
-  notice: ferme de M\textsuperscript{me}~Cuisinier
-  formes: []
-  attestations:
-  - - 118
     - 14
 - id: lucheux
   nom: Lucheux (Somme)
@@ -3298,6 +3283,14 @@ lieux:
   attestations:
   - - 106
     - 8
+- id: marquay_collet
+  nom: Marquay, ferme Collet
+  court: ferme Collet
+  notice: ferme près de Marquay, non localisée
+  formes: []
+  attestations:
+  - - 38
+    - 10
 - id: marquay
   nom: Marquay (Pas-de-Calais)
   court: Marquay
@@ -3312,14 +3305,15 @@ lieux:
     - 2
   - - 39
     - 23
-- id: marquay_collet
-  nom: Marquay, ferme Collet
-  court: ferme Collet
-  notice: ferme près de Marquay, non localisée
+- id: martinsart_chateau
+  nom: Martinsart, château
+  court: château de Martinsart
   formes: []
   attestations:
-  - - 38
-    - 10
+  - - 104
+    - 5
+  - - 150
+    - 19
 - id: martinsart
   nom: Martinsart (Somme)
   court: Martinsart
@@ -3340,15 +3334,6 @@ lieux:
     - 18
   - - 168
     - 6
-- id: martinsart_chateau
-  nom: Martinsart, château
-  court: château de Martinsart
-  formes: []
-  attestations:
-  - - 104
-    - 5
-  - - 150
-    - 19
 - id: xr_matabiau
   nom: Matabiau (gare)
   formes: []
@@ -3379,7 +3364,7 @@ lieux:
 - id: millau
   nom: Millau (Aveyron)
   court: Millau
-  notice: ville natale d'Hippolyte Combes et de Marguerite Calmels
+  notice: ville natale d'Hippolyte et de Marguerite Calmels
   formes: []
   attestations:
   - - 138
@@ -3434,7 +3419,7 @@ lieux:
   formes: []
   attestations:
   - - 158
-    - 23
+    - 24
   - - 167
     - 12
   - - 171
@@ -3443,14 +3428,6 @@ lieux:
     - 14
   - - 182
     - 18
-- id: mont_noir
-  nom: Mont-Noir (Nord)
-  court: Mont-Noir
-  notice: hauteur et hameau de Saint-Jans-Cappel
-  formes: []
-  attestations:
-  - - 6
-    - 5
 - id: montargis
   nom: Montargis (Loiret)
   court: Montargis
@@ -3473,7 +3450,7 @@ lieux:
   - - 123
     - 5
   - - 158
-    - 25
+    - 26
   - - 161
     - 4
   - - 161
@@ -3518,11 +3495,11 @@ lieux:
   - - 136
     - 21
   - - 158
-    - 12
+    - 13
 - id: nogent
   nom: Nogent-le-Rotrou (Eure-et-Loir)
   court: Nogent
-  notice: domicile d'Hippolyte Combes avant la guerre
+  notice: domicile d'Hippolyte avant la guerre
   formes: []
   attestations:
   - - 23
@@ -3639,7 +3616,7 @@ lieux:
   formes: []
   attestations:
   - - 52
-    - 10
+    - 9
   - - 63
     - 5
 - id: paris_polytechnique
@@ -3667,6 +3644,8 @@ lieux:
     - 11
   - - 53
     - 9
+  - - 53
+    - 21
   - - 63
     - 3
   - - 64
@@ -3729,14 +3708,6 @@ lieux:
   attestations:
   - - 52
     - 20
-- id: paris_christofle
-  nom: Paris, magasin Christofle
-  court: Christofle
-  notice: orfèvre
-  formes: []
-  attestations:
-  - - 53
-    - 14
 - id: paris_notre_dame
   nom: Paris, Notre-Dame
   court: Notre-Dame de Paris
@@ -3926,7 +3897,7 @@ lieux:
   - - 155
     - 5
   - - 158
-    - 9
+    - 10
   - - 162
     - 5
   - - 162
@@ -3990,6 +3961,17 @@ lieux:
     - 4
   - - 118
     - 18
+- id: raincheval_chateau
+  nom: Raincheval, château
+  court: château de Raincheval
+  formes: []
+  attestations:
+  - - 42
+    - 17
+  - - 44
+    - 10
+  - - 47
+    - 9
 - id: raincheval
   nom: Raincheval (Somme)
   court: Raincheval
@@ -4012,7 +3994,7 @@ lieux:
   - - 91
     - 1
   - - 97
-    - 6
+    - 7
   - - 98
     - 17
   - - 99
@@ -4057,17 +4039,6 @@ lieux:
     - 16
   - - 175
     - 20
-- id: raincheval_chateau
-  nom: Raincheval, château
-  court: château de Raincheval
-  formes: []
-  attestations:
-  - - 42
-    - 17
-  - - 44
-    - 10
-  - - 47
-    - 9
 - id: rainneville
   nom: Rainneville (Somme)
   court: Rainneville
@@ -4077,14 +4048,6 @@ lieux:
     - 20
   - - 175
     - 6
-- id: ramecourt
-  nom: Ramecourt (Pas-de-Calais) ?
-  court: Ramecourt
-  notice: lecture incertaine
-  formes: []
-  attestations:
-  - - 32
-    - 5
 - id: xr_recollets
   nom: Récollets (carrefour des)
   formes: []
@@ -4125,6 +4088,16 @@ lieux:
     - 18
   - - 181
     - 21
+- id: marquay_ryonval
+  nom: Rocourt (Pas-de-Calais)
+  court: Rocourt
+  notice: lieu-dit entre Marquay et Saint-Michel-sur-Ternoise (plateau et chemin), non localisé
+  formes: []
+  attestations:
+  - - 32
+    - 5
+  - - 38
+    - 9
 - id: roellecourt
   nom: Roëllecourt (Pas-de-Calais)
   court: Roëllecourt
@@ -4169,7 +4142,7 @@ lieux:
   - - 172
     - 16
   - - 172
-    - 21
+    - 22
   - - 173
     - 12
   - - 174
@@ -4199,14 +4172,6 @@ lieux:
   attestations:
   - - 100
     - 11
-- id: marquay_ryonval
-  nom: Ryonval (Pas-de-Calais) ?
-  court: Ryonval
-  notice: lieu-dit près de Marquay, non localisé ; lecture incertaine
-  formes: []
-  attestations:
-  - - 38
-    - 9
 - id: sailly
   nom: Sailly-sur-la-Lys (Pas-de-Calais)
   court: Sailly-sur-la-Lys
@@ -4269,7 +4234,7 @@ lieux:
   - - 32
     - 6
   - - 37
-    - 20
+    - 21
 - id: saint_pol
   nom: Saint-Pol-sur-Ternoise (Pas-de-Calais)
   court: Saint-Pol
@@ -4292,7 +4257,7 @@ lieux:
   - - 36
     - 7
   - - 37
-    - 18
+    - 19
 - id: xr_saint_sernin
   nom: Saint-Sernin (basilique)
   formes: []
@@ -4329,7 +4294,7 @@ lieux:
   - - 87
     - 7
   - - 96
-    - 4
+    - 5
   - - 110
     - 7
   - - 112
@@ -4350,6 +4315,13 @@ lieux:
     - 20
   - - 181
     - 16
+- id: septenville_moulard
+  nom: Septenville, ferme Moulard
+  court: ferme Moulard
+  formes: []
+  attestations:
+  - - 120
+    - 16
 - id: septenville
   nom: Septenville (Somme)
   court: Septenville
@@ -4366,29 +4338,13 @@ lieux:
     - 16
   - - 122
     - 24
-- id: septenville_moulard
-  nom: Septenville, ferme Moulard
-  court: ferme Moulard
-  formes: []
-  attestations:
-  - - 120
-    - 16
 - id: sercus
-  nom: Sercus (Nord) ?
+  nom: Sercus (Nord)
   court: Sercus
-  notice: lecture proposée
+  notice: ''
   formes: []
   attestations:
   - - 2
-    - 10
-- id: somme
-  nom: Somme (département)
-  court: Somme
-  formes: []
-  attestations:
-  - - 36
-    - 8
-  - - 179
     - 10
 - id: somme_bataille
   nom: Somme, bataille de la
@@ -4398,6 +4354,15 @@ lieux:
   attestations:
   - - 89
     - 15
+- id: somme
+  nom: Somme (département)
+  court: Somme
+  formes: []
+  attestations:
+  - - 36
+    - 8
+  - - 179
+    - 10
 - id: steenwerck
   nom: Steenwerck (Nord)
   court: Steenwerck
@@ -4438,34 +4403,9 @@ lieux:
   formes: []
   attestations:
   - - 97
-    - 16
+    - 17
   - - 124
     - 21
-- id: toulouse
-  nom: Toulouse (Haute-Garonne)
-  court: Toulouse
-  formes: []
-  attestations:
-  - - 47
-    - 13
-  - - 52
-    - 16
-  - - 53
-    - 13
-  - - 54
-    - 3
-  - - 132
-    - 7
-  - - 132
-    - 13
-  - - 137
-    - 15
-  - - 138
-    - 16
-  - - 140
-    - 5
-  - - 156
-    - 19
 - id: tls_saint_sernin
   nom: Toulouse, basilique Saint-Sernin
   court: Saint-Sernin
@@ -4475,15 +4415,11 @@ lieux:
     - 12
   - - 134
     - 24
-  - - 136
-    - 4
 - id: tls_capitole
   nom: Toulouse, Capitole
   court: Capitole
   formes: []
   attestations:
-  - - 60
-    - 7
   - - 134
     - 16
   - - 134
@@ -4500,16 +4436,16 @@ lieux:
   - - 58
     - 2
   - - 60
-    - 2
+    - 3
   - - 60
-    - 4
+    - 5
 - id: tls_archeveche
   nom: Toulouse, chapelle de l'Archevêché
   court: chapelle de l'Archevêché
   formes: []
   attestations:
   - - 137
-    - 11
+    - 12
 - id: tls_terre_cabade
   nom: Toulouse, cimetière de Terre-Cabade
   court: Terre-Cabade
@@ -4536,9 +4472,17 @@ lieux:
   - - 55
     - 20
   - - 59
-    - 16
+    - 17
   - - 134
     - 19
+- id: toulouse_eglise_saint_jerome
+  nom: Toulouse, église Saint-Jérôme
+  court: Saint-Jérôme (Toulouse)
+  notice: proche du marché Victor-Hugo
+  formes: []
+  attestations:
+  - - 136
+    - 4
 - id: tls_gare
   nom: Toulouse, gare Matabiau
   court: gare de Toulouse
@@ -4548,6 +4492,8 @@ lieux:
     - 5
   - - 62
     - 14
+  - - 62
+    - 18
   - - 132
     - 15
   - - 134
@@ -4557,6 +4503,31 @@ lieux:
   - - 139
     - 7
   sans_loci: true
+- id: toulouse
+  nom: Toulouse (Haute-Garonne)
+  court: Toulouse
+  formes: []
+  attestations:
+  - - 47
+    - 13
+  - - 52
+    - 16
+  - - 53
+    - 13
+  - - 54
+    - 3
+  - - 132
+    - 7
+  - - 132
+    - 13
+  - - 137
+    - 16
+  - - 138
+    - 16
+  - - 140
+    - 5
+  - - 156
+    - 20
 - id: tls_assezat
   nom: Toulouse, hôtel d'Assézat
   court: hôtel d'Assézat
@@ -4564,6 +4535,16 @@ lieux:
   attestations:
   - - 136
     - 7
+- id: tls_automate
+  nom: Toulouse, L'Automatic
+  court: L'Automatic (Toulouse)
+  formes: []
+  attestations:
+  - - 60
+    - 6
+  - - 60
+    - 19
+  notice: sans doute un bar-restaurant à distributeurs
 - id: tls_lardenne
   nom: Toulouse, Lardenne
   court: Lardenne
@@ -4572,6 +4553,14 @@ lieux:
   attestations:
   - - 58
     - 7
+- id: toulouse_magasins_du_capitole
+  nom: Toulouse, magasins du Capitole
+  court: magasins du Capitole (Toulouse)
+  notice: grands magasins «~Au Capitole~»
+  formes: []
+  attestations:
+  - - 60
+    - 8
 - id: tls_labit
   nom: Toulouse, magasins Labit ?
   court: Labit
@@ -4587,9 +4576,9 @@ lieux:
   formes: []
   attestations:
   - - 60
-    - 6
+    - 7
   - - 60
-    - 17
+    - 18
   - - 136
     - 5
   - - 136
@@ -4616,9 +4605,9 @@ lieux:
   formes: []
   attestations:
   - - 59
-    - 14
+    - 15
   - - 137
-    - 9
+    - 10
 - id: tls_dalbade
   nom: Toulouse, Notre-Dame de la Dalbade
   court: la Dalbade
@@ -4697,22 +4686,6 @@ lieux:
   attestations:
   - - 55
     - 17
-- id: tls_change
-  nom: Toulouse, restaurant du Change
-  court: restaurant du Change
-  formes: []
-  attestations:
-  - - 56
-    - 6
-- id: tls_automate
-  nom: Toulouse, restaurant L'Automate
-  court: L'Automate
-  formes: []
-  attestations:
-  - - 60
-    - 5
-  - - 60
-    - 18
 - id: tls_rue_alsace
   nom: Toulouse, rue d'Alsace-Lorraine
   court: rue d'Alsace-Lorraine
@@ -4721,19 +4694,19 @@ lieux:
   - - 56
     - 18
   - - 59
-    - 15
+    - 16
   - - 60
-    - 5
+    - 6
   - - 134
     - 17
 - id: tls_rue_languedoc
   nom: Toulouse, rue de Languedoc
   court: rue de Languedoc
-  notice: domicile toulousain d'Hippolyte Combes (n\textsuperscript{o}~24)
+  notice: domicile toulousain d'Hippolyte (n\textsuperscript{o}~24)
   formes: []
   attestations:
   - - 137
-    - 13
+    - 14
 - id: tls_rue_la_fayette
   nom: Toulouse, rue La Fayette
   court: rue La Fayette (Toulouse)
@@ -4747,7 +4720,7 @@ lieux:
   formes: []
   attestations:
   - - 60
-    - 10
+    - 11
 - id: tls_saint_agne
   nom: Toulouse, Saint-Agne
   court: Saint-Agne
@@ -4786,12 +4759,14 @@ lieux:
     - 5
   - - 55
     - 6
+  - - 56
+    - 6
   - - 57
     - 5
   - - 58
     - 6
   - - 59
-    - 5
+    - 6
   - - 62
     - 7
   - - 132
@@ -4809,7 +4784,7 @@ lieux:
   - - 137
     - 7
   - - 137
-    - 12
+    - 13
   - - 138
     - 9
   - - 139
@@ -4826,6 +4801,13 @@ lieux:
     - 5
   - - 64
     - 11
+- id: toutencourt_rue_raincheval
+  nom: Toutencourt, rue de Raincheval
+  court: rue de Raincheval (Toutencourt)
+  formes: []
+  attestations:
+  - - 166
+    - 10
 - id: toutencourt
   nom: Toutencourt (Somme)
   court: Toutencourt
@@ -4851,17 +4833,17 @@ lieux:
   - - 150
     - 3
   - - 152
-    - 3
+    - 4
   - - 154
     - 19
   - - 155
     - 4
   - - 156
-    - 17
+    - 18
   - - 156
-    - 20
+    - 21
   - - 156
-    - 24
+    - 25
   - - 159
     - 12
   - - 160
@@ -4920,13 +4902,6 @@ lieux:
     - 3
   - - 183
     - 13
-- id: toutencourt_rue_raincheval
-  nom: Toutencourt, rue de Raincheval
-  court: rue de Raincheval (Toutencourt)
-  formes: []
-  attestations:
-  - - 166
-    - 10
 - id: treux
   nom: Treux (Somme)
   court: Treux
@@ -4949,13 +4924,13 @@ lieux:
   - - 50
     - 12
   - - 96
-    - 4
+    - 5
   - - 96
-    - 12
+    - 13
   - - 97
-    - 10
+    - 11
   - - 97
-    - 19
+    - 20
   - - 98
     - 8
   - - 121
@@ -5019,7 +4994,7 @@ lieux:
   - - 76
     - 3
   - - 96
-    - 4
+    - 5
   - - 169
     - 6
   - - 171

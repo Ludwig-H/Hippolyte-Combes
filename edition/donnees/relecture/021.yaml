@@ -180,3 +180,45 @@ collation_2026_12:
   avant: cme en mars – Averses prolongées, puis éclaircies
   apres: cme en mars – Averses prolongées, puis eclaircies
   justification: Sur les zooms brut et contrasté, l'interligne au-dessus de « e-c-l » dans « eclaircies » est totalement vierge de tout accent aigu (le petit crochet du c est son attaque habituelle ; les traits visibles plus à droite au-dessus de « a-i » sont le point du i et la virgule après « giboulées, » l. 2), par opposition au net croissant d'accent aigu sur « giboulées » juste au-dessus.
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 3
+    avant: cme en mars – Averses prolongées, puis eclaircies
+    apres: cme en mars – Averses prolongées, puis éclaircies
+  - ligne: 4
+    avant: et soleil reparait
+    apres: et soleil reparaît
+    preuve: 'passe finale du 23 décembre : Un crochet en cuvette, distinct de la barre (qui part du pied vers la droite), se soude à gauche de la haste du t : c''est le circonflexe glissé, l''i n''ayant pas d''autre point.'
+  - ligne: 6
+    avant: champ de trefle, surpris par la pluie et
+    apres: champ de trèfle, surpris par la pluie et
+    preuve: 'passe finale du 23 décembre : Un trait court à tête ronde, étranger au tracé du f, part à droite au-dessus du e et se soude à la hampe empâtée du f : accent glissé.'
+  - ligne: 7
+    avant: mouillé j-à la peau –
+    apres: mouillés j-à la peau –
+  - ligne: 8
+    avant: Fin journée, asz belle. Venu retrouver Maurin,
+    apres: \ind Fin journée, assz belle. Venu retrouver Monin,
+  - ligne: 9
+    avant: promené ensemble et assis, pour causer
+    apres: promené ensemble et assis, pour causer,
+  - ligne: 10
+    avant: sur l herbe seche, près des lignes de ma
+    apres: sur l'herbe sèche, près des lignes de ma
+  - ligne: 16
+    avant: détrempées. Température rafraichie délic.^{t} \trait
+    apres: détrempées. Température rafraîchie délic.^{t} \trait
+    preuve: 'passe finale du 23 décembre : Au-dessus du premier i, une petite touche montante est suivie d''un crochet descendant soudé à la tête du c, soit les deux branches d''un circonflexe ; le second i n''a qu''un point simple.'
+  - ligne: 17
+    avant: Toute matinée et \inc{commt} après-midi,
+    apres: \ind Toute matinée et commenc^{t} après-midi,
+  - ligne: 19
+    avant: \ind Vers 2^{H} 30, ce crétin de Curtis venu
+    apres: \ind Vers 2^{H} 20, ce crétin de Curtis venu
+  - ligne: 21
+    avant: à cheval, \inc{&} cette fois sur mon pony.
+    apres: à cheval, mais cette fois sur mon pony –
+  - ligne: 22
+    avant: \ind Longue chevauchée zone \trait
+    apres: \ind Longues chevauchées zone

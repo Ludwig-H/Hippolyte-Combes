@@ -190,3 +190,46 @@ collation_2026_12:
   avant: à ma ferme. – Sur crête boisée, moulins
   apres: à ma ferme. – Sur crete boisée, moulins
   justification: 'Zooms natif et contrasté (zoom HD) : au-dessus de « crete », seule figure la barre horizontale unique du « t » (avec son petit crochet d''attaque gauche habituel, identique à « vent » l. 27 au-dessous) ; tout l''espace au-dessus de « e-t » est vierge, sans aucun circonflexe.'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 7
+    avant: Eglise archi-comble Hoes à d. fem. à g.
+    apres: église archi-comble. Hommes à dr., femmes, à g.
+    preuve: 'passe finale du 23 décembre : Après le point de « dr. », un trait oblique isolé descend sous la ligne à mi-chemin de « femmes », avec la forme et la position basse des virgules de la page ; rien ne l''explique dans « pont » au-dess'
+  - ligne: 8
+    avant: Pretre en chaire. Assis s/ un petit pont ruisseau
+    apres: Prêtre en chaire. Assis s/ un petit pont ruisseau
+    preuve: 'passe finale du 23 décembre : Un crochet courbe est soudé à gauche du sommet du t, tandis que la barre du t est un second trait, distinct, à droite de la hampe.'
+  - ligne: 9
+    avant: presque en face et lu, ruminé à mon aise.
+    apres: presque en face et là, ruminé à mon aise.
+  - ligne: 11
+    avant: lu et ecrit –
+    apres: lu et écrit –
+    preuve: 'passe finale du 23 décembre : Un petit trait épais, plus haut que les lettres voisines, est posé sur la tête du c, distinct du point de l''i et de la barre du t : accent glissé.'
+  - ligne: 12
+    avant: \ind D'une fenetre latérale, regardé \inc{les} campagne
+    apres: \ind D'une fenêtre latérale, regardé lgs campagne
+  - ligne: 13
+    avant: – plaine fertile, entrecoupée de boqueteaux
+    apres: – plaines fertiles, entrecoupées de boqueteaux
+  - ligne: 18
+    avant: \sl{Lundi 31.} Chaleur accablante – Air irrespirable
+    apres: Lundi \sl{31.} Chaleur accablante – Air irrespirable
+  - ligne: 19
+    avant: 'Matin, en auto avec mes off : au'
+    apres: \ind Matin, en auto avec mes offs. au
+  - ligne: 21
+    avant: chz fermier \inc{Terrier} – —
+    apres: chz fermier \inc{Tersier} – —
+  - ligne: 22
+    avant: Après-midi, en plein soleil canicul^{re}
+    apres: Après-midi, en plein soleil canicul^{re},
+  - ligne: 25
+    avant: \ind Fin jour, promené et assis champs attenant
+    apres: \ind Fin jour, promené et assis champs attenants
+  - ligne: 26
+    avant: à ma ferme. – Sur crete boisée, moulins
+    apres: à ma ferme. – Sur crête boisée, moulins
+    preuve: 'passe finale du 23 décembre : À gauche du t, un crochet épais forme un décrochement avec la barre qui repart plus à droite ; même dessin que dans « fenêtre » sur la même page.'

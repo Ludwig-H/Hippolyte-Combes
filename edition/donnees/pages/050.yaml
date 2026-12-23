@@ -5,65 +5,61 @@ mois: Septembre 1916
 lieux: Forceville et Acheux-en-Amiénois (Somme)
 titre: Fourrage vert avec le lieutenant Ford ; départ en permission par Acheux-Varennes
 transcription: |
-  \sl{25 L} \hfill \sl{Sept /16}
+  \sl{25 L.} \hfill \sl{Sept^{re} /16}
   \ind[2] Vers 7^{H}, sur pied.
   Au firmament bleuissant, léger croissant lunaire
   et 2 étoiles très brillantes —
   Temps superbe
-  Bientot, entier^{t} pret à partir
+  Bientôt, entièr^{t} prêt à partir.
   Promené champs tt en haut plateau.
-  Dû venir à Forceville avec L^{t} Ford, for green
+  Dû revenir à Forceville avec L^{t} Ford, for green
   forage Chaleur très forte
   à midi enfin, monté sur le dernier wagon
-  du convoy allant au railhead puis continué
-  à travers chps j à station d'Acheux-Varennes
-  Laisse mes colis à Office de l'R.T.O. & venu
-  village dejeuner.
-  Puis attendu \inc{lgt.} ds mon compartimt petit
+  du convoy allant au railhead, puis continué
+  à travers chps j à station d'Acheux–Varennes
+  Laissé mes colis à l'office de l'R.T.O. et vers
+  village déjeuner.
+  Puis attendu + d'1 h. ds mon compartimt petit
   train départemental en gare —
   chaleur intense
   \blanc{4}
-  \equerre{2}Tip à mon groom : 2^{f} — Biscuits.
-  Lunch à Acheux : 1^{f} 50 \hfill 0.50c
+  \equerre{2}Tip à mon groom : 2^{f} — \hfill Biscuits.
+  Lunch à Acheux : 1^{f}50 \hfill 0.50^{c}
+lecture: |
+  = Lundi 25 septembre 1916
+  Vers 7 heures, sur pied. Au firmament bleuissant, léger croissant lunaire et deux étoiles très brillantes. Temps superbe.
+  Bientôt, entièrement prêt à partir. Promené dans les champs, tout en haut du plateau. Dû revenir à Forceville avec le lieutenant Ford, pour du fourrage vert. Chaleur très forte.
+  À midi enfin, monté sur le dernier chariot du convoi allant au railhead, puis continué à travers champs jusqu'à la station d'Acheux-Varennes. Laissé mes colis au bureau du commissaire militaire de la gare, et [allé] vers le village déjeuner.
+  Puis attendu plus d'une heure dans mon compartiment, petit train départemental en gare. Chaleur intense.
+  $ Pourboire à mon groom : 2 F. Biscuits : 50 c. Déjeuner à Acheux : 1,50 F.
 apparat:
-- ligne: 6
-  lemme: entier^{t}
-  type: abreviation
-  note: entièrement
-- ligne: 11
-  lemme: convoy
+- ligne: 10
+  lemme: wagon
   type: emprunt
-  note: convoi
+  note: chariot de la compagnie, non wagon de chemin de fer
 - ligne: 11
   lemme: railhead
   type: emprunt
   note: tête de ligne, gare de ravitaillement
-- ligne: 12
-  lemme: chps
-  type: abreviation
-  note: champs
 - ligne: 13
   lemme: R.T.O.
   type: abreviation
   note: Railway Transport Officer, commissaire militaire de gare
-- ligne: 15
-  lemme: compartimt
-  type: abreviation
-  note: compartiment
-- ligne: 15
-  lemme: \inc{lgt.}
+- ligne: 13
+  lemme: et vers
   type: lecture
-  note: 'lecture incertaine ; sens probable : longtemps'
+  note: 'autre lecture : et venu'
+- ligne: 15
+  lemme: + d'1 h.
+  type: signe
+  note: plus d'une heure
 - ligne: 19
-  lemme: 0.50c
+  lemme: 0.50^{c}
   type: compte
   note: prix des biscuits (l.~18)
 historique: |
-  Le « L\textsuperscript{t} Ford » est sans doute Edward Maurice Ford (né en 1882), \textit{2\textsuperscript{nd} Lieutenant} de l'A.S.C. en 1915, qui « \textit{served in France with the 18th Divisional Train} », capitaine et M.C. en 1917--1918 (Nichols 1922, p.~432 ; Spink, lot 188). Le convoi va à Acheux, tête de ligne des vivres (OH~\mbox{1916-I}, p.~273--274). Acheux-Varennes est sur la voie métrique d'Albert à Doullens, reliée à Gézaincourt à la ligne du Nord (Wikipédia, « Chemins de fer départementaux de la Somme »). Le \textit{groom} est sans doute Connelly (voir f.~6~r\textsuperscript{o}). Le 25, la Fourth Army prend Morval et Lesbœufs (OH~\mbox{1916-II}, p.~373) ; la 54\textsuperscript{th} Brigade monte au bois de Thiepval, attaqué le 26 (JMO~7/Bedf, 25~sept. 1916 ; Nichols 1922, p.~81).
+  Le lieutenant Ford est sans doute Edward Maurice Ford, né en 1882, officier du service de ravitaillement de la division, capitaine et décoré en 1917--1918 (Nichols 1922, p.~432 ; Spink, lot 188). Le « petit train départemental » est celui d'Albert à Doullens, à voie étroite ; il mène à Gézaincourt, où l'on change pour Amiens (CFD Somme ; voir f.~26~r\textsuperscript{o}). Le \textit{groom} est sans doute Connelly : il avait déjà reçu 2~F le 18 (voir f.~23~r\textsuperscript{o}).
 sources:
-- Nichols, G. H. F., The 18th Division in the Great War, Édimbourg et Londres, Blackwood, 1922, p. 81, 432.
+- Nichols, G. H. F., The 18th Division in the Great War, Édimbourg et Londres, Blackwood, 1922, p. 432.
 - 'Spink, Orders, Decorations and Medals e-Auction 3 (vente 21102), lot 188 : « A Great War M.C. group of four awarded to Captain E. M. Ford, Royal Army Service Corps » (spink.com/lot/21102000188).'
-- Edmonds, J. E., Military Operations, France and Belgium, 1916, vol. I, Londres, Macmillan, 1932, p. 273-274.
-- Miles, W., Military Operations, France and Belgium, 1916, vol. II, Londres, Macmillan, 1938, p. 373.
-- Wikipédia, « Chemins de fer départementaux de la Somme », § « Ligne d'Albert à Doullens », consulté le 17 oct. 2026.
-- 'Bedfordshire Archives Service, X550/8/1/1609 : War Diary, 7th (Service) Battalion Bedfordshire Regiment, septembre 1916 (cité « JMO 7/Bedf »), 25 sept.'
+- Wikipédia, « Chemins de fer départementaux de la Somme », § « Ligne d'Albert à Doullens ».

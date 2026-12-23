@@ -159,3 +159,38 @@ collation_2026_12:
   avant: '[Hair cut : 90 c . . . . —'
   apres: '[Hair cut : 90 c . . . —'
   justification: Aux zooms natif et contrasté (zoom HD), entre « 90 c » et « Carnets » figurent exactement trois points (le premier légèrement ovale, les deux suivants ronds) suivis d'un tiret court épais (« . . . — »), soit quatre signes en tout et non cinq, le papier entre eux étant vierge de toute encre violette. Sous-chaîne commutativement compatible avec batch_30_06.
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 3
+    avant: de neige. Course à Toutencourt. Sous les flocons
+    apres: de neige. Courses à Toutencourt. Sous les flocons
+  - ligne: 4
+    avant: drus et serré, aller de ferme en ferme, pr
+    apres: drus et serrés, aller de ferme en ferme, pour
+  - ligne: 7
+    avant: chambre et lu jx au bureau
+    apres: chambre et lu lgs au bureau
+  - ligne: 8
+    avant: '[Hair cut : 90 c . . . — Carnets de timbres : 4^{f} —'
+    apres: '[Hair cut : 30 c . . . — Carnets de timbres : 4^{f} —'
+    preuve: deux lobes à gauche et longue queue du 3 ; même prix au cl. 157
+  - ligne: 10
+    avant: \ind[2] tout ensoleillé
+    apres: \ind[2] tout ensoleillé.
+    preuve: 'passe finale du 23 décembre : Un point rond et détaché suit l''accent du é, à droite et au niveau de la ligne ; il voisine le haut du t de « auto » l. 11, mais ce mot n''appelle aucun point.'
+  - ligne: 13
+    avant: paraissent deserts, maintenant sans troupes
+    apres: paraissent déserts, maintenant sans troupes
+    preuve: 'passe finale du 23 décembre : Un trait oblique épais descend vers la droite jusqu''à la tête du s ; il touche le jambage du y de « Warloy » mais s''en écarte et n''en est pas la suite : accent soudé.'
+  - ligne: 14
+    avant: Diner terminé, promenade habituelle à —
+    apres: \ind dinner terminé, promenade habituelle à
+  - ligne: 15
+    avant: proximité d'Herissart. Beau sunset, derriere
+    apres: proximité d'Hérissart. Beau sunset, derrière
+    preuve: 'passe finale du 23 décembre : Un trait net et détaché surmonte la fin du mot (-ère), distinct de l''accent du « à » de la ligne 14, placé plus haut ; le mot n''a pas de t dont ce serait la barre.'
+  - ligne: 18
+    avant: \ind Soir, eglise village, entendu preche passion
+    apres: \ind Soir, église village, entendu prêcher passion
+    preuve: 'passe finale du 23 décembre : Un trait effilé s''élève au-dessus du e et descend se souder à la tête du g, comme dans « Hérissart » l. 15 : accent glissé.'

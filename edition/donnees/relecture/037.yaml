@@ -189,3 +189,59 @@ collation_2026_12:
   avant: lentement et faits haltes fréquentes ds le
   apres: lentement et faits haltes frequentes ds le
   justification: 'Zoom 2x natif couleur et contrasté : aucun accent aigu sur « frequentes » ; le seul trait descendant au-dessus du premier e est la boucle inférieure continue (encre brune) du g de « campagne » (l. 12 juste au-dessus), et l''espace au-dessus de q-u-e-n-t-e-s est vierge.'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: null
+    apres: \sl{6 Mer} \hfill \sl{Sept^{bre} 1916}
+  - ligne: 2
+    avant: \sl{6 Me} Enfin beau temps – \hfill \sl{Septbre 1916}
+    apres: \ind[2] Enfin, beau temps –
+  - ligne: 4
+    avant: Resté 2 h sur pature, assis chaise à
+    apres: Resté 2 h sur pâture, assis chaise à
+    preuve: 'passe finale du 23 décembre : Un trait net se trouve à gauche du sommet du t, distinct de la barre du t qui est décalée au-dessus de l''u.'
+  - ligne: 6
+    avant: A 6^{H} s., dû accompagner Lt C^{tis} à
+    apres: \ind A 6^{H} s., dû accompagner L^{t} C^{tis} à
+  - ligne: 8
+    avant: par propri, M^{me} Vauchel, femme très
+    apres: par propri, M^{me} Vandal, personne très
+  - ligne: 9
+    avant: intelligente & raisonnant admir^{t}.
+    apres: intelligente & raisonnant admir.^{t}
+    preuve: 'passe finale du 23 décembre : Un point net est posé sur la ligne juste après l''r, avant le t suscrit placé plus haut à droite.'
+  - ligne: 13
+    avant: \inc{Sitot} Après-dejeun, parti campagne. marché
+    apres: Sitot Après-déjeuner, parti campagne. Marché
+    preuve: 'passe finale du 23 décembre : Un crochet courbe est soudé à la tête du j, et le point du j est tracé à part, plus haut à droite : le crochet est donc l''accent.'
+  - ligne: 14
+    avant: lentement et faits haltes frequentes ds le
+    apres: lentement et faits haltes fréquentes ds le
+  - ligne: 18
+    avant: Passé \fr{1}{2} longue heure ds cette petite ville de
+    apres: Passé 2 longues heures ds cette petite ville de
+  - ligne: 19
+    avant: 'St-Pol : aux maisons briques, rues en pente'
+    apres: 'St-Pol : aux maisons basses, rues en pente'
+  - ligne: 20
+    avant: aboutissant à gde place et eglise
+    apres: aboutissant à gde place et église
+    preuve: 'passe finale du 23 décembre : Un trait épais descend entre l''e et le g et dépasse largement la tête du g à gauche : accent glissé et soudé.'
+  - ligne: 21
+    avant: 'Retour par St. Michel-sur-Ternoise : arrêt prolongé'
+    apres: 'Retour par St-Michel-sur-Ternoise : arrêt prolongé'
+    preuve: 'passe finale du 23 décembre : Après St, le signe est un court trait horizontal, plus large que haut, semblable au tiret placé après « sur ».'
+  - ligne: 22
+    avant: ds le petit cimetière ombragé par vieux \inc{ifs} et tt
+    apres: ds le petit cimetière ombragé par vieux arbres et tt
+  - ligne: 23
+    avant: envahi par hautes herbes – au \fr{1}{2} s'elève l'eglise
+    apres: envahi par hautes herbes – au \fr{1}{2} s'élève l'église
+  - ligne: 25
+    avant: '\del{\ill} \inc{Puis} \hfill [ C^{tes} p^{les} : \inc{15 c}. – Hair cut : \inc{25} c'
+    apres: '\inc{remarquable} . – Puis \hfill [ C^{tes} p^{les} : 15c. – Hair cut : 25c'
+  - ligne: 26
+    avant: 'allée de pins \hfill Consommations : \inc{40} c'
+    apres: 'allée de pins \hfill Consommations : 40c'

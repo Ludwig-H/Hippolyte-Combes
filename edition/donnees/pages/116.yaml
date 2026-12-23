@@ -3,17 +3,17 @@ fichier: 20251126_105400.jpg
 date: Jeudi 28 – vendredi 29 décembre 1916
 mois: Décembre 1916
 lieux: Acheux-en-Amiénois, Léalvillers, Raincheval et Louvencourt (Somme)
-titre: Canonnade vers Hébuterne ; concert des « Archie Singers » ; Sunbeam de Levy
+titre: Canonnade vers Hébuterne ; concert ; course dans l'auto du major Levy
 transcription: |
-  28 \sl{Jeudi} \hfill Decembre \sl{1916}
+  28 \sl{Jeudi} \hfill Décembre \sl{1916}
   \ind Très fort^{t} gelé nuit
   Toute nuit & matinée, très violente canonnade
-  du côté d'Hebuterne
+  du côté d'Hébuterne
   \ind Au matin, dégelé rapid^{t} et bientot
-  routes, redevenues affreut boueuses
+  routes, redevenues affreust boueuses
   \ind Après breakfast venu à pied à Lealvillers,
   retour à pied. Promenade, hygiénique
-  \ind[2] Tout jour, liberté : car in workshop
+  \ind[2] Tout jour, liberté : car in workshops
   A 6^{H} s., concert à Y.M.C.A-hut. 13^{th}
   corps Archie Singers. Chansons comiques
   & pantomimes
@@ -25,26 +25,30 @@ transcription: |
   Pluie fine –
   Matinée, avec Sunbeam Car, du major
   Levy, course à Raincheval, & Quesnoy,
-  Louvencourt
-  \ind Rentré à 3^{H} s.
-  Liberté entière fin après-midi
+  Louvencourt . – –
+  \ind Rentrés à 3^{H} s.
+  Liberté entière fin après-midi.
   \ind Tempérre printanière. On pt travailler
   chambre sans feu, et fenêtres ouvertes
+lecture: |
+  = Jeudi 28 décembre 1916
+  Très fortement gelé, la nuit. Toute la nuit et la matinée, très violente canonnade du côté d'Hébuterne.
+  Au matin, dégelé rapidement, et bientôt routes redevenues affreusement boueuses.
+  Après le petit déjeuner, venu à pied à Léalvillers, retour à pied. Promenade hygiénique.
+  Tout le jour, liberté : voiture à l'atelier.
+  À 6 heures du soir, concert à la baraque de la Y.M.C.A. : les « Archie Singers » du XIIIe corps. Chansons comiques et pantomimes.
+  $ Cirage brun pour chaussures : 20 c. Boîte recommandée à Imbert, opticien, Paris : 30 c. Concert Y.M.C.A. : 30 c.
+  = Vendredi 29 décembre 1916
+  Temps doux, ciel couvert. Pluie fine.
+  Matinée, avec la voiture Sunbeam du major Levy, course à Raincheval et au Quesnoy, Louvencourt. Rentrés à 3 heures du soir.
+  Liberté entière en fin d'après-midi. Température printanière. On peut travailler dans la chambre sans feu, et fenêtres ouvertes.
 apparat:
-- ligne: 2
-  lemme: fort^{t}
-  type: abreviation
-  note: fortement
-- ligne: 5
-  lemme: rapid^{t}
-  type: abreviation
-  note: rapidement
 - ligne: 6
-  lemme: affreut
+  lemme: affreust
   type: abreviation
   note: affreusement
 - ligne: 9
-  lemme: car in workshop
+  lemme: car in workshops
   type: emprunt
   note: voiture à l'atelier (en réparation)
 - ligne: 10
@@ -62,11 +66,11 @@ apparat:
 - ligne: 15
   lemme: 30c. \hfill Paris
   type: disposition
-  note: montant de la boîte recommandée et fin de l'adresse d'Imbert (l.~14)
+  note: prix de l'envoi et fin de l'adresse d'Imbert (l.~14)
 - ligne: 18
   lemme: Sunbeam Car
   type: emprunt
-  note: voiture de marque Sunbeam
+  note: voiture anglaise, de marque Sunbeam
 - ligne: 23
   lemme: Tempérre
   type: abreviation
@@ -76,9 +80,6 @@ apparat:
   type: abreviation
   note: peut
 historique: |
-  La canonnade vient du secteur de la 31\textsuperscript{st} Division, à gauche du XIII~Corps (OH~\mbox{1917-I}, p.~66). Les « Archie Singers » sont sans doute la troupe des batteries antiaériennes du corps (\textit{Archie} : canon antiaérien en argot ; Partridge 1937) ; ils reviennent le 4~janvier (voir f.~60~r\textsuperscript{o}). Entrée payante, alors que la Y.M.C.A. disait ses concerts gratuits (Yapp 1918, chap.~\textsc{iv}). La boîte contenait sans doute le pince-nez, dont la réparation est payée le 10~janvier (f.~61~r\textsuperscript{o}) ; Imbert est opticien boulevard Saint-Michel (f.~65~v\textsuperscript{o}). Levy est peut-être Walter Henry Levy, major temporaire de l'A.S.C. (\textit{London Gazette}, suppl. 29585, p.~4941). Pour le Quesnoy, voir f.~55~v\textsuperscript{o}.
+  Hébuterne est un village du front, à 9~km environ au nord-est d'Acheux. Les « Archie Singers » sont sans doute la troupe des batteries antiaériennes du corps (\textit{Archie} : canon antiaérien en argot ; Partridge 1937) ; ils reviennent le 4~janvier (voir f.~60~r\textsuperscript{o}). La boîte contenait sans doute le pince-nez, dont Hippolyte paie la réparation le 10~janvier (voir f.~61~r\textsuperscript{o}) ; Imbert est opticien boulevard Saint-Michel (voir f.~65~v\textsuperscript{o}). Le 29, l'auto est sans doute encore à l'atelier : Hippolyte sort dans celle du major Levy, l'officier de Raincheval (voir f.~46~r\textsuperscript{o}).
 sources:
-- Falls, C., Military Operations, France and Belgium, 1917, vol. I, Londres, Macmillan, 1940, p. 66.
 - Partridge, E., A Dictionary of Slang and Unconventional English, Londres, Routledge, 1937, s.v. « Archie ».
-- Yapp, A. K., The Romance of the Red Triangle, Londres, Hodder and Stoughton, 1918, chap. IV, p. 39-62.
-- The London Gazette, suppl. 29585, 17 mai 1916, p. 4941.

@@ -219,3 +219,49 @@ collation_2026_12:
   avant: '\equerre{2}— 2 douz. c^{tes} p^{les} : \inc{1^{f}} — \hfill — Lunch : 1^{f} 50'
   apres: '\equerre{2}— 2 douz. c^{tes} p^{les} : \inc{1^{f}} — \hfill — Lunch : 1^{f} \inc{50}'
   justification: 'Zooms HD [0.68, 0.84, 1.00, 0.99] et 4x ultra-serré [0.86, 0.88, 1.00, 0.96] + comparaisons avec « 15 » (123 l. 14) et « 19 » (122 l. 11) : sous la barre du f suscrit, le chiffre des dizaines montre une boucle supérieure fermée (avec œil blanc) prolongée par une haste verticale droite sans la panse ouverte vers la gauche des 5 usuels de Combes. L''ambiguïté entre « 50 » et « 90 » (voire « 40 ») est réelle et justifie la balise \inc{50} avec note d''apparat.'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: \sl{13 Sam}. \hfill \sl{Janv. 17}
+    apres: \sl{13 Sam.} \hfill \sl{Janv. '17}
+  - ligne: 2
+    avant: \ind Tout le jour, pluie fine et \add{(neige fondue)}
+    apres: \ind Tout le jour, pluie fine \add{(neige fondue)} et
+  - ligne: 3
+    avant: brouillard froid —
+    apres: brouillard froid –
+  - ligne: 6
+    avant: '\ind Matin, au bureau mission V^{e} corps : Vu'
+    apres: \ind Matin, venu bureau mission V^{e} corps. Vu
+  - ligne: 8
+    avant: 14 D. Neige tombée à gros flocons durant
+    apres: 14 \sl{D.} Neige tombé à gros flocons durant
+  - ligne: 10
+    avant: blanche. Branches ext^{t} jolies avec \inc{ce} leger
+    apres: blanche. Branches ext^{t} jolies avec ce léger
+    preuve: 'passe finale du 23 décembre : Crochet courbe distinct entre e et g, à gauche de la tête du g, comme dans « Léger » au cliché 112.'
+  - ligne: 11
+    avant: duvet – ainsi ouatées
+    apres: duvet – ainsi ouatées –
+  - ligne: 14
+    avant: \sl{15 L} Pluie fine, par intermittence
+    apres: \sl{15 L} Pluie fine, par intermittences
+  - ligne: 15
+    avant: Course à Doullens. Paysages, asz pittoresq
+    apres: \ind Course à Doullens. Paysages, asz pittor^{que}
+  - ligne: 17
+    avant: neige – Masses sombres des arbres. Arbres &
+    apres: neige – Masses sombres des arbres. Clochers &
+  - ligne: 20
+    avant: \ind 3 h. de liberté à Doullens visité ville.
+    apres: \ind 2 h. de liberté à Doullens Visité ville.
+  - ligne: 21
+    avant: arret église etc.
+    apres: arrêté église etc.
+  - ligne: 22
+    avant: '\equerre{2}— 2 douz. c^{tes} p^{les} : \inc{1^{f}} — \hfill — Lunch : 1^{f} \inc{50}'
+    apres: '\equerre{2}— 2 douz. c^{tes} p^{les} : 1^{f} —. – Lunch = 1^{f} 50'
+  - ligne: 23
+    avant: '— 1 plaque chocolat : \inc{65} c'
+    apres: '– 1 plaque chocolat : 65 c'

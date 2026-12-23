@@ -198,3 +198,25 @@ collation_2026_12:
   avant: Après-midi,
   apres: Apres-midi,
   justification: 'Confirmé aux zooms natif et contrasté ×2 : tout l''interligne au-dessus d''« Apres- » jusqu''à « course » (l. 16) est parfaitement vierge ; seuls les deux points des « i » de « midi » (déportés à droite) sont tracés.'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 8
+    avant: Apres-midi, courses en auto. Bresle, Lavieville,
+    apres: Après-midi, course en auto. Bresle, Lavieville,
+  - ligne: 11
+    avant: juillet 1915. Aujourdhui, vides et déserts.
+    apres: juillet 1915. Aujourd'hui, vides et déserts.
+    preuve: 'passe finale du 23 décembre : Un trait courbe distinct, à gauche de la boucle complète du h, vient s''y souder : apostrophe tracée.'
+  - ligne: 14
+    avant: 20 \sl{Vendredi}. Enfin, assz belle journée. ciel
+    apres: 20 \sl{Vendredi}. Enfin, assz belle journée. Ciel
+    preuve: 'passe finale du 23 décembre : Le C a près de deux fois la hauteur du i et du e qui suivent, après un point net.'
+  - ligne: 17
+    avant: Warloy. Apres-midi, venus à Hénencourt
+    apres: Warloy. Après-midi, venus à Hénencourt,
+    preuve: 'passe finale du 23 décembre : Un accent en crochet descend au-dessus de la fin de Après et se prolonge dans le trait d''union.'
+  - ligne: 20
+    avant: australiens a dégager l'auto. Quels types!
+    apres: australiens à dégager l'auto. Quels types!
+    preuve: 'passe finale du 23 décembre : Un accent détaché est visible au-dessus du a, distinct du jambage de la ligne supérieure et de l''accent de dégager.'

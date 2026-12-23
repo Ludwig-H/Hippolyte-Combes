@@ -5,14 +5,15 @@ mois: Février 1917
 lieux: Hérissart et Toutencourt (Somme)
 titre: 'Dégel et repos ; dimanche à Toutencourt : Mission française, solde, messe'
 transcription: |
-  \sl{Sam. 17} — Dégel continué \hfill \sl{Février 1917}
-  nuit et jour. Bruine, matinée.
+  \sl{Sam. 17} — \hfill Février \sl{1917}
+  \ind[2] Dégel continué,
+  nuit et jour. Bruiné, matinée.
   Temps redevient de + en doux. Pluvieux.
-  \ind Journée entière de liberte. Liquidé
-  correspce en retard.
+  \ind Journée entière de liberté. Liquidé
+  corresp^{ces} en retard.
   \ind Ce repos m'a fait grand bien,
   au physique & encore plus au moral.
-  \ind Soirée, epais brouillard –
+  \ind Soirée, épais brouillard –
   \blanc{2}
   \sl{Dim. 18.} — ciel resté brouillé nuages.
   \ind[2] Fines ondées de courte durée.
@@ -22,34 +23,45 @@ transcription: |
   Tempér^{re}, bien adoucie. Puis enfin rester ds
   ma chambre, quoique sans feu
   \ind Jour entier de liberté
-  Matin, à Toutencourt, mission fr^{se} V armée.
+  Matin, à Toutencourt, mission fr^{se} V^{e} armée.
   Demandé renseignements au sujet cantonnement
-  d anglais, à Toulouse
+  d'anglais, à Toulouse
   \ind Eglise du village de Toutencourt. Assisté
   partie cérémonie, entendu prône. —
-  \ind Retour à Herissart sur un lorry \trait
-  aujourdhui, me suis tt à fait ressaisi. Retrouvé
-  parfaite sante morale. – \hfill [A Toutencourt,
+  \ind Retour à Hérissart sur un lorry \trait
+  aujourd'hui, me suis tt à fait ressaisi. Retrouvé
+  parfaite santé morale. – \hfill [A Toutencourt,
   \droite solde : 68^{f} 25 c.]
+lecture: |
+  = Samedi 17 février 1917
+  Dégel continué, nuit et jour. Bruiné dans la matinée. Temps redevient de plus en plus doux. Pluvieux.
+  Journée entière de liberté. Liquidé correspondances en retard.
+  Ce repos m'a fait grand bien, au physique et encore plus au moral.
+  Soirée, épais brouillard.
+  = Dimanche 18 février 1917
+  Ciel resté brouillé, nuages. Fines ondées de courte durée. Dégel continue, très rapide. Routes de nouveau transformées en fondrières. On patauge dans boue liquide. Température bien adoucie. [Je] puis enfin rester dans ma chambre, quoique sans feu.
+  Jour entier de liberté. Matin, à Toutencourt, Mission française de la Ve armée. Demandé renseignements au sujet d'un cantonnement d'Anglais, à Toulouse.
+  Église du village de Toutencourt. Assisté à une partie de la cérémonie, entendu prône.
+  Retour à Hérissart sur un lorry. Aujourd'hui, me suis tout à fait ressaisi. Retrouvé parfaite santé morale.
+  $ À Toutencourt, solde : 68,25 F.
 apparat:
-- ligne: 3
+- ligne: 4
   lemme: de + en doux
-  type: lecture
-  note: un seul + (pour « de + en + doux »)
-- ligne: 5
-  lemme: correspce
+  type: graphie
+  note: pour « de + en + doux »
+- ligne: 6
+  lemme: corresp^{ces}
   type: abreviation
-  note: correspondance
-- ligne: 9
-  lemme: nuages
-  type: lecture
-  note: nuages, et non nuageux
-- ligne: 17
-  lemme: V armée
-  type: abreviation
-  note: V\textsuperscript{e} armée (britannique)
+  note: correspondances
+- ligne: 15
+  lemme: Puis enfin rester
+  type: syntaxe
+  note: je puis (je peux) enfin rester
+- ligne: 22
+  lemme: prône
+  type: autre
+  note: sermon de la messe
 historique: |
-  Le samedi 17, la 18\textsuperscript{th} Division attaque à Boom Ravine dans la boue (voir f.~75~v\textsuperscript{o}) ; son historien y voit « \textit{the first day of the thaw} » (Nichols 1922, p.~140). Sur les routes de l'arrière, même les voitures légères crèvent l'empierrement et l'on doit fermer des routes (OH~\mbox{1917-I}, p.~103). À Toutencourt, la Mission française de la Fifth Army (voir f.~52~v\textsuperscript{o}) paie la solde le 18, comme annoncé (voir f.~75~r\textsuperscript{o}) : 68,25~F, soit treize jours à 5,25~F (calcul de l'éditeur). La demande sur un « cantonnement d anglais, à Toulouse » n'est pas expliquée : peut-être Combes cherche-t-il un poste auprès de troupes britanniques dans la ville de son domicile et de sa fiancée (voir f.~66~r\textsuperscript{o} et suiv.).
+  Avec le dégel, les routes de l'arrière cèdent sous les voitures, et l'on doit en fermer (OH~\mbox{1917-I}, p.~103). La Mission française de Toutencourt paie Hippolyte le 18, comme annoncé (voir f.~75~r\textsuperscript{o}) : 68,25~F font treize jours à 5,25~F. Rien n'explique la demande sur des Anglais cantonnés à Toulouse. Hippolyte a son appartement dans cette ville (voir f.~66~r\textsuperscript{o}), et il y retrouvait sa fiancée, Marguerite, pendant sa permission (voir f.~66~v\textsuperscript{o}) ; peut-être y cherche-t-il un poste. Le 1\textsuperscript{er}~février, il disait pourtant quitter Toulouse « sans regret » (voir f.~68~v\textsuperscript{o}).
 sources:
-- Nichols, G. H. F., The 18th Division in the Great War, Édimbourg et Londres, W. Blackwood & Sons, 1922, p. 140.
-- Falls, C., Military Operations, France and Belgium, 1917, vol. I, The German Retreat to the Hindenburg Line and the Battles of Arras, Londres, Macmillan, 1940, p. 103.
+- Falls, C., Military Operations, France and Belgium, 1917, vol. I, Londres, Macmillan, 1940, p. 103.

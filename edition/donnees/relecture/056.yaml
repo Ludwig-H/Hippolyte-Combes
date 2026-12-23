@@ -241,3 +241,33 @@ collation_2026_12:
   avant: 'Fruits : 25c + 55c. — Fleurs : 25c'
   apres: 'Fruits : 25c + 55c. – Fleurs : 25c'
   justification: 'Zooms natif et contrasté : le tiret entre « 55c. » et « Fleurs » est un tiret court « – », strictement de même calibre que le tiret final de la l. 19 (« 40c – ») et ~3,5 fois plus court que le tiret long d''ouverture « — » de la l. 19 ; conforme au guide § 7 (tiret court entre postes).'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: 29 \sl{Ve.} \hfill \sl{Sept /16}
+    apres: \sl{29 Ve.} \hfill \sl{Sept^{bre} /16}
+  - ligne: 4
+    avant: 'Matin, venu voir Mme de Labarthe : g^{de} amie'
+    apres: 'Matin, venu voir Mme de Labarthe : tjs aussi'
+  - ligne: 6
+    avant: Marché dejeun Restaurant du Chge – et retrouvé M^{te}
+    apres: Monté déjeun S^{te} Marie des Chps – et retrouvé M^{te}
+  - ligne: 7
+    avant: Affection reciproque de + en + profonde. Intimité
+    apres: Affection réciproque de + en + profonde. Intimité
+    preuve: 'passe finale du 23 décembre : La tête du c porte à gauche un petit crochet épais soudé, qui lui donne un sommet double, absent du c simple d''« Affection » sur la même ligne ; le point du i est plus loin à droite.'
+  - ligne: 9
+    avant: Après-\inc{repas}, course en tram. Esquirol – Purpan
+    apres: \ind Après repas, course en tram. Esquirol – Purpan.
+  - ligne: 11
+    avant: sur reste de pilier, doux epanchts & baisers intimes
+    apres: sur reste de pilier, doux épanchts & baisers intimes
+    preuve: 'passe finale du 23 décembre : Crochet net et pointu à gauche du sommet du p, soudé à la hampe : accent du e initial glissé à droite.'
+  - ligne: 12
+    avant: av ma Femme –
+    apres: av ma Fiancée –
+  - ligne: 21
+    avant: 'Remboursé à mes voisines (oeufs, beurre etc.) : 2 \inc{75}'
+    apres: 'Remboursé à mes voisines (oeufs, beurre etc.) : 2^{f} 85'
+    preuve: petite boucle suivie d’une barre au-dessus du 8, comme après 300 et 295

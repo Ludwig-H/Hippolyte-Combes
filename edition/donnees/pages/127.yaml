@@ -3,59 +3,62 @@ fichier: 20251126_110024.jpg
 date: Mardi 23 (soir) – jeudi 25 janvier 1917
 mois: Janvier 1917
 lieux: Acheux-en-Amiénois (Somme)
-titre: Conférence sur le Canada à la Y.M.C.A. ; gel ; départ prêt ; mess de janvier
+titre: Conférence sur le Canada à la Y.M.C.A. ; froid extrême ; préparatifs terminés
 transcription: |
-  \sl{23 Ma} \hfill \sl{Janvier '17}
-  \ind soir, Y.M.C.A hut,
+  \sl{23 Mar} \hfill Janvier \sl{'17}
+  \ind soir, Y.M.C.A. hut,
   a very interesting lecture on Canada
   \filet
-  24 \sl{Mer-}
-  \ind[2] Nuit ext^{t} froide gelé très
-  fort Vitres couvertes d'1 épaisse couche –
+  24 \sl{Mer.}
+  \ind[2] Nuit ext^{t} froide. Gelé très
+  fort. Vitres couvertes d'1 épaisse couche –
   de glace tte mate
-  \ind au réveil, eau pot & seau \inc{gelés}
-  \fr{1}{2} jour soleil ardent
-  \ind aujourdhui encore liberté complete
-  Terminé ts preparatifs depart
-  \ind [ Washing — 70c
+  \ind[2] au réveil, eau pot & encre gelées
+  \fr{1}{2} jour, soleil ardent
+  \ind aujourd'hui encore, liberté complète
+  Terminé ts préparatifs départ
+  \crochet{1}Washing — 70c
   \filet
-  25 \sl{Jeudi} – gelé extr. + fort. Vitres
+  25 \sl{Jeudi} – Gelé extr.^{t} fort. Vitres
   couvertes épaisse couche mate pointillée.
   Milieu jour, très beau soleil, qui
-  fait etinceler neige durcie champs & cours
+  fait étinceler neige durcie champs & cours
   \ind Nuit & matinée, violent bombardt.
   Ts préparatifs terminés et arrangements
   faits pour partir demain 3^{H} s
-  \ind [ — Dépenses mess pour janvier = 79^{f} 10
+  \crochet{1}— Dépenses mess pour janvier = 79^{f} + 10^{f}
+lecture: |
+  + Soir, à la baraque de la Y.M.C.A., une conférence très intéressante sur le Canada.
+  = Mercredi 24 janvier 1917
+  Nuit extrêmement froide. Gelé très fort. Vitres couvertes d'une épaisse couche de glace toute mate. Au réveil, eau du pot et encre gelées. Au milieu du jour, soleil ardent.
+  Aujourd'hui encore, liberté complète. Terminé tous les préparatifs de départ.
+  $ Blanchissage : 70 c.
+  = Jeudi 25 janvier 1917
+  Gelé extrêmement fort. Vitres couvertes d'une épaisse couche mate, pointillée. Milieu du jour, très beau soleil, qui fait étinceler la neige durcie des champs et des cours.
+  Nuit et matinée, violent bombardement.
+  Tous les préparatifs terminés et arrangements faits pour partir demain à 3 heures du soir.
+  $ Dépenses du mess pour janvier : 79 F + 10 F.
 apparat:
-- ligne: 1
-  lemme: '''17'
-  type: abreviation
-  note: '1917'
+- ligne: 2
+  lemme: hut
+  type: emprunt
+  note: baraque servant de foyer aux soldats
 - ligne: 3
   lemme: a very interesting lecture on Canada
   type: emprunt
   note: une conférence très intéressante sur le Canada
-- ligne: 4
-  lemme: Mer-
-  type: abreviation
-  note: mercredi
-- ligne: 8
-  lemme: \inc{gelés}
-  type: lecture
-  note: 'lecture incertaine ; autres lectures : gelée, gelées'
-- ligne: 13
-  lemme: extr.
+- ligne: 5
+  lemme: ext^{t}
   type: abreviation
   note: extrêmement
-- ligne: 17
-  lemme: bombardt.
+- ligne: 9
+  lemme: \fr{1}{2} jour
   type: abreviation
-  note: bombardement
+  note: milieu du jour
 critique: |
   La journée du 23, commencée au recto (f.~63~r\textsuperscript{o}), se termine en tête de page.
 historique: |
-  La hutte de la Y.M.C.A. d'Acheux, où Hippolyte Combes a entendu les chanteurs du XIII~Corps (voir ff.~58~r\textsuperscript{o}, 60~r\textsuperscript{o}), accueille aussi des conférences, à entrée gratuite (Yapp 1918, chap.~\textsc{iv}) ; le conférencier n'est pas connu. Le froid culmine le 25 : 15~°F, environ −9~°C, et aucune opération connue n'explique le « violent bombardt. » de la nuit (OH~\mbox{1917-I}, p.~69). Le départ du 26 se fait par la voie métrique, en gare d'Acheux-Varennes (f.~64~r\textsuperscript{o}). Les 79,10~F de mess pour janvier font près de la moitié des 162,75~F reçus de la Mission ce mois-là (ff.~60~r\textsuperscript{o}, 62~v\textsuperscript{o}), soit un peu plus de 3~F par jour pour vingt-cinq jours (calcul de l'éditeur) ; le mess de décembre, noté 88~F, faisait en fait 78~F (f.~58~v\textsuperscript{o}).
+  Au foyer de la Y.M.C.A. d'Acheux, Hippolyte a déjà entendu une conférence sur la Russie, le 17~novembre (voir f.~50~r\textsuperscript{o}), et plusieurs concerts (voir ff.~58~r\textsuperscript{o} et 60~r\textsuperscript{o}) ; les conférences y sont gratuites (Yapp 1918, chap.~\textsc{iv}). Le froid est au plus fort le 25~janvier : environ −9~°C (OH~\mbox{1917-I}, p.~69). Les dépenses de mess, 89~F en tout, font plus de la moitié des 162,75~F reçus de la Mission française ce mois-là (voir ff.~60~r\textsuperscript{o} et 62~v\textsuperscript{o}). Le 26, Hippolyte part en permission (voir f.~64~r\textsuperscript{o}).
 sources:
-- Yapp, A. K., The Romance of the Red Triangle, Londres, Hodder and Stoughton, 1918, chap. IV, « The Romance of Finance », p. 39-62.
+- Yapp, A. K., The Romance of the Red Triangle, Londres, Hodder & Stoughton, 1918, chap. IV, « The Romance of Finance », p. 39-62.
 - Falls, C., Military Operations, France and Belgium, 1917, vol. I, Londres, Macmillan, 1940, p. 69.

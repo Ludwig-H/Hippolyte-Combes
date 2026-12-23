@@ -159,3 +159,28 @@ collation_2026_12:
   avant: quitté Brioude à 8^{H} 30. enfin dans un
   apres: quitté Brioude à 8^{H} 30. Enfin dans un
   justification: Zooms natif et contrasté comparés à « enfin » minuscule à la l. 5 sur la même page. Après le point de « 30. », l'initiale est un grand « E » majuscule en ℰ/∂ bouclé muni du haut crochet supérieur recourbé à gauche caractéristique de Combes (GUIDE_PALEOGRAPHIQUE § 5), près de deux fois plus haut que le « n » qui suit et que le « e » minuscule d'« express. » dessous, en contraste complet avec la petite boucle ovale minuscule de « enfin » l. 5.
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: \sl{– Mardi 6.} \hfill \sl{Fevrier 1917}
+    apres: \sl{– Mardi 6.} \hfill \sl{Février 1917}
+    preuve: 'passe finale du 23 décembre : Un trait épais, oblique vers la droite, est soudé à gauche du sommet du v, qui prend l''aspect d''un Y ; le v de « voie », sur la même page, commence par un jambage simple.'
+  - ligne: 2
+    avant: Nuit extt froide Temps très dur.
+    apres: Nuit extt froide. Temps très clair.
+  - ligne: 4
+    avant: compartiment 1^{ère} cl. train sur voie. Pieds gelés.
+    apres: compartiment 1^{ère} cl. train 1^{ère} voie. Pieds gelés.
+  - ligne: 7
+    avant: Champs couverte neige
+    apres: Champs couverts neige
+  - ligne: 8
+    avant: A 7^{H} 30, à Brioude. Corresp^{ce}, gd retard.
+    apres: A 7^{H}30, à Brioude. Corresp^{ce}, gd retard.
+  - ligne: 15
+    avant: l'horizon proche av campagne feutrée de
+    apres: l'horizon proche avec campagne feutrée de
+  - ligne: 19
+    avant: A Gien, 3^{H} 45. \hfill Montargis, 4^{H}20
+    apres: A Gien, 3^{H}45. Montargis, 4^{H}20.

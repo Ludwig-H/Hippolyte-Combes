@@ -11,71 +11,70 @@ transcription: |
   fr^{se}. Malgré averses incessantes, parti
   à cheval vers 1^{H} \fr{1}{2}. Tout l'après-midi par
   monts & par vaux, sur routes boueuses
-  A Hédauville, appris que \inc{xviiie} divi, \inc{contr^{t}}
-  et pas quitte Acheux — Le HQ^{rs} divi reste \inc{m}
-  où elle etait \trait
-  \sur{\ill}{\inc{Reparti}} par Forceville à Acheux — où
-  enfin retrouvé mission fr de notre divi
-  Au retour, fait route en cie de \inc{Brammas}
+  A Hédauville, appris que XVIII^{e} divn, contreman\lac
+  et pas quitté Acheux – La 49^{ie} divn resté
+  où elle était
+  \sur{\inc{Retour}}{\inc{Repassé}} par Forceville à Acheux – où
+  enfin retrouvé mission fr^{se} de notre divn
+  Au retour, fait route en c^{ie} de \inc{Brammar}
   Temps affreux. Cape traversée par la pluie
   Habits trempés. Souliers remplis d'eau
-  En outre, derangt d'entrailles, depuis
-  qq jours, par suite changemt de regime
-  (mess d'offrs
-  \ind Rentré chambre, mal a l'aise. Selles
-  frequentes. Rendu enfin \sur{\ill}{repas} de midi
+  En outre, dérangt d'entrailles, depuis
+  qq jours, par suite changemt de régime
+  , mess d'offrs
+  \ind Rentré chambre, mal à l'aise. Selles
+  fréquentes. Rendu enfin repas de midi
   qui me chargeait l'estomac \trait
-  \ind Couché de b heure \trait
+  \ind Couché de be heure \trait
   \blanc{2}
   \filet
   Tip à Connelly, mon groom : 2^{f} —
+lecture: |
+  = Lundi 18 septembre 1916
+  Tout le jour, pluie très forte. Reçu hier soir message ; obligé de venir à la Mission française. Malgré averses incessantes, parti à cheval vers 1 heure et demie. Tout l'après-midi par monts et par vaux, sur routes boueuses.
+  À Hédauville, appris que la 18e division, contremandée, n'a pas quitté Acheux. La 49e division restée où elle était. Repassé (?) par Forceville à Acheux, où enfin retrouvé Mission française de notre division.
+  Au retour, fait route en compagnie de Brammar (?). Temps affreux. Cape traversée par la pluie. Habits trempés. Souliers remplis d'eau.
+  En outre, dérangement d'entrailles, depuis quelques jours, par suite du changement de régime : mess d'officiers. Rentré chambre, mal à l'aise. Selles fréquentes. Rendu enfin le repas de midi, qui me chargeait l'estomac. Couché de bonne heure.
+  $ Pourboire à Connelly, mon groom : 2 F.
 apparat:
 - ligne: 7
-  lemme: \inc{xviiie}
-  type: lecture
-  note: XVIII\textsuperscript{e} (18\textsuperscript{e} division) ; peut-être XVII\textsuperscript{e}
-- ligne: 7
-  lemme: divi
+  lemme: divn
   type: abreviation
   note: division
 - ligne: 7
-  lemme: \inc{contr^{t}}
+  lemme: contreman
   type: lecture
-  note: 'contrairement ? ; autre lecture : contre-ordre'
+  note: sans doute « contremandée » ; fin du mot écrite sous la ligne et perdue au bord du feuillet
 - ligne: 8
-  lemme: HQ^{rs}
-  type: abreviation
-  note: 'Headquarters (anglais) : quartier général'
-- ligne: 8
-  lemme: \inc{m}
-  type: lecture
-  note: m isolé ; abrégé incertain, ou fin d'un mot de la l.~7 (contremandé ?)
+  lemme: resté
+  type: graphie
+  note: pour « restée »
 - ligne: 10
-  lemme: \sur{\ill}{\inc{Reparti}}
-  type: lecture
-  note: 'lecture incertaine ; autre lecture : Repassé'
+  lemme: \sur{\inc{Retour}}{\inc{Repassé}}
+  type: surcharge
+  note: deux mots l'un sur l'autre, « Retour » et « Repassé » ; ordre incertain
 - ligne: 12
-  lemme: \inc{Brammas}
+  lemme: \inc{Brammar}
   type: lecture
-  note: 'autres lectures : Drammas, Drammar'
+  note: 'nom incertain ; autres lectures : Brammas, Reaumar'
 - ligne: 15
-  lemme: derangt
+  lemme: dérangt
   type: abreviation
   note: dérangement
 - ligne: 16
   lemme: changemt
   type: abreviation
   note: changement
-- ligne: 17
-  lemme: offrs
-  type: abreviation
-  note: officiers
+- ligne: 19
+  lemme: repas
+  type: autre
+  note: mot noirci par l'encre, non rayé
 - ligne: 21
-  lemme: b
+  lemme: be
   type: abreviation
-  note: bonne (de bonne heure)
+  note: bonne
 historique: |
-  Le message vient sans doute du bureau divisionnaire de la Mission, dont relèvent les interprètes des unités (voir f.~22~r\textsuperscript{o}). Hippolyte Combes cherche d'abord ce bureau à Hédauville, à 9,8~km de Raincheval, peut-être sur le bruit d'un départ du QG de la division : celui-ci ne s'y installera que le 25~septembre et y restera jusqu'au 6~octobre (Nichols 1922, p.~79). « Brammas » (lecture incertaine) n'est pas identifié. Le régime en cause est celui du mess des officiers, partagé depuis le 12 (voir f.~21~v\textsuperscript{o}). Connelly, son palefrenier, avait reçu 1~F le 5~août et le 11~septembre (voir ff.~6~r\textsuperscript{o} et 21~r\textsuperscript{o}).
+  La 18\textsuperscript{e}~division est celle d'Hippolyte. Le message vient sans doute du bureau de la Mission française (voir f.~5~r\textsuperscript{o}). Hippolyte cherche d'abord ce bureau à Hédauville, à près de 10~km de Raincheval (geo.api.gouv.fr) : l'état-major de la division devait peut-être s'y installer, mais son départ est annulé. Il n'y viendra que le 25~septembre (Nichols 1922, p.~79). La 49\textsuperscript{e} est la division dont la 18\textsuperscript{e} reprendra les tranchées, le 21, au sud de Thiepval (\textit{ibid.}). Brammar n'est pas identifié. Hippolyte mange au mess des officiers depuis le 12 (voir f.~21~v\textsuperscript{o}).
 sources:
-- Nichols, G. H. F., The 18th Division in the Great War, Édimbourg, Blackwood, 1922, p. 79.
+- Nichols, G. H. F., The 18th Division in the Great War, Édimbourg et Londres, Blackwood, 1922, p. 79.
 - geo.api.gouv.fr, coordonnées des mairies (distances à vol d'oiseau).

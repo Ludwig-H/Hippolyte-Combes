@@ -3,14 +3,14 @@ fichier: 20251126_103828.jpg
 date: Samedi 7 octobre 1916
 mois: Octobre 1916
 lieux: Barlette (Ribeaucourt, Somme)
-titre: Nuit de tempête ; installé dans l'ancien salon de sa logeuse ; mess de septembre
+titre: Nuit de tempête ; installé dans l'ancien salon de sa logeuse
 transcription: |
-  \sl{Sam. 7.} \hfill \sl{Oct^{bre} 1916}
+  \sl{Sam. 7.} \hfill \sl{Oct.^{re} 1916}
   \ind Bonne nuit de repos s/ lit improvisé.
-  Levé vers 6^{H} \fr{1}{2} et commencé à m'installer. \inc{Ouvert} sacs
+  Levé vers 6^{h}1/2 et commencé à m'installer. Brossé sacs
   Durant nuit, averses torrentielles et rafales.
   Les arbres et les arbustes, en face maison,
-  tourmentées par le vent, bruissaient plaintivt
+  tourmentées par le vent, bruissaient plaintiv^{t}
   . On se serait cru près de la mer.
   \ind Tout le jour, pluie et bourrasques
   ciel couvert de gros nuages – –
@@ -18,26 +18,35 @@ transcription: |
   g^{de} chambre, haute de plafond. C'était le
   salon — vieille gd. mère, ext^{t} sympathique
   Derrière maison, pâture av pommiers
-  chargés de fruit Au delà, g^{d} bois. –
+  chargés de fruit. Au delà, gd bois. –
   \blanc{4}
   \filet
-  Au Cap. Pant payé ma part dépenses
-  mess en sept, pour – – jours : 29^{f} —
+  \ind Au Cap. Pant, payé ma part dépenses
+  \ind mess en Sept^{bre}, pour – – jours : 29^{f} —
+lecture: |
+  = Samedi 7 octobre 1916
+  Bonne nuit de repos sur lit improvisé. Levé vers 6 heures et demie et commencé à m'installer. Brossé sacs. Durant la nuit, averses torrentielles et rafales. Les arbres et les arbustes, en face de la maison, tourmentés par le vent, bruissaient plaintivement. On se serait cru près de la mer.
+  Tout le jour, pluie et bourrasques, ciel couvert de gros nuages.
+  Me plais beaucoup dans mon billet. Ai très grande chambre, haute de plafond. C'était le salon. Vieille grand-mère, extrêmement sympathique. Derrière la maison, pâture avec pommiers chargés de fruits. Au-delà, grand bois.
+  $ Au capitaine Pant, payé ma part des dépenses du mess en septembre, pour [nombre laissé en blanc] jours : 29 F.
 apparat:
-- ligne: 3
-  lemme: \inc{Ouvert}
-  type: lecture
-  note: 'lecture incertaine ; autre lecture : Ouvré'
 - ligne: 6
-  lemme: plaintivt
+  lemme: tourmentées
+  type: graphie
+  note: pour « tourmentés »
+- ligne: 6
+  lemme: plaintiv^{t}
   type: abreviation
   note: plaintivement
 - ligne: 15
-  lemme: Pant
+  lemme: Pant,
   type: lecture
-  note: nom peut-être abrégé ; officier non identifié
+  note: 'lecture probable ; autre lecture : Panton'
+- ligne: 16
+  lemme: – – jours
+  type: disposition
+  note: nombre de jours laissé en blanc
 historique: |
-  Ce 7~octobre, la Fourth Army attaque sur les crêtes du Transloy et la 23\textsuperscript{rd} Division prend Le Sars, par un vent d'ouest si fort que les avions du Royal Flying Corps doivent virer face au vent pour observer (Jones 1928, p.~300--301). La « vieille gd-mère » est sans doute la logeuse du f.~34~r\textsuperscript{o}. Le capitaine « Pant » (voir f.~24~r\textsuperscript{o}) n'est pas identifié : aucun Panton de l'A.S.C. dans les dossiers d'officiers (TNA, WO~339 et WO~374). Admis au mess le 12~septembre (f.~21~v\textsuperscript{o}), parti en permission le 25 (f.~25~v\textsuperscript{o}), Hippolyte Combes y a mangé une quinzaine de jours : environ 2~F par jour, contre 47,70~F pour octobre (f.~46~r\textsuperscript{o}) (calcul).
+  La « vieille gd. mère » est sans doute la veuve qui le loge (voir f.~34~r\textsuperscript{o}). Ce jour-là, sur la Somme, le vent est si fort que les avions doivent lui faire face pour observer (Jones 1928, p.~300--301). Le capitaine Pant, non identifié, tient sans doute les comptes du mess, la table des officiers. Admis à cette table le 12~septembre (voir f.~21~v\textsuperscript{o}), parti en permission le 25 (voir f.~25~v\textsuperscript{o}), Hippolyte y a mangé près de deux semaines : un peu plus de 2~F par jour. Pour octobre, il paiera 47,70~F (voir f.~46~r\textsuperscript{o}).
 sources:
 - Jones, H. A., The War in the Air, vol. II, Oxford, Clarendon Press, 1928, p. 300-301.
-- The National Archives (Kew), Discovery, dossiers d'officiers WO 339 et WO 374, recherche « Panton » et « Army Service Corps ».

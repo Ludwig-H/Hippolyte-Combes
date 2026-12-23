@@ -181,3 +181,46 @@ collation_2026_12:
   avant: \ind A fermière de St Jans-Cappel (pour oeufs, )
   apres: \ind A fermière de St Jans-Cappel (pour oeufs,
   justification: 'Zooms 4x-5x natif et contrasté (zoom HD) : après « oeufs » (le crochet montant collé au flanc droit du « f » épais formant le « s » final), un seul signe fin oblique descendant sous la ligne est tracé près du bord droit : c''est la virgule « , ». Aucune parenthèse fermante « ) » n''existe (ce qui serait en outre absurde avant la suite « lait & bière » l. 21 ; comme pour « (bière » l. 22, la parenthèse n''est pas refermée).'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: \sl{Sam. 5} \hfill Aout \sl{1916}
+    apres: \sl{Sam. 5} \hfill Août \sl{1916}
+    preuve: 'passe finale du 23 décembre : Deux traits superposés : un trait épais au-dessus de l''u, puis la barre du t qui repart plus bas avec sa propre attaque ; même disposition qu''à l''Août du cliché 24.'
+  - ligne: 2
+    avant: \ind Lev. vers 6^{H} –
+    apres: \ind Up, vers 6^{H} –
+  - ligne: 3
+    avant: Bientot, ts préparatifs terminés.
+    apres: Bientôt, ts préparatifs terminés.
+    preuve: 'passe finale du 23 décembre : Un trait part au-dessus de l''o et monte vers la hampe du t, distinct de la barre, dont l''attaque se voit juste au-dessous.'
+  - ligne: 9
+    avant: se preparent lentement
+    apres: se préparent lentement
+    preuve: 'passe finale du 23 décembre : Crochet net au-dessus et à gauche de la tête du p, soudé à elle, comme dans « préparatifs » à la ligne 3.'
+  - ligne: 10
+    avant: \ind Partis à 2^{H}. Soleil devenu brulant
+    apres: \ind Partis à 2^{H}. Soleil devenu brûlant
+    preuve: 'passe finale du 23 décembre : Petit trait horizontal à attaque épaisse, entre u et l, soudé à mi-hauteur de la hampe du l, qui n''a pas de barre par nature.'
+  - ligne: 11
+    avant: Route poussiereuse
+    apres: Routes poussiéreuses
+  - ligne: 15
+    avant: côté de \inc{Steenwercke}.
+    apres: côté de Steenwercke.
+  - ligne: 19
+    avant: Lumière vive éclaire paysage plat
+    apres: Lumière vive éclaire paysages plats
+  - ligne: 20
+    avant: \ind A fermière de St Jans-Cappel (pour oeufs,
+    apres: \ind A fermière de St Jans-Cappel, pour oeufs,
+  - ligne: 21
+    avant: 'lait & bière : 1^{f} 60 et for washing : 3 —'
+    apres: 'lait & bière : 1^{f} 60. et for cooking : 3^{f} –'
+  - ligne: 22
+    avant: '\ind[2] Consommations : 60c (bière'
+    apres: '\ind[2] Consommations : 60c (bière)'
+  - ligne: 23
+    avant: 'A Connelly, mon groom : 1 f —'
+    apres: 'A Connelly, mon groom : 1^{f} —'

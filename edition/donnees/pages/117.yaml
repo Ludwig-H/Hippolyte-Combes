@@ -3,16 +3,16 @@ fichier: 20251126_105411.jpg
 date: Samedi 30 – dimanche 31 décembre 1916
 mois: Décembre 1916
 lieux: Acheux-en-Amiénois, Franvillers, Senlis-le-Sec, Belle-Église (Arquèves), Raincheval et Beauquesne (Somme)
-titre: Réfugiés de Martinsart à Franvillers ; mot regrettable puis excuses de Williams
+titre: Trois vieux réfugiés à Franvillers ; les excuses du capitaine Williams
 transcription: |
-  30 \sl{Sam.} \hfill \sl{Dec^{bre} /16}
+  30 \sl{Sam.} \hfill \sl{Déc^{re} /16}
   \ind Toute la nuit & à l'aube, pluie torrentielle
-  Temperature d'1 douceur exceptionnelle. Air tiède
-  Matinée course en auto (Sunbeam) à Franvillers,
-  où revu trio de vieux, \inc{débonnaire} \inc{incultes},
-  extrêm^{t} sympathiques, refugiés de Martinsart
-  \ind A Senlis, devant l'ordonnance, mot
-  très regrettable du cap Williams. A l'arrivée à Acheux
+  Température d'1 douceur exceptionnelle. Air tiède
+  Matinée, course en auto (Sunbeam) à Franvillers,
+  où revu trio de vieux, Léandre Méaulte,
+  extrêm^{t} sympathiques, réfugiés de Martinsart
+  \ind A Senlis, devant l'ordnance, mot
+  très regrettable, du cap Williams. A l'arrivée à Achx
   explication très calme, mais très ferme. Il a fait des
   excuses et m'a supplié de ne pas le quitter etc
   \ind Après-midi, entièrt libre –
@@ -21,62 +21,53 @@ transcription: |
   31 \sl{Dim.} \hfill Tempér^{re} +tot. chaude, et pluie
   fine, intermittente \trait
   \ind matinée, ds ma chambre –
-  Aussitot après lunch, partis en auto : Belle
+  Aussitôt après lunch, partis en auto : Belle
   Eglise, Raincheval & Beauquesne
-  Legère brume estompe paysages lointains
-  \ind[2] Mon jeune cap^{ne}, attitude gênee et
-  presque humiliée, contrite – Parle à \inc{peine} paraît
-  et n'ose plus me regarder en face (\add{très} déprimé
-  \ind Soir, Y.M.C.A hut, assisté \fr{1}{2} seance. —
-  \crochet{2}— Depenses mess : 45^{f} + 10^{f} + 1^{f} + 22 fr. —
+  Légère brume estompe paysages lointains
+  \ind[2] Mon jeune cap^{ne}, attitude gênée et
+  presque humiliée, contrite – Parle à peine
+  et n'ose plus me regarder en face (\add{paraît très} déprimé
+  \ind Soir, Y.M.C.A hut, assisté \fr{1}{2} service. —
+  \crochet{2}— Dépenses mess : 45^{f} + 10^{f} + 1^{f} + 22 fr. —
   \droite = 88 fr. —
+lecture: |
+  = Samedi 30 décembre 1916
+  Toute la nuit et à l'aube, pluie torrentielle. Température d'une douceur exceptionnelle. Air tiède.
+  Matinée, course en auto (Sunbeam) à Franvillers, où revu trio de vieux, Léandre Méaulte, extrêmement sympathiques, réfugiés de Martinsart.
+  À Senlis, devant le service du matériel (?), mot très regrettable du capitaine Williams. À l'arrivée à Acheux, explication très calme, mais très ferme. Il a fait des excuses et m'a supplié de ne pas le quitter, etc.
+  Après-midi, entièrement libre.
+  $ Clous aux semelles de mes bottes : 1,60 F.
+  = Dimanche 31 décembre 1916
+  Température plutôt chaude, et pluie fine, intermittente.
+  Matinée, dans ma chambre.
+  Aussitôt après le déjeuner, partis en auto : Belle-Église, Raincheval et Beauquesne. Légère brume estompe les paysages lointains.
+  Mon jeune capitaine, attitude gênée et presque humiliée, contrite. Parle à peine et n'ose plus me regarder en face (paraît très déprimé).
+  Soir, baraque de la Y.M.C.A., assisté à la moitié du service.
+  $ Dépenses du mess : 45 F + 10 F + 1 F + 22 F = 88 F [en fait 78 F].
 apparat:
-- ligne: 4
-  lemme: Sunbeam
+- ligne: 7
+  lemme: l'ordnance
   type: emprunt
-  note: marque d'automobiles britannique (voiture de service)
-- ligne: 5
-  lemme: \inc{débonnaire}
-  type: lecture
-  note: lecture incertaine (sans accord)
-- ligne: 5
-  lemme: \inc{incultes}
-  type: lecture
-  note: 'lecture incertaine ; autres lectures : inculte, inutiles'
-- ligne: 6
-  lemme: extrêm^{t}
+  note: sans doute l'\textit{Ordnance}, service du matériel (voir f.~41~v\textsuperscript{o}) ; ou « l'ordonnance », le soldat du capitaine
+- ligne: 8
+  lemme: Achx
   type: abreviation
-  note: extrêmement
-- ligne: 11
-  lemme: entièrt
-  type: abreviation
-  note: entièrement
+  note: Acheux
 - ligne: 13
   lemme: +tot.
   type: abreviation
   note: plutôt
-- ligne: 19
-  lemme: cap^{ne}
-  type: abreviation
-  note: capitaine
-- ligne: 20
-  lemme: \inc{peine}
-  type: lecture
-  note: 'lecture probable ; autre lecture : « peu »'
 - ligne: 22
-  lemme: \fr{1}{2}
+  lemme: \fr{1}{2} service
   type: abreviation
-  note: demi-
+  note: à la moitié du service religieux
 - ligne: 23
   lemme: 22 fr.
   type: ajout
-  note: ajouté après coup
+  note: ajouté plus tard, à l'encre violette, comme le total
 - ligne: 24
   lemme: = 88 fr. —
   type: compte
   note: 'total faux : 45~+~10~+~1~+~22~=~78~F'
 historique: |
-  Pour Franvillers, à 12~km au sud d'Acheux, voir f.~52~v\textsuperscript{o}. Le « trio de vieux », non identifié, vient de Martinsart, resté « proche de la ligne de front jusqu'en septembre 1916 » (CWGC ; voir f.~52~r\textsuperscript{o}). Senlis-le-Sec abrite alors le QG du IV~Corps (LLT). Le « mot très regrettable » de Williams, capitaine de vingt ans (f.~53~v\textsuperscript{o}), vient six jours après le « Bloody France » de Louvencourt (voir ff.~56~v\textsuperscript{o}, 57~r\textsuperscript{o}). Sa prière « de ne pas le quitter » suggère que l'interprète a parlé de partir. Pour Belle-Église, voir f.~53~r\textsuperscript{o}. Le mess coûte 78~F, non 88 ; c'est près de la moitié des 162,75~F touchés en décembre (calcul de l'éditeur).
-sources:
-- Commonwealth War Graves Commission, notice « Martinsart British Cemetery » (cwgc.org).
-- Baker, C., The Long, Long Trail, « The British IV Corps in France and Flanders » (longlongtrail.co.uk, copie Wayback de déc. 2021).
+  Hippolyte était déjà passé à Franvillers le 1\textsuperscript{er}~décembre (voir f.~52~v\textsuperscript{o}) ; il y avait peut-être connu les trois vieux. Léandre Méaulte est sans doute l'un d'eux ; il n'est nommé qu'ici. Martinsart, leur village, a longtemps été proche du front (voir f.~52~r\textsuperscript{o}). Six jours plus tôt, Williams avait déjà lancé un « Bloody France » (maudite France) à Louvencourt (voir f.~56~v\textsuperscript{o}). Le carnet ne répète pas le nouveau mot. La prière « de ne pas le quitter » laisse penser qu'Hippolyte a parlé de partir.

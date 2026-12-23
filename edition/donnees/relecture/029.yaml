@@ -111,3 +111,31 @@ collation_2026_12:
   avant: blé déjà moissonnés et champs d'avoine
   apres: blé dejà moissonnés et champs d'avoine
   justification: 'CONFIRME au zoom 3× brut et contrasté : « d-e-j-a » ne porte qu''un seul signe diacritique : un tiret horizontal appuyé posé au-dessus du « a » (= accent grave de « dejà », identique aux accents de « blé » à gauche et de « où » dessous), tandis que l''interligne entre la haste du « d » et celle du « j » est entièrement vierge (aucun accent aigu sur le « e »).'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 2
+    avant: \ind Bien reposé, quoique dans chambrette etroite
+    apres: \ind Bien reposé, quoique dans chambrette étroite
+    preuve: 'passe finale du 23 décembre, cas faible revu : Un crochet épais déborde à gauche du sommet du t et descend rejoindre la hampe, sous le trait de soulignement ; la place est celle de l''accent glissé, mais le soulignement empêche '
+  - ligne: 3
+    avant: ax murs moisis ... \hfill Levé dès 7^{H} \inc{\fr{1}{2}}
+    apres: ax murs moisis . . . Levé dès 7^{H}\fr{1}{2}
+  - ligne: 10
+    avant: Route à decouvert, entre champs de
+    apres: Route à découvert, entre champs de
+    preuve: 'passe finale du 23 décembre : La tête du c est double : un trait oblique plus haut est soudé à gauche de son sommet, comme dans « démarré ».'
+  - ligne: 14
+    avant: de bois, d'où emergent clochers
+    apres: de bois, d'où émergent clochers
+    preuve: 'passe finale du 23 décembre : Un trait oblique net descend sur le sommet du premier jambage du m, juste à droite du e initial.'
+  - ligne: 15
+    avant: d'eglises
+    apres: d'églises
+    preuve: 'passe finale du 23 décembre : Entre le e et le g, un petit trait oblique isolé, sans liaison avec la ligne, s''ajoute aux deux traits du g : c''est l''accent glissé.'
+  - ligne: 17
+    avant: promené sur le route de – – à
+    apres: promené sur la route de – – à
+  - ligne: 19
+    avant: \ind[2] Mauvaise install° où je suis,
+    apres: \ind[2] Mauvaise install^{on} où je suis,

@@ -6,61 +6,68 @@ lieux: Hérissart, Rubempré et Puchevillers (Somme)
 titre: Passage de Monin et de sa compagnie ; giboulées ; les troupes quittent Hérissart
 transcription: |
   26 \sl{Lundi} \hfill \sl{Mars /17}
-  \ind Tt jour, pluie \inc{pr} intermitt^{ce}. Rues & routes,
-  etat lamentable, transformées en cloaque.
+  \ind tt jour, pluie \add{par} intermitt^{ces}. Rues & routes,
+  état lamentable, transformées en cloaques.
   On patauge boue j. à la cheville
-  \ind Monin, arrivé village av sa Coy pr cantonner
+  \ind Monin, arrivé village avec sa Coy pr cantonner
   une nuit. L'ai revu avec gd plaisir. Passé ensemble
-  plus. heures, après-midi. L'ai trouvé vieilli, enlaidi, \inc{usé}.
+  plus. heures, après-midi. L'ai trouvé vieilli, enlaidi, usé.
   \blanc{2}
   \sl{27 mardi} –
   \ind[2] Giboulées. Tour à tour averses et chutes
   abondantes de neige. Fin après-midi,
   gros flocons durant 1 h
   \ind matinée, course à pied à Rubempré
-  après-midi, venus à Puchevillers. Routes detrempées,
+  après-midi, venus à Puchevillers. Routes détrempées,
   affrt boueuses \trait
   \ind Troupes quitté village à l'aube. Tout le jour,
-  restés \add{presq} sans troupes. Village, redevenu très calme. —
+  restés \add{presque} sans troupes. Village, redevenu très calme. —
   \blanc{1}
   28 \sl{Merc.}
   \ind Liberté, tout le jour.
-  Froid assz vif. Pluie & neige, intermittentes \trait
+  Froid assz vif. Pluie & neige, intermittentes
   Fin après-midi, promenade s/ route de Puchevillers
-  Temps funebre. Ciel nuageux. Horizon, noyé ds
+  Temps sombre. Ciel nuageux. Horizon, noyé ds
   la brume —
+lecture: |
+  = Lundi 26 mars 1917
+  Tout le jour, pluie par intermittences. Rues et routes en état lamentable, transformées en cloaques. On patauge dans la boue jusqu'à la cheville.
+  Monin arrivé au village avec sa compagnie pour cantonner une nuit. L'ai revu avec grand plaisir. Passé ensemble plusieurs heures, l'après-midi. L'ai trouvé vieilli, enlaidi, usé.
+  = Mardi 27 mars 1917
+  Giboulées. Tour à tour averses et chutes abondantes de neige. Fin d'après-midi, gros flocons durant une heure.
+  Matinée, course à pied à Rubempré. Après-midi, venus à Puchevillers. Routes détrempées, affreusement boueuses.
+  Troupes [ont] quitté le village à l'aube. Tout le jour, restés presque sans troupes. Village redevenu très calme.
+  = Mercredi 28 mars 1917
+  Liberté, tout le jour. Froid assez vif. Pluie et neige, intermittentes.
+  Fin d'après-midi, promenade sur la route de Puchevillers. Temps sombre. Ciel nuageux. Horizon noyé dans la brume.
 apparat:
 - ligne: 2
-  lemme: \inc{pr}
+  lemme: intermitt^{ces}
   type: abreviation
-  note: 'par ; lecture incertaine ; autre lecture : virgule'
-- ligne: 2
-  lemme: intermitt^{ce}
+  note: intermittences
+- ligne: 5
+  lemme: Coy
   type: abreviation
-  note: 'intermittence ; finale suscrite lue ce ; autre lecture : te'
+  note: \textit{Company}, compagnie
 - ligne: 7
   lemme: plus.
   type: abreviation
   note: plusieurs
 - ligne: 7
-  lemme: \inc{usé}
+  lemme: enlaidi
   type: lecture
-  note: 'lecture incertaine ; autre lecture : us.'
+  note: 'autre lecture : alourdi'
 - ligne: 14
   lemme: affrt
   type: abreviation
   note: affreusement
 - ligne: 16
-  lemme: presq
-  type: abreviation
-  note: presque
+  lemme: presque
+  type: ajout
+  note: ajouté sous la ligne
 historique: |
-  Monin n'est pas identifié ; c'est sans doute, comme Hippolyte Combes, un interprète attaché à une compagnie britannique de passage. Ce même 26~mars, la 18\textsuperscript{th} Division, qu'Hippolyte Combes a quittée le 2~novembre, embarque à Saleux pour un mois de repos vers Aire et Hazebrouck (JMO~7/Bedf ; Nichols 1922, p.~166). Les troupes quittent Hérissart quand les états-majors se déplacent : le 27, le QG du II~Corps passe de Senlis à Pernes ; le 28, celui de la Fifth Army, de Toutencourt à Albert (LLT). À Puchevillers, les 3\textsuperscript{rd} et 44\textsuperscript{th} CCS partent en mars (LLT ; CWGC). Les routes sont « presque ruinées » par le trafic, le gel et le dégel (OH~\mbox{1917-I}, p.~151).
+  Monin, sans doute interprète lui aussi, est l'ami de l'été 1916 (voir f.~7~r\textsuperscript{o}), retrouvé le 10~janvier (voir f.~61~r\textsuperscript{o}). Sa compagnie est sans doute la 150\textsuperscript{e}, qui ravitaille la 18\textsuperscript{e}~division, celle d'Hippolyte jusqu'en novembre (voir f.~60~v\textsuperscript{o}). À la fin de mars, cette division part se reposer un mois vers Hazebrouck, dans le Nord (Nichols 1922, p.~166). Hérissart se vide, sans doute parce que le front s'est éloigné ; le 28, l'état-major de la V\textsuperscript{e}~armée britannique quitte Toutencourt, tout proche, pour Albert (LLT). Le trafic, le gel et le dégel ont presque ruiné les routes (OH~\mbox{1917-I}, p.~151).
 sources:
-- Bedfordshire Archives Service, War Diary, 7th (Service) Battalion Bedfordshire Regiment, mars 1917 (JMO 7/Bedf).
 - Nichols, G. H. F., The 18th Division in the Great War, Édimbourg et Londres, Blackwood, 1922, p. 166.
-- The Long, Long Trail (C. Baker), « The British II Corps in France and Flanders », copie Wayback du 6 nov. 2024.
-- The Long, Long Trail (C. Baker), « The British Fifth or Reserve Army 1916-1918 », copie Wayback du 23 juil. 2024.
-- The Long, Long Trail (C. Baker), « Locations of British Casualty Clearing Stations », copie Wayback du 13 janv. 2018.
-- Commonwealth War Graves Commission, Puchevillers British Cemetery, notice historique (consultée le 17 oct. 2026).
-- Falls, C., Military Operations, France and Belgium, 1917, vol. I, The German Retreat to the Hindenburg Line and the Battles of Arras, Londres, Macmillan, 1940, p. 151.
+- Baker, C., The Long, Long Trail, « The British Fifth or Reserve Army 1916-1918 » (longlongtrail.co.uk).
+- Falls, C., Military Operations, France and Belgium, 1917, vol. I, Londres, Macmillan, 1940, p. 151.

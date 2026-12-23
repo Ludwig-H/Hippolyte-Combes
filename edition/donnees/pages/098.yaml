@@ -2,100 +2,93 @@ cliche: 98
 fichier: 20251126_104801.jpg
 date: Dimanche 12 et mardi 14 novembre 1916
 mois: Novembre 1916
-lieux: Acheux-en-Amiénois, Varennes, Contay, Beauquesne ?, Raincheval et Doullens (Somme) ; Frévent (Pas-de-Calais)
-titre: Course à Beauquesne (?) ; bombardement vers Beaumont ; Doullens et Frévent
+lieux: Acheux-en-Amiénois, Beaucourt-sur-l'Hallue, Varennes, Contay, Raincheval et Doullens (Somme) ; Frévent (Pas-de-Calais)
+titre: Course à Beaucourt ; bombardement vers Beaumont ; blessés ; Doullens et Frévent
 transcription: |
   \sl{Dim. 12.} \hfill \sl{Novembre 1916}
-  \ind assz belle journée. Matin & soir, brouillard
-  Routes mauvaises. Sol mou, pétri & sillons
-  profonds par les innombrables vehicules \add{lourds} qui
+  \ind[2] assz belle journée. Matin & soir, brouillards
+  Routes mauvaises. Sol mou, pétri \add{& liquide} sillons
+  profonds par les innombrables véhicules qui
   le labourent
-  \ind Matin, liberté complete –
-  \ind Après-midi, Course en auto à Beauq\lac
+  \ind Matin, liberté complète –
+  \ind Après-midi, course en auto à Beaucourt,
   par Varennes & Contay. Brume s'est levée
-  peu à peu. Paysage anglais. Arbre étriqués
-  Feuillages jaune marron semant la route
+  peu à peu. Paysage anglais. Arbres étiques
+  Feuillages jaune marron semant les routes
   \blanc{1}
-  \crochet{2}Journal semaine : 40 c
+  \crochet{2}— Journal semaine : 40 c
   Casque peint khaki : 1^{f} —
   \filet
   \sl{14 Ma^{rdi}} — Tout hier, et principt matin, ainsi
   \ind qu'auj'dhui, très fort bombardt – du
-  Coté de Beaumont Vu passer de x blessés
-  transportés s/ fourgons, \del{\inc{autos}} & cars —
+  Côté de Beaumont Vu passer de \inc{x} blessés
+  transportés s/ fourgons, carts & cars —
   \ind Courses à Raincheval, Doullens et Frévent
-  Partis 8^{H} \fr{1}{2} m., rentres 5^{H} soir.
+  Partis 8^{H} \fr{1}{2} m., rentrés 5^{H} soir.
   ciel nuageux – pluie menacé tt le jour.
   A Doullens, grande foire
   \ind A Frévent, promené passim — Petite
-  ville assz coquette belle église, \inc{catéchismes} & un \inc{camion} —
-  — Boutons simili cuir : 4^{f} 75 (10 \add{0.40} \inc{gd}, 3 \add{0.25} petit\lac
-  \crochet{2}Cartes ple : 40c. 1^{f} 50 et 10c
+  ville assz coquette – Entré église, catéchismes 1^{ère} commun. –
+  — Boutons simili cuir : 4^{f} 75 (10 gros \add{0.40}, 3 petits \add{0.25^{c}}
+  \equerre{2}Cartes p^{les} : 40c. 1^{f} 50 et 10c
   Déjeuner à l'hôtel d'Amiens, ma part : 7 fr
+lecture: |
+  = Dimanche 12 novembre 1916
+  Assez belle journée. Matin et soir, brouillards. Routes mauvaises. Sol mou, pétri et liquide, sillons profonds [creusés] par les innombrables véhicules qui le labourent.
+  Matin, liberté complète.
+  Après-midi, course en auto à Beaucourt, par Varennes et Contay. Brume s'est levée peu à peu. Paysage anglais. Arbres étiques. Feuillages jaune marron semant les routes.
+  $ Journal, semaine : 40 c. Casque peint en kaki : 1 F.
+  = Mardi 14 novembre 1916
+  Tout hier, et principalement le matin, ainsi qu'aujourd'hui, très fort bombardement du côté de Beaumont. Vu passer de nombreux (?) blessés, transportés sur fourgons, charrettes et autos.
+  Courses à Raincheval, Doullens et Frévent. Partis à 8 heures et demie du matin, rentrés à 5 heures du soir. Ciel nuageux ; pluie [a] menacé tout le jour.
+  À Doullens, grande foire.
+  À Frévent, promené çà et là. Petite ville assez coquette. Entré à l'église : catéchismes de première communion.
+  $ Boutons simili-cuir : 4,75 F (10 gros à 40 c, 3 petits à 25 c). Cartes postales : 40 c, 1,50 F et 10 c. Déjeuner à l'hôtel d'Amiens, ma part : 7 F.
 apparat:
-- ligne: 7
-  lemme: Beauq\lac
-  type: lecture
-  note: fin du mot non visible ; Beauquesne probable ; Beaucourt-sur-l'Hallue possible
+- ligne: 9
+  lemme: étiques
+  type: autre
+  note: très maigres
 - ligne: 12
   lemme: khaki
   type: emprunt
-  note: kaki (anglais khaki)
+  note: kaki
 - ligne: 13
   lemme: '14'
-  type: lecture
-  note: date assurée par la suite des jours
+  type: surcharge
+  note: chiffre repassé et noirci ; la suite des jours donne bien le 14
 - ligne: 13
   lemme: principt
   type: abreviation
   note: principalement
 - ligne: 14
-  lemme: qu'auj'dhui
-  type: abreviation
-  note: qu'aujourd'hui
-- ligne: 14
   lemme: bombardt
   type: abreviation
   note: bombardement
 - ligne: 15
-  lemme: de x
-  type: abreviation
-  note: 'x : nombre indéterminé (« de nombreux »)'
-- ligne: 16
-  lemme: \del{\inc{autos}}
+  lemme: de \inc{x}
   type: lecture
-  note: lecture conjecturale sous une rature très chargée
+  note: 'x : sans doute « un grand nombre de » ; autre lecture : deux'
 - ligne: 16
-  lemme: cars
+  lemme: carts & cars
   type: emprunt
-  note: voitures automobiles (anglais cars)
+  note: charrettes et autos ; « carts » est noirci par l'encre, non rayé
+- ligne: 21
+  lemme: passim
+  type: autre
+  note: 'mot latin : çà et là'
 - ligne: 22
-  lemme: \inc{catéchismes}
-  type: lecture
-  note: 'lecture incertaine ; autre lecture : catéchumènes'
-- ligne: 22
-  lemme: \inc{camion}
-  type: lecture
-  note: 'lecture incertaine ; autres lectures : carillon, canon'
+  lemme: commun.
+  type: abreviation
+  note: communion
 - ligne: 23
   lemme: 4^{f} 75
   type: compte
   note: 10 × 0,40 + 3 × 0,25 = 4,75
-- ligne: 23
-  lemme: \inc{gd}
-  type: abreviation
-  note: grands ; d peu net
-- ligne: 23
-  lemme: petit\lac
-  type: lecture
-  note: fin de ligne non visible
-critique: |
-  Le lundi 13 n'a pas d'entrée ; « Tout hier » (l.~13) s'y rapporte.
+critique: Le lundi 13~novembre n'a pas d'entrée.
 historique: |
-  Le lundi 13 s'ouvre la bataille de l'Ancre : la 51\textsuperscript{st} (Highland) Division prend Beaumont-Hamel, à 9~km à l'est d'Acheux, et la 63\textsuperscript{rd} (Royal Naval) Division atteint les abords de Beaucourt, enlevé le 14 ; on compte plus de 7~200 prisonniers (Haig 1919, p.~49--51 ; OH~\mbox{1916-II}, p.~476--505). Les blessés vont aux hôpitaux d'évacuation de Varennes, Contay, Puchevillers et Gézaincourt, ou aux hôpitaux stationnaires de Doullens (OH~\mbox{1916-II}, p.~541). La course du 12 mène sans doute à Beauquesne, QG avancé de Haig (voir f.~38~r\textsuperscript{o}). La « belle église » de Frévent est Saint-Hilaire (Mérimée PA00108287) ou Saint-Vaast, seule signalée en 1909 (Baedeker 1909, p.~22). Les interprètes portaient le képi « ou le nouveau casque — également khaki » (Fernand-Laurent 1917, p.~\textsc{xiii}).
+  Beaucourt est ici, sans doute, Beaucourt-sur-l'Hallue, près de Contay ; un autre Beaucourt est sur le front (voir f.~49~v\textsuperscript{o}). « Tout hier », c'est le lundi 13 : ce jour-là commence la bataille de l'Ancre, et Beaumont-Hamel est pris, à 9~km à l'est d'Acheux (Haig 1919, p.~49--51 ; OH~\mbox{1916-II}, p.~476--505). Les blessés vont vers les hôpitaux de l'arrière, à Varennes, Contay ou Doullens (OH~\mbox{1916-II}, p.~541). Le casque des interprètes est kaki (voir f.~36~v\textsuperscript{o}). L'hôtel d'Amiens est sans doute celui de Frévent (Baedeker 1909, p.~22).
 sources:
-- Boraston, J. H. (éd.), Sir Douglas Haig's Despatches (December 1915 – April 1919), Londres, Dent, 1919, p. 49-51.
+- Boraston, J. H. (éd.), Sir Douglas Haig's Despatches, Londres, Dent, 1919, p. 49-51.
 - Miles, W., Military Operations, France and Belgium, 1916, vol. II, Londres, Macmillan, 1938, p. 476-505, 541.
-- Ministère de la Culture, base Mérimée, PA00108287 (église Saint-Hilaire, Frévent).
-- Baedeker, K., Northern France from Belgium and the English Channel to the Loire, excluding Paris and its Environs, 5e éd., Leipzig, Baedeker, 1909, p. 22.
-- Fernand-Laurent, Chez nos alliés britanniques. Notes et souvenirs d'un interprète, Paris, Boivin, 1917, préface de F. de Tessan, p. XII-XIII.
+- Baedeker, K., Northern France, 5e éd., Leipzig, Baedeker, 1909, p. 22.

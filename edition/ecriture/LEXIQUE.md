@@ -3,6 +3,17 @@
 Graphies de l'état antérieur (à contrôler sur l'image), sauf formes balisées, vérifiées ; `[?]` = lecture réservée, à
 relire lettre à lettre ; nombres = clichés principaux. Abréviations : `ABREVIATIONS.md`.
 
+> **Noms corrigés en décembre 2026** (l'ancienne lecture, encore citée plus bas, est abandonnée) : Maurin, et Morris aux clichés
+> 121–122 → **Monin** · Lupin, Lépin, Serpin → **Sapin** (et **Pigné** au cliché 90) · Pizzi → **Pozzi**, et **Jessie** au cliché 48 ·
+> Panton, Lovet → **Pant** · Newton → **Hewson** (?) · Barning, Bonny → **Berning** (?) · Bresson, Trefton → **Fresson** · Tait → **Reid** (?) ·
+> Morris au cliché 120 → **Molloy** (?) · Deloney → **Delovecque** (?) · Guibet, Grubet → **Guihet** (?) · Brammas → **Brammar** (?) ·
+> Sorgues → **Lorgues** (?) · Boilly → **Bailly** · Evar → **Evan** (?) · Renouleau → **Renondeau** (?) · Leonard, caporal (?) et non capitaine ·
+> Donse → **Boucher** · Terrier → **Tersier** (?) · Vauchel → **Vandal** · Dupuich → **Dupuis** · Guerle → **Guerley** (?) · Laudet → **Lamolet** ·
+> Auriol → **Escribe** (?) · Lersay → **Sevray** (?) · Henry Testex → **Heinz Testex** · Delille → **Delitte** (?) · Romert → **Romart** ·
+> général Votté → **M. et Mme Vassé** · Mortreux → **Mertreux** (?) · Louise → **Denise** · Maria (la bonne) → **Marie** ·
+> Guétin, Lereux, Christofle : n'existent pas · Mont-Noir → **La Manche** · Ryonval, Ramecourt → **Rocourt** · Castanet → **Cabatié** (?) ·
+> Cambrai → **Candas** · Bournemouth → **Bernaville** · ferme Royer → **Forceville Road** · Le docteur Dubois est le maire, **Paul Dubois**.
+
 ## 1. Personnes
 
 **Hippolyte Combes et ses proches.** Marguerite Calmels, sa fiancée : `Marg^{te}`, `Margte` (002–135), `M^{te}`, `Mte` (séjours de Toulouse

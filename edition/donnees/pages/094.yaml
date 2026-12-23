@@ -5,65 +5,70 @@ mois: Novembre 1916
 lieux: Acheux-en-Amiénois (Somme)
 titre: Nouvelle chambre route de Léalvillers ; convoqué par le capitaine Huguet
 transcription: |
-  \sl{Dim. 5} \hfill \sl{Nov^{b} /16}
+  \sl{Dim. 5} \hfill \sl{Nov^{bre} /16}
   \ind Matinée, soleil brillé 2 ou 3 h. Puis de
   nouveau, gros nuages assombri ciel bas.
-  \ind Delogé de mon billet (59) par le
+  \ind Délogé de mon billet (59) par le
   Town-Major. Grâce à l'1 de ses clerks,
-  trouvé bientot 1 autre chambre — et
+  trouvé bientôt 1 autre chambre — et
   préférable, no 1, route de Lealvillers
   Avant midi, terminé déménagement et
   installation ds mon nouveau local.
-  \ind[2] après-midi, liberté entiere.
+  \ind[2] après-midi, liberté entière.
   achevé de m'installer maison. Fait
-  connaissance \inc{av} propre, très sympathique
-  \ind A 6^{H} soir, l'interprète de la V^{th}
-  Army troops, \inc{venu} me chercher : cap
-  Huguet, du \add{\ill} corps, désire me voir.
-  Venu aussitot bureau mission du corps
-  \inc{Tt a fait bien} reçu — qq froid,
+  connaissance avec prop^{res}, très sympathiques
+  \ind A 6^{H} soir, 1 interprète de la V^{th}
+  Army troops, venu me chercher : cap.
+  Huguet, du \hfill ^{ème} corps, désiré me voir.
+  Venu aussitôt bureau mission du corps
+  Enfin cap. \hfill reçu – g^{d} blond,
   . – demande de renseignements divers
   \ind Dès 8^{H} \fr{1}{2}, ds ma chambre \trait
+lecture: |
+  = Dimanche 5 novembre 1916
+  Matinée, soleil brillé deux ou trois heures. Puis, de nouveau, gros nuages [ont] assombri le ciel bas.
+  Délogé de mon billet (n° 59) par le Town Major. Grâce à l'un de ses commis, trouvé bientôt une autre chambre, et préférable, n° 1, route de Léalvillers. Avant midi, terminé le déménagement et l'installation dans mon nouveau local.
+  Après-midi, liberté entière. Achevé de m'installer à la maison. Fait connaissance avec les propriétaires, très sympathiques.
+  À 6 heures du soir, un interprète des troupes de la Ve armée venu me chercher : le capitaine Huguet, du [numéro laissé en blanc] corps, [a] désiré me voir. Venu aussitôt au bureau de la Mission du corps. Enfin, reçu par le capitaine [nom laissé en blanc] : grand, blond. Demande de renseignements divers.
+  Dès 8 heures et demie, dans ma chambre.
 apparat:
 - ligne: 5
   lemme: Town-Major
   type: emprunt
-  note: major de la place, chargé des cantonnements
+  note: major de la place
+- ligne: 5
+  lemme: clerks
+  type: emprunt
+  note: commis, secrétaires militaires
 - ligne: 8
   lemme: Avant
   type: ajout
   note: « vant » ajouté dans l'interligne, sous le A
 - ligne: 12
-  lemme: \inc{av}
-  type: lecture
-  note: 'lecture incertaine ; autre lecture : au'
-- ligne: 12
-  lemme: propre
+  lemme: prop^{res}
   type: abreviation
-  note: propriétaire
+  note: propriétaires
 - ligne: 13
   lemme: V^{th}
   type: abreviation
-  note: 'Fifth : V\textsuperscript{e} (armée britannique)'
+  note: 'Fifth : cinquième'
 - ligne: 14
   lemme: Army troops
   type: emprunt
-  note: troupes d'armée
+  note: troupes rattachées directement à l'armée
 - ligne: 14
-  lemme: \inc{venu}
-  type: lecture
-  note: lecture incertaine, d'après le sens ; mot peut-être biffé
+  lemme: venu
+  type: autre
+  note: mot noirci par l'encre, non rayé
 - ligne: 15
-  lemme: \add{\ill}
-  type: lecture
-  note: illisible (« aà » ?)
+  lemme: ^{ème} corps
+  type: disposition
+  note: numéro laissé en blanc
 - ligne: 17
-  lemme: \inc{Tt a fait bien}
-  type: lecture
-  note: lecture très incertaine (tout à fait bien ?) ; deux mots suivis d'un point net, le second à jambage descendant
+  lemme: cap.
+  type: disposition
+  note: nom laissé en blanc
 historique: |
-  Le billet n\textsuperscript{o}~59, sans doute le logement provisoire trouvé à l'arrivée à Acheux le 2~novembre (voir f.~45~v\textsuperscript{o}), est repris par le \textit{Town Major} (Fernand-Laurent 1917, p.~227). Le logeur du n\textsuperscript{o}~1 est sans doute le tailleur Carlumont [?] nommé le 22~novembre (f.~51~r\textsuperscript{o}), son hôte jusqu'au 7~février 1917. La « V\textsuperscript{th} Army » est l'armée de Gough, nommée Fifth Army depuis le 30~octobre (OH~\mbox{1916-II}, p.~461, n.~1). Acheux est le QG du V~Corps jusqu'au 29~novembre (LLT), et le « bureau mission du corps » est sans doute celui de ce corps. Le capitaine Huguet, revu en janvier (f.~61~v\textsuperscript{o}), n'est pas identifié. Ce bureau, passé au XIII~Corps, prendra l'interprète en charge le 1\textsuperscript{er}~décembre (f.~52~v\textsuperscript{o}).
+  Le billet~59 est sans doute le logement provisoire trouvé à l'arrivée, le 2~novembre (voir f.~45~v\textsuperscript{o}). Le logeur du n\textsuperscript{o}~1 est sans doute le tailleur Carlumont, nommé le 22 (voir f.~51~r\textsuperscript{o}) ; Hippolyte restera chez lui jusqu'au 7~février 1917 (voir f.~73~v\textsuperscript{o}). Le capitaine Huguet est de la Mission française auprès du corps d'armée dont l'état-major est à Acheux, sans doute le V\textsuperscript{e} (LLT). Hippolyte le reverra en janvier pour la date de sa permission (voir f.~61~v\textsuperscript{o}).
 sources:
-- Fernand-Laurent, Chez nos alliés britanniques. Notes et souvenirs d'un interprète, Paris, Boivin, 1917, p. 227.
-- Baker, C., The Long, Long Trail, « The British V Corps in France and Flanders » et « The British Fifth or Reserve Army 1916-1918 » (longlongtrail.co.uk, copies Wayback 2020 et 2024).
-- Miles, W., Military Operations, France and Belgium, 1916, vol. II, Londres, Macmillan, 1938, p. 461, n. 1.
+- Baker, C., The Long, Long Trail, « The British V Corps in France and Flanders » (longlongtrail.co.uk).

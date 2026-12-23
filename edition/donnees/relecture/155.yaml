@@ -168,3 +168,24 @@ collation_2026_12:
   avant: \sl{Vendredi 16} – Au réveil, trouvé encore
   apres: \sl{Vendredi 16} – Au reveil, trouvé encore
   justification: Sur les zooms HD natif et contrasté, aucun accent aigu n'est tracé au-dessus du premier « e » ni de « v-e » de « reveil » (interligne entièrement vierge) ; seul le point rond du « i » apparaît juste à gauche de la boucle du « l » (comme au cl. 154 l. 12). Sur-correction de collation_2026_11 confirmée.
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 7
+    avant: Dans ma chambre, ecrit un peu. Puis
+    apres: Dans ma chambre, écrit un peu. Puis
+    preuve: 'passe finale du 23 décembre : Un trait court monte à gauche au-dessus de la tête du c et s''y soude : c''est l''accent glissé, distinct du point de l''i placé plus à droite.'
+  - ligne: 8
+    avant: promené village Grand costume. Vu le
+    apres: promené village. Grand calme. Vu le
+  - ligne: 13
+    avant: \sl{Vendredi 16} – Au reveil, trouvé encore
+    apres: \sl{Vendredi 16} – Au réveil, trouvé encore
+    preuve: 'passe finale du 23 décembre : Un trait oblique part de la tête du e avec une petite pointe libre et rejoint le sommet du v, alors que la sortie normale du e, en bas, reste détachée : accent soudé au v.'
+  - ligne: 17
+    avant: \ind Toute matinée, en auto. Resté 2 ou
+    apres: \ind Toute matinée, en auto. Passé 2 ou
+  - ligne: 21
+    avant: Après-midi, liberté entiere
+    apres: Après-midi, liberté entière
+    preuve: 'passe finale du 23 décembre, cas faible revu : Un seul long trait surmonte « re » et le t n''est pas barré ; il pourrait être la barre du t déplacée, mais il est à la place de l''accent d''« entière » du cliché 156, et la page lai'

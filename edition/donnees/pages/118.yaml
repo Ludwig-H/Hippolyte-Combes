@@ -3,7 +3,7 @@ fichier: 20251126_105428.jpg
 date: Lundi 1er – mardi 2 janvier 1917
 mois: Janvier 1917
 lieux: Acheux-en-Amiénois, Toutencourt, Authie, Louvencourt, Belle-Église (Arquèves) et Raincheval (Somme) ; Pas-en-Artois et Saulty (Pas-de-Calais)
-titre: 'Jour de l''An 1917 : course à Saulty ; le logeur Carlumont doit partir'
+titre: 'Jour de l''An 1917 : course à Saulty ; son logeur doit quitter la maison'
 transcription: |
   1^{er} \sl{Lundi} \hfill — \sl{1917} — \hfill \sl{Janvier} –
   \ind[2] Temps pluvieux, brumeux, mais très doux –
@@ -12,15 +12,15 @@ transcription: |
   Après-midi, venus à Saulty, par Authie,
   & Pas. g^{d} Route d'Arras. Ondée très fine &
   intermittente –
-  M. \inc{Carlumont}, m'a annoncé qu'il devra quitter
-  maison ds qq jours : \del{\ill} propr^{ie} tient à s'y
-  installer. Regrette de partir d'ici. Cherche chambre –
+  M. Carlumont, m'a annoncé qu'il devra quitter
+  maison ds qq jours : nouveau propr^{ie} tient à s'y
+  installer. Regrette de partir d'ici. Cherche chambre —
   \blanc{1.5}
   2 \sl{Mardi}
   \ind[2] ciel nuageux. Pluie menaçante
   Temps doux presque chaud.
   Matinée, à Louvencourt, ferme Cuisinier
-  expertise machine endommagée etc – &
+  expertise machine endommagée etc. &
   puis à Raincheval
   \ind Après-midi, course en auto à
   Belle-Eglise Farm, ferme du Quesnoy
@@ -29,48 +29,50 @@ transcription: |
   heures d'auto . – .
   \blanc{1.5}
   \crochet{3}— A Louvencourt canteen :
-  \ind[4] Calvert Tooth Powder : 60 \inc{c}
+  \ind[4] Calvert Tooth Powder : 60 c
   – Acheux : new boots, nails on : 1^{f} —
+lecture: |
+  = Lundi 1er janvier 1917
+  Temps pluvieux, brumeux, mais très doux. On ne croirait jamais être au milieu de l'hiver.
+  Matinée, course en auto à Toutencourt et au Quesnoy.
+  Après-midi, venus à Saulty, par Authie et Pas-en-Artois, grande route d'Arras. Ondée très fine et intermittente.
+  M. Carlumont m'a annoncé qu'il devra quitter la maison dans quelques jours : le nouveau propriétaire tient à s'y installer. Regrette de partir d'ici. Cherche chambre.
+  = Mardi 2 janvier 1917
+  Ciel nuageux. Pluie menaçante. Temps doux, presque chaud.
+  Matinée, à Louvencourt, ferme Cuisinier, expertise d'une machine endommagée, etc., et puis à Raincheval.
+  Après-midi, course en auto à la ferme de Belle-Église, ferme du Quesnoy et Toutencourt.
+  Rentré 6 heures du soir, très fatigué par plusieurs heures d'auto.
+  $ À la cantine de Louvencourt : poudre dentifrice Calvert, 60 c.
+  $ Acheux : clous posés aux bottes neuves, 1 F.
 apparat:
 - ligne: 6
   lemme: Pas.
   type: abreviation
   note: Pas-en-Artois (Pas-de-Calais)
-- ligne: 8
-  lemme: \inc{Carlumont}
-  type: lecture
-  note: 'lecture incertaine ; autres lectures : Carlymont, Corlumont'
 - ligne: 9
-  lemme: \del{\ill}
-  type: lecture
-  note: mot biffé illisible ; « nouveau » possible
+  lemme: nouveau
+  type: autre
+  note: mot noirci par l'encre, non rayé
 - ligne: 9
   lemme: propr^{ie}
   type: abreviation
   note: propriétaire
 - ligne: 18
-  lemme: Farm
+  lemme: Belle-Eglise Farm
   type: emprunt
-  note: 'ferme (Belle-Eglise Farm : ferme de Belle-Église)'
+  note: ferme de Belle-Église
 - ligne: 20
   lemme: par
   type: ajout
-  note: ajouté après coup entre « fatigué » et « Plusieurs »
+  note: ajouté après coup
 - ligne: 23
   lemme: Calvert Tooth Powder
   type: emprunt
-  note: poudre dentifrice Calvert (marque anglaise)
-- ligne: 23
-  lemme: 60 \inc{c}
-  type: lecture
-  note: '60~centimes ; autre lecture : 60 (le c serait la tête du f de la l.~24)'
+  note: poudre dentifrice Calvert
 - ligne: 24
   lemme: new boots, nails on
   type: emprunt
-  note: bottes neuves, cloutage
+  note: clous posés aux bottes neuves
 historique: |
-  Le temps s'améliore au début de janvier ; le gel ne s'installe que le 14 (OH~\mbox{1917-I}, p.~66). Saulty est sur la route de Doullens à Arras, à l'arrière de la Third Army (Miles 1938, p.~543, n.~3). Le logeur Carlumont [?] (ff.~47~r\textsuperscript{o}, 51~r\textsuperscript{o}) n'est sans doute que locataire : il occupe encore la maison au retour d'Hippolyte Combes, le 7~février (f.~73~r\textsuperscript{o}--v\textsuperscript{o}). La ferme Cuisinier de Louvencourt est celle de la « gaffe » de Williams (f.~56~v\textsuperscript{o}) ; l'expertise prépare peut-être une indemnité. Pour Belle-Église et le Quesnoy, voir ff.~53~r\textsuperscript{o}, 55~v\textsuperscript{o}. La poudre Calvert, de Manchester, avait vers 1906 « the largest sale of any dentifrice in the world » (Grace's Guide).
-sources:
-- Falls, C., Military Operations, France and Belgium, 1917, vol. I, Londres, Macmillan, 1940, p. 66.
-- Miles, W., Military Operations, France and Belgium, 1916, vol. II, Londres, Macmillan, 1938, p. 543, n. 3.
-- Grace's Guide to British Industrial History, « F. C. Calvert and Co » (gracesguide.co.uk).
+  M.~Carlumont est le tailleur qui loge Hippolyte à Acheux (voir f.~51~r\textsuperscript{o}). Il n'est sans doute que locataire. « Regrette de partir d'ici. Cherche chambre » : il s'agit sans doute d'Hippolyte, qui perdrait son logement. Les Carlumont seront pourtant encore là le 7~février et lui offriront à déjeuner (voir f.~73~r\textsuperscript{o}). La ferme de M\textsuperscript{me}~Cuisinier est celle où Williams avait lancé son « Bloody France » (voir f.~56~v\textsuperscript{o}) ; l'expertise de la machine prépare peut-être une indemnité.
+sources: []

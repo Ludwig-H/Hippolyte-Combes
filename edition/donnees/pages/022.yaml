@@ -6,46 +6,50 @@ lieux: Fleurbaix (Pas-de-Calais) ; Armentières et Erquinghem-Lys (Nord)
 titre: Fleurbaix et Armentières bombardées ; thé avec un officier des Sussex
 transcription: |
   galop à travers champs \hfill 19 \sl{Sam –}
-  et arrivé j'à la blanchisserie Barbry –
-  Puis dirigé sur Fleurbaix. Au centre du
-  village (tourné à dr. et remonté lentement rue
-  dont presque tte les maisons ont reçu des
+  et arrivés j'à la blanchisserie Barbry –
+  \ind Puis dirigés vers Fleurbaix. Au centre du
+  village, tourné à dr. et remonté lentement rue
+  dont presque ttes les maisons ont reçu des
   obus – –
   \blanc{1.5}
-  \ind Continué ensuite sur Armentières – \add{Arrivé par gare, l. est compt déserte}
-  Parcouru principaux quartiers –
-  Ville importante, riche – très b maisons
+  \ind Continué ensuite vers Armentières,
+  \add{Arrivés par gare, l. est compt déserte} Parcouru principaux quartiers.
+  Ville importante, riche – très b. maisons
   Effets des bombardements grands
   dommages. Vu très gd n. de toits
   crevés, de façades trouées, cloisons
-  d'appartement mises à nu –
+  d'appartements mises à nu –
   Eglise à briques rouges, sur 1 place
   très atteinte Clocher découronné
-  Toiture abattue
-  La + des immeubles inoccupés
-  abandonnés par leur habitants \add{Ecossais}
-  Rentré par gd route – Arrêté à
+  Statue abattue –
+  \ind La + des immeubles inoccupés,
+  abandonnés par leurs habitants
+  \ind[2] Ecossais
+  \ind Rentré par gd route – Arrêtés à
   Erquinghem et thé av 1 off des Sussex
-  \ind[2] Fin journée Ensoleillée et \addm{tres belle}
+  \ind[2] Fin journée ensoleillée et
+  très belle
+lecture: |
+  + Galop à travers champs, et arrivés jusqu'à la blanchisserie Barbry. Puis dirigés vers Fleurbaix. Au centre du village, tourné à droite et remonté lentement une rue dont presque toutes les maisons ont reçu des obus.
+  Continué ensuite vers Armentières. Arrivés par la gare, laquelle est complètement déserte. Parcouru les principaux quartiers. Ville importante, riche ; très belles maisons. Effets des bombardements : grands dommages. Vu très grand nombre de toits crevés, de façades trouées, cloisons d'appartements mises à nu.
+  Église à briques rouges, sur une place, très atteinte. Clocher découronné. Statue abattue. La plupart des immeubles inoccupés, abandonnés par leurs habitants. Écossais.
+  Rentré par la grande route. Arrêtés à Erquinghem, et thé avec un officier des Sussex.
+  Fin de journée ensoleillée et très belle.
 apparat:
-- ligne: 2
-  lemme: j'à
-  type: abreviation
-  note: jusqu'à
 - ligne: 4
   lemme: dr.
   type: abreviation
   note: droite
-- ligne: 5
-  lemme: tte
+- ligne: 8
+  lemme: l. est
   type: abreviation
-  note: toutes (sans s)
-- ligne: 7
+  note: laquelle est (la gare)
+- ligne: 8
   lemme: compt
   type: abreviation
   note: complètement
 - ligne: 9
-  lemme: b
+  lemme: b.
   type: abreviation
   note: belles
 - ligne: 11
@@ -56,25 +60,15 @@ apparat:
   lemme: La +
   type: abreviation
   note: la plupart
-- ligne: 18
-  lemme: leur
-  type: graphie
-  note: pour « leurs »
-- ligne: 18
-  lemme: Ecossais
-  type: ajout
-  note: rattachement incertain (Highlanders vus à Armentières ?)
-- ligne: 20
+- ligne: 21
   lemme: Sussex
   type: emprunt
   note: le Royal Sussex Regiment, régiment d'infanterie britannique
-critique: Suite de la journée du 19, commencée au f.~11~r\textsuperscript{o} (« Longue chevauchée zone exposée, derrière ligne de feu »).
+critique: Suite de la journée du 19, commencée au f.~11~r\textsuperscript{o} (« Longues chevauchées zone exposée, derrière ligne de feu »).
 historique: |
-  La blanchisserie Barbry est sans doute à Sailly-sur-la-Lys (voir f.~9~r\textsuperscript{o}). Fleurbaix est « about a mile behind the line » (Ellis [1920], p.~75). Armentières, à « about two miles from the front line » (ibid., p.~128), garde de nombreux civils ; l'artillerie allemande vise surtout la ville et Houplines (Bewsher 1921, p.~87--88). L'église de briques est sans doute Saint-Vaast, peinte en ruines par F. Ch. Baude en 1919 (Palissy PM59007232) et rebâtie par L.-M. Cordonnier en 1929. Les « Ecossais » sont les Highlanders de la 152\textsuperscript{nd} Brigade (51\textsuperscript{st} Division), en ville depuis les 15--16~août (Bewsher 1921, p.~87). Erquinghem-Lys abrite les bataillons de soutien de la 18\textsuperscript{th} Division (Banks et Chell 1924, p.~142) ; l'officier est sans doute du 8\textsuperscript{th} Royal Sussex, ses pionniers (LLT).
+  La blanchisserie Barbry est sans doute à Sailly-sur-la-Lys (voir f.~9~r\textsuperscript{o}). Fleurbaix est à 1,6~km environ derrière les lignes, Armentières à 3,2~km environ du front (Ellis [1920], p.~75 et 128). L'église de briques est sans doute Saint-Vaast, rebâtie après la guerre (Ville d'Armentières). Les « Ecossais » sont sans doute ceux de la 51\textsuperscript{e}~division, une division écossaise, en ville depuis les 15 et 16~août (Bewsher 1921, p.~87). L'officier des Sussex est sans doute du bataillon de ce régiment qui sert dans la division d'Hippolyte (LLT).
 sources:
 - Ellis, A. D., The Story of the Fifth Australian Division, Londres, Hodder & Stoughton, [1920], p. 75, 128.
-- Bewsher, F. W., The History of the 51st (Highland) Division, 1914–1918, Édimbourg–Londres, W. Blackwood & Sons, 1921, p. 87-88.
-- Ministère de la Culture, base Palissy, notice PM59007232 (F. Ch. Baude, Vue de l'église Saint-Vaast d'Armentières après les combats de la Première Guerre mondiale, 1919, hôtel de ville d'Armentières).
+- Bewsher, F. W., The History of the 51st (Highland) Division, 1914-1918, Édimbourg et Londres, Blackwood, 1921, p. 87.
 - 'Ville d''Armentières, circuit du patrimoine, « Richesses architecturales : l''église Saint-Vaast, la reconstruction » (Cirkwi, point d''intérêt 2443051).'
-- Banks, T. M., et Chell, R. A., With the 10th Essex in France, 2e éd., Londres, Gay & Hancock, 1924, p. 142.
-- Baker, C., The Long, Long Trail, « 18th (Eastern) Division » (état archivé du 9 févr. 2017).
+- Baker, C., The Long, Long Trail, « 18th (Eastern) Division » (longlongtrail.co.uk).

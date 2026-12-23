@@ -193,3 +193,41 @@ collation_2026_12:
   avant: Mieux, très sensible. Nuit, levé 2 fois. mais
   apres: \ind Mieux, très sensible. Nuit, levé 2 fois. mais
   justification: 'Vérifié sur zoom marge gauche et bande HD : « Mieux » débute en retrait franc (x ≈ 0,078, aligné sous le « M » de « Mardi » et au-dessus du « s » de « constipation »), alors que les six lignes suivantes du bloc (« constipation », « Au », « de », « & », « Matinée », « Me ») s''alignent toutes sur la marge gauche (x ≈ 0,03–0,045). Retrait d''ouverture d''entrée strictement homologue aux \ind des clichés 109 (l. 2, 7, 10) et 111 (l. 2, 5).'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: \sl{12 Mardi} \hfill Dec^{b} \sl{1916}
+    apres: \sl{12 Mardi} \hfill Déc^{b} \sl{1916}
+    preuve: 'passe finale du 23 décembre : Un trait courbe vertical, bien distinct, se dresse au-dessus de la tête du c et s''y soude : accent du e glissé à droite.'
+  - ligne: 4
+    avant: Au reveil, trouvé rues, toits & arbres couverts
+    apres: Au réveil, trouvé rues, toits & arbres couverts
+    preuve: 'passe finale du 23 décembre : Un crochet épais est soudé en haut à gauche du v et dépasse sa tête, alors que le v de « levé » (ligne 2) n''en porte pas.'
+  - ligne: 5
+    avant: de neige Resté lgs à ma fenetre, s/ devant
+    apres: de neige Resté lgs à ma fenêtre, s/ devant
+    preuve: 'passe finale du 23 décembre : Deux signes distincts : un trait épais au-dessus du e, à gauche du t, et un tiret séparé à droite du t qui en est la barre ; le premier est donc l''accent.'
+  - ligne: 10
+    avant: Matin, à Toutencourt, mairie meeting de
+    apres: Matin, à Toutencourt, mairie, meeting de
+  - ligne: 11
+    avant: refugiés d'Englebelmer, major Levy . . . .
+    apres: réfugiés d'Englebelmer, major Lévy . . . .
+    preuve: 'passe finale du 23 décembre : Le v est surmonté à gauche d''un crochet et d''une pointe qui dépassent sa tête, même tracé que dans « réveil » ; le v de « levé », ligne 2, est nu.'
+  - ligne: 14
+    avant: \sl{14 J.} Journée entière de liberte Rest^{e}
+    apres: \sl{14 J.} Journée entière de liberté. Resté
+  - ligne: 15
+    avant: lgs ds ma chambre ecrit, lu, ou rangé mes
+    apres: lgs ds ma chambre. Ecrit, lu, ou rangé mes
+  - ligne: 18
+    avant: Température, pas froide. Pu ecrire ds ma
+    apres: Température, pas froide. Pu écrire ds ma
+    preuve: 'passe finale du 23 décembre : Un trait courbe surmonte la tête du c à gauche et s''y soude, distinct du corps de la lettre : accent du e initial glissé.'
+  - ligne: 20
+    avant: \ind Nuit, extt noire. Routes, lamentablt sales
+    apres: \ind Nuit, ext^{t} noire. Routes, lamentabl^{t} sales
+  - ligne: 21
+    avant: 'Essui\inc{e-mains} : 90c —'
+    apres: '\equerre{1}Hair cut : 20 c –'

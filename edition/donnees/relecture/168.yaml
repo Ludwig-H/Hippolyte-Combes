@@ -208,3 +208,26 @@ collation_2026_12:
   avant: '& \inc{Bertrancourt} etc. etc. A acheux Wood,'
   apres: '& Beaucourt etc. etc. A acheux Wood,'
   justification: 'Au zoom HD natif et contrasté (0.00-0.42, 0.82-0.98), le toponyme se lit sans aucune ambiguïté « B-e-a-u-c-o-u-r-t », identique trait pour trait au « Beaucourt » du cl. 167 l. 11 : entre « Be » et « court » ne figurent que « a-u », sans aucune hampe médiane de « t » ni place pour « -r-t-r-a-n- ». Le trait précédemment pris pour un « r »/« z » est la hampe montante du « t » de « pataugé » (l. 25) traversant le « a », et le trait descendant au-dessus du « o » est la queue de l''esperluette « & » de la l. 23. Lecture certaine, balise \inc{} à lever.'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 8
+    avant: \ind Après tea, visite à M. & M^{me} Flutre, instituteurs,
+    apres: \ind Après tea, visite à M. & Mme Flutre, instituteurs,
+  - ligne: 9
+    avant: au Mesnil, \inc{Avait} le fils, eleve de Norm^{le} Sup^{re}
+    apres: au Mesnil, dont le fils, élève de Norm^{le} Sup^{re}
+  - ligne: 12
+    avant: Rues & routes detrempées, boue épaisse.
+    apres: Rues & routes, détrempées, boue épaisse.
+  - ligne: 14
+    avant: rue , tout en face de ma maison
+    apres: rue \hfill , tout en face de \sur{ma}{la} maison
+  - ligne: 21
+    avant: – \sl{Jeudi 15}. – Froid piquant matin & fin journée
+    apres: – \sl{Jeudi 15}. – Froid piquant matin & fin journée.
+    preuve: 'passe finale du 23 décembre : Point rond net à droite et un peu au-dessous de « journée » ; l''i de « glacial », au-dessous, a déjà son propre signe en trait.'
+  - ligne: 25
+    avant: pataugé boue epaisse.
+    apres: pataugé boue épaisse.
+    preuve: 'passe finale du 23 décembre : Crochet courbe soudé à gauche du sommet du p, absent du p de « après » sur la même page : accent glissé du e.'

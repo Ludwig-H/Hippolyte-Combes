@@ -226,3 +226,51 @@ collation_2026_12:
   avant: à Léalvillers. Au retour,
   apres: à Lealvillers. Au retour,
   justification: 'Zoom natif et contrasté : entre la boucle haute du « L » et la haste du « l » (au-dessus de « e-a » et sous « Matin » l. 22), le papier est intégralement blanc et vierge ; aucun accent aigu n''est tracé sur le premier « e » de « Lealvillers. » (en contraste avec l''accent appuyé de « désobligeante » juste en dessous à la l. 24). Sur-correction de collation_2026_11 confirmée.'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 2
+    avant: \ind Auj-dhui, comme hier, ciel nuageux Fines
+    apres: \ind Aujd'hui, comme hier, ciel nuageux Fines
+  - ligne: 4
+    avant: Rues & routes etat lamentable, couvertes
+    apres: Rues & routes état lamentable, couvertes
+    preuve: 'passe finale du 23 décembre : Un trait oblique est soudé à gauche du sommet du premier t, distinct de la barre du t qui part plus bas vers la droite.'
+  - ligne: 7
+    avant: debout devant fenetre chambre ou assis s/ lit à coté
+    apres: debout devant fenêtre chambre ou assis s/ lit à côté
+    preuve: 'passe finale du 23 décembre, cas faible revu : Le crochet à gauche du sommet du t est le circonflexe de l''o (le trait au-dessus du c est l''accent de à) ; l''accent de l''e final n''est pas net, peut-être fondu dans le trait termin'
+  - ligne: 8
+    avant: Mouvement inouï. Lorries, wagons, cars etc etc
+    apres: Mouvement \inc{extraor^{re}}. Lorries, wagons, cars etc etc.
+  - ligne: 9
+    avant: Et defilé incessant de troupes revenant de l'avant
+    apres: Et défilé incessant de troupes revenant de l'arrière
+  - ligne: 12
+    avant: 'Après-midi, longue course en auto : Bouzincourt'
+    apres: '\ind Après-midi, longue course en auto : Bavelincourt'
+  - ligne: 13
+    avant: au retour, arrêt à Contay. Nuit noire. cherché refuge
+    apres: au retour, arrêt à Contay. Nuit noire. Cherché réfugié
+  - ligne: 14
+    avant: 'à Englebelmer. Dû lattendre ds obscurité profonde : le long'
+    apres: d'Englebelmer. Dû tâtonner ds obscurité profonde ; le long
+  - ligne: 17
+    avant: '[ — Cartes ples d Acheux : 45c . — Timbres : \inc{2 f} \add{Carnet \inc{60}}'
+    apres: '\crochet{1} — Cartes ples d''Acheux : 45 c. – Timbres : \inc{4} \add{Carnet à 0 50}'
+    preuve: 4 ouvert ; la haste qui le touche est celle du 5 de « 0 50 »
+  - ligne: 18
+    avant: 21 \sl{Ma –} Epais brouillard, matin & soir.
+    apres: 21 \sl{Ma –} Épais brouillard, matin & soir.
+    preuve: 'passe finale du 23 décembre : Un petit trait oblique, terminé par un angle, surmonte l''E et s''y soude, en plus des deux boucles de la lettre.'
+  - ligne: 20
+    avant: Routes etat lamentable Couche profonde
+    apres: Routes état lamentable Couche profonde
+    preuve: 'passe finale du 23 décembre : Un crochet courbe épais rejoint la hampe du premier t par la gauche, au-dessus et à part de la barre du t.'
+  - ligne: 22
+    avant: \ind Matin, libre Après-midi, s/ lorry
+    apres: \ind Matin, liberté Après-midi, s/ lorry
+  - ligne: 24
+    avant: '+tot désobligeante de Curtis : faché'
+    apres: '+tôt désobligeante de Curtis : fâché'
+    preuve: 'passe finale du 23 décembre : Un crochet courbe est tracé au-dessus du c, à droite de l''a, et ne fait partie d''aucune lettre : circonflexe glissé.'

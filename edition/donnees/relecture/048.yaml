@@ -195,3 +195,39 @@ collation_2026_12:
   avant: Cap West vers 2^{H} \fr{1}{2}, m a rejoint et aussitot
   apres: Cap West, vers 2^{H} \fr{1}{2}, m a rejoint et aussitot
   justification: Sur les zooms brut et rehaussé, une virgule courbe, isolée et bien encrée en violet figure sur la ligne de base entre « West » et « vers » (ouvrant l'incise fermée par « \fr{1}{2}, »). Elle est entièrement distincte de « filé » (l. 14) au-dessous, dont tous les éléments sont complets et séparés par un blanc net (sommet du « f » arrêté plus bas, point rond propre du « i » nettement visible entre « f » et « l », boucle du « l », accent aigu après « e »).
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 8
+    avant: A peine arrivions-ns vers garage de Léalviller
+    apres: A peine arrivons-ns voies garage de Léalvillers
+  - ligne: 9
+    avant: que Pizzi, en auto, à notre rencontre \inc{avec} message
+    apres: que Jessie, en auto, à notre rencontre w^{t} message
+  - ligne: 11
+    avant: \inc{cote} refilling point
+    apres: '"old refilling point'
+  - ligne: 13
+    avant: Cap West, vers 2^{H} \fr{1}{2}, m a rejoint et aussitot
+    apres: Cap West, vers 2^{H} \fr{1}{2}, m a rejoint et aussitôt
+    preuve: 'passe finale du 23 décembre : Au-dessus de l''o, une masse d''encre oblique monte jusqu''au t, bien plus épaisse que la barre du t qui sort à droite : circonflexe empâté, soudé au t.'
+  - ligne: 14
+    avant: tt Coy filé. –
+    apres: tte Coy filé. –
+  - ligne: 15
+    avant: \inc{Revenus} route gare \inc{jus} tournant route de
+    apres: \ind Poussière route gare j-au tournant route de
+  - ligne: 18
+    avant: coteau
+    apres: coteau.
+    preuve: 'passe finale du 23 décembre : Un point d''encre sombre et net se trouve sur la ligne, à droite du mot, différent des taches bleues pâles du verso.'
+  - ligne: 20
+    avant: Me suis arrangé hutte avec épaisse bache
+    apres: Me suis arrangé hutte avec épaisse bâche
+    preuve: 'passe finale du 23 décembre : Un signe en crochet est tracé au-dessus du groupe ch, à gauche de la hampe de l''h, et ne fait partie d''aucune lettre.'
+  - ligne: 21
+    avant: verte cme toiture – Passé bonne nuit
+    apres: verte come toiture – Passé bonne nuit
+  - ligne: 22
+    avant: \equerre{2}A M^{me} — \inc{propri} d'Acheux. 1 (Cooking
+    apres: \equerre{2} A M^{me} — propri^{e} d'Acheux. 1^{f} (washing

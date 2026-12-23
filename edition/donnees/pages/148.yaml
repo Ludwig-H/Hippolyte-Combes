@@ -3,44 +3,57 @@ fichier: 20251126_110646.jpg
 date: Mercredi 7 février 1917 (fin) – jeudi 8 février 1917
 mois: Février 1917
 lieux: Hérissart (Somme)
-titre: Bureau et mess au n\textsuperscript{o}~104 à Hérissart ; comptes du retour ; jeudi 8, jour libre
+titre: Mauvaise installation à Hérissart ; comptes du retour ; une journée libre
 transcription: |
-  \sl{merc– 7 (fin)} \hfill \sl{Février 1917}
-  notre bureau & mess, au no 104, mauvaise
+  \sl{Merc– 7 (fin)} \hfill \sl{Février 1917}
+  notre bureau & mess, au n^{o} 104, mauvaise
   installation
-  après diner, retourné chambre vers 9^{H} \inc{s}
+  après diner, retourné chambre vers 9^{H} s
   Vitres recouvertes très épaisse gelée glacee
-  Froid extt rigoureux \trait
+  Froid extt rigoureux
   \blanc{1}
-  \crochet{6}Diner à Paris, metro : 15 c.
+  \crochet{6} \ind Hier à Paris, métro : 15 c.
   Amiens, Y.M.C.A : 1^{f} 15 c
-  Touché solde Mission fr^{se}, Acheux : 78^{f}75
+  Touché solde Mission fr, \add{à} Acheux : 78^{f} 75
   Gift aux \inc{Carlumont}, pour
-  \ind[3] mon lunch : 5 f.
+  \ind[2] mon lunch : 5 fr.
   \ind[4] et varia
   \filet
   \sl{Jeudi 8.}
   \ind Très bonne nuit. Bien reposé. Lit
   très confortable
   \ind Levé vers 8^{H} –
-  Soleil \inc{sur} mes fenêtres
+  Soleil sur mes fenêtres
   Descendu à l'office & mess. Excellent
   breakfast
   Tout le jour, liberté entière –
+lecture: |
+  + Notre bureau et mess, au n° 104 : mauvaise installation.
+  Après dîner, retourné à la chambre vers 9 heures du soir. Vitres recouvertes d'une très épaisse gelée glacée. Froid extrêmement rigoureux.
+  $ Hier, à Paris, métro : 15 c. Amiens, Y.M.C.A. : 1,15 F.
+  $ Touché ma solde à la Mission française, à Acheux : 78,75 F.
+  $ Cadeau aux Carlumont, pour mon déjeuner et divers : 5 F.
+  = Jeudi 8 février 1917
+  Très bonne nuit. Bien reposé. Lit très confortable. Levé vers 8 heures. Soleil sur mes fenêtres.
+  Descendu au bureau et mess. Excellent petit déjeuner. Tout le jour, liberté entière.
 apparat:
-- ligne: 4
-  lemme: \inc{s}
-  type: lecture
-  note: lecture incertaine (soir) ; signe autonome en 1 ou chevron surmonté d'un crochet logé sous H au bord droit
+- ligne: 6
+  lemme: extt
+  type: abreviation
+  note: extrêmement
+- ligne: 10
+  lemme: Gift
+  type: emprunt
+  note: cadeau
 - ligne: 10
   lemme: \inc{Carlumont}
   type: lecture
-  note: 'lecture incertaine ; autres lectures : Carlymont, Corlumont'
-- ligne: 17
-  lemme: \inc{sur}
-  type: lecture
-  note: lecture incertaine ; mot peut-être biffé
+  note: 'autre lecture : Carlmont'
+- ligne: 12
+  lemme: varia
+  type: autre
+  note: 'mot latin : divers'
 historique: |
-  Le n\textsuperscript{o}~104 est, comme le billet n\textsuperscript{o}~59 d'Acheux (f.~47~r\textsuperscript{o}), un numéro de cantonnement attribué par le \textit{Town Major}. Le métro parisien coûte 15~c en seconde classe, tarif de 1900 à 1919 (Hérodote). Les 78,75~F de la Mission française font quinze jours à 5,25~F, d'après les soldes du 19~décembre et du 19~janvier (ff.~56~r\textsuperscript{o} et 62~v\textsuperscript{o} ; calcul). La première quinzaine de février est donc payée entière ; la retenue des sept jours de permission (35~F) ne sera faite que le 3~mars (f.~81~r\textsuperscript{o}). Le \textit{gift} de 5~F paie le « déjeuner sommaire » offert le jour même par les Carlumont (f.~73~r\textsuperscript{o}).
+  Le n\textsuperscript{o}~104 est un numéro de logement donné par le \textit{Town Major} (voir f.~73~v\textsuperscript{o}). Le métro parisien coûte 15~c en seconde classe, de 1900 à 1919 (Hérodote). Les 1,15~F de la Y.M.C.A. paient sans doute ce qu'il a mangé la nuit au foyer d'Amiens (voir f.~73~r\textsuperscript{o}). La solde fait quinze jours à 5,25~F ; les sept jours de permission, 35~F, ne seront retenus que le 3~mars (voir f.~81~r\textsuperscript{o}). Les 5~F remercient les Carlumont du « déjeuner sommaire » offert à son arrivée.
 sources:
-- 'Hérodote.net, « 19 juillet 1900 : inauguration du métro de Paris » (herodote.net), consulté le 18 oct. 2026.'
+- 'Hérodote.net, « 19 juillet 1900 : inauguration du métro de Paris » (herodote.net).'

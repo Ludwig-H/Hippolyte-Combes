@@ -3,37 +3,49 @@ fichier: 20251126_111702.jpg
 date: Samedi 21 – dimanche 22 avril 1917
 mois: Avril 1917
 lieux: Hérissart, Toutencourt, Buire-sur-l'Ancre, Albert, Millencourt, Contay, Molliens-au-Bois et Pierregot (Somme)
-titre: Canonnade vers Arras ; solde à Toutencourt ; moulin de Pierregot
+titre: Canonnade vers Arras ; solde à Toutencourt ; visite d'un moulin à vent
 transcription: |
-  21 \sl{Samedi}.
-  \ind Toute nuit, violente canonnade — \hfill Avril \sl{1917} —
+  21 \sl{Samedi}. \hfill — Avril \sl{1917} —
+  \ind Toute nuit, violente canonnade
   sud d'Arras.
-  \ind Encore assz belle journée. Temps doux. ciel couvert
+  \ind Encore assz belle journée. Temps doux. Ciel couvert
   matin, avant breakfast, venu à pied, en 40 m.,
   à Toutencourt, pour toucher solde. Dû revenir à
   pied.
   Course en auto à Buire, Albert & Millencourt,
-  Contay. Cherché vainement paille à acheter \trait
-  Après-midi, liberté entiere.
+  Contay. Cherché vainement paille à acheter
+  Après-midi, liberté entière.
   \blanc{1}
   \crochet{4}A Toutencourt : solde : 78^{f} 75^{c}
   Fait porter d'Amiens, par B^{te} Denis :
   A. Martin : Promenade ds Amiens : 1^{f} 75
-  et gde carte, \inc{avec} vue cath^{le} : 2 75 c
+  et gdes cartes pr \inc{écrire} vues cath^{le} : 2^{f} 75 c
   \blanc{1}
-  \sl{22 Dimanche}–
+  22 \sl{Dimanche} –
   \ind[3] Enfin, très belle journée. Soleil
   mais vent très froid.
-  Matinée, course à Toutencourt, Molliens-au, Bois
-  et Pierregot. – Visité gd moulin, à vent route de Pierreg\inc{ot} \add{(très interessant}
-  Après-midi, liberte. Promenade agreable
-  sur la route d'\inc{Essart}, anti-aircraft battery
+  Matinée, course à Toutencourt, Molliens-au-Bois
+  et Pierregot. – Visité gd moulin à vent route de Pierregot \add{(très intéressant}
+  Après-midi, liberté. Promenade agréable
+  sur la route d'Esbart, anti-aircraft battery
   Très pittoresques points de vue : lointains bleuâtres,
-  masses du bois rouilles –
+  masses des bois rouillés —
   \blanc{1}
   Durant jour, et surtout tte la nuit, roulement
   ininterrompu violente canonnade vers le nord,
-  du côté d'Arras \trait
+  du côté d'Arras
+lecture: |
+  = Samedi 21 avril 1917
+  Toute la nuit, violente canonnade au sud d'Arras.
+  Encore assez belle journée. Temps doux, ciel couvert. Matin, avant le petit déjeuner, venu à pied, en 40 minutes, à Toutencourt, pour toucher solde. Dû revenir à pied.
+  Course en auto à Buire, Albert et Millencourt, Contay. Cherché vainement paille à acheter. Après-midi, liberté entière.
+  $ À Toutencourt, solde : 78,75 F.
+  $ Fait porter d'Amiens, par Baptiste (?) Denis : A. Martin, « Promenade dans Amiens » : 1,75 F ; et grandes cartes pour écrire (?), vues de la cathédrale : 2,75 F.
+  = Dimanche 22 avril 1917
+  Enfin, très belle journée. Soleil, mais vent très froid.
+  Matinée, course à Toutencourt, Molliens-au-Bois et Pierregot. Visité grand moulin à vent, route de Pierregot (très intéressant).
+  Après-midi, liberté. Promenade agréable sur la route d'Esbart ; batterie antiaérienne. Très pittoresques points de vue : lointains bleuâtres, masses des bois rouillés.
+  Durant le jour, et surtout toute la nuit, roulement ininterrompu, violente canonnade vers le nord, du côté d'Arras.
 apparat:
 - ligne: 5
   lemme: m.
@@ -43,44 +55,24 @@ apparat:
   lemme: B^{te}
   type: abreviation
   note: Baptiste (?)
-- ligne: 13
-  lemme: 1^{f} 75
-  type: lecture
-  note: 1,75~F ; « 1 75 » possible
 - ligne: 14
-  lemme: \inc{avec}
+  lemme: \inc{écrire}
   type: lecture
-  note: 'lecture incertaine ; autre lecture : être'
+  note: 'mot empâté ; autres lectures : lettre, série'
 - ligne: 14
   lemme: cath^{le}
   type: abreviation
   note: cathédrale
-- ligne: 14
-  lemme: 2 75 c
-  type: lecture
-  note: 2,75~F
-- ligne: 18
-  lemme: Molliens-au, Bois
-  type: lecture
-  note: Molliens-au-Bois
-- ligne: 19
-  lemme: Pierreg\inc{ot}
-  type: lecture
-  note: Pierregot ; fin du mot réduite à un trait
 - ligne: 21
-  lemme: d'\inc{Essart}
-  type: lecture
-  note: lecture incertaine (Esthart ? Hessart ?) ; Hérissart ?
+  lemme: Esbart
+  type: autre
+  note: lieu non identifié, sans doute près d'Hérissart
 - ligne: 21
   lemme: anti-aircraft battery
   type: emprunt
   note: batterie antiaérienne
-- ligne: 23
-  lemme: rouilles
-  type: graphie
-  note: pour « rouillés » (ou « rouillées »)
 historique: |
-  La canonnade notée à partir de la nuit du 20 au 21 précède la deuxième bataille de la Scarpe : les nuits du 21 et du 22, Allenby fait tirer des obus à gaz, surtout lacrymogènes, sur les batteries, les abris et les chemins creux allemands ; le 23 à 4~h~45, la Third Army et, à sa gauche, le XIII~Corps de la First Army attaquent sur une quinzaine de kilomètres, de Croisilles, au sud-est d'Arras, à Gavrelle (OH~\mbox{1917-I}, p.~382--383). Hérissart est à 39~km environ d'Arras. Les 78,75~F touchés à Toutencourt, à 3~km d'Hérissart, sont la dernière solde notée dans le carnet : sans doute quinze jours à 5,25~F (voir f.~88~v\textsuperscript{o}). Le guide d'« A. Martin », au titre cité de façon approximative, est sans doute \textit{Une visite à Amiens} d'Alexis Martin (Paris, Hennuyer, 1896 ; BnF). « B\textsuperscript{te} Denis » est sans doute de la famille d'Hérissart chez qui Hippolyte Combes passe ses soirées (voir f.~89~r\textsuperscript{o}).
+  Les 78,75~F font sans doute quinze jours de solde (voir f.~88~v\textsuperscript{o}) ; c'est la dernière du carnet. Le guide d'« A. Martin » est sans doute \textit{Une visite à Amiens} d'Alexis Martin (1896), au titre cité approximativement. « B\textsuperscript{te} Denis » est sans doute de la famille chez qui Hippolyte passe ses soirées (voir f.~89~r\textsuperscript{o}). La canonnade précède une attaque britannique devant Arras, lancée le 23~avril à 4~h~45 (OH~\mbox{1917-I}, p.~382--383).
 sources:
-- Falls, C., Military Operations, France and Belgium, 1917, vol. I, The German Retreat to the Hindenburg Line and the Battles of Arras, Londres, Macmillan, 1940, p. 382-383.
+- Falls, C., Military Operations, France and Belgium, 1917, vol. I, Londres, Macmillan, 1940, p. 382-383.
 - Martin, A., Une visite à Amiens. Historique. La ville haute, la ville basse, les faubourgs. Hommes célèbres nés en Picardie, Paris, A. Hennuyer, 1896 (BnF, notice de la réédition La Vague verte, 2016, ark:/12148/cb450737666).

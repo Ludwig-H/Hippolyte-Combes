@@ -201,3 +201,50 @@ collation_2026_12:
   avant: naval div., de passage. Son rég^{t} revient des
   apres: naval div. de passage. Son rég^{t} revient des
   justification: Au zoom HD natif et contrasté (0.04-0.40, 0.81-0.96), seul un petit point/trait abréviatif détaché suit « div » ; le trait oblique descendant entre « div. » et « de » se raccorde continûment au premier jambage surélevé du « M » majuscule de « Miraumont » à la l. 25 (tandis que la virgule de « tranchées, » l. 25 est bien distincte plus à gauche). Aucune virgule après « div. ».
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 5
+    avant: Mission F^{r}. Reposé eglise du village, ql. mnts
+    apres: mission F.^{se}. Reposé église du village, g^{d}-messe
+    preuve: 'passe finale du 23 décembre : Un point net est posé au pied du F, avant les lettres suscrites, et un second point distinct les suit.'
+  - ligne: 6
+    avant: '& entendu prône vieux curé. —'
+    apres: et entendu prône vieux curé. –
+  - ligne: 7
+    avant: Après-midi, accompagné Lt Wentworth
+    apres: Après-midi, accompagné L^{t} Wentworth
+  - ligne: 9
+    avant: auto Tjours aux workshops, en reparation.
+    apres: auto Tjours aux workshops, en réparation.
+  - ligne: 11
+    avant: champs labourés ou ensemences & \inc{à}
+    apres: champs labourés ou ensemencés & à
+  - ligne: 12
+    avant: l'horizon lointain, legères ondulations de
+    apres: l'horizon lointain, légères ondulations de
+  - ligne: 16
+    avant: '\crochet{2}A Toutencourt : solde – – : 82^{f}. —'
+    apres: '\crochet{2} A Toutencourt : solde – — : 84^{f}. —'
+  - ligne: 17
+    avant: 'carte ples : 25c. — \hfill Washing : 80c \trait'
+    apres: 'Cartes ples : 25c. — Washing : 80c'
+  - ligne: 18
+    avant: 19 Lundi. \hfill Tout le jour temps couvert. Pluie
+    apres: 19 \sl{Lundi}. \hfill Tout le jour, temps couvert. Pluie
+  - ligne: 19
+    avant: menacé. Gros nuages. — Matinée, entier^{t} libre
+    apres: menacé. Gros nuages. — Matinée, entièr^{t} libre
+    preuve: 'passe finale du 23 décembre : Un trait à tête épaisse commence au-dessus de l''intervalle e-r, à gauche du t suscrit, et le rejoint, alors que ce t a sa propre barre plus bas à droite : c''est l''accent.'
+  - ligne: 21
+    avant: Suivi même route qu'à l'ord^{re}, a travers champs
+    apres: Suivi même route qu'à l'ord^{re}, à travers champs
+  - ligne: 23
+    avant: \ind Dû laisser occuper 1 des 2 lits par off. 63^{rd} div.,
+    apres: \ind Dû laisser occuper 1 des 2 lits par off. 63^{rd} div^{on},
+  - ligne: 24
+    avant: naval div. de passage. Son rég^{t} revient des
+    apres: naval div^{n}, de passage. Son rég^{t} revient des
+  - ligne: 25
+    avant: tranchées, Miraumont, Achiet-le-P^{t}. Fait parler clerk
+    apres: tranchées, Miraumont, Achiet le P^{t}. Fait parler Clerk

@@ -132,3 +132,25 @@ collation_2026_12:
   avant: Routes tjs encombrées et sillonnées convoi de ttes
   apres: Routes tjs encombrées et sillonnées convoi de tte
   justification: 'Confirmé sur zoom HD natif et contrasté [0.78 0.76 1.00 0.91] / [0.88 0.78 1.00 0.88] (sur-correction analogique de collation_2026_11) : le mot ne compte que deux hastes de « t » sous une barre commune suivies d''un seul « e » terminé par un simple délié courbe horizontal (tracé identique à « de » juste à gauche et à « Tte » en 077 l. 7), sans aucune trace du quatrième tracé descendant de « -s » bien visible dans « ttes » (079 l. 2) comme dans « Routes » (076 l. 12) et « sortes » (076 l. 13). Cohérent de surcroît avec « convoi » au singulier sur la même ligne.'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: 16 \sl{Lundi} \hfill \sl{oct /16}
+    apres: 16 \sl{Lundi} \hfill \sl{Oct^{bre} / 16}
+  - ligne: 3
+    avant: 'A Warloy, ctes ples : \inc{25} c –'
+    apres: 'A Warloy, ctes ples : 25 c –'
+  - ligne: 5
+    avant: \ind Couché sous tente, à coté 2 offs
+    apres: \ind Couché sous tente, à côté 2 offs
+    preuve: 'passe finale du 23 décembre : Un crochet net coiffe l''o à gauche de la hampe du t, et un second accent, distinct, suit au-dessus de l''e.'
+  - ligne: 7
+    avant: Sensations nouvelles bivouac jour et nuit constant –
+    apres: Sensations nouvelles bivouac jour et nuit surtout –
+  - ligne: 8
+    avant: Levé vers 6^{H} m. Au ciel bleu pâle, \fr{1}{2} lune argent
+    apres: Levés vers 6^{H} m. Au ciel bleu pâle, \fr{1}{2} lune argent
+  - ligne: 12
+    avant: Routes tjs encombrées et sillonnées convoi de tte
+    apres: Routes tjs encombrées et sillonnées convois de ttes

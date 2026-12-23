@@ -166,3 +166,41 @@ collation_2026_12:
   avant: \ind Espoir départ prochain, lundi
   apres: \ind Espoir depart prochain, lundi
   justification: 'Zoom natif et contrasté : aucun accent aigu d''encre recto au-dessus de d-e-p-a-r-t (uniquement la transparence gris pâle du verso et la petite attaque normale du sommet du p, identique à celle d''« Espoir » et « prochain »).'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 7
+    avant: bois où regiments anglais faisaient des manœuvres
+    apres: bois où régiments anglais faisaient des manœuvres
+    preuve: 'passe finale du 23 décembre : Haut trait oblique entre le e et la tête du g, dépassant les deux lettres, distinct du point de l''i, comme dans « spéciales » l. 8.'
+  - ligne: 9
+    avant: Visité un instant petite eglise du hameau SFl
+    apres: Visité av intérêt petite église du hameau Elle
+    preuve: 'passe finale du 23 décembre : Aucun point d''encre entre le délié final de « hameau » et le E ; il n''y a qu''une tache brune du papier sous le h.'
+  - ligne: 10
+    avant: est du XIIIe s., Clocher très curieux, octogonal,
+    apres: est du XIIIe s., clocher très curieux, octogonal,
+    preuve: 'passe finale du 23 décembre : Le c, détaché, est un arc simple de la même hauteur que les c de « ciel » et « couvert » l. 4, plus petit que le C de « Ciel » l. 14.'
+  - ligne: 14
+    avant: Melancolie pénétrante — Ciel nuageux et
+    apres: Mélancolie pénétrante Ciel nuageux et
+    preuve: 'passe finale du 23 décembre : Le trait est le délié final du e, continu et sans détachement ; au-delà il n''y a qu''une traînée grise de bavure.'
+  - ligne: 15
+    avant: bas. Legère brise agitant ramures. \inc{Air} doux.
+    apres: bas. Légère brise agitant ramures. Air doux.
+    preuve: 'passe finale du 23 décembre : Haut trait épais entre le e et le g, soudé à la tête du g, en plus de l''accent grave isolé à droite.'
+  - ligne: 16
+    avant: \inc{Bon} s'arrêter & reflechir
+    apres: Bon s'arrêter & réfléchir
+    preuve: 'passe finale du 23 décembre : Petit crochet soudé à gauche du sommet du c, qui lui donne une tête fourchue ; l''accent du premier é est également visible contre le f.'
+  - ligne: 17
+    avant: '[ Tip au headcook : 5^{f} —'
+    apres: '\crochet{1} \ind Tip au headcook : 5^{f} —'
+  - ligne: 18
+    avant: Jours se succedent monotones &
+    apres: Jours se succèdent, monotones &
+    preuve: 'passe finale du 23 décembre : Trait oblique net en haut à gauche du d, rejoignant sa haste, et virgule descendante au bout de la barre du t.'
+  - ligne: 20
+    avant: \ind Espoir depart prochain, lundi
+    apres: \ind Espoir départ prochain, lundi
+    preuve: 'passe finale du 23 décembre : Trait courbe bien visible au-dessus et à gauche de la tête du p, distinct de la barre du t.'

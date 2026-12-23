@@ -149,3 +149,31 @@ collation_2026_12:
   avant: de Longueau, survolé par des Taubes qui
   apres: de Longueau, survolé par des taubes qui
   justification: 'Zoom ×2 natif et contrasté comparé aux t minuscules (et juste au-dessus l. 13, train l. 4, tte l. 12) et au T majuscule (Très l. 16) : l''initiale de taubes est une minuscule t ordinaire (simple haste droite liée par le bas au a et coupée d''une barre droite aux deux tiers), sans aucune barre de tête ondulée ni crochet gauche de T majuscule.'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: \sl{25 Lundi.} (Suite) \hfill \sl{Sept /16}
+    apres: \sl{25 Lundi} (Suite) \hfill \sl{Sept^{re} /16}
+  - ligne: 3
+    avant: Enfin, vers 3^{H} 1/, départ
+    apres: \ind Enfin, vers 3^{H} s., départ
+  - ligne: 6
+    avant: Verdures etincelantes de lumière. Bois ensoleillés.
+    apres: Verdures étincelantes de lumière. Bois ensoleillés.
+    preuve: 'passe finale du 23 décembre : Un crochet courbe est accroché à gauche du haut du t et ne traverse pas la hampe : ce n''est pas une barre ; le trait placé plus loin sur « in » est le point de l''i.'
+  - ligne: 7
+    avant: A Gzaincourt, vers 4^{H}\fr{1}{2}, changé train.
+    apres: A Gezaincourt, vers 4^{H} \fr{1}{2}, changé train.
+  - ligne: 10
+    avant: Monté train de \inc{permissrin} pr Paris. Compartimt
+    apres: Monté train de permiss^{res} pr Paris. Compartimt
+  - ligne: 11
+    avant: de 3^{e} cl., av grossiers poilus, barbus & sales
+    apres: de 3^{e} cl., où grossiers poilus, barbus & sales
+  - ligne: 15
+    avant: jeté bombes obus ds les airs. Ciel fouillé
+    apres: jeté bombes Obus ds les airs. Ciel fouillé
+  - ligne: 17
+    avant: Pas descendu à Creil (en route)
+    apres: Pas descendu à Creil (eu tort)

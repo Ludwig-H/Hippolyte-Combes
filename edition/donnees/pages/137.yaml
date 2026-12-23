@@ -5,72 +5,60 @@ mois: Février 1917
 lieux: Toulouse (Haute-Garonne)
 titre: Grand froid ; Nazareth ; montre en or chez Pfister ; adieu à Toulouse
 transcription: |
-  1^{er} \sl{Jeudi} \hfill \sl{Fevrier} 1917 –
+  1^{er} \sl{Jeudi} \hfill \sl{Février} 1917 –
   Temps très froid. Gelé dur. Dans la journée, soleil
-  brillant
-  matin, longue visite à Mme de \add{2} Labarthe
+  brûlant
+  Matin, longue visite à Mme de \add{2} Labarthe
   & aux \add{1} dames Delsol, mes voisines
   Au Capitole, retrouvé Mte, vers 11^{H} \fr{1}{2} et sa
   sœur. Remontés ensemble tram S^{te}-marie.
-  après déjeuner, descendu ville et. av Henriette
-  vers 4^{H} \fr{1}{2}, à \add{gare, à propos panier fleurs} Nazareth, revu \inc{tte} ma famille
+  après déjeuner, descendu ville et. vu Henriette
+  \ind[2] gare, à propos panier fleurs
+  Vers 4^{H}25, à Nazareth, rendz-vs avec famille
   Choisi montre or chz Pfister.
-  Chapelle archeveché : conference, pas eu lieu –
-  Rentré dîner à S^{te} Marie —
+  Chapelle archevêché : conférence, pas eu lieu –
+  Rentré tram à S^{te} Marie –
   vers 9^{H} \fr{1}{2}, à pied j-à rue de Languedoc
-  \ind Ville silencieuse. Maisons \inc{bouclees}. Je me
-  sens complet^{t} détaché de Toulouse. Partirai sans
+  \ind Ville silencieuse. Maisons banales. Je me
+  sens complèt^{t} détaché de Toulouse. Partirai sans
   regret, et pour n'y retourner jamais plus.
   \blanc{4}
   \equerre{4}Trams : 30c., 10c., 20c, 30c.
-  Food (\inc{boulangeon}) : 25c
-  Remboursé à mes voisines : 3^{f} \inc{75}
-  (12 œufs, \fr{1}{2} beurre, 1 \inc{boulangeon})
+  Food (boulangeon) : 25c
+  Remboursé à mes voisines : 3^{f}25
+  \ind (12 œufs, \fr{1}{4} beurre, 1 boulangeon)
+lecture: |
+  = Jeudi 1er février 1917
+  Temps très froid. Gelé dur. Dans la journée, soleil brûlant.
+  Matin, longue visite aux dames Delsol, mes voisines, et à Mme de Labarthe.
+  Au Capitole, retrouvé Marguerite, vers 11 heures et demie, et sa sœur. Remontés ensemble par le tram à Sainte-Marie.
+  Après déjeuner, descendu en ville et vu Henriette à la gare, à propos du panier de fleurs. Vers 4 h 25, à Nazareth, rendez-vous avec la famille. Choisi montre en or chez Pfister.
+  Chapelle de l'archevêché : la conférence n'a pas eu lieu. Rentré par le tram à Sainte-Marie.
+  Vers 9 heures et demie, à pied jusqu'à la rue de Languedoc. Ville silencieuse. Maisons banales. Je me sens complètement détaché de Toulouse. Partirai sans regret, et pour n'y retourner jamais plus.
+  $ Trams : 30 c, 10 c, 20 c, 30 c. Nourriture (boulangeon [un petit pain ?]) : 25 c. Remboursé à mes voisines : 3,25 F (12 œufs, un quart de livre de beurre, 1 boulangeon).
 apparat:
 - ligne: 4
   lemme: '2'
   type: ajout
-  note: chiffre d'ordre souligné d'un arc sous la ligne, rétablissant l'ordre des deux visites avec « 1 » l.~5
-- ligne: 5
-  lemme: '1'
-  type: ajout
-  note: chiffre d'ordre souligné d'un arc sous la ligne ; voir l.~4
-- ligne: 8
-  lemme: et.
+  note: 'petits chiffres 2 et 1 ajoutés aux deux visites : il a sans doute vu d''abord les dames Delsol'
+- ligne: 10
+  lemme: 4^{H}25
   type: lecture
-  note: lecture sûre ; sens obscur
-- ligne: 9
-  lemme: \inc{tte}
-  type: lecture
-  note: 'lecture incertaine ; autre lecture : ts'
-- ligne: 14
-  lemme: \inc{bouclees}
-  type: lecture
-  note: 'lecture incertaine (« bouclées », fermées) ; autre lecture : couchées'
-- ligne: 15
-  lemme: complet^{t}
+  note: 'premier chiffre empâté ; autre lecture : 2~h~25'
+- ligne: 16
+  lemme: complèt^{t}
   type: abreviation
   note: complètement
-- ligne: 18
-  lemme: \inc{boulangeon}
-  type: lecture
-  note: 'lecture incertaine ; autre lecture : bourlangeon'
 - ligne: 19
-  lemme: \inc{75}
-  type: lecture
-  note: 'lecture incertaine ; autre lecture : 25'
-- ligne: 20
-  lemme: \fr{1}{2} beurre
-  type: lecture
-  note: sans doute demi-livre de beurre
-- ligne: 20
-  lemme: \inc{boulangeon}
-  type: lecture
-  note: voir l.~18
+  lemme: boulangeon
+  type: autre
+  note: sans doute un petit pain
+- ligne: 21
+  lemme: \fr{1}{4} beurre
+  type: abreviation
+  note: un quart de livre de beurre
 historique: |
-  Sur M\textsuperscript{me} de Labarthe, voir f.~28~v\textsuperscript{o} ; les dames Delsol et Henriette ne sont pas identifiées. La chapelle de Nazareth accueillait des messes anniversaires (\textit{Le Télégramme}, 10~mars 1916, p.~4). Pfister, horloger-bijoutier au 24, place des Carmes, avait vendu le sautoir (f.~28~v\textsuperscript{o}) ; la montre est payée le 2 (f.~69~r\textsuperscript{o}). La conférence était celle de l'abbé Thellier de Poncheville à la chapelle de l'archevêché, avant une mission en Amérique du Nord (\textit{L'Express du Midi}, 31~janv. et 1\textsuperscript{er}~févr. 1917, p.~3). Combes reviendra pourtant : nommé au lycée de Toulouse en 1937, il s'y fixera, 38, rue du Taur (Pouvillon 1938 ; PC-Livre).
+  Les dames Delsol sont sans doute les voisines qu'Hippolyte remboursait déjà en septembre (voir f.~28~v\textsuperscript{o}) ; Henriette n'est pas identifiée. Les fleurs, venues de Nice, avaient été retirées en gare le 29 (voir f.~67~r\textsuperscript{o}). Nazareth est une chapelle proche de l'appartement, rue de Languedoc (voir f.~30~r\textsuperscript{o}). Chez Pfister, bijoutier, la montre est sans doute celle qu'Hippolyte paie le lendemain (voir f.~69~r\textsuperscript{o}). Il reviendra pourtant à Toulouse : nommé au lycée en 1937, il s'y fixera, 38, rue du Taur (Pouvillon 1938 ; PC-Livre).
 sources:
-- Le Télégramme (Toulouse), 10 mars 1916, p. 4 (Rosalis, ark:/12148/bd6t53866190s).
-- L'Express du Midi (Toulouse), 25 déc. 1911, p. 3 (publicité Pfister) ; 31 janv. 1917, p. 3, et 1er févr. 1917, p. 3 (Rosalis, ark:/12148/bpt6k5383179k, bpt6k5385026q, bpt6k53850274).
 - Pouvillon, H., discours de réception à l'Académie de Montauban (7 févr. 1938), Recueil de l'Académie de Montauban, 1938 (Gallica, ark:/12148/bpt6k65323798).
-- Combes, P., livre familial dactylographié (archives familiales).
+- Combes, P., Une étude de la famille Combes de Castelnau-Pégayrols, version du 19 mars 2023 (PC-Livre ; archives familiales).

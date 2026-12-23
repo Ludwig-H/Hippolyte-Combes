@@ -166,3 +166,30 @@ collation_2026_12:
   avant: soldats, fort curieux à observer & \inc{à}
   apres: soldats, fort curieux à observer & à
   justification: Zooms HD natif et contrasté. Le trait supérieur qui avait troublé la lecture est clairement le jambage descendant du « p » de « bp » (l. 12), séparé du mot inférieur par un filet de papier blanc. Dessous se lit nettement un « a » ouvert (identique au « a » de « à observer » sur la même ligne) dont le délié final remonte rejoindre un accent grave appuyé en crochet-tiret « ╰— » (même ductus que « à observer »). La lecture « à » est assurée par le tracé et la syntaxe (« à observer & à ecouter. »).
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 2
+    avant: A mesure que ns remontons vers Paris bp
+    apres: A mesure que ns remontons vers Paris, bp
+  - ligne: 3
+    avant: moins de neige. Sol durci par fortes gelees.
+    apres: moins de neige. Sol durci par fortes gelées.
+    preuve: 'passe finale du 23 décembre : Après le l, le premier e présente un second trait oblique qui dépasse sa tête et se serre contre le e suivant : accent soudé, distinct du jambage descendant de la ligne du dessus.'
+  - ligne: 4
+    avant: Après-midi, soleil brille un peu. Rayons de +
+    apres: Après-midi, soleil brillé un peu. Rayons de +
+  - ligne: 10
+    avant: Pris metro gare Lyon, changé à Bastille,
+    apres: Pris métro gare Lyon, changé à Bastille,
+    preuve: 'passe finale du 23 décembre : Un trait épais rejoint le sommet du t par la gauche, tandis que la barre du t est tracée séparément plus bas à droite : le premier est l''accent.'
+  - ligne: 12
+    avant: prendre train 7^{H} 19. En 1^{e} cl., av bp de
+    apres: prendre train 7^{H}19. En 3^{e} cl., avec bp de
+  - ligne: 14
+    avant: ecouter.
+    apres: écouter.
+    preuve: 'passe finale du 23 décembre : Un petit trait courbe surmonte la tête du c et s''y soude, comme dans « écrit » et « écrire » : accent du e initial glissé.'
+  - ligne: 16
+    avant: '— Brioude, buffet, varia : 60c'
+    apres: '\ind — Brioude, buffet, varia : 60 c'

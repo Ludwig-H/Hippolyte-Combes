@@ -169,3 +169,54 @@ collation_2026_12:
   avant: désert funebre.
   apres: désert funebre...
   justification: 'Zoom natif et contrasté (zoom HD) : après « funebre », trois points ronds d''encre violette foncée, alignés parallèlement au filet et régulièrement espacés au-dessus de celui-ci, forment indubitablement des points de suspension « ... ». Aucun « i » ne se trouve en regard sur la l. 16 (« Temps de ») ni sur la l. 18 (« Renescure : boîte de », dont le « î » porte un circonflexe horizontal sous le filet).'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 2
+    avant: \ind Aussitot après breakfast, venu à pied
+    apres: \ind Aussitôt après breakfast, venu à pied
+    preuve: 'passe finale du 23 décembre : À gauche du t final, deux traits soudés : un gros trait haut qui descend vers la hampe (accent) et, dessous, une barre distincte qui ressort à droite, plus fine ; même construction, plus nette, dans «'
+  - ligne: 3
+    avant: à Renescure Tjours meme temps gris et
+    apres: à Renescure Tjours même temps gris et
+    preuve: 'passe finale du 23 décembre : Un trait courbe descend de bien au-dessus de la ligne et se soude à la tête du second m ; il dépasse nettement les jambages et ne vient pas de la ligne du dessus.'
+  - ligne: 4
+    avant: saturé de melancolie.
+    apres: saturé de mélancolie.
+    preuve: 'passe finale du 23 décembre : Un petit crochet à ergot relie le haut du e à la hampe du l et ferme l''espace entre les deux lettres (aspect d) ; une simple liaison e-l passe par le bas.'
+  - ligne: 6
+    avant: 2 superbes chateaux M-Age – fossé entourant
+    apres: 2 superbes châteaux M-Age – fossé entourant
+    preuve: 'passe finale du 23 décembre : Crochet courbe bien tracé à gauche du sommet du t, soudé à sa tête et distinct du long trait montant qui part vers la droite ; même dessin que dans « arrêts » (cliché 39).'
+  - ligne: 8
+    avant: donjon etc. etc.
+    apres: donjons etc. etc.
+  - ligne: 11
+    avant: Ville parait assez importante
+    apres: Ville paraît assez importante
+    preuve: 'passe finale du 23 décembre : Au-dessus de la grosse barre du t, un second trait distinct part à gauche, avec une pointe fine et un renflement, et remonte en courbe vers la hampe : accent soudé au t, en partie noyé dans l''encre.'
+  - ligne: 13
+    avant: Eglise – (avec Square à g.
+    apres: Eglise – , avec Square à g.
+  - ligne: 15
+    avant: seul petite allée jardins potagers devant my
+    apres: seul petites allées jardins potagers devant my
+  - ligne: 17
+    avant: désert funebre...
+    apres: désert funèbre...
+    preuve: 'passe finale du 23 décembre : Un crochet net est soudé à gauche de la hampe du b, lettre qui n''a pas de barre : c''est l''accent du e glissé à droite.'
+  - ligne: 20
+    avant: 'Cartes p^{les} : d Ypres : 1^{f}20. – C. P de Renescure : 60c +'
+    apres: 'Cartes p^{les} : d''Ypres : 4^{f} 20. — C. P. de Renescure : 60 c +'
+  - ligne: 21
+    avant: '\ind[2] Solde : 84 fr. — \hfill C. ples (varia) : 50c. —'
+    apres: '\droite C^{tes} p^{les} (varia) : \inc{30} c. —'
+  - ligne: 22
+    avant: 'A Hazebrouck C. ples : 60 + 10 c. – \hfill 1 cahier cartonné : 1^{f}50'
+    apres: '\sl{A Hazebrouck} : Solde : 84 fr. — \hfill 1 cahier cartonné : 1^{f} 50'
+  - ligne: 23
+    avant: 'Cte d Etat-major : 90c. \hfill 3 \inc{elastiq} de rechange'
+    apres: '\ind[2] C^{tes} p^{les} : 60 + 10 c. – \hfill 3 elastiques de rechange'
+  - ligne: 24
+    avant: '\droite (bretelles) : 65c —'
+    apres: 'C^{te} d''Etat-major : 90 c. \hfill (bretelles) : 65 c –'

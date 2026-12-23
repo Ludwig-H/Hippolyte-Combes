@@ -3,7 +3,7 @@ fichier: 20251126_104946.jpg
 date: Vendredi 1er – samedi 2 décembre 1916
 mois: Décembre 1916
 lieux: Acheux-en-Amiénois, Franvillers, Buire-sur-l'Ancre et Toutencourt (Somme)
-titre: Franvillers, Buire, Toutencourt ; rattaché au XIII~Corps ; Williams arrive
+titre: Retour au régiment en vue ; le capitaine Williams remplace Curtis
 transcription: |
   \sl{1^{er} Ven.} \hfill Décembre \sl{1916}
   Matinée perdue à ne rien faire. office & billet
@@ -12,74 +12,67 @@ transcription: |
   affaires à traiter
   \ind Plaisir à revoir région de Ribemont-Heilly
   Au retour, arrêté à Toutencourt & monté
-  bureau mission F^{se} \inc{5^{me}} armée, cap. Bresson
+  bureau mission F^{se}, 5^{ème} armée, cap. Fresson
   Trouvé message à Acheux — présenté au
   bureau M. F^{se} XIII^{e} corps et pris en charge
   Perspective réintégration prochaine ds
   régiment d'origine ! —
   \crochet{2}\ind[2] — A Curtis, pour ma part de
-  depenses du mess à Acheux : 70^{f}
+  dépenses du mess, à Acheux : 70^{f}
   \ind[2] (novembre) Tin of black
-  \ind[2] (Nugget) boot polish : 30c
+  \droite (Nugget) boot polish : \inc{30}c
   \sl{2 Samedi}
-  \ind nuit, gelé très fortt Temps sec & froid
+  \ind Nuit, gelé très fort^{t}. Temps sec & froid
   Pas de bise.
   \ind Tout le jour, resté à Acheux \trait
-  Vers \inc{1}^{h} après-midi, Cap. Williams, arrivé \add{tout} \inc{Mess} \add{\inc{large}}
-  Il vient remplacer Lt Curtis. Etonnement profond
-  Curtis, à Martinsart. A son retour, (tout
-  \ind surpris : visibl^{t} découragé — que faire)
-  \ind Soir, venu au bureau mission y
-  \ind[2] vu Cap. H
+  Vers 1^{h} après midi, Cap. Williams, arrive, \add{tout} essoufflé \add{\inc{rouge}}
+  Il vient remplacer L^{t} Curtis. Etonnement profond
+  Curtis, à Martinsart. A son retour, tout
+  \ind appris : absol^{t} découragé — Que faire ?
+  \ind Soir, venu au bureau mission &
+  \ind[2] vu Cap. de
+lecture: |
+  = Vendredi 1er décembre 1916
+  Matinée perdue à ne rien faire. Bureau et billet. Après un déjeuner pris de bonne heure, partis en auto. Venus à Franvillers, puis à Buire-sur-l'Ancre, pour affaires à traiter.
+  Plaisir à revoir la région de Ribemont-Heilly.
+  Au retour, arrêté à Toutencourt et monté au bureau de la Mission française, Ve armée, capitaine Fresson. Trouvé message à Acheux. Présenté au bureau de la Mission française du XIIIe corps et pris en charge. Perspective de réintégration prochaine dans le régiment d'origine !
+  $ À Curtis, pour ma part de dépenses du mess à Acheux (novembre) : 70 F. Boîte de cirage noir (Nugget) : 30 c (?).
+  = Samedi 2 décembre 1916
+  Nuit, gelé très fortement. Temps sec et froid. Pas de bise.
+  Tout le jour, resté à Acheux. Vers 1 heure après midi, le capitaine Williams arrive, tout essoufflé, rouge (?). Il vient remplacer le lieutenant Curtis. Étonnement profond. Curtis, à Martinsart. À son retour, tout appris : absolument découragé. Que faire ?
+  Soir, venu au bureau de la Mission et vu le capitaine de [nom laissé en blanc].
 apparat:
 - ligne: 3
   lemme: early lunch
   type: emprunt
   note: déjeuner pris tôt
-- ligne: 8
-  lemme: F^{se}
-  type: abreviation
-  note: française
-- ligne: 8
-  lemme: \inc{5^{me}}
-  type: lecture
-  note: 'cinquième (V\textsuperscript{e} armée britannique) ; autre lecture : Ve'
 - ligne: 10
   lemme: M. F^{se}
   type: abreviation
   note: Mission française
-- ligne: 10
-  lemme: XIII^{e}
-  type: abreviation
-  note: treizième (XIII\textsuperscript{e} corps britannique)
 - ligne: 15
   lemme: Tin of black
   type: emprunt
-  note: boîte de (cirage) noir
+  note: 'avec la ligne suivante : boîte de cirage noir, de marque Nugget'
 - ligne: 16
-  lemme: (Nugget) boot polish
-  type: emprunt
-  note: cirage pour chaussures (marque Nugget)
-- ligne: 18
-  lemme: fortt
-  type: abreviation
-  note: fortement
-- ligne: 21
-  lemme: \inc{1}^{h}
+  lemme: \inc{30}c
   type: lecture
-  note: 1~heure ; chiffre incertain
+  note: 'autre lecture : 20 c'
 - ligne: 21
-  lemme: \add{tout} \inc{Mess} \add{\inc{large}}
+  lemme: \add{\inc{rouge}}
   type: lecture
-  note: 'lecture incertaine (Mess, large) ; autre lecture : Miss'
+  note: 'mot serré sous la ligne ; autre lecture : large'
 - ligne: 24
-  lemme: visibl^{t}
+  lemme: absol^{t}
   type: abreviation
-  note: visiblement
+  note: absolument
+- ligne: 26
+  lemme: Cap. de
+  type: autre
+  note: 'la phrase s''arrête là : le nom n''a pas été écrit'
 historique: |
-  Franvillers, Buire-sur-l'Ancre, Ribemont et Heilly sont à l'arrière de la Fourth Army (OH~\mbox{1916-II}, p.~541) ; la 18\textsuperscript{th} Division cantonnait autour de Ribemont à l'hiver 1915--1916 (Becke 1938, p.~83, n.~14). Toutencourt est depuis le 2~juillet 1916 le QG de la Fifth Army (LLT) ; le capitaine Bresson, de sa Mission française, n'est pas identifié. Le XIII~Corps est à Acheux depuis le 29~novembre (voir f.~52~r\textsuperscript{o}). La « réintégration » fait suite à la rumeur du 22~octobre sur le renvoi des interprètes de la R.A.T. (voir f.~42~r\textsuperscript{o}) ; le régiment d'origine est sans doute le 10\textsuperscript{e} régiment d'artillerie à pied, rejoint le 21~mars 1915 (registre matricule). « Cap. H. » est peut-être le capitaine Huguet (voir f.~47~r\textsuperscript{o}). Williams relève Curtis, qui part le 6 (voir f.~53~v\textsuperscript{o}).
+  La Mission française, dont dépendent les interprètes, a un bureau auprès de l'armée, à Toutencourt, et un autre auprès du XIII\textsuperscript{e}~corps britannique, à Acheux depuis le 29~novembre (LLT). Celui-ci prend Hippolyte en charge. Le 22~octobre, un collègue lui avait annoncé le renvoi de nombreux interprètes dans leurs régiments (voir f.~42~r\textsuperscript{o}). Le sien est sans doute le 10\textsuperscript{e}~régiment d'artillerie à pied, rejoint en mars 1915 (registre matricule). La division britannique qu'il servait avait passé l'hiver 1915--1916 autour de Ribemont (Becke 1938, p.~83, n.~14), d'où sans doute son plaisir à la revoir.
 sources:
-- Miles, W., Military Operations, France and Belgium, 1916, vol. II, Londres, Macmillan, 1938, p. 541.
-- 'Becke, A. F., Order of Battle of Divisions, Part 3A : New Army Divisions (9-26), Londres, HMSO, 1938, p. 83, n. 14.'
-- Baker, C., The Long, Long Trail, « The British Fifth or Reserve Army 1916-1918 » (longlongtrail.co.uk, consulté le 18 oct. 2026).
-- Archives départementales de la Haute-Garonne, registre matricule du recrutement de Toulouse, classe 1896, n° 911 (Combes, Marie Lucien Hippolyte).
+- 'Becke, A. F., Order of Battle of Divisions, part 3A : New Army Divisions (9-26), Londres, HMSO, 1938, p. 83, n. 14.'
+- Registre matricule du recrutement de Toulouse, classe 1896, n° 911 (Archives départementales de la Haute-Garonne ; copie, archives familiales).
+- Baker, C., The Long, Long Trail, « The British XIII Corps in France and Flanders » (longlongtrail.co.uk).

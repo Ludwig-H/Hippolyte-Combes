@@ -176,3 +176,37 @@ collation_2026_12:
   avant: Contay, \inc{Beaucourt} &
   apres: Contay, Beaucourt &
   justification: 'Zoom natif et contrasté serré (0.55-0.94, 0.43-0.58 et 0.61-0.88, 0.465-0.545) : les neuf lettres « B-e-a-u-c-o-u-r-t » sont toutes parfaitement nettes, isolées de tout chevauchement et sans ambiguïté (finale « -c-o-u-r-t » rigoureusement identique à « Toutencourt » cl. 164 l. 11 et cl. 166 l. 17, excluant absolument « Beaumont »), en pleine cohérence avec l''itinéraire Contay – Beaucourt-sur-l''Hallue – Molliens-au-Bois. Levée de \inc{} pleinement justifiée.'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: D\sl{im. 11 (}Fin) \hfill Mar\sl{s 191}7
+    apres: \sl{Dim. 11} (Fin) \hfill \sl{Mars 1917}
+  - ligne: 2
+    avant: 2 fenêtres. Impressions de calme & silence, \inc{favorables}
+    apres: 2 fenêtres. Impressions de calme & silence, \inc{fécondes}
+  - ligne: 3
+    avant: à reverie & étude \trait
+    apres: à rêverie & études
+  - ligne: 5
+    avant: après-midi, averses & brume \trait
+    apres: après-midi, averses & brume
+  - ligne: 6
+    avant: '[A Herissart, tommy \inc{aidé} \inc{porter} sacs : 50c'
+    apres: '\crochet{1}A Hérissart, tommy aidé porter sacs : 50c'
+    preuve: 'passe finale du 23 décembre : Un trait oblique fin dépasse la tête du r juste après le e et s''y soude, distinct du point de l''i placé plus à droite.'
+  - ligne: 7
+    avant: L\sl{undi} 12 – Levé 7^{H} m. – très bonne nuit.
+    apres: \sl{Lundi} 12 – Levé 7^{H} m. – très bonne nuit.
+  - ligne: 12
+    avant: Molliens-au-Bois. Auto \inc{Wolsey}, conduite par
+    apres: Molliens-au-Bois. Auto Wolsey, conduite par
+  - ligne: 14
+    avant: de \inc{Jessie}.
+    apres: de Jessie.
+  - ligne: 16
+    avant: Raincheval Candas.
+    apres: Raincheval Canteen.
+  - ligne: 18
+    avant: 'Calvert''s Tooth Powder : 1^{f} 75c'
+    apres: 'Calvert''s Tooth Powder : 1^{f} 15c \hfill . . .'

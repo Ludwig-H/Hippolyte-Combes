@@ -3,98 +3,87 @@ fichier: 20251126_104916.jpg
 date: Samedi 25 – dimanche 26 novembre 1916
 mois: Novembre 1916
 lieux: Acheux-en-Amiénois et Hérissart (Somme)
-titre: Pluie, boue ; obus sur Acheux ; thé avec le lieutenant Walsh et son interprète
+titre: Boue profonde ; obus sur Acheux ; thé avec le lieutenant Walsh
 transcription: |
-  \sl{Sam. 25} \hfill \sl{Nov /16 –}
+  \sl{Sam. 25} \hfill \sl{Nov^{b} /16 –}
   \ind Auj'hui, + encore que hier, pluie averse
-  Terrains detrempés, vrais bourbiers. Routes &
-  rues, ornières profondes où l'on enfonce j-à
-  \fr{1}{2} jambe. C'est desesperant
+  Terrains détrempés, vrais bourbiers. Routes &
+  rues, ornières profondes où l'on enfonce j-\inc{aux}
+  \fr{1}{2} jambe. C'est désespérant
   \ind Durant de longues heures, langui bureau
   assis caisse bidons de pétrole ou au pied du
-  lit du clerk. Lis ou rumine. Triste vie
+  lit du clerk. Lis ou rumine. Triste vie –
   \ind Matinée, + de 28 obus, tombés s/ Acheux,
-  du coté sucrerie et F^{me} Royer \add{\inc{fille}}. Plusrs tués et blessés.
-  \ind Sejour ds ma chambre, impossible, à
-  cause froid et surtout bruits enervants de la rue
+  du côté sucrerie et Forceville Road. Plusrs tués et blessés.
+  \ind Séjour ds ma chambre, impossible, à
+  cause froid et surtout bruits énervants de la rue
   \blanc{1}
   \sl{Dim. 26}
-  \ind[2] \inc{Durant} la nuit et matinée entiere,
+  \ind[2] Durant la nuit et matinée entière,
   pluie abondante. Habits ruissellent d'eau
-  Rues & routes lavées, \fr{1}{2} des chaussees
-  Cotés \inc{\fr{1}{2}}, profondes couches de boue
+  Rues & routes lavées, \fr{1}{2} des chaussées
+  Côtés, profondes couches de boue
   \blanc{1}
-  \ind Après-midi, pluie cesse peu à peu \trait
-  et fin journée, sans ondee \trait
-  \ind Lt Walsh & son interpte, M. \inc{Deloney}, venus
-  a Ach thé ds notre cabane. Les ai
-  raccompagnés a Herissart. Ainsi pu causer
-  longt en fr\inc{ç} \trait \hfill Nuit très belle
+  \ind Après-midi, pluie cesse peu à peu
+  et fin journée, sans ondée
+  \ind Lt Walsh & son interpte, M. \inc{Delovecque}, venus
+  à Acheux thé ds notre auto. Les ai
+  raccompagnés a Hérissart. Bien pu causer
+  longt av \inc{M} \inc{D} – \hfill Nuit très belle,
   \droite (magnif^{t} etoilée
+lecture: |
+  = Samedi 25 novembre 1916
+  Aujourd'hui, plus encore qu'hier, pluie, averse. Terrains détrempés, vrais bourbiers. Routes et rues : ornières profondes où l'on enfonce jusqu'à mi-jambe. C'est désespérant.
+  Durant de longues heures, langui au bureau, assis sur une caisse de bidons de pétrole ou au pied du lit du commis. Lis ou rumine. Triste vie.
+  Matinée, plus de 28 obus tombés sur Acheux, du côté de la sucrerie et de la route de Forceville. Plusieurs tués et blessés.
+  Séjour dans ma chambre impossible, à cause du froid et surtout des bruits énervants de la rue.
+  = Dimanche 26 novembre 1916
+  Durant la nuit et la matinée entière, pluie abondante. Habits ruissellent d'eau. Rues et routes lavées au milieu des chaussées ; sur les côtés, profondes couches de boue.
+  Après-midi, pluie cesse peu à peu, et fin de journée sans ondée.
+  Le lieutenant Walsh et son interprète, M. Delovecque (?), venus à Acheux prendre le thé, dans notre auto. Les ai raccompagnés à Hérissart. Bien pu causer longtemps avec M. D. (?). Nuit très belle, magnifiquement étoilée.
 apparat:
-- ligne: 2
-  lemme: Auj'hui
-  type: abreviation
-  note: aujourd'hui (sans d médian)
+- ligne: 4
+  lemme: j-\inc{aux}
+  type: lecture
+  note: 'jusqu''aux ; autre lecture : j-au (jusqu''au)'
 - ligne: 5
   lemme: \fr{1}{2} jambe
   type: abreviation
   note: mi-jambe
-- ligne: 9
-  lemme: '28'
-  type: lecture
-  note: 'autre lecture, moins probable : 25'
+- ligne: 8
+  lemme: clerk
+  type: emprunt
+  note: commis, secrétaire militaire
 - ligne: 10
-  lemme: F^{me}
-  type: abreviation
-  note: ferme
-- ligne: 10
-  lemme: \inc{fille}
-  type: lecture
-  note: 'écrit sous la ligne ; autres lectures : gille, ville, -ille'
-- ligne: 10
-  lemme: Plusrs
-  type: abreviation
-  note: plusieurs
+  lemme: Forceville Road
+  type: disposition
+  note: route de Forceville ; « Forceville » est écrit en descendant sous « Road »
 - ligne: 14
-  lemme: \inc{Durant}
-  type: lecture
-  note: 'mot repassé ; autre lecture, moins probable : Toute'
+  lemme: Durant
+  type: autre
+  note: mot repassé et noirci par l'encre, non rayé
+- ligne: 16
+  lemme: \fr{1}{2} des chaussées
+  type: abreviation
+  note: au milieu des chaussées
 - ligne: 17
-  lemme: \inc{\fr{1}{2}}
-  type: lecture
-  note: demi ? ; peut-être signe de renvoi
+  lemme: Côtés
+  type: signe
+  note: suivi d'un petit signe, sans doute une flèche vers le bas
 - ligne: 20
-  lemme: interpte
-  type: abreviation
-  note: interprète
-- ligne: 20
-  lemme: \inc{Deloney}
+  lemme: \inc{Delovecque}
   type: lecture
-  note: 'autre lecture : Delonecq'
-- ligne: 21
-  lemme: Ach
-  type: abreviation
-  note: Acheux
+  note: 'autre lecture : Delonecque'
 - ligne: 23
-  lemme: longt
-  type: abreviation
-  note: longtemps
-- ligne: 23
-  lemme: fr\inc{ç}
+  lemme: av \inc{M} \inc{D}
   type: lecture
-  note: français ; ç incertain (c à queue suivi d'un long trait)
-- ligne: 24
-  lemme: magnif^{t}
-  type: abreviation
-  note: magnifiquement
+  note: 'encre délavée ; sans doute « avec M. D. », l''interprète de Walsh ; autre lecture : « en fr. » (en français)'
 critique: |
   Le vendredi 24~novembre n'a pas d'entrée.
 historique: |
-  La sucrerie nommée le 25 est l'usine Normand et Cie, à la sortie du bourg vers Forceville (Mérimée IA00076408) ; la ferme Royer n'est pas identifiée. Ce second bombardement d'Acheux, après celui du 11~novembre (voir f.~48~v\textsuperscript{o}), n'apparaît pas dans les sources consultées. Acheux, tête de ligne, abrite jusqu'au 29~novembre le QG du V~Corps (OH~\mbox{1916-I}, p.~274 ; LLT). Le 21~novembre, Haig décrivait le terrain comme un « marécage presque sans fond » (OH~\mbox{1916-II}, p.~536--537). Les caisses servant de siège sont celles où arrivait l'essence, en bidons de 2 ou 4~gallons (\textit{Statistics} 1922, p.~846). Le lieutenant Walsh, chez qui Hippolyte Combes a déjeuné à Hérissart le 16, et son interprète (voir f.~49~v\textsuperscript{o}) ne sont pas identifiés ; la lecture « Deloney » reste incertaine.
+  La sucrerie est à la sortie d'Acheux, vers Forceville (base Mérimée). Le village, déjà bombardé le 11~novembre (voir f.~48~v\textsuperscript{o}), abrite une gare de ravitaillement et le quartier général d'un corps d'armée (OH~\mbox{1916-I}, p.~274 ; LLT). Le « pétrole » est sans doute l'essence des autos : ses bidons arrivaient en caisses (\textit{Statistics} 1922, p.~846). Le 16, Hippolyte avait déjeuné à Hérissart chez le lieutenant Walsh. Il avait trouvé son interprète intelligent et distingué, mais laissé son nom en blanc (voir f.~49~v\textsuperscript{o}). Il l'écrit ici ; la lecture en reste douteuse.
 sources:
-- Ministère de la Culture, base Mérimée, notice IA00076408, « Sucrerie dite Cie sucrière du Canton d'Acheux, puis Normand et Cie », Acheux-en-Amiénois (pop.culture.gouv.fr).
+- Ministère de la Culture, base Mérimée, notice IA00076408, « Sucrerie dite Cie sucrière du Canton d'Acheux, puis Normand et Cie », Acheux-en-Amiénois.
 - Edmonds, J. E., Military Operations, France and Belgium, 1916, vol. I, Londres, Macmillan, 1932, p. 274.
-- Miles, W., Military Operations, France and Belgium, 1916, vol. II, Londres, Macmillan, 1938, p. 536-537.
-- The Long, Long Trail, « The British V Corps in France and Flanders », https://web.archive.org/web/20200805133825/https://www.longlongtrail.co.uk/army/other-aspects-of-order-of-battle/the-british-corps-headquarters-in-france-and-flanders/the-british-v-corps-in-france-and-flanders/.
+- Baker, C., The Long, Long Trail, « The British V Corps in France and Flanders » (longlongtrail.co.uk).
 - War Office, Statistics of the Military Effort of the British Empire during the Great War, 1914-1920, Londres, HMSO, 1922, p. 846.

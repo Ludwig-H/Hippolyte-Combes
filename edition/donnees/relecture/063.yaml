@@ -169,3 +169,37 @@ collation_2026_11:
   avant: a gare du Nord
   apres: à gare du Nord
   justification: Grand accent grave oblique très appuyé décalé à droite de « a », flottant au-dessus de « ga- » de « gare » sous l'espace blanc entre « dejeuner » et « restaurant » (l. 18).
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 2
+    avant: Le jour \inc{parut} peu à peu
+    apres: \ind Le jour paru peu à peu
+  - ligne: 5
+    avant: métro Tuileries. Changé au Chatelet pr
+    apres: métro Tuileries. Changé au Châtelet pr
+  - ligne: 7
+    avant: Laissé paquets consigne gare du Nord
+    apres: \ind Laissé paquets consigne gare du Nord.
+  - ligne: 8
+    avant: Descendu en flânant rue \inc{La} Fayette
+    apres: Descendu en flânant rue La Fayette
+  - ligne: 9
+    avant: Entré et repos \inc{egl St}-Vincent-de-Paul.
+    apres: Entré et repos église S^{t}-Vincent-de-Paul.
+  - ligne: 12
+    avant: de marbre marron
+    apres: de marbre marron.
+    preuve: 'passe finale du 23 décembre : Le long délié final du n s''achève sur un point d''encre appuyé, plus épais que le délié, comme après « Louvre. » deux lignes plus bas.'
+  - ligne: 13
+    avant: Continué promenade j-aux Mag
+    apres: Continué promenade j-aux Mag.
+  - ligne: 15
+    avant: \inc{Correspce} – et ecrit 2 lettres \trait
+    apres: Corresp^{ce} – et écrit 2 lettres \trait
+  - ligne: 17
+    avant: Trop long arret au Louvre. Pas
+    apres: \ind Trop long arrêt au Louvre. Pas
+  - ligne: 18
+    avant: assez temps pr dejeuner restaurant
+    apres: assez temps pr déjeuner restaurant

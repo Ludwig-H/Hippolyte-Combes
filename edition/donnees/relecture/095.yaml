@@ -221,3 +221,51 @@ collation_2026_12:
   avant: 'de véhicules de ttes sortes : lorries, wagons, caissons'
   apres: 'de vehicules de ttes sortes : lorries, wagons, caissons'
   justification: 'Zoom natif et contrasté : entre la pointe inférieure de la parenthèse ouvrante de « (route » (l. 22) au-dessus du « v » et la haste du « h », tout l''interligne au-dessus de « v-e-h » est intégralement vierge d''accent aigu ; seul le point du « i » est visible au-dessus de « i-c ».'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 3
+    avant: matinée, venu à pied & s/ 1 lorry j-à Arqueves,
+    apres: matinée, venu à pied & s/ 1 lorry j-à Arquèves,
+    preuve: 'passe finale du 23 décembre : Un petit crochet épais, placé en haut entre le e et le v, se soude à la tête du v, en plus des deux traits de cette lettre.'
+  - ligne: 4
+    avant: ferme de Belle Eglise, pour 1 question de petrole
+    apres: ferme de Belle Eglise, pour 1 question de pétrole
+    preuve: sondage du 23 décembre, confirmé par un second lecteur
+  - ligne: 5
+    avant: après midi, longue randonnée en auto
+    apres: après-midi, longue randonnée en auto,
+    preuve: 'passe finale du 23 décembre : Un trait oblique autonome part de la ligne de base juste après « auto » et descend jusqu''à la fin de « etc. », dont un petit blanc le sépare ; même allure que la virgule descendante après « Arquèves »'
+  - ligne: 7
+    avant: achat de paille et foin \hfill Partis vers 1^{H} \fr{1}{2}
+    apres: \addm{pr} achat de paille et foin. Partis vers 1^{H} \fr{1}{2},
+  - ligne: 8
+    avant: rentrés seulement \inc{vers} 6 h \hfill giboulées
+    apres: rentrés seulement vers 6 h. Giboulées
+  - ligne: 9
+    avant: tour à tour, region de plaines et de petites
+    apres: Tour à tour, région de plaines et de petites
+    preuve: 'passe finale du 23 décembre : Un trait part au-dessus du e et descend se souder à la tête du g (e à l''aspect de d), distinct du point du i placé plus à droite ; même tracé que dans « fréquents » (cliché 39).'
+  - ligne: 11
+    avant: de rouille, orange et \inc{or} — et allées
+    apres: de rouille, orange et cuivre et allées,
+  - ligne: 14
+    avant: moyen de ne pas quitter 18^{th} div^{on} & ma Coy
+    apres: moyens de ne pas quitter 18^{ème} div^{n} & ma Coy
+  - ligne: 17
+    avant: Routes boueuses pleines de trous & ornières profonde
+    apres: Routes boueuses pleines de trous & ornières profondes
+  - ligne: 20
+    avant: d'attendre lorry renoncé partir et rentré billet.
+    apres: d'attendre lorry, renoncé partir et rentré billet.
+    preuve: 'passe finale du 23 décembre : Un trait fin et oblique part de la ligne de base entre « lorry » et « renoncé » et descend jusqu''à l''accent de « fenêtre » ; il est distinct de la hampe du t et de la queue du y : virgule pâle.'
+  - ligne: 22
+    avant: rue (route de \inc{Lealvillers}). Flot presque ininterrompu
+    apres: rue (route de Lealvillers). Flot presque ininterrompu
+  - ligne: 23
+    avant: 'de vehicules de ttes sortes : lorries, wagons, caissons'
+    apres: 'de véhicules de ttes sortes : lorries, wagons, caissons'
+  - ligne: 24
+    avant: de munitions d'artrie. Et defilé incessant
+    apres: de munitions d'artrie. Et défilé incessant
+    preuve: sondage du 23 décembre, confirmé par un second lecteur

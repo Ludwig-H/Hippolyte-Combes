@@ -11,56 +11,42 @@ transcription: |
   ciel couvert de nuages
   Venu promener au village de Ligny-
   Saint-Flochel, à 2 kil 5 – Route en pente longe
-  bois où regiments anglais faisaient des manœuvres
+  bois où régiments anglais faisaient des manœuvres
   spéciales
-  Visité un instant petite eglise du hameau SFl
-  est du XIIIe s., Clocher très curieux, octogonal,
+  Visité av intérêt petite église du hameau Elle
+  est du XIIIe s., clocher très curieux, octogonal,
   avec b. pierres sculptées. Tout autour cimetière
   village, où gazon & plantes cachent presque les
   tombes \hfill . Y éprouvé impression
-  Melancolie pénétrante — Ciel nuageux et
-  bas. Legère brise agitant ramures. \inc{Air} doux.
-  \inc{Bon} s'arrêter & reflechir
+  Mélancolie pénétrante Ciel nuageux et
+  bas. Légère brise agitant ramures. Air doux.
+  Bon s'arrêter & réfléchir
   \blanc{1}
-  [ Tip au headcook : 5^{f} —
+  \crochet{1} \ind Tip au headcook : 5^{f} —
   \blanc{1}
-  Jours se succedent monotones &
+  Jours se succèdent, monotones &
   ternes
-  \ind Espoir depart prochain, lundi
+  \ind Espoir départ prochain, lundi
   \blanc{4}
+lecture: |
+  = Vendredi 1er septembre 1916
+  Matinée, temps variable. Tout l'après-midi, quelques rayons de soleil, et puis ciel couvert de nuages.
+  Venu promener au village de Ligny-Saint-Flochel, à 2 kilomètres et demi. Route en pente longe bois où régiments anglais faisaient des manœuvres spéciales.
+  Visité avec intérêt petite église du hameau. Elle est du XIIIe siècle. Clocher très curieux, octogonal, avec belles pierres sculptées. Tout autour, cimetière du village, où gazon et plantes cachent presque les tombes. Y éprouvé impression de mélancolie pénétrante. Ciel nuageux et bas. Légère brise agitant ramures. Air doux. Bon de s'arrêter et réfléchir.
+  $ Pourboire au chef cuisinier : 5 F.
+  Jours se succèdent, monotones et ternes. Espoir de départ prochain, lundi.
 apparat:
-- ligne: 1
-  lemme: V.
-  type: abreviation
-  note: vendredi
 - ligne: 6
   lemme: 2 kil 5
   type: abreviation
-  note: deux kilomètres cinq (2,5~km)
-- ligne: 9
-  lemme: SFl
+  note: deux kilomètres et demi
+- ligne: 11
+  lemme: b. pierres
   type: abreviation
-  note: Saint-Flochel
-- ligne: 10
-  lemme: XIIIe s.
-  type: abreviation
-  note: treizième siècle
-- ligne: 15
-  lemme: \inc{Air}
-  type: lecture
-  note: 'lecture incertaine ; autre lecture : « Ah »'
-- ligne: 16
-  lemme: \inc{Bon}
-  type: lecture
-  note: 'lecture incertaine ; autre lecture : « On »'
-- ligne: 17
-  lemme: headcook
-  type: emprunt
-  note: chef cuisinier
+  note: belles pierres
 historique: |
-  Ligny-Saint-Flochel est à 2,7~km à vol d'oiseau de Marquay (OSM). Le clocher de l'église, classé en 1930, date des XV\textsuperscript{e}--XVI\textsuperscript{e} siècles, non du XIII\textsuperscript{e} (Mérimée PA00108332). Les « manœuvres spéciales » sont l'instruction à l'attaque que reçoit la division (Nichols 1922, p.~78). Le 28~août, le 7\textsuperscript{th} Bedfordshire s'est exercé à l'attaque sous bois au bois des Hérombus, à 2,2~km à l'est de Ligny (JMO~7/Bedf, 28~août 1916) : c'est peut-être le bois que longe la route. Le \textit{headcook} est sans doute Hancock, qui avait reçu 5~F le 30~juillet (voir f.~3~v\textsuperscript{o}). L'espoir d'un départ le lundi 4 devance les ordres : le transfert, fixé le 4 pour la nuit du 6 au 7, sera annulé le 5 (voir f.~18~v\textsuperscript{o}).
+  Ligny-Saint-Flochel est à 2,7~km de Marquay à vol d'oiseau (OSM). Le clocher que décrit Hippolyte date des XV\textsuperscript{e}--XVI\textsuperscript{e} siècles, non du XIII\textsuperscript{e} (base Mérimée). Les « manœuvres spéciales » sont sans doute l'instruction à l'attaque que reçoit la division avant de regagner la Somme (Nichols 1922, p.~78). Le chef cuisinier est sans doute Hancock, qui avait déjà reçu 5~F le 30~juillet (voir f.~3~v\textsuperscript{o}). Le départ espéré pour le lundi 4 sera retardé (voir f.~18~v\textsuperscript{o}) : la compagnie ne quitte Marquay que le 9 (voir f.~20~r\textsuperscript{o}).
 sources:
 - Ministère de la Culture, base Mérimée, notice PA00108332 (Ligny-Saint-Flochel, église Saint-Flochel, clocher).
-- Nichols, G. H. F., The 18th Division in the Great War, Édimbourg, Blackwood, 1922, p. 78.
-- 'Bedfordshire Archives Service, X550/8/1/1608 : War Diary, 7th (Service) Battalion Bedfordshire Regiment, août 1916 (transcription en ligne).'
-- OpenStreetMap / Nominatim (distances à vol d'oiseau entre chefs-lieux).
+- Nichols, G. H. F., The 18th Division in the Great War, Édimbourg et Londres, Blackwood, 1922, p. 78.
+- OpenStreetMap, service Nominatim (distances à vol d'oiseau).

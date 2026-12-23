@@ -1,6 +1,8 @@
 # Photographies et documents des archives familiales préparés pour l'édition (originaux ou copies conservés
-# dans la descendance d'Hippolyte Combes ; 15 reproduits et crédités dans annexe_illustrations.tex, 4 en réserve).
-# Légende courte, date, fonds d'origine.
+# dans la descendance d'Hippolyte Combes). Légende courte, date, fonds d'origine. Celles qui sont imprimées sont
+# citées dans donnees/album.yaml et dans les textes ; les autres sont en réserve.
+# « Livre de Pierre Combes » : biographie_et_famille/Livre_Pierre_Combes/ (partie, rang de l'image dans le fichier) ;
+# « portraits et lieux » : biographie_et_famille/portraits_et_lieux/. Images recadrées, ramenées à un même ton.
 hippolyte_1897.jpg:
   legende: Hippolyte Combes à vingt et un ans (1897).
   origine: portraits et lieux de famille
@@ -41,7 +43,7 @@ hippolyte_trois_enfants.jpg:
   legende: Hippolyte Combes et trois de ses enfants (années 1920).
   origine: photographies de famille
 enfants_jeux.jpg:
-  legende: Les enfants Combes au jardin (années 1920).
+  legende: Les enfants Combes au jardin (années 1930).
   origine: photographies de famille
 hippolyte_cambridge_1930.jpg:
   legende: Hippolyte Combes (selon la famille, à Cambridge dans les années 1930).
@@ -58,3 +60,109 @@ camarades_ailly_1919.jpg:
 vignette_couverture.jpg:
   legende: Le Livre-Journal, plat supérieur de la couverture (photographie du 26 novembre 2025).
   origine: collection familiale
+# Images ajoutées en décembre 2026
+francois_combes.jpg:
+  legende: "François Combes (1789--1855), menuisier-ébéniste, portrait mortuaire."
+  origine: "Livre de Pierre Combes, 3e partie, fichier 1, image 4"
+parents_et_hippolyte.jpg:
+  legende: "Hippolyte Combes père, Anaïs Alric et leur fils Hippolyte."
+  origine: "Livre de Pierre Combes, 3e partie, fichier 1, image 5"
+pere_avocat.jpg:
+  legende: "Hippolyte Combes père (1825--1899), avocat."
+  origine: "Livre de Pierre Combes, 3e partie, fichier 1, image 7"
+armoire_combes.jpg:
+  legende: "Armoire de François Combes, conservée dans la famille."
+  origine: "Livre de Pierre Combes, 3e partie, fichier 1, image 1"
+trois_soeurs.jpg:
+  legende: "Françoise, Joséphine et Maria Combes."
+  origine: "Livre de Pierre Combes, 3e partie, fichier 1, image 8"
+maria_combes.jpg:
+  legende: "Maria Combes (1875--1903)."
+  origine: "Livre de Pierre Combes, 3e partie, fichier 1, image 9"
+francoise_combes.jpg:
+  legende: "Françoise Combes (1871--1942)."
+  origine: "Livre de Pierre Combes, 3e partie, fichier 1, image 10"
+maria_missionnaire.jpg:
+  legende: "Maria Combes, religieuse missionnaire."
+  origine: "Livre de Pierre Combes, 3e partie, fichier 1, image 12"
+hippolyte_bureau.jpg:
+  legende: "Hippolyte Combes, avant la guerre."
+  origine: "Livre de Pierre Combes, 3e partie, fichier 1, image 13"
+hippolyte_ovale.jpg:
+  legende: "Hippolyte Combes, avant la guerre."
+  origine: "Livre de Pierre Combes, 3e partie, fichier 1, image 14"
+marguerite_mariee.jpg:
+  legende: "Marguerite Calmels en mariée, 25 octobre 1917."
+  origine: "Livre de Pierre Combes, 3e partie, fichier 1, image 17"
+caveau_combes.jpg:
+  legende: "Caveau de la famille Combes, Millau."
+  origine: "Livre de Pierre Combes, 3e partie, fichier 1, image 20"
+anais_alric.jpg:
+  legende: "Anaïs Alric (1838--1907), âgée."
+  origine: "Livre de Pierre Combes, 3e partie, fichier 1, image 23"
+menu_1917.jpg:
+  legende: "Menu des noces, 25 octobre 1917."
+  origine: "Livre de Pierre Combes, 3e partie, fichier 1, image 25"
+hippolyte_valentine.jpg:
+  legende: "Hippolyte et Valentine, vers 1919."
+  origine: "Livre de Pierre Combes, 3e partie, fichier 1, image 26"
+joseph_michel_1930.jpg:
+  legende: "Joseph et Michel, 1930."
+  origine: "Livre de Pierre Combes, 3e partie, fichier 1, image 27"
+pique_nique_1924.jpg:
+  legende: "Pique-nique, 1924."
+  origine: "Livre de Pierre Combes, 3e partie, fichier 1, image 29"
+montauban_1922.jpg:
+  legende: "Montauban, vers 1922 : François, Valentine, Joseph."
+  origine: "Livre de Pierre Combes, 3e partie, fichier 1, image 30"
+montauban_1924.jpg:
+  legende: "Montauban, 1924 : Valentine, François, Jean, Joseph."
+  origine: "Livre de Pierre Combes, 3e partie, fichier 1, image 31"
+sept_enfants.jpg:
+  legende: "Les sept enfants, vers 1935."
+  origine: "Livre de Pierre Combes, 3e partie, fichier 1, image 32"
+marguerite_sept_enfants.jpg:
+  legende: "Marguerite et ses sept enfants, Montauban, vers 1936."
+  origine: "Livre de Pierre Combes, 3e partie, fichier 1, image 33"
+lavalette_1931.jpg:
+  legende: "Pont de La Valette, août 1931."
+  origine: "Livre de Pierre Combes, 3e partie, fichier 2, image 11"
+saint_chely_1938.jpg:
+  legende: "Saint-Chély-d'Apcher, septembre 1938, photographie d'Hippolyte Combes."
+  origine: "Livre de Pierre Combes, 3e partie, fichier 2, image 25"
+saint_roch_1970.jpg:
+  legende: "Saint-Roch, août 1970."
+  origine: "Livre de Pierre Combes, 3e partie, fichier 2, image 39"
+valentine_cartairade.jpg:
+  legende: "Valentine Cartairade (1858--1943)."
+  origine: "Livre de Pierre Combes, annexe, image 7"
+gabriel_calmels.jpg:
+  legende: "Gabriel Calmels (1852--1921), médecin."
+  origine: "Livre de Pierre Combes, annexe, image 8"
+maison_calmels.jpg:
+  legende: "La maison Calmels, 10, rue Alfred-Guibert, Millau."
+  origine: "Livre de Pierre Combes, annexe, image 20"
+mimi_calmels.jpg:
+  legende: "Anne-Marie Calmels, « Mimi » (1888--1975)."
+  origine: "Livre de Pierre Combes, annexe, image 28"
+madeleine_calmels.jpg:
+  legende: "Madeleine Calmels, Mme Fernand Vincens."
+  origine: "Livre de Pierre Combes, annexe, image 29"
+marguerite_profil.jpg:
+  legende: "Marguerite Calmels, de profil."
+  origine: "Livre de Pierre Combes, annexe, image 30"
+cousins_calmels.jpg:
+  legende: "Cousins et cousines Calmels, vers 1912."
+  origine: "portraits et lieux : image001.png"
+cousins_calmels_mur.jpg:
+  legende: "Cousins et cousines Calmels, devant un mur."
+  origine: "portraits et lieux : Calmels.png"
+caousou_1945.jpg:
+  legende: "Les professeurs du Caousou, Toulouse, 1944--1945."
+  origine: "portraits et lieux : Hippolyte_Combes_Caousou.jpg"
+hippolyte_angleterre.jpg:
+  legende: "Hippolyte Combes en Angleterre, années 1930."
+  origine: "portraits et lieux : H Combes Cambridge années 30.jpg"
+mariage_1917.jpg:
+  legende: "Mariage d'Hippolyte Combes et de Marguerite Calmels, Millau, 25 octobre 1917."
+  origine: "état civil et actes : mariage millau 1917[1].jpg"

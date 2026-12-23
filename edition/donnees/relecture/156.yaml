@@ -153,3 +153,45 @@ collation_2026_12:
   avant: '\droite solde : 68 f 25 c.]'
   apres: '\droite solde : 68^{f} 25 c.]'
   justification: 'Sur le zoom HD brut et contrasté (cl. 156 l. 25), le « f » monétaire entre « 68 » et « 25 » est nettement réduit et surélevé : sa base se situe à mi-hauteur des chiffres « 8 » et « 2 » (à la ligne de tête de « solde » et du « c »), avec un franc espace blanc jusqu''à la ligne de base des chiffres. Critère de suscription pleinement vérifié (GUIDE_PALEOGRAPHIQUE.md § 7).'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: \sl{Sam. 17} — Dégel continué \hfill \sl{Février 1917}
+    apres: \sl{Sam. 17} — \hfill Février \sl{1917}
+  - ligne: 2
+    avant: null
+    apres: \ind[2] Dégel continué,
+  - ligne: 3
+    avant: nuit et jour. Bruine, matinée.
+    apres: nuit et jour. Bruiné, matinée.
+    preuve: 'passe finale du 23 décembre : Un accent net et détaché est tracé à droite au-dessus du e final, identique à celui de « matinée » qui suit.'
+  - ligne: 5
+    avant: \ind Journée entière de liberte. Liquidé
+    apres: \ind Journée entière de liberté. Liquidé
+    preuve: 'passe finale du 23 décembre : Un trait oblique épais part de la tête du e final et file à droite, sans toucher la hampe du t : c''est l''accent et non une barre de t.'
+  - ligne: 6
+    avant: correspce en retard.
+    apres: corresp^{ces} en retard.
+  - ligne: 9
+    avant: \ind Soirée, epais brouillard –
+    apres: \ind Soirée, épais brouillard –
+    preuve: 'passe finale du 23 décembre : Un crochet bien visible, à extrémité libre, est soudé à gauche du sommet du p, distinct du point de l''i.'
+  - ligne: 18
+    avant: Matin, à Toutencourt, mission fr^{se} V armée.
+    apres: Matin, à Toutencourt, mission fr^{se} V^{e} armée.
+  - ligne: 20
+    avant: d anglais, à Toulouse
+    apres: d'anglais, à Toulouse
+  - ligne: 23
+    avant: \ind Retour à Herissart sur un lorry \trait
+    apres: \ind Retour à Hérissart sur un lorry \trait
+    preuve: 'passe finale du 23 décembre : Un trait courbe net descend à gauche du sommet du r et s''y soude, distinct du point de l''i placé plus à droite.'
+  - ligne: 24
+    avant: aujourdhui, me suis tt à fait ressaisi. Retrouvé
+    apres: aujourd'hui, me suis tt à fait ressaisi. Retrouvé
+    preuve: 'passe finale du 23 décembre : Entre le d et le h, un trait courbe ayant sa propre attaque en pointe part du haut du d et descend rejoindre la boucle du h : apostrophe liée aux deux lettres.'
+  - ligne: 25
+    avant: parfaite sante morale. – \hfill [A Toutencourt,
+    apres: parfaite santé morale. – \hfill [A Toutencourt,
+    preuve: 'passe finale du 23 décembre : Un trait oblique épais, placé juste après le e et au-dessus, se soude au premier jambage du m : c''est l''accent glissé à droite.'

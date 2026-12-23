@@ -3,37 +3,42 @@ fichier: 20251126_094524.jpg
 date: Vendredi 8 septembre 1916
 mois: Septembre 1916
 lieux: Marquay (Pas-de-Calais)
-titre: Attente vaine de deux voitures des Bedfords ; promenade au clair de lune
+titre: Attente vaine de deux chariots des Bedfords ; promenade au clair de lune
 transcription: |
-  \sl{8 Ven.} \hfill \sl{Sept^{bre} /16}
-  \ind Tout l'apres-midi,
-  dû attendre et inutilt 2 wagons de
+  \sl{8 Ven.} \hfill \sl{Sept^{re} /16}
+  \ind Tout l'après-midi,
+  dû attendre et inutilt 2 wagons des
   Bedfords : for green forage
   \blanc{1}
   après diner, soir, promené lgs
   ds la campagne
   clair de lune superbe
-  arbres nettement silhouettes
-  me suis attardé petit chemin de \inc{Ryonval}
-  ds la pâture derrière ferme Collet
-  Joui delict du silence nuit
+  arbres nettement silhouettés
+  me suis attardé petit chemin de Rocourt
+  ds les pâtures derrière ferme Collet
+  Joui délict du silence nuit
   \blanc{8}
   — Box of tooth powder : 65 c
+lecture: |
+  = Vendredi 8 septembre 1916
+  Tout l'après-midi, dû attendre, et inutilement, 2 chariots des Bedfords, pour le fourrage vert.
+  Après dîner, le soir, promené longtemps dans la campagne. Clair de lune superbe, arbres nettement silhouettés. Me suis attardé au petit chemin de Rocourt, dans les pâtures derrière la ferme Collet. Joui délicieusement du silence de la nuit.
+  $ Boîte de poudre dentifrice : 65 c.
 apparat:
 - ligne: 3
   lemme: inutilt
   type: abreviation
   note: inutilement
 - ligne: 4
-  lemme: Bedfords
+  lemme: for green forage
   type: emprunt
-  note: les Bedfords (Bedfordshire Regiment)
+  note: pour le fourrage vert
 - ligne: 9
-  lemme: \inc{Ryonval}
+  lemme: Rocourt
   type: lecture
-  note: 'fin du mot incertaine ; autre lecture : Ryonv.'
+  note: lecture probable, fin du mot empâtée ; même nom, net, au f.~16~v\textsuperscript{o}
 - ligne: 11
-  lemme: delict
+  lemme: délict
   type: abreviation
   note: délicieusement
 - ligne: 12
@@ -41,8 +46,7 @@ apparat:
   type: emprunt
   note: boîte de poudre dentifrice
 historique: |
-  Les « Bedfords » sont le 7\textsuperscript{th} Bedfordshire, cantonné à La Thieuloye (voir f.~16~r\textsuperscript{o}) ; leurs voitures devaient prendre le fourrage vert (voir f.~9~v\textsuperscript{o}). Cet après-midi-là, le bataillon s'exerce au creusement ; il reçoit l'ordre d'opérations n\textsuperscript{o}~29 : départ le lendemain, la division passant à la Reserve Army à minuit le 10/11 (JMO~7/Bedf, 8~sept. 1916). D'où peut-être l'absence des voitures. La lune est à trois jours de son plein, le 11~septembre (Espenak). « Ryonval » et la ferme Collet ne sont pas localisés. La poudre dentifrice est sans doute celle de Calvert (Science Museum Group), qu'Hippolyte Combes achète encore à 60~c le 2~janvier 1917 (voir f.~59~r\textsuperscript{o}).
+  Les « Bedfords » sont les soldats du Bedfordshire Regiment ; la compagnie d'Hippolyte ravitaille l'un de leurs bataillons. Leurs chariots devaient emporter le fourrage vert, coupé dans les champs pour les chevaux (voir f.~16~r\textsuperscript{o}). Ce jour-là, le bataillon reçoit l'ordre de partir le lendemain (JMO~7/Bedf, 8~sept. 1916) : c'est peut-être pourquoi ils ne viennent pas. Rocourt est sans doute un lieu-dit voisin de Marquay : Hippolyte en avait déjà traversé le plateau le 31~août, en allant à Saint-Pol (voir f.~16~v\textsuperscript{o}). La lune sera pleine le 11~septembre (Espenak).
 sources:
-- 'Bedfordshire Archives Service, X550/8/1/1609 : War Diary, 7th (Service) Battalion Bedfordshire Regiment, septembre 1916, avec l''ordre d''opérations n° 29 (transcription en ligne).'
-- Espenak, Fred, Six Millennium Catalog of Phases of the Moon, table 1901-2000 (astropixels.com).
-- Science Museum Group, notice « F C Calvert and Company 1859-1965 » ; Grace's Guide, « F. C. Calvert and Co ».
+- 'Bedfordshire Archives Service, X550/8/1/1609 : War Diary, 7th (Service) Battalion, Bedfordshire Regiment, septembre 1916, avec l''ordre d''opérations n° 29.'
+- Espenak, F., Six Millennium Catalog of Phases of the Moon, table 1901-2000 (astropixels.com).

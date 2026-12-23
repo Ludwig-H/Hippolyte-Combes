@@ -147,3 +147,28 @@ collation_2026_12:
   avant: Train, démarré vers 8^{H} s \trait
   apres: Train, démarré vers 8^{H} s —
   justification: 'Zoom contrasté comparé à zoom HD (cl. 065 l. 3–4) : le court trait horizontal raide (~8 % de la largeur, s''arrêtant à x≈0,87) prolongeant le « s » en pointe oblique est le clone graphique exact de « a Amiens , à 6^{H} s — » (cl. 065 l. 3) et « Depart à 6^{H}30 s — » (cl. 065 l. 4) sur le feuillet suivant. Le remplacer par « — » corrige un \trait excessif (tiré jusqu''à la marge en LaTeX) et assure l''exacte cohérence des deux feuillets consécutifs.'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: Mt & moi, très \hfill \sl{Mer. 4} \hfill \sl{Oct 16}
+    apres: M^{te} & moi, très \hfill \sl{Mer. 4} \hfill \sl{Oct^{bre} 16}
+  - ligne: 2
+    avant: émus. – .
+    apres: émus. . .
+  - ligne: 7
+    avant: 'Hier 2 images de S^{te} Thérèse. — : 40 c'
+    apres: 'Hier, 2 images de S^{r} Thérèse. — : 40 c'
+  - ligne: 8
+    avant: '& Fleurs pour Mte : 1^{f} 10'
+    apres: '& Fleurs pour M^{te} : 1^{f} 10'
+  - ligne: 10
+    avant: '\ind Billet 3^{e} cl. p. Orsay : 11 75'
+    apres: '\ind Billet 3^{e} cl. pr. Orsay : 11^{f} 15'
+    preuve: 1 à trait d’attaque ; la barre est la queue du f suscrit ; les 7 de l’auteur sont barrés
+  - ligne: 11
+    avant: '\ind Bain, aux Thermes — : 90 + 10c'
+    apres: '\ind Bain, aux Thermes — : 90 + 10 c'
+  - ligne: 12
+    avant: \ind Etrenne à Maria, bonne des
+    apres: \ind Etrenne à Marie, bonne des

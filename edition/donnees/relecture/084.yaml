@@ -134,3 +134,13 @@ collation_2026_12:
   avant: abris souterrains, très habilement amenages
   apres: abris souterrains, très habilement aménages
   justification: 'Zooms 2× natif et contrasté sur « aménages » : sur-correction partielle de collation_2026_11 (« aménagés » -> « amenages »). Un grand accent aigu en croissant « ( » très net, parfaitement isolé dans l''interligne vierge sous « Ces », coiffe le sommet du premier jambage du « n » (décalage habituel de 0,5 à 1 lettre à droite du premier « e », exactement comme dans « église » 083 l. 6, « régiments » 083 l. 12, « épinglé » et « décorations » 089 l. 13). En revanche, l''interligne au-dessus et à droite du second « e » (« -ges ») est totalement vierge. Graphie diplomatique confirmée : « aménages ».'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 7
+    avant: et jusq à l'horizon, troupes au bivouac
+    apres: et jusqu'à l'horizon, troupes au bivouac.
+  - ligne: 10
+    avant: abris souterrains, très habilement aménages
+    apres: abris souterrains, très habilement aménagés
+    preuve: 'passe finale du 23 décembre : Outre l''accent net sur le premier é, un trait en arche supplémentaire relie le haut du dernier e à la tête du s ; les autres finales -es de la page (Tentes) ne l''ont pas.'

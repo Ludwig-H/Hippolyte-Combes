@@ -2,21 +2,21 @@ cliche: 6
 fichier: 20251126_093204.jpg
 date: Samedi 29 juillet 1916
 mois: Juillet 1916
-lieux: Saint-Jans-Cappel et le Mont-Noir (Nord)
-titre: Fourrage avec Curtis au Mont-Noir (?) ; houblonnières et ballons captifs
+lieux: Saint-Jans-Cappel (Nord)
+titre: Fourrage avec Curtis à Saint-Jans-Cappel ; houblonnières et ballons captifs
 transcription: |
   \sl{Sam. 29} \hfill \sl{Juillet 16}
   \ind Sur pied à 7^{H} 1/2 –
   Breakfast à peine terminé, que ce fou de
-  Curtis venu me prendre — Sommes allé chercher fourrage
-  à St-Jans Cappel – et ds le hameau de Le \inc{Mont-Noir}
-  \ind Rencontré \inc{Leroux} \inc{v.} \inc{ce} village et causé longt s/
+  Curtis venu me prendre – Sommes allé chercher fourrage
+  à St-Jans-Cappel – et ds le hameau de La Manche
+  \ind Rencontré Leroux à ce village et causé longt sur
   la dernière attaque à l. notre division a pris part.
   \ind Après-midi, ce fou de C^{tis}, revenu me
-  prendre. \inc{De} 2 à 5^{H}, au plein soleil, ds 1 champ
+  prendre. De 2 à 5^{H}, en plein soleil, ds 1 champ
   où fait faucher & peser fourrage —
-  Ôté veste & gilet – allongé s/ \inc{l'herbe} \del{\ill}
-  paysage et pensé lgt à Marg^{te}. —
+  \ind ôté veste & gilet – Allongé s/ l'herbe, regardé
+  paysage et pensé lg à Marg^{te}. —
   \ind Région de plaines – de nombreuses houblonnières –
   A l'horizon, ballons captifs. De temps à autre,
   bombardement lointain –
@@ -24,53 +24,45 @@ transcription: |
   Après diner, venu promener au village de
   St Jans -cappel (1)
   \filet
-  Payé à fermière où je loge pour 4 oeufs et
+  \ind Payé à fermière où je loge pour 4 œufs et
   2 litres \fr{1}{2} de lait : 1^{f} 60. —
   5 cartes ples : 50c. —
   \blanc{2}
   \filet
-  (1) maisons très basses – blancs rideaux aux
+  (1) maisons très basses – beaux rideaux aux
   fenêtres –
-  \ind eglise au clocher eff^{l}
+  \ind église au clocher esp^{l}
+lecture: |
+  = Samedi 29 juillet 1916
+  Sur pied à 7 heures et demie. Petit déjeuner à peine terminé, que ce fou de Curtis est venu me prendre. Sommes allés chercher fourrage à Saint-Jans-Cappel et dans le hameau de La Manche. Rencontré Leroux à ce village et causé longtemps sur la dernière attaque à laquelle notre division a pris part.
+  Après-midi, ce fou de Curtis revenu me prendre. De 2 à 5 heures, en plein soleil, dans un champ où fait faucher et peser fourrage. Ôté veste et gilet. Allongé sur l'herbe, regardé paysage et pensé longuement à Marguerite.
+  Région de plaines, de nombreuses houblonnières. À l'horizon, ballons captifs. De temps à autre, bombardement lointain. Ciel traversé d'avions anglais.
+  Après dîner, venu promener au village de Saint-Jans-Cappel : maisons très basses, beaux rideaux aux fenêtres, église au clocher espagnol (?).
+  $ Payé à fermière où je loge, pour 4 œufs et 2 litres et demi de lait : 1,60 F. 5 cartes postales : 50 c.
 apparat:
-- ligne: 5
-  lemme: \inc{Mont-Noir}
-  type: lecture
-  note: 'lecture incertaine, fin du mot réduite à un trait ; autre lecture : Mont-N.'
-- ligne: 6
-  lemme: \inc{Leroux}
-  type: lecture
-  note: 'lecture incertaine ; autre lecture : curieux'
-- ligne: 6
-  lemme: \inc{v.} \inc{ce}
-  type: lecture
-  note: 'lecture incertaine ; autre lecture : v. a ; v. peut-être pour vicaire'
 - ligne: 6
   lemme: longt
   type: abreviation
   note: longtemps
-- ligne: 9
-  lemme: \inc{De}
-  type: lecture
-  note: mot sous une tache ; lu d'après le contexte
-- ligne: 11
-  lemme: \inc{l'herbe}
-  type: lecture
-  note: mot frotté, lecture incertaine
-- ligne: 11
-  lemme: \del{\ill}
-  type: rature
-  note: mot biffé, illisible ; sans doute un verbe (regardé ?)
-- ligne: 24
-  lemme: eff^{l}
+- ligne: 7
+  lemme: à l.
   type: abreviation
-  note: effilé
+  note: à laquelle
+- ligne: 8
+  lemme: C^{tis}
+  type: abreviation
+  note: Curtis
+- ligne: 11
+  lemme: regardé
+  type: autre
+  note: mot noirci par l'encre, non rayé
+- ligne: 24
+  lemme: esp^{l}
+  type: abreviation
+  note: sans doute « espagnol » ; lecture incertaine
 historique: |
-  Le Mont-Noir est un hameau de Saint-Jans-Cappel, sur la frontière belge, à 1,8~km du village (OSM). Le fourrage fauché et pesé est du fourrage vert, qui complète la ration de foin (FSPB 1914, chap.~6, « Forage », §~20). « La dernière attaque » est celle de la Somme : Montauban le 1\textsuperscript{er}~juillet, puis le bois des Trônes, pris par la 54\textsuperscript{th} Brigade le 14 (Nichols 1922, p.~51--74) ; du 14 au 21~juillet, la division a perdu 129~officiers et 2~597~hommes (OH~\mbox{1916-II}, p.~106, n.~3). Leroux (lecture incertaine), peut-être un vicaire, n'est pas identifié. Ballons et canonnade viennent sans doute du front de Wytschaete--Messines, à une douzaine de kilomètres à l'est, allemand jusqu'au 7~juin 1917 (CWGC). L'église est celle de la Décollation-de-Saint-Jean-Baptiste (Palissy).
+  Curtis est l'officier de la compagnie chargé du fourrage. L'herbe fauchée et pesée est du fourrage vert, qui complète le foin des chevaux (FSPB 1914, chap.~6, « Forage », §~20). Leroux est sans doute un interprète (voir f.~22~r\textsuperscript{o}). « La dernière attaque » est celle de la Somme : la division s'est battue en juillet à Montauban, puis au bois des Trônes (Nichols 1922, p.~51--74). Ballons et canonnade viennent sans doute du front de Wytschaete--Messines, à une douzaine de kilomètres à l'est (CWGC). Le hameau de La Manche n'est pas situé.
 sources:
-- Commonwealth War Graves Commission, historiques des cimetières « Mont Noir Military Cemetery », « Wytschaete Military Cemetery » et « Messines Ridge British Cemetery ».
+- CWGC, notices « Wytschaete Military Cemetery » et « Messines Ridge British Cemetery » (cwgc.org).
 - Field Service Pocket Book, 1914, Londres, HMSO, 1914, chap. 6, « Forage », § 20.
-- Nichols, G. H. F., The 18th Division in the Great War, Édimbourg–Londres, Blackwood, 1922, p. 51-74.
-- Miles, Wilfrid (comp.), Military Operations, France and Belgium, 1916, vol. II, Londres, Macmillan, 1938, p. 106, n. 3.
-- Ministère de la Culture, base Palissy, objets mobiliers de la commune de Saint-Jans-Cappel.
-- OpenStreetMap / Nominatim, distances à vol d'oiseau entre chefs-lieux.
+- Nichols, G. H. F., The 18th Division in the Great War, Édimbourg et Londres, Blackwood, 1922, p. 51-74.

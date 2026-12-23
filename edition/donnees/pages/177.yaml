@@ -3,77 +3,75 @@ fichier: 20251126_111537.jpg
 date: Vendredi 6 – samedi 7 avril 1917
 mois: Avril 1917
 lieux: Hérissart, Toutencourt, Rubempré, Contay, Acheux-en-Amiénois et Léalvillers (Somme)
-titre: 'Vendredi saint : solde payée à Toutencourt ; soirée avec Wentworth ; froid'
+titre: 'Vendredi saint : solde à Toutencourt ; le soir, conversation sur l''Australie'
 transcription: |
-  6 \sl{Vendr.} — \hfill \sl{Avril 1917} —
-  \ind Levé tot après breakfast,
+  6 \sl{Vendr.} – \hfill \sl{Avril 1917} —
+  \ind Levé tôt après breakfast,
   conduit en auto à Toutencourt. 1 ss-off du bureau
   de la Mission, fr, V^{th} army H.Q., venu nous payer
   solde
-  \ind Temps très beau. Delicieux promener rues ensoleillées
+  \ind Temps très beau. Délicieux promener rues ensoleillées
   de ce petit village aujd'hui si tranquille, depuis
-  depart H.Q. et troupes
-  \ind Revenu en auto à Herissart. En reparti
+  départ H.Q. et troupes
+  \ind Revenu en auto à Hérissart. En reparti
   avec off pour Toutencourt & Rubempré. Au retour
-  ciel nuageux. Bientot bruine.
+  ciel nuageux. Bientôt bruiné.
   \ind Tout l'après-midi, liberté entière. Averses
-  \inc{courtes} discontinues
-  \ind After dinner, devant poêle rouge, causé \inc{long}
+  sans discontinuer
+  \ind After dinner, devant poêle rouge, causé long
   de l'\sl{Australie} avec M. Wentworth et lu pamphlets
   \blanc{1}
   [Solde : 78^{f} 75 c. —
-  \ind 7 \sl{Sam.} — Temps gr froid. ciel resté
+  \ind 7 \sl{Sam.} – Temps tjs froid. ciel resté
   couvert. gros nuages. Vent violent
-  \ind matinée, courses à Contay. Acheux &
-  retour par route Lealvillers–Toutencourt & Rubempre
+  \ind Matinée, courses à Contay, Acheux,
+  retour par route Lealvillers–Toutencourt & Rubempré
   \ind Après-midi, liberté
-  Promené seul route Contay. g^{ds} rafales
-  vent froid m'ont fait rentrer tot
-  \ind admire paysage \trait
+  Promené seul route Contay. g^{des} rafales
+  vent froid m'ont fait rentrer + tot
+  \ind admiré paysage
+lecture: |
+  = Vendredi 6 avril 1917
+  Levé tôt. Après le petit déjeuner, conduit en auto à Toutencourt. Un sous-officier du bureau de la Mission française, quartier général de la Ve armée, venu nous payer la solde.
+  Temps très beau. Délicieux de se promener dans les rues ensoleillées de ce petit village, aujourd'hui si tranquille, depuis le départ du quartier général et des troupes.
+  Revenu en auto à Hérissart. En reparti avec l'officier pour Toutencourt et Rubempré. Au retour, ciel nuageux. Bientôt bruiné.
+  Tout l'après-midi, liberté entière. Averses sans discontinuer.
+  Après dîner, devant le poêle rouge, causé longuement de l'Australie avec M. Wentworth et lu des brochures.
+  $ Solde : 78,75 F.
+  = Samedi 7 avril 1917
+  Temps toujours froid. Ciel resté couvert. Gros nuages. Vent violent.
+  Matinée, courses à Contay, Acheux, retour par la route de Léalvillers, Toutencourt et Rubempré.
+  Après-midi, liberté. Promené seul sur la route de Contay. Grandes rafales, vent froid m'ont fait rentrer plus tôt. Admiré le paysage.
 apparat:
-- ligne: 1
-  lemme: Vendr.
-  type: abreviation
-  note: vendredi (Vendredi saint)
 - ligne: 3
   lemme: ss-off
   type: abreviation
   note: sous-officier
 - ligne: 4
+  lemme: fr,
+  type: abreviation
+  note: française
+- ligne: 4
   lemme: V^{th} army H.Q.
   type: emprunt
   note: quartier général de la V\textsuperscript{e} armée (britannique)
-- ligne: 7
-  lemme: aujd'hui
-  type: abreviation
-  note: aujourd'hui
-- ligne: 13
-  lemme: \inc{courtes}
-  type: lecture
-  note: 'lecture incertaine ; autre lecture : cours'
 - ligne: 14
   lemme: After dinner
   type: emprunt
   note: après le dîner
 - ligne: 14
-  lemme: \inc{long}
+  lemme: long
   type: abreviation
-  note: 'longtemps (abréviation tronquée en bord de ligne) ; lecture incertaine ; autre lecture : lg'
+  note: longuement
 - ligne: 15
   lemme: pamphlets
   type: emprunt
   note: brochures
-- ligne: 17
-  lemme: gr
+- ligne: 23
+  lemme: + tot
   type: abreviation
-  note: grand
-- ligne: 22
-  lemme: g^{ds}
-  type: abreviation
-  note: grandes
+  note: plus tôt
 historique: |
-  Ce jour, les États-Unis déclarent la guerre à l'Allemagne (OH~\mbox{1916-II}, p.~531, n.~4). Toutencourt est calme : le QG de la Fifth Army, là depuis le 2~juillet 1916, est parti pour Albert le 28~mars (LLT). Les 78,75~F, solde la plus fréquente, font sans doute quinze jours à 5,25~F (voir f.~2~r\textsuperscript{o}). M. Wentworth, « Lt » les 17 et 18~mars (ff.~84~v\textsuperscript{o}--85~r\textsuperscript{o}), serait l'officier australien venu le 6~mars remplacer le capitaine Williams (f.~81~r\textsuperscript{o}--v\textsuperscript{o}). Ce pourrait être Henry Coates Wentworth, du train de la 2\textsuperscript{nd} Australian Division ; Fitzwilliam Wentworth, autre officier de l'A.I.F., semble alors en Australie, d'où il embarque le 14~juin 1917 (AIF Project).
+  Les 78,75~F font sans doute quinze jours de solde à 5,25~F (voir f.~74~r\textsuperscript{o}). Toutencourt est calme : l'état-major de la V\textsuperscript{e}~armée britannique est parti pour Albert le 28~mars (voir f.~86~v\textsuperscript{o}). M.~Wentworth est le lieutenant qu'Hippolyte accompagnait à pied à Puchevillers les 17 et 18~mars (voir ff.~84~v\textsuperscript{o}--85~r\textsuperscript{o}). Il est sans doute australien ; ce pourrait être Henry Coates Wentworth, du service des transports de la 2\textsuperscript{e}~division australienne (AIF Project).
 sources:
-- Miles, W., Military Operations, France and Belgium, 1916, vol. II, Londres, Macmillan, 1938, p. 531, n. 4.
-- The Long, Long Trail (C. Baker), « The British Fifth or Reserve Army 1916-1918 », copie Wayback du 23 juil. 2024.
-- UNSW Canberra, The AIF Project, notices Henry Coates Wentworth (pid 318876) et Fitzwilliam Wentworth (pid 318872, 318873).
+- UNSW Canberra, The AIF Project, notice Henry Coates Wentworth (pid 318876).

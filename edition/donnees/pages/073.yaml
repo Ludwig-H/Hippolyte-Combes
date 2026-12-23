@@ -3,9 +3,9 @@ fichier: 20251126_104011.jpg
 date: Jeudi 12 – vendredi 13 octobre 1916
 mois: Octobre 1916
 lieux: Barlette (Ribeaucourt) et Prouville (Somme)
-titre: Charrois dans la luzerne ; course à Prouville ; départ annoncé pour dimanche
+titre: Transport de luzerne ; course à cheval à Prouville ; départ annoncé pour dimanche
 transcription: |
-  \sl{Jeudi 12} \hfill \sl{Oct^{b} /16}
+  \sl{Jeudi 12} \hfill \sl{Oct^{bre} /16}
   \ind Temps pluvieux \trait
   Après-midi, conduit limber & G.S.
   wagons ds 1 gd champ où luzerne
@@ -22,36 +22,37 @@ transcription: |
   chassées par le vent \trait
   \ind[2] Après-midi, course à
   cheval av Cap. Pant au village de
-  Prouville, distant de 4 \inc{kils}..
+  Prouville, distant de    kils . .
   \ind Soir, au diner, appris que ns
   shifterons dimanche. Regret de partir !
+lecture: |
+  = Jeudi 12 octobre 1916
+  Temps pluvieux.
+  Après-midi, conduit chariot léger et chariots militaires dans un grand champ où luzerne coupée.
+  À l'aller et au retour, me suis attardé dans les bois : le vent soufflant en rafales produisait un bruit de houle. Resté longtemps à écouter cette symphonie très forte.
+  = Vendredi 13 octobre 1916
+  Toujours ciel bas et gris de cendre. Grosses nuées courent, chassées par le vent.
+  Après-midi, course à cheval avec le capitaine Pant au village de Prouville, distant de [nombre laissé en blanc] kilomètres.
+  Soir, au dîner, appris que nous déménagerons dimanche. Regret de partir !
 apparat:
 - ligne: 3
   lemme: limber
   type: emprunt
-  note: avant-train (de voiture ou de pièce)
+  note: sans doute un chariot léger, en deux parties
 - ligne: 3
   lemme: G.S.
   type: abreviation
-  note: 'General Service ; G.S. wagons : chariots du service général'
-- ligne: 15
-  lemme: Pant
-  type: lecture
-  note: nom peut-être abrégé ; officier non identifié
+  note: '\textit{General Service} ; \textit{G.S. wagon} : grand chariot de l''armée'
 - ligne: 16
-  lemme: \inc{kils}
-  type: lecture
-  note: 'kilomètres ; lecture incertaine ; autre lecture : kil.'
+  lemme: de    kils
+  type: disposition
+  note: nombre laissé en blanc
 - ligne: 18
   lemme: shifterons
   type: emprunt
-  note: changerons de cantonnement (\textit{to shift}, désinence française du futur)
+  note: changerons de cantonnement (de l'anglais \textit{to shift})
 historique: |
-  Le champ de luzerne est sans doute celui de la veille (voir f.~36~v\textsuperscript{o}). La luzerne, fourrage vert, peut remplacer une partie du foin (FSPB 1914, chap.~6, §~20 ; \textit{Veterinary Services} 1925, p.~566). Le \textit{limber} est peut-être le \textit{limbered G.S. wagon}, voiture articulée plus légère que le grand chariot à quatre chevaux (FSPB 1914, chap.~5, §~5). Le « Cap. Pant » (voir f.~34~v\textsuperscript{o}) n'est pas identifié : la forme « Panton » n'est qu'une conjecture, et aucun officier de ce nom ne figure dans l'A.S.C. (TNA, WO~339 et WO~374). Prouville abrite alors le 12\textsuperscript{th} Middlesex, de la 54\textsuperscript{th} Brigade (Wyrall, p.~319). Le 14, la 54\textsuperscript{th} Brigade reçoit l'ordre de gagner Beauval (JMO~7/Bedf, 14~oct. 1916 ; Nichols 1922, p.~131).
+  Le \textit{limber} est peut-être le \textit{limbered G.S. wagon}, plus léger que le grand chariot à quatre chevaux (FSPB 1914, chap.~5, §~5). Le champ de luzerne est sans doute celui de la veille (voir f.~36~v\textsuperscript{o}). Le capitaine Pant est l'officier à qui Hippolyte a payé sa part du mess (voir f.~34~v\textsuperscript{o}). Prouville abrite alors le 12\textsuperscript{th} Middlesex, un bataillon de la brigade que ravitaille la compagnie (Wyrall, p.~319). Le départ aura bien lieu le dimanche~15, pour Beauval (voir f.~37~v\textsuperscript{o}).
 sources:
-- Field Service Pocket Book, 1914, Londres, HMSO, 1914, chap. 5, § 5, et chap. 6, « Forage », § 20.
-- Blenkinsop, L. J., et Rainey, J. W. (éd.), Veterinary Services (History of the Great War based on Official Documents), Londres, HMSO, 1925, p. 566.
-- The National Archives (Kew), Discovery, dossiers d'officiers, séries WO 339 et WO 374 (requête « Panton » et « Army Service Corps »).
-- Wyrall, E., The Die-Hards in the Great War. A History of the Duke of Cambridge's Own (Middlesex Regiment), vol. I, Londres, Harrison & Sons, [1926], p. 319.
-- 'Bedfordshire Archives Service, X550/8/1/1610 : War Diary, 7th (Service) Battalion Bedfordshire Regiment, octobre 1916 (transcription en ligne).'
-- Nichols, G. H. F., The 18th Division in the Great War, Édimbourg et Londres, Blackwood, 1922, p. 131.
+- Field Service Pocket Book, 1914, Londres, HMSO, 1914, chap. 5, § 5.
+- Wyrall, E., The Die-Hards in the Great War, vol. I, Londres, Harrison & Sons, [1926], p. 319.

@@ -247,3 +247,21 @@ collation_2026_11:
   avant: Rentré 6^{h} s., très fatigué par Plusieurs
   apres: Rentré 6^{H} s., très fatigué par Plusieurs
   justification: Au zoom ×4 (/tmp/hc_bands/z_rem03_118_b.jpg), la lettre suscrite après « 6 » est un petit « H » majuscule à deux hastes verticales parallèles et traverse horizontale (guide § 7, identique à « 9^{H} » cl. 109 l. 4 et à « 9^{H} », « 11^{H} », « 3^{H} », « 4^{H} » cl. 119).
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 8
+    avant: M. \inc{Carlumont}, m'a annoncé qu'il devra quitter
+    apres: M. Carlumont, m'a annoncé qu'il devra quitter
+  - ligne: 9
+    avant: 'maison ds qq jours : \del{\ill} propr^{ie} tient à s''y'
+    apres: 'maison ds qq jours : nouveau propr^{ie} tient à s''y'
+  - ligne: 10
+    avant: installer. Regrette de partir d'ici. Cherche chambre –
+    apres: installer. Regrette de partir d'ici. Cherche chambre —
+  - ligne: 15
+    avant: expertise machine endommagée etc – &
+    apres: expertise machine endommagée etc. &
+  - ligne: 23
+    avant: '\ind[4] Calvert Tooth Powder : 60 \inc{c}'
+    apres: '\ind[4] Calvert Tooth Powder : 60 c'

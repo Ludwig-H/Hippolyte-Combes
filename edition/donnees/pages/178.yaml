@@ -3,17 +3,17 @@ fichier: 20251126_111558.jpg
 date: Dimanche 8 – mardi 10 avril 1917 (Pâques)
 mois: Avril 1917
 lieux: Hérissart, Toutencourt, Harponville, Rubempré, Beauquesne, Pierregot, Belle-Église (Arquèves), Fréchencourt et Contay (Somme)
-titre: Pâques chez le notaire Bienaimé à Toutencourt ; grêle, neige et routes défoncées
+titre: Pâques au soleil, visite au notaire ; puis grêle, neige et routes défoncées
 transcription: |
   \sl{Pâques – 8 –} \hfill \sl{Avril 1917}
-  Matinée et \fr{1}{2} après-midi, temps \inc{merveillt} beau
-  ciel d'1 bleu foncé. arbres detachaint branches
+  Matinée et \fr{1}{2} après-midi, temps merveillt beau
+  ciel d'1 bleu foncé. arbres détachaient branches
   encore sans feuilles ds l'air lumineux & limpide
   Chaleur dejà forte
   Matinée, à Toutencourt, chz notaire Bienaimé
-  après-midi, à Harponville & Rubempre — \addm{Beauquesne}
+  après-midi, à Harponville & Rubempré \addm{Beauquesne}
   Rentré 5^{H}\fr{1}{2} s. alors ciel couvert, gros nuages
-  Fin journée maussade. Visité famille Denis.
+  Fini journée monotone. Visité famille Denis.
   Nuit très noire.
   Promené 1 peu rues village abt désertes & mort
   \blanc{1}
@@ -23,21 +23,37 @@ transcription: |
   Routes état lamentable. Auto rebondissant à cause
   des trous route, commotions très fortes —
   \blanc{1}
-  10 \sl{Mardi}. matinée orage, neige fine
+  10 \sl{Mardi}. matinée encore, neige fine
   tombée abondante. Giboulées et rafales
   Eclaircies de soleil sans durée.
-  Courses après-midi à Frechencourt & Contay
-  Temps très mauvais. Froid vif. Cest de
-  nouveau l'hiver, helas !
+  Courses après-midi à Fréchencourt & Contay
+  Temps très mauvais. Froid vif. C'est de
+  nouveau l'hiver, hélas !
+lecture: |
+  = Dimanche 8 avril 1917
+  Pâques. Matinée et moitié de l'après-midi, temps merveilleusement beau. Ciel d'un bleu foncé. Arbres détachaient leurs branches encore sans feuilles dans l'air lumineux et limpide. Chaleur déjà forte.
+  Matinée, à Toutencourt, chez le notaire Bienaimé. Après-midi, à Harponville et Rubempré, Beauquesne.
+  Rentré à 5 heures et demie du soir. Alors ciel couvert, gros nuages. Fini journée monotone. Visité la famille Denis.
+  Nuit très noire. Promené un peu dans les rues du village, absolument désertes et mortes.
+  = Lundi 9 avril 1917
+  Temps très mauvais et froid vif. Grandes averses, grêle et grésil. Rafales violentes.
+  Courses matin et soir : Pierregot et Belle-Église. Routes, état lamentable. Auto rebondissant à cause des trous de la route, commotions très fortes.
+  = Mardi 10 avril 1917
+  Matinée encore, neige fine tombée abondante. Giboulées et rafales. Éclaircies de soleil sans durée.
+  Courses après-midi à Fréchencourt et Contay. Temps très mauvais. Froid vif. C'est de nouveau l'hiver, hélas !
 apparat:
 - ligne: 2
   lemme: \fr{1}{2} après-midi
   type: abreviation
   note: la moitié de l'après-midi
 - ligne: 2
-  lemme: \inc{merveillt}
-  type: lecture
-  note: 'merveilleusement ; lecture incertaine ; autres lectures : mervt, merveilt'
+  lemme: merveillt
+  type: abreviation
+  note: merveilleusement
+- ligne: 7
+  lemme: \addm{Beauquesne}
+  type: ajout
+  note: ajouté après coup, d'une encre plus pâle
 - ligne: 11
   lemme: abt
   type: abreviation
@@ -46,17 +62,7 @@ apparat:
   lemme: mort
   type: graphie
   note: pour « mortes »
-- ligne: 13
-  lemme: g^{des}
-  type: abreviation
-  note: grandes
-- ligne: 15
-  lemme: rebondissant
-  type: lecture
-  note: 'autre lecture, moins probable : rebondissait'
 historique: |
-  Le temps noté concorde avec l'histoire officielle : belle journée le 8, grains de pluie, de grésil et de neige le 9, temps aussi mauvais le 10 (OH~\mbox{1917-I}, p.~168, 201, 245). Ce lundi 9 s'ouvre la bataille d'Arras, reportée du 8 (OH~\mbox{1917-I}, p.~182) ; le carnet n'en dit rien. Le notaire de Toutencourt, déjà vu le 3 (voir f.~87~v\textsuperscript{o}), est M\textsuperscript{e} Jules Bienaimé, en charge de l'étude de 1906 à 1933 (AD Somme, Espel 2018, p.~3--4). À Beauquesne, le château de Valvion avait abrité le QG avancé de Haig pendant la bataille de la Somme (OH~\mbox{1916-I}, p.~304). La famille Denis, d'Hérissart, souvent revue en avril, n'est pas identifiée.
+  Le notaire de Toutencourt, déjà vu le 3~avril (voir f.~87~v\textsuperscript{o}), est M\textsuperscript{e}~Jules Bienaimé. Les Denis sont une famille d'Hérissart, le village où loge Hippolyte ; il passera d'autres soirées chez eux ce mois-ci (voir ff.~90~r\textsuperscript{o}, 91~v\textsuperscript{o} et 92~r\textsuperscript{o}). À Belle-Église, il fréquente la ferme des Houtteman (voir f.~85~v\textsuperscript{o}). Le 9~avril commence la bataille d'Arras, par le même temps de grésil et de neige (OH~\mbox{1917-I}, p.~182, 201) ; le carnet n'en dit rien.
 sources:
-- Falls, C., Military Operations, France and Belgium, 1917, vol. I, The German Retreat to the Hindenburg Line and the Battles of Arras, Londres, Macmillan, 1940, p. 168, 182, 201, 245.
-- Edmonds, J. E., Military Operations, France and Belgium, 1916, vol. I, Londres, Macmillan, 1932, p. 304.
-- Archives départementales de la Somme, Fonds de l'Office notarial de Toutencourt, aujourd'hui Acheux-en-Amiénois (1729-1904). Répertoire méthodique détaillé, par A. Espel, Amiens, 2018, p. 3-4.
+- Falls, C., Military Operations, France and Belgium, 1917, vol. I, Londres, Macmillan, 1940, p. 182, 201.

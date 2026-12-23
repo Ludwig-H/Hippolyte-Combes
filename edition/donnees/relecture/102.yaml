@@ -225,3 +225,56 @@ collation_2026_12:
   avant: tout à fait rétabli legère indisposition
   apres: tout à fait rétabli légère indisposition
   justification: 'Zooms HD natif couleur et contrasté (zoom HD, zoom HD, confrontés à « rétabli » zoom HD et « léger » l. 6 zoom HD) : un trait oblique appuyé et allongé (« \ ») est nettement tracé au-dessus de la jonction « e-g » (décalé d''une demi-lettre à droite du premier « e »), franchement séparé par un filet blanc de la finale de « obscure » (l. 23), et rigoureusement identique en calibre, inclinaison et hauteur à l''accent aigu de « rétabli » immédiatement à gauche (alors que les points de cette page sont des points ronds et ne précèdent jamais un tiret « – »). Erreur de collation_2026_11 confirmée.'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: \droite \sl{Novembre 1916} —
+    apres: \sl{22 Mer} \hfill – \sl{Novembre 1916} –
+  - ligne: 2
+    avant: \sl{22 Me} Hier soir, indigestion & dérangement
+    apres: \ind[2] Hier soir, indigestion & dérangement
+  - ligne: 3
+    avant: d'entrailles. Ni thé, ni supper. 7 selles
+    apres: d'entrailles. Ni thé, ni supper. + selles
+    preuve: croix sans crochet de 7, comme « + magasins » (cl. 25)
+  - ligne: 4
+    avant: liquides. dans la nuit. dû me lever
+    apres: liquides. Dans la nuit. dû me lever
+  - ligne: 5
+    avant: Chaque fois
+    apres: Couché tôt
+  - ligne: 6
+    avant: \inc{Auj'd'hui} léger mieux. Mais dysenterie
+    apres: \ind aujd'hui, léger mieux. Mais dyssenterie
+  - ligne: 7
+    avant: \inc{Nombreuses} selles \ill clair — 1 peu de
+    apres: Nombreuses selles jaune clair — 1 peu de
+  - ligne: 9
+    avant: null
+    apres: peu –
+  - ligne: 10
+    avant: peu – Fin jour, amelioration très sensible
+    apres: \ind[2] Fin jour, amélioration très sensible
+  - ligne: 12
+    avant: '\crochet{2}A propr^{e} M. \inc{Carlumont}, tailleur : 75c'
+    apres: '\crochet{2} A propr^{e} M. Carlumont, tailleur : 75 c'
+  - ligne: 16
+    avant: 23 \sl{Jeudi}. Enfin 1 très belle journée.
+    apres: 23 \sl{Jeudi}. Enfin, très belle journée.
+  - ligne: 18
+    avant: Sol Tjours spongieux & mou. seche
+    apres: Sol Tjours spongieux & mou. sèche
+    preuve: 'passe finale du 23 décembre : Un accent épais, au départ bien visible au-dessus de l''intervalle entre e et c, se soude à la tête du c.'
+  - ligne: 20
+    avant: matinée, reposé \add{\inc{assis}} s/ lit du clerk à
+    apres: matinée, reposé \add{assis} s/ lit du clerk à
+  - ligne: 24
+    avant: Nuit ext^{t} obscure – Difficile marche rue
+    apres: \ind Nuit \inc{est} ext^{t} obscure – Difficile marcher rue
+  - ligne: 25
+    avant: tout à fait rétabli légère indisposition
+    apres: Tout à fait rétabli de légère indisposition
+  - ligne: 26
+    avant: '\equerre{1}Washing : 1 \inc{25}. —'
+    apres: '\equerre{1} Washing : 1 25. –'

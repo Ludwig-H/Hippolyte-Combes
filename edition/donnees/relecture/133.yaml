@@ -182,3 +182,23 @@ collation_2026_12:
   avant: de simplicité &
   apres: de simplicite &
   justification: 'Zoom 3× brut et contrasté [0.58, 0.30, 0.92, 0.39] : les trois signes diacritiques propres à la l. 10 (point sur « m », tiret sur « c », point juste à gauche du « t ») correspondent exactement aux trois « i » de « s-i-m-p-l-i-c-i-t-e » décalés à droite ; le point rond visible haut au-dessus du « e » final est le point final sur la ligne de base de « à 9 \fr{1}{2}. » (l. 9), et la finale « e » se lie d''un seul trait continu à la boucle d''attaque haute de « & ». Aucun accent aigu n''est tracé au-dessus de « te » ni au-delà.'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: \sl{Dim. 28.} (suite) \hfill — \sl{Janv. /17 =}
+    apres: \sl{Dim. 28}. (suite) \hfill — \sl{Janv. '17} =
+  - ligne: 5
+    avant: Passé journée entiere à S^{te}-Marie. Longues
+    apres: Passé journée entiere à S^{te} Marie. Longues
+    preuve: 'passe finale du 23 décembre : Deux petits traits superposés se trouvent sous le « te » suscrit : c''est le double soulignement de l''abréviation, identique à celui de « S^{te} Marie » au cliché 136, et non un trait d''union.'
+  - ligne: 6
+    avant: heures d'intime tête à-tête avec Marg^{te}, dans
+    apres: heures d'intimes tête-à-tête avec Marg^{te}, dans
+  - ligne: 9
+    avant: Redescendu seul, à pied, à 9 \fr{1}{2}. Aucun tram
+    apres: \ind \sur{D}{Red}escendu seul, à pied, à 9^{H}\fr{1}{2}. Aucun tram
+  - ligne: 10
+    avant: Marg^{te}, vraiment exquise de simplicite & de charme
+    apres: Marg^{te}, vraiment exquise de simplicité & de charme
+    preuve: 'passe finale du 23 décembre : Un crochet épais part au-dessus de la finale et vient se souder à l''esperluette : accent glissé à droite, étranger au tracé habituel du &.'

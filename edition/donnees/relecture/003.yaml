@@ -248,3 +248,28 @@ collation_2026_12:
   avant: solitude funebre \trait
   apres: solitude funèbre \trait
   justification: 'Zooms large (l. 12-15) et serré natif/contrasté (zoom HD) : la boucle inférieure du « g » de « à g. » (l. 12) se referme nettement dans le « l » de « Ciel » (l. 13) sans atteindre la l. 14, et la transparence du verso est nettement ocre-gris. Au-dessus du « e » de « funèbre », déporté d''une demi-lettre à droite jusqu''au flanc gauche de la hampe du « b » (sans la traverser), un accent grave incurvé à attaque bien posée, de même encre violette foncée que le mot, est indubitable et nettement détaché de « Ciel » (l. 13).'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 2
+    avant: \ind De 9^{H} m. jà 2^{H} \fr{1}{2} s, occupé au cantonnement
+    apres: \ind De 9^{H} m. j-à 2^{H} \fr{1}{2} s, occupé avec cantonnement
+  - ligne: 4
+    avant: officer. d'1 extremité du village à l'autre et
+    apres: officer, d'1 extrémité du village à l'autre et
+  - ligne: 6
+    avant: d'off \del{\ill} – Libre enfin vers 2^{H}, mais harasse
+    apres: d'off etc etc – Libre enfin vers 2^{H}, mais harasse
+  - ligne: 10
+    avant: \ind Diner pris, vers 9^{H} resté lgs devant porte
+    apres: \ind Diner pris, vers 9^{H}, resté lgs devant porte
+  - ligne: 11
+    avant: 'cottage, à regarder alentours : eglise aux'
+    apres: 'cottage, à regarder alentours : église aux'
+    preuve: 'passe finale du 23 décembre : Un crochet descendant dépasse nettement au-dessus de la tête du g, à gauche, au-delà du délié venu de l''e : c''est l''accent glissé et soudé au g.'
+  - ligne: 12
+    avant: briques rouges, grands potagers, à g. moutons
+    apres: briques rouges, grands potagers, à g. maison
+  - ligne: 15
+    avant: \ind – appris avec regret que de nouveau changem
+    apres: \ind – appris avec regret que de nouveau changement

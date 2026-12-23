@@ -118,3 +118,19 @@ collation_2026_12:
   avant: \ind[2] (Juillet \add{1916} – Janvier 1917)
   apres: \ind[2] (juillet \add{1916} – janvier 1917)
   justification: 'Zooms natifs et contrasté : les deux « j » initiaux sont indubitablement minuscules — tête strictement à hauteur d''œil sans haste montante et point rond violet très net juste au-dessus de chaque « j » (deux points distincts dans « juillet » sur « j » et « i », et point rond net sur « j » dans « janvier »).'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: \sl{3 Ma} \hfill \sl{Oct^{bre} 1916}
+    apres: 3 \sl{Ma} \hfill \sl{Oct^{re} 1916}
+  - ligne: 4
+    avant: '– Semestre à Mlle Guilh : 90^{f} –'
+    apres: '– Semestre à Mlle Guilhem : 90^{f} –'
+  - ligne: 6
+    avant: '– Cie \inc{Française} : 20 cm doublure satin : 60c'
+    apres: '– Cie Française : 20 cm doublure satin : 60 c'
+  - ligne: 8
+    avant: Délicieux ds la proprieté de Mme de Labarthe
+    apres: Délicieux ds la propriété de Mme de Labarthe
+    preuve: 'passe finale du 23 décembre : Crochet d''accent net à gauche du sommet du t, juste après le premier e, distinct du point de l''i ; second accent isolé après le e final.'

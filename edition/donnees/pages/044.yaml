@@ -6,35 +6,47 @@ lieux: Raincheval (Somme)
 titre: 'Raincheval : attente du départ ; bois du château ; faïences ; culte wesleyen'
 transcription: |
   \sl{17 Dim.} \hfill Sept^{bre} \sl{1916}
-  \ind[2] Tjs ds l'attente notre départ
-  Cme occupations , green forage. Dois
-  conduire wagon Champ où trefle rouge
+  \ind[2] Tjrs ds l'attente ordre départ
+  Come occupations, green forage. Dois
+  conduire wagon champ où trèfle coupé
   \ind Temps très beau – un peu froid, le soir
   & surtout le matin. \fr{1}{2} jour, soleil brûlant
   \ind[2] Reviens pl. fois par jour me promener
   ds le grand bois qui s'étend à côté
-  de nos horse-lines, derrière le mur du
-  château. Ombre fraiche & delicieuse.
-  g^{ds} arbres seculaires – Chênes très droits
-  \inc{aux} troncs énormes
+  de mes horse-lines, derrière le mur du
+  château. Ombre fraiche & délicieuse.
+  g^{ds} arbres séculaires – Chênes très droits
+  vx troncs énormes
   \blanc{1}
-  Matin, rencontré int^{te} à la sortie eglise
+  Matin, rencontré int^{te} à la sortie église
   et av lui venu chz petit vieux, qui
-  possède des collections très belles de faïences
-  pierres, medailles etc etc
+  possède des collections très belles de faïences,
+  pierres, médailles etc etc
   \blanc{3}
   \ind Après-midi, assisté church service (Wesleyans
   ds petite salle en face eglise village)
-  \ind — Washing : 1^{\inc{f}} —
+  \ind — Washing : 1^{f} —
+lecture: |
+  = Dimanche 17 septembre 1916
+  Toujours dans l'attente de l'ordre de départ. Comme occupations, fourrage vert. Dois conduire chariot au champ où trèfle coupé.
+  Temps très beau, un peu froid le soir et surtout le matin. À la mi-journée, soleil brûlant.
+  Reviens plusieurs fois par jour me promener dans le grand bois qui s'étend à côté de mes parcs à chevaux, derrière le mur du château. Ombre fraîche et délicieuse. Grands arbres séculaires. Chênes très droits, vieux troncs énormes.
+  Matin, rencontré un interprète à la sortie de l'église, et avec lui venu chez un petit vieux, qui possède des collections très belles de faïences, pierres, médailles, etc.
+  Après-midi, assisté à un service religieux (wesleyens, dans petite salle en face de l'église du village).
+  $ Blanchissage : 1 F.
 apparat:
 - ligne: 7
   lemme: pl.
   type: abreviation
   note: plusieurs
+- ligne: 9
+  lemme: horse-lines
+  type: emprunt
+  note: lignes d'attache des chevaux
 - ligne: 12
-  lemme: \inc{aux}
-  type: lecture
-  note: mot réduit à deux lettres ; lecture imposée par le sens
+  lemme: vx
+  type: abreviation
+  note: vieux
 - ligne: 13
   lemme: int^{te}
   type: abreviation
@@ -44,15 +56,14 @@ apparat:
   type: emprunt
   note: office religieux, culte
 - ligne: 17
-  lemme: (Wesleyans
+  lemme: Wesleyans
   type: emprunt
-  note: wesleyens, méthodistes
+  note: wesleyens, protestants méthodistes
 - ligne: 19
-  lemme: \inc{f}
+  lemme: 1^{f}
   type: lecture
-  note: f à peine visible ; lecture incertaine
+  note: f très pâle, à peine visible
 historique: |
-  La 54\textsuperscript{th} Brigade attend son ordre de départ depuis le 15 (voir f.~22~r\textsuperscript{o}) ; il n'arrivera que le 22 (JMO~7/Bedf, 22~sept. 1916 ; voir f.~24~r\textsuperscript{o}). Le château est celui de Raincheval (voir f.~21~v\textsuperscript{o}). Ce dimanche, le 7\textsuperscript{th} Bedfordshire se baigne, assiste à l'office et voit une démonstration de mortiers Stokes au nord du village (ibid., 17~sept.). Les wesleyens sont des méthodistes ; en 1918, l'armée comptait plus de 500 aumôniers wesleyens et du United Board (Thompson 1990). Le chapitre~\textsc{xix} du sommaire des \textit{Feuillets de Route} d'Hippolyte Combes s'intitule « \textit{Sunday service in village church-army}~[?] » (annexe, p.~\pageref{annexe:doc6-xix}).
+  La brigade que ravitaille la compagnie doit, depuis le 15, se tenir prête à partir dans les six heures ; l'ordre n'arrivera que le 22 (JMO~7/Bedf, 12--22~sept. 1916 ; voir f.~24~r\textsuperscript{o}). Le grand bois est sans doute la « forêt magnifique » du 13 (voir f.~21~v\textsuperscript{o}). L'interprète n'est pas nommé. L'après-midi, Hippolyte assiste à un culte protestant britannique. Un chapitre prévu de ses \textit{Feuillets de Route} s'intitule « \textit{Sunday service in village church}… », office du dimanche à l'église du village (en annexe, p.~\pageref{annexe:doc6-xix}).
 sources:
-- 'Bedfordshire Archives Service, X550/8/1/1609 : War Diary, 7th (Service) Battalion Bedfordshire Regiment, septembre 1916 (transcription en ligne).'
-- Thompson, J. H., The Free Church Army Chaplain 1830-1930, thèse de doctorat, Université de Sheffield, 1990 (résumé, White Rose eTheses Online).
+- 'Bedfordshire Archives Service, X550/8/1/1609 : War Diary, 7th (Service) Battalion, Bedfordshire Regiment, septembre 1916.'

@@ -6,49 +6,50 @@ lieux: Marquay et Bailleul-aux-Cornailles (Pas-de-Calais)
 titre: Ondées ; promenade à Bailleul-aux-Cornailles ; logement sale et moisi
 transcription: |
   \sl{Sam. 26 –} \hfill \sl{Août/16}
-  \ind Bien reposé, quoique dans chambrette etroite
-  ax murs moisis ... \hfill Levé dès 7^{H} \inc{\fr{1}{2}}
+  \ind Bien reposé, quoique dans chambrette étroite
+  ax murs moisis . . . Levé dès 7^{H}\fr{1}{2}
   Matinée, de nouveau, très fortes ondées.
   Après-midi, enfin, pluie a
   cessé –
   \ind Venu me promener au village
   de Bailleul-aux-Cornailles. à 2 ou 3
   kilomètres de Marquay
-  Route à decouvert, entre champs de
+  Route à découvert, entre champs de
   blé dejà moissonnés et champs d'avoine
   où bruit le vent –
   Plateau d'où l'on domine horizons
-  de bois, d'où emergent clochers
-  d'eglises
+  de bois, d'où émergent clochers
+  d'églises
   \ind[2] Avant diner, que pris très tard,
-  promené sur le route de – – à
+  promené sur la route de – – à
   l'horizon de l. très beau sunset \trait
-  \ind[2] Mauvaise install° où je suis,
+  \ind[2] Mauvaise install^{on} où je suis,
   gosses, coqueluche — maison très mal
   tenue, sale, moisie – quelle torture!
+lecture: |
+  = Samedi 26 août 1916
+  Bien reposé, quoique dans chambrette étroite aux murs moisis… Levé dès 7 heures et demie. Matinée, de nouveau, très fortes ondées. Après-midi, enfin, pluie a cessé.
+  Venu me promener au village de Bailleul-aux-Cornailles, à 2 ou 3 kilomètres de Marquay. Route à découvert, entre champs de blé déjà moissonnés et champs d'avoine où bruit le vent. Plateau d'où l'on domine horizons de bois, d'où émergent clochers d'églises.
+  Avant dîner, que pris très tard, promené sur la route de [nom laissé en blanc], à l'horizon de laquelle très beau coucher de soleil.
+  Mauvaise installation où je suis : gosses, coqueluche ; maison très mal tenue, sale, moisie. Quelle torture !
 apparat:
 - ligne: 3
   lemme: ax
   type: graphie
   note: pour « aux »
-- ligne: 3
-  lemme: 7^{H} \inc{\fr{1}{2}}
-  type: lecture
-  note: 'lecture incertaine ; autre lecture : 7^{H}5'
-- ligne: 17
-  lemme: le route
-  type: graphie
-  note: pour « la route »
 - ligne: 17
   lemme: de – – à
   type: signe
   note: tirets à la place d'un nom laissé en blanc
-- ligne: 19
-  lemme: install°
+- ligne: 18
+  lemme: l.
   type: abreviation
-  note: installation
+  note: laquelle
+- ligne: 18
+  lemme: sunset
+  type: emprunt
+  note: coucher de soleil
 historique: |
-  Bailleul-aux-Cornailles est à 2~km à vol d'oiseau de Marquay, dans la zone de cantonnement de la 54\textsuperscript{th} Brigade (voir f.~14~v\textsuperscript{o}). Le journal des Bedfords note aussi la pluie : « \textit{Very heavy rain interfered with training} » (JMO~7/Bedf, 26~août 1916). La « chambrette » est un \textit{billet} chez l'habitant. L'interprète cherche d'ordinaire ces logements ; en application de la loi du 3~juillet 1877 sur les réquisitions, le logeur reçoit 1~F par nuit pour un lit d'officier et 20~c pour un lit de soldat (Fernand-Laurent 1917, p.~225--234). Hippolyte Combes garde sans doute ce logement jusqu'au départ de la brigade, le 9~septembre (voir f.~20~r\textsuperscript{o}).
+  Arrivé la veille à Marquay, trempé, Hippolyte partage la chambre d'un vieux grand-père (voir f.~14~v\textsuperscript{o}). Pour le lit d'un soldat, l'habitant reçoit 20~c par nuit, contre 1~F pour celui d'un officier (Fernand-Laurent 1917, p.~225--234). Hippolyte garde sans doute ce logement jusqu'au départ, le 9~septembre ; son logeur est sans doute le M.~Dupuis à qui il donne alors 3~F (voir f.~20~r\textsuperscript{o}).
 sources:
-- 'Bedfordshire Archives Service, X550/8/1/1608 : War Diary, 7th (Service) Battalion Bedfordshire Regiment, août 1916, ordre d''opérations n° 26 du 23 août et journal du 26 août (transcription en ligne).'
-- Fernand-Laurent, Chez nos alliés britanniques. Notes et souvenirs d'un interprète, Paris, Boivin, 1917, p. 225-234.
+- Fernand-Laurent, Chez nos alliés britanniques, préface de F. de Tessan, Paris, Boivin, 1917, p. 225-234.

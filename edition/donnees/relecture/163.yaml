@@ -225,3 +225,42 @@ collation_2026_12:
   avant: \droite (Hôpital auxil^{re})
   apres: \droite (Hopital auxil^{re})
   justification: 'Zoom natif et contrasté serré (0.56-0.85, 0.555-0.635) : l''espace entre le « o » de « Hopital » et la base du « W » de « Wounded » (l. 16) est parfaitement vierge de tout accent circonflexe (à comparer avec les circonflexes bien formés de « boîtes » l. 15 et « Quête » l. 16 dans le même cadrage) ; le trait supérieur du « o » n''est que sa ligature de fermeture vers le « p », et le point plus à droite appartient au « i » de « Hopital ».'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 2
+    avant: \ind tout le jour, soufflé
+    apres: \ind Tout le jour, soufflé
+    preuve: 'passe finale du 23 décembre : L''initiale a la forme du T capital à crochet et barre au sommet, comme dans « Toutencourt » plus bas sur la page, très différente du t final à hampe traversée.'
+  - ligne: 4
+    avant: matinée, entier^{t} libre Nouvel off. arrivé,
+    apres: matinée, entièr^{t} libre Nouvel off. arrivé,
+    preuve: 'passe finale du 23 décembre : Un trait allongé à tête appuyée part au-dessus de la fin du mot et file vers le t suscrit : tracé d''accent plutôt que de point sur l''i, bien qu''il soit gêné par une boucle de la ligne du dessous.'
+  - ligne: 8
+    avant: \ind Vers 6^{H} s allé à pied Toutencourt, Mission f^{se}.
+    apres: \ind Vers 6^{H} s., allé à pied Toutencourt, Mission f^{se}.
+  - ligne: 10
+    avant: \inc{Renouleau}, l. a demandé divers renseig^{ts}.
+    apres: \inc{Renondeau}, l. a demandé divers renseig^{ts}.
+    preuve: 'le crochet haut est la fin du jambage du g de la ligne du dessus ; le point suit l : « l. » = lequel, comme au f. 5 r°'
+  - ligne: 13
+    avant: \ind Fini journée au mess, en cie nouvel intpte
+    apres: \ind Fini journée au mess, en c^{ie} nouvel interpte
+  - ligne: 15
+    avant: 'Carte ple : 15 c. — 2 boîtes pastilles chlorate : 1^{f}'
+    apres: 'Cartes ples : 15 c. – 2 boîtes pastilles chlorate : 1^{f}'
+  - ligne: 17
+    avant: \droite (Hopital auxil^{re})
+    apres: \droite (Hôpital auxil^{re})
+    preuve: 'passe finale du 23 décembre : Un trait épais coiffe l''o et se soude à la tête du p ; il est distinct du point de l''i, placé plus à droite.'
+  - ligne: 19
+    avant: \ind Matin & soir, inoccupé
+    apres: \ind Matin & soir, inoccupé.
+    preuve: 'passe finale du 23 décembre : Un petit signe d''encre violette est isolé à droite de « inoccupé », au-dessus de « sacs », mot sans i ni accent auquel il ne peut appartenir.'
+  - ligne: 20
+    avant: Préparé lentement paquets & sacs
+    apres: Préparé lentement paquets & sacs.
+    preuve: 'passe finale du 23 décembre : Un point violet net se trouve sur la ligne, juste après l''s final de « sacs ».'
+  - ligne: 23
+    avant: bruit de tempête à travers branches \inc{des}
+    apres: bruit de tempête à travers branches des

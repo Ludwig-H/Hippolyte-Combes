@@ -177,3 +177,41 @@ collation_2026_12:
   avant: nuit & matinée, froid vif, très penetrant
   apres: nuit & matinee, froid vif, très penetrant
   justification: 'Sur les zooms HD, un seul diacritique apparaît au-dessus de « m-a-t-i-n-e-e » : un petit point rond identique aux points du « i » de « nuit » à gauche et du « j » de « toujrs » immédiatement au-dessous (également déporté à droite). La barre du « t » et le jambage descendant du « f » de « of » (l. 13) occupant l''espace au-dessus de « i-n », le point du « i » est décalé au-dessus du premier « e », et aucun trait d''accent aigu (comparer les traits nets sur « gelé » et « très » juste au-dessous) n''est tracé.'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 2
+    avant: \ind Après-midi, ds l'auto du Lieut^{t} Croughton,
+    apres: \ind Après-midi, ds l'auto du Lieut^{t} Crougton,
+    preuve: C, r, o, u, g à longue descente, t barré, o, n ; aucun troisième jambage de m ; même tracé aux cl. 109 et 150
+  - ligne: 3
+    avant: venu à Toutencourt. Bureau Mission fr^{e}, appris
+    apres: venu à Toutencourt. Bureau Mission fr^{se}, appris
+  - ligne: 4
+    avant: que désormais serai administré par l'armee et
+    apres: que désormais serai administré par l'armée et
+  - ligne: 11
+    avant: \ind[2] Sur pied \inc{dès} 7^{H}.
+    apres: \ind[2] Sur pied dès 7^{H}.
+  - ligne: 12
+    avant: Dû sortir aussitôt pour aller aux \inc{L^{ns}} de M.T.,
+    apres: Dû sortir aussitôt pr aller aux \inc{L^{ns}} des M.T.,
+  - ligne: 14
+    avant: nuit & matinee, froid vif, très penetrant
+    apres: nuit & matinée, froid vif, très pénétrant
+  - ligne: 15
+    avant: gelé toujrs très fort
+    apres: Gelé toujrs très fort
+  - ligne: 16
+    avant: \ind Après le breakfast, partis en auto à Martinsart
+    apres: \ind Après le breakfast, partis en auto à Martinsart.
+    preuve: 'passe finale du 23 décembre : Un point d''encre isolé est posé à droite sous le t final, dont la fin de mot plonge le long du bord ; il est détaché du jambage et des lettres de la ligne suivante.'
+  - ligne: 17
+    avant: Dévalé routes en pente. Des 2 cotes, champs couverts
+    apres: Dévalé routes en pente. Des 2 côtés, champs couverts
+  - ligne: 19
+    avant: \ind au chateau de Martinsart, reçus par
+    apres: \ind au château de Martinsart, reçus par
+  - ligne: 20
+    avant: un gal \inc{Votté}, très aimable
+    apres: M. & M^{me} Vassé, très aimables

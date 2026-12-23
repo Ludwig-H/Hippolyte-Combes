@@ -201,3 +201,30 @@ collation_2026_12:
   avant: \ind Après-midi, venus à pied à Rubempré
   apres: \ind après-midi, venus à pied à Rubempré
   justification: Au zoom HD natif et contrasté (0.00-0.38, 0.52-0.67), l'initiale d'« après-midi » est un petit « a » minuscule ouvert en haut, strictement au module de la hauteur d'œil (« r-e-s », « m-i-d-i »), identique au « a » minuscule d'« après-midi » au cl. 169 l. 16 et au cl. 172 l. 21, et sans rapport avec le grand « A » majuscule pointu d'Hippolyte Combes.
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 4
+    avant: Sol durci.    Froid très vif
+    apres: Sol durci.    Froid, très vif
+    preuve: 'passe finale du 23 décembre : Un trait vertical légèrement courbe, isolé entre « Froid » et « très », a la forme et la place des autres virgules de la page ; aucun jambage de la ligne du dessus n''y descend.'
+  - ligne: 8
+    avant: Lu et ecrit, office & chamb
+    apres: Lu et écrit, office & chambre
+    preuve: 'passe finale du 23 décembre : La tête du c est dédoublée en deux pointes, alors que le c de « ciel » et d''« office », sur la même page, n''a qu''un trait simple : la pointe supplémentaire est l''accent soudé au c.'
+  - ligne: 17
+    avant: et j chemin Puchevillers
+    apres: et \fr{1}{2} chemin Puchevillers
+  - ligne: 19
+    avant: null
+    apres: \sl{25 D.}
+  - ligne: 20
+    avant: \sl{25 D.} matin & soir, Temps nuageux \trait
+    apres: \ind[2] matin & soir, Temps nuageux
+  - ligne: 22
+    avant: Course à pied à Rubempré, tt l'après-midi.
+    apres: Course à pied à Rubempré, l'après-midi.
+  - ligne: 23
+    avant: Pas pris pardessus. Promenade fort agreable
+    apres: Pas pris pardessus. Promenade fort agréable
+    preuve: 'passe finale du 23 décembre : Un crochet concave distinct est tracé entre l''e et l''a et se soude à gauche de la tête de l''a, exactement comme dans « agréable » au cliché 40.'

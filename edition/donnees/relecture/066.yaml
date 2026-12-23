@@ -166,3 +166,28 @@ collation_2026_12:
   avant: brigade, encore là. Monté sur 1
   apres: brigade encore là. Monté sur 1
   justification: 'Zooms natif et contrasté : sur-correction fautive de collation_2026_11. L''espace entre le délié final de « brigade » et l''initiale de « encore » est totalement vierge de ponctuation ; le petit bec pointu encré pris pour une virgule est en stricte continuité avec la boucle ascendante du « l » de « lorries » à la l. 16 inférieure (même croisement sommital pointu que sur le « l » de « supply » à la l. 14 au-dessus).'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 7
+    avant: Entré eglise & y revé à mon aise
+    apres: Entré eglise & y revé à mon aise.
+    preuve: 'passe finale du 23 décembre : Un petit point d''encre distinct est posé contre le délié montant du e final, en plus de la barre-accent placée plus haut.'
+  - ligne: 10
+    avant: l office de l'R.T.O. que ma division
+    apres: l'office de l'R.T.O. que ma division
+  - ligne: 12
+    avant: Descendu à cette station. me suis
+    apres: Descendu à cette station. Me suis
+    preuve: 'passe finale du 23 décembre : Le M a l''attaque descendante recourbée à gauche puis la haute pointe du M de « Monté » (l. 15), alors que les m de « ma » (l. 10 et 17) commencent sans ce trait ; un point précède.'
+  - ligne: 13
+    avant: 'informé. – Coincidence heureuse : les'
+    apres: 'informé. – Coïncidence heureuse : les'
+    preuve: 'passe finale du 23 décembre : Au-dessus du premier i, le signe est un trait allongé fait de deux touches jointes, nettement différent du point simple du second i : tréma lié.'
+  - ligne: 15
+    avant: brigade encore là. Monté sur 1
+    apres: brigade, encore là. Monté sur 1
+  - ligne: 18
+    avant: Là retrouvé la 152 Coy. A.S.C
+    apres: Là retrouvé la 152 Coy. A.S.C.
+    preuve: 'passe finale du 23 décembre : Le délié du C s''amincit puis bute sur un point d''encre bien marqué, à mi-hauteur comme les deux points précédents.'

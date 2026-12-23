@@ -178,3 +178,40 @@ collation_2026_12:
   avant: Batt^{t} F.A–,
   apres: Bat^{t} F.A–,
   justification: 'Zoom ultra-serré natif et contrasté : on ne compte exactement que deux hastes de « t » sous la barre commune — la première posée sur la ligne de base, la seconde nettement surélevée en exposant (« ^{t} ») ; le petit tracé d''œil entre la panse et le premier « t » est le « a » (après « B » en ℓo), moitié moins haut que les « t » et non barré. Forme « Bat^{t} » à deux « t » conforme à ABREVIATIONS.md (corrige le ghost « Batt^{t} » à trois « t »).'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: null
+    apres: \ind \sl{Ven. 10} \hfill \sl{Novembre 1916}
+  - ligne: 2
+    avant: \sl{Ven– 10} Très belle journée. Chaud \hfill \sl{Novembre 1916}
+    apres: \ind[2] Très belle journée. Chaud
+  - ligne: 5
+    avant: '& du clerk. Lu, ecrit reflechi, devant bon feu'
+    apres: '& du clerk. Lu, écrit, refléchi, devant bon feu'
+    preuve: 'passe finale du 23 décembre : Le c porte à gauche un second trait qui dépasse sa tête (accent soudé, comme dans « écrit » sur la même ligne) ; rien de distinct ne se détache pour le premier e contre la boucle du f.'
+  - ligne: 6
+    avant: Impression toute nouvelle —
+    apres: Impressions toutes nouvelles
+  - ligne: 9
+    avant: ensoleillée – et remarqué \inc{le} – détails du paysage \trait
+    apres: ensoleillée – et remarqué les – détails du paysage
+  - ligne: 10
+    avant: Nuit ext^{t} belle, ciel eclairé par pleine lune \trait
+    apres: Nuit ext^{t} belle, ciel éclairé par pleine lune \trait
+    preuve: 'passe finale du 23 décembre : Un trait courbe surmonte le c à gauche et dépasse nettement sa tête, comme dans « écrit » : accent du e initial glissé sur le c.'
+  - ligne: 13
+    avant: Pour trouver, \add{\inc{Venu voir}} Bat^{t} F.A–, B Battery, \inc{marched}
+    apres: Venu \add{Pour} voir \add{Trimmer}, lieut^{t} F.A. –, B Battery, marché
+  - ligne: 16
+    avant: Interprète de cette unité, M. \inc{Sorgues}, prof
+    apres: Interprète de cette unité, M. Lorgues, prof^{r}
+  - ligne: 19
+    avant: bombardé à intervalles rapprochés. Refugiés cave
+    apres: bombardé à intervalles rapprochés. Réfugiés cave
+    preuve: 'passe finale du 23 décembre : Un trait oblique épais, soudé à gauche de la tête du f juste après le e, est un accent bien tracé.'
+  - ligne: 20
+    avant: '[– C^{tes} p^{les}. à Varennes : 75 c —'
+    apres: '\crochet{1}– C^{tes} p^{les}. à Varennes : 75 c —'
+    preuve: disposition vue sur la photographie (blanc, crochet ou équerre)

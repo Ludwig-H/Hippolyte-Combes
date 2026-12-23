@@ -104,3 +104,27 @@ collation_2026_12:
   avant: Achevé de m'installer et le mieux possible
   apres: Acheve de m'installer et le mieux possible
   justification: 'Sur les zooms brut et contrasté, « A-c-h-e-v-e » s''achève par un e ovale prolongé d''un délié horizontal, sans aucun accent aigu au-dessus ni à droite : l''arc au-dessus du v est la virgule après « Bien, » (l. 3) et le trait oblique descendant devant « de » est le jambage du p de « reposé » (l. 3), par contraste net avec les croissants d''accent aigu de « reposé » (l. 3) et « Journée » (l. 5) sur le même zoom.'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: \sl{Mardi 8.} \hfill \sl{Aout 1916} –
+    apres: \sl{Mardi 8.} \hfill \sl{Août 1916} –
+    preuve: 'passe finale du 23 décembre : Un trait distinct commence bien à gauche du t, au-dessus du u, puis se casse et file en barre de t : le circonflexe est tracé et soudé à la barre.'
+  - ligne: 2
+    avant: \ind[2] Tjours tempér^{re} – ext^{t} chaude —
+    apres: \ind[2] Tjours tempér – ext^{t} chaude –
+  - ligne: 3
+    avant: Bien, reposé nouvelle chambre \trait
+    apres: Bien reposé nouvelle chambre \trait
+  - ligne: 6
+    avant: Resté chambre \inc{à} me reposer \trait
+    apres: Resté chambre à me reposer \trait
+  - ligne: 10
+    avant: Reste le + possible ds ma chambre
+    apres: Resté le + possible ds ma chambre
+    preuve: 'passe finale du 23 décembre : Un crochet net, rattaché au délié final de l''e, est posé au-dessus et à droite de la lettre ; la finale sans accent de « le », juste après, n''a rien de tel.'
+  - ligne: 12
+    avant: tenir ma fenetre ouverte \trait
+    apres: tenir ma fenêtre ouverte \trait
+    preuve: 'passe finale du 23 décembre : Deux traits séparés : l''un coiffe l''e et vient buter sur la tête du t sans la traverser, l''autre, à droite du t, vaut pour la barre.'

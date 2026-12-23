@@ -1,431 +1,376 @@
-# Définition des cartes (projection Lambert-93). Emprise : [lon_min, lat_min, lon_max, lat_max] en degrés.
-# lieux : lieux attestés par le carnet (rang 1 = séjour principal, 2 = étape ou lieu fréquenté, 3 = lieu cité) ;
-#         « date » s'imprime sous le nom ; dx/dy = décalage de l'étiquette en mm ; ha = alignement (left/right/center).
-# contexte : repères sans lien direct avec le carnet (localités du front, villes), en gris.
-# fronts : lignes de donnees/fronts.yaml ; zone_allemande : front à l'est duquel la zone tenue par l'armée allemande est hachurée.
+# Définition des cartes (voir generer_cartes.py). Emprise : [lon_min, lat_min, lon_max, lat_max] en degrés.
+# etapes   : séjours et étapes numérotés ; le numéro renvoie à la liste « Le parcours » (donnees/chapitres.yaml).
+# lieux    : autres lieux du carnet (rond blanc) ; contexte : repères sans lien avec le carnet (gris, italique).
+# dx, dy   : décalage de l'étiquette en mm ; ha : côté (left = à droite du point, right = à gauche, center).
 cartes:
 
-- id: generale_france
-  surtitre: Juillet 1916 – avril 1917
-  titre: Les lieux du *Livre-Journal*
-  relief: national
-  pays: true
-  emprise: [-2.2, 42.6, 6.4, 51.3]
-  taille_mm: [141, 196]
-  legende_mm: 22
-  echelle_km: 200
-  couches_eau: [ne_fleuves_france.geojson]
-  cours_deau: [Seine, Loire, Garonne, Tarn, Rhône, Somme, Allier, Dordogne, Lot, Marne, Oise, Yonne, Aude, Hérault, Orb, Aveyron, Escaut, Schelde, Lys]
-  noms_cours_deau: [Seine, Loire, Garonne, Tarn, Rhône, Allier, Dordogne]
-  pos_cours_deau:
-    Somme: [1.80, 50.10]
-    Seine: [1.35, 49.30]
-    Loire: [0.55, 47.38]
-    Allier: [3.30, 46.55]
-    Garonne: [0.35, 44.40]
-    Dordogne: [0.60, 44.85]
-    Tarn: [2.15, 43.92]
-    Rhône: [4.75, 44.60]
-  taille_eau: 6.0
-  fronts:
-  - {id: artois_somme_1916_11, epaisseur: 1.2}
-  lieux:
-  - {id: '75056', rang: 1, etiquette: Paris, ha: right, va: top, dx: -0.77, dy: -0.2}
-  - {id: '80021', rang: 2, ha: right, va: top, dy: -0.6}
-  - {id: '80003', rang: 1, etiquette: Acheux, ha: right, va: bottom, dx: -0.6, dy: 1.0}
-  - {id: '59535', rang: 2, etiquette: "Saint-Jans-\nCappel", ha: right, dx: -0.77, va: top, dy: -0.2}
-  - {id: '31555', rang: 1, ha: right}
-  - {id: '12145', rang: 1}
-  - {id: '11069', rang: 3, ha: right, va: bottom, dx: -1.0, dy: 0.3}
-  - {id: '34032', rang: 3, ha: right}
-  - {id: '34028', rang: 3, ha: right}
-  - {id: '15187', rang: 3, ha: right}
-  - {id: '43040', rang: 3}
-  - {id: '63113', rang: 3, ha: right}
-  - {id: '03118', rang: 3, ha: right, va: center, dx: -0.9, dy: 0.0}
-  - {id: '45155', rang: 3, ha: right}
-  - {id: '45208', rang: 3, ha: center, va: bottom, dx: 0.0, dy: 0.2}
-  textes:
-  - {pos: [-2.0, 45.3], texte: 'Océan Atlantique', taille: 7, couleur: '#6f8796'}
-  - {pos: [4.6, 42.9], texte: 'Mer Méditerranée', taille: 7, couleur: '#6f8796'}
-  - {pos: [4.5, 50.6], texte: 'BELGIQUE', taille: 6.5, style: normal}
-  - {pos: [7.1, 49.55], texte: 'ALLEMAGNE', taille: 6.5, style: normal}
-  - {pos: [2.3, 47.0], texte: 'FRANCE', taille: 9, style: normal, couleur: '#8a8a8a'}
-  legende:
-  - {type: point, texte: 'Lieux de séjour ; cercles : étapes et principaux lieux cités ; frontières actuelles'}
-  - {type: ligne, texte: 'Front occidental à la fin de 1916 (tracé schématique, de Flandre à la Somme)', epaisseur: 1.2}
-  sources: "Fond : relief ombré Natural Earth (Gray Earth, domaine public), fleuves et frontières Natural Earth 1:10 m ; projection Lambert-93."
-
-- id: generale_nord
-  surtitre: De la Flandre à la Somme
-  titre: Le théâtre britannique du carnet
-  emprise: [1.95, 49.85, 3.05, 50.92]
-  taille_mm: [141, 196]
-  legende_mm: 30
-  echelle_km: 20
-  exageration: 6
-  frontiere: true
-  nord_pos: [0.05, 0.92]
-  cours_deau: [Somme, Ancre, Hallue, Authie, Lys, Ternoise, Canche, Scarpe, Escaut, Deûle, Lawe, Clarence, Nièvre, Yser]
-  noms_cours_deau: [Somme, Ancre, Authie, Lys, Ternoise, Canche, Scarpe]
-  pos_cours_deau:
-    Canche: [2.15, 50.36]
-    Authie: [2.18, 50.25]
-    Somme: [2.10, 49.98]
-    Ancre: [2.655, 50.035]
-  zone_allemande: front_ouest_1916_11
-  fronts:
-  - {id: flandre_artois_1916, epaisseur: 1.4, etiquette: 'front de 1916', etiquette_pos: [2.735, 50.525], rotation: 90, ha: center}
-  - {id: artois_somme_1916_11, epaisseur: 1.4}
-  - {id: hindenburg_1917, epaisseur: 1.1, etiquette: 'ligne Hindenburg (mars 1917)', etiquette_pos: [2.84, 50.27], ha: left}
-  contexte:
-  - {id: ypres, etiquette: Ypres, ha: right, dx: -0.9}
-  - {id: Armentières, ha: right, va: bottom, dx: -1.53, dy: 0.6}
-  - {id: Arras, ha: right, dx: -0.77, va: top, dy: -0.2}
-  - {id: Bapaume}
-  - {id: Béthune, ha: left, dx: 0.9, va: center, dy: 0.0}
-  - {id: Saint-Omer, ha: right, dx: -0.9}
-  lieux:
-  - {id: '59366', rang: 1, ha: right, date: '25–28 juil.'}
-  - {id: '59295', rang: 3, ha: center, va: bottom, dx: 0, dy: 0.6}
-  - {id: '59535', rang: 1, etiquette: Saint-Jans-Cappel, ha: right, date: '28 juil. – 4 août'}
-  - {id: croix_du_bac, rang: 1, date: 5–25 août, ha: right, va: center, dx: -1.8, dy: 0.0}
-  - {id: '62767', rang: 2, etiquette: Saint-Pol, ha: right, va: top, dx: -0.77, dy: -0.2}
-  - {id: '62558', rang: 1, date: '25 août – 8 sept.'}
-  - {id: '80495', rang: 3}
-  - {id: '80659', rang: 2, ha: right, date: '11–23 sept.', va: top, dx: -1.1, dy: -0.3}
-  - {id: barlette, rang: 2, ha: right, date: '6–14 oct.'}
-  - {id: '80016', rang: 1, date: '19 oct. – 2 nov.'}
-  - {id: '80003', rang: 1, etiquette: Acheux, date: "nov. 1916 –\nfévr. 1917", ha: center, va: top, dx: 0, dy: -0.9}
-  - {id: '80431', rang: 1, ha: right, date: 'févr. – avr. 1917', va: top, dy: -0.8}
-  - {id: '80253', rang: 3, ha: left, dx: 0.9, va: center, dy: 0.0}
-  - {id: '80021', rang: 2, ha: center, va: top, dx: 0.0, dy: -0.6}
-  legende:
-  - {type: point, texte: "Principaux cantonnements d'Hippolyte Combes (repère du bourg) et dates de séjour"}
-  - {type: cercle, texte: 'Autres cantonnements, étapes et lieux cités'}
-  - {type: ligne, texte: "Front de Flandre et d'Artois en 1916, front de la Somme au 18 novembre 1916 (tracés schématiques)", epaisseur: 1.4}
-  - {type: zone, texte: "Zone tenue par l'armée allemande (fin 1916)"}
-  - {type: ligne, texte: "Ligne Hindenburg, sur laquelle l'armée allemande se replie en mars 1917", epaisseur: 1.1, couleur: '#4a4a4a', dashes: [4, 2]}
-
 - id: I
-  titre_imprime: false
-  surtitre: Chapitre I — 25 juillet – 12 août 1916
-  titre: De la Flandre intérieure à la Lys
-  emprise: [2.30, 50.62, 2.98, 50.81]
-  taille_mm: [141, 122]
-  legende_mm: 26
-  echelle_km: 5
-  exageration: 8
+  type: region
+  emprise: [2.33, 50.632, 2.965, 50.800]
+  taille_mm: [141, 98]
+  exageration: 11
   frontiere: true
-  nord_pos: [0.05, 0.90]
-  cours_deau: [Lys, Becque de Steenwerck, Méteren Becque, Bourre, Deûle]
-  noms_cours_deau: [Lys]
-  pos_cours_deau:
-    Lys: [2.62, 50.635]
-  zone_allemande: front_ouest_1916_11
+  bois: [flandre_villages]
+  villages: [flandre_villages]
+  routes: [flandre_routes]
+  cours_deau: [Lys, Méteren Becque, Bourre, Becque de Steenwerck]
+  noms_eau: {Lys: [2.575, 50.6345, 5]}
+  echelle_km: 5
+  echelle_pos: [0.045, 0.06]
+  situation: [0.012, 0.735, 24]
   fronts:
-  - {id: flandre_artois_1916, epaisseur: 1.5, etiquette: 'front (été 1916)', etiquette_pos: [2.952, 50.700], rotation: 75}
-  contexte:
-  - {id: Armentières, ha: center, va: top, dx: 0.0, dy: -0.2}
-  - {id: kemmel, etiquette: Kemmel, ha: center, va: bottom, dx: 0, dy: 0.6}
-  - {id: Nieppe, ha: center, va: top, dx: 0, dy: -0.6}
-  - {id: Estaires, ha: right, dx: -0.77, va: bottom, dy: 0.2}
+  - {id: flandre_artois_1916, zone: true, etiquette: "front de\nl'été 1916", pos: [2.937, 50.636], rotation: 0}
+  etapes:
+  - {n: 1, lieu: '59366', nom: Lynde, date: 25–28 juillet, ha: center, dy: -4.6}
+  - {n: 2, lieu: '59535', nom: Saint-Jans-Cappel, date: 28 juillet – 4 août, ha: right, dy: 1.4}
+  - {n: 3, lieu: croix_du_bac, nom: La Croix-du-Bac, date: à partir du 5 août, ha: right}
   lieux:
-  - {id: '59366', rang: 1, date: '25–28 juil.', ha: right}
-  - {id: '59568', rang: 3, etiquette: 'Sercus ?', va: top, dy: -0.8}
-  - {id: '59497', rang: 3, ha: right}
-  - {id: '59295', rang: 2, va: bottom, dy: 0.2, ha: right, dx: -0.77}
-  - {id: '59535', rang: 1, etiquette: Saint-Jans-Cappel, date: '28 juil. – 4 août', ha: right, va: bottom, dx: -1.6, dy: 0.6}
-  - {id: mont_noir, rang: 3, ha: left, va: bottom, dx: 1.2, dy: 0.6}
-  - {id: '59043', rang: 2, ha: left, va: bottom, dx: 0.77, dy: 0.2}
-  - {id: '59581', rang: 3, ha: right, dx: -1.2}
-  - {id: croix_du_bac, rang: 1, date: dès le 5 août, ha: right, va: bottom, dx: -1.53, dy: 1.0}
-  - {id: bac_saint_maur, rang: 3, va: top, dy: -0.7, ha: left, dx: 1.2}
-  - {id: '62736', rang: 3, ha: right, va: bottom, dy: 0.6, dx: -1.53}
-  itineraires:
-  - {lieux: ['59366', '59295', '59535'], courbure: 0.05}
-  - {lieux: ['59535', '59043', croix_du_bac], courbures: [0.08, -0.3]}
-  legende:
-  - {type: point, texte: 'Cantonnements successifs (le point désigne le bourg, non la ferme occupée)'}
-  - {type: fleche, texte: 'Changements de secteur : 28 juillet (Lynde → Saint-Jans-Cappel), 5 août (→ La Croix-du-Bac)'}
-  - {type: ligne, texte: "Front de l'été 1916 (tracé schématique)", epaisseur: 1.5}
-  - {type: zone, texte: "Zone tenue par l'armée allemande"}
+  - {lieu: '59497', nom: Renescure, ha: center, dy: 2.0}
+  - {lieu: '59295', nom: Hazebrouck, ha: center, dy: 2.2}
+  - {lieu: '59568', nom: Sercus, ha: left}
+  - {lieu: '59043', nom: Bailleul, ha: left}
+  - {lieu: '59581', nom: Steenwerck, ha: right}
+  - {lieu: '62736', nom: Sailly-sur-la-Lys, ha: right, dy: -0.6}
+  - {lieu: bac_saint_maur, nom: Bac-Saint-Maur, ha: left, dy: -1.6}
+  contexte:
+  - {lieu: Armentières, nom: Armentières, ha: center, dy: 1.9}
+  - {lieu: kemmel, nom: Kemmel, ha: center, dy: 1.9}
+  - {lieu: mont_noir, nom: Mont Noir, ha: left}
+  - {lieu: Estaires, nom: Estaires, ha: right}
+  textes:
+  - {pos: [2.80, 50.776], texte: Belgique, taille: 7.5}
+  parcours:
+  - {points: ['59366', '59295', '59535', '59043', croix_du_bac], courbures: [0.08, 0.08, 0.1, -0.22], retraits: [[2.3, 1.2], [1.2, 2.6], [2.3, 1.2], [1.2, 2.6]]}
 
 - id: II
-  titre_imprime: false
-  surtitre: Chapitre II — 13 août – 24 septembre 1916
-  titre: De la Lys à la Somme
-  emprise: [2.05, 50.00, 2.98, 50.76]
-  taille_mm: [141, 122]
-  legende_mm: 26
-  echelle_km: 10
-  exageration: 6
+  type: region
+  emprise: [2.10, 50.02, 2.96, 50.755]
+  taille_mm: [141, 128]
+  exageration: 7
+  bois: [somme_villages, flandre_villages]
+  villages: [somme_villages, flandre_villages]
+  routes: [nord_routes]
   cours_deau: [Lys, Ternoise, Canche, Authie, Ancre, Somme, Scarpe, Lawe, Clarence]
-  noms_cours_deau: [Lys, Ternoise, Canche, Authie]
-  pos_cours_deau:
-    Canche: [2.16, 50.35]
-    Ternoise: [2.20, 50.41]
-    Authie: [2.20, 50.24]
+  noms_eau: {Lys: [2.60, 50.632, 3], Ternoise: [2.215, 50.413, 38], Canche: [2.155, 50.347, -20], Authie: [2.20, 50.247, -22]}
+  echelle_km: 10
+  echelle_pos: [0.045, 0.045]
+  situation: [0.012, 0.795, 24]
   fronts:
-  - {id: flandre_artois_1916, epaisseur: 1.3}
-  - {id: somme_1916_07_01, epaisseur: 1.0, style: pointille}
+  - {id: front_ouest_1916_07, zone: true, etiquette: "front de l'été 1916", pos: [2.875, 50.43], rotation: 90}
+  etapes:
+  - {n: 1, lieu: croix_du_bac, nom: La Croix-du-Bac, date: jusqu'au 25 août, ha: right}
+  - {n: 2, lieu: '62767', nom: Saint-Pol, date: 25 août, ha: right}
+  - {n: 3, lieu: '62558', nom: Marquay, date: 25 août – 9 septembre, ha: left}
+  - {n: 4, lieu: '62590', nom: Monts-en-Ternois, date: 9 septembre, ha: right}
+  - {n: 5, lieu: oppy, nom: Oppy, date: 10 septembre, ha: left}
+  - {n: 6, lieu: '80659', nom: Raincheval, date: 11–23 septembre, ha: right}
+  - {n: 7, lieu: '80329', nom: Forceville, date: 23–25 septembre, ha: left}
+  lieux:
+  - {lieu: '59043', nom: Bailleul, ha: left, dy: 1.0}
+  - {lieu: '59295', nom: Hazebrouck, ha: center, dy: 2.0}
+  - {lieu: Armentières, nom: Armentières, ha: left}
+  - {lieu: Estaires, nom: Estaires, ha: right, dy: -0.8}
+  - {lieu: berguette_gare, nom: Berguette, ha: right}
+  - {lieu: '62516', nom: Lillers, ha: left}
+  - {lieu: '80495', nom: Lucheux, ha: left}
+  - {lieu: '80756', nom: Thièvres, ha: left, dy: 0.4}
   contexte:
-  - {id: Arras, ha: right, va: top, dx: -0.77, dy: -0.2}
-  - {id: Béthune}
-  - {id: Doullens, ha: right, dx: -0.77, va: top, dy: -0.2}
-  lieux:
-  - {id: croix_du_bac, rang: 2, ha: right, etiquette: 'La Croix-du-Bac †'}
-  - {id: '59043', rang: 3}
-  - {id: '59295', rang: 3, ha: left, va: top, dy: -0.2, dx: 0.77}
-  - {id: berguette_gare, rang: 3, etiquette: Berguette (gare), ha: right}
-  - {id: '62516', rang: 3}
-  - {id: '62767', rang: 2, etiquette: Saint-Pol, ha: right, date: 25 août, va: center, dx: -1.3, dy: 0.0}
-  - {id: '62558', rang: 1, date: '25 août – 8 sept.'}
-  - {id: '62514', rang: 3, va: top, dy: -1.0, ha: left, dx: 0.77}
-  - {id: '62590', rang: 3, ha: right, date: 9 sept., va: center, dx: -1.1, dy: -0.4}
-  - {id: oppy, rang: 3, etiquette: Oppy, date: 10 sept., ha: right, va: top, dy: -0.4}
-  - {id: '80495', rang: 3}
-  - {id: '80756', rang: 3, ha: right, va: top, dx: -1.1, dy: -0.2}
-  - {id: '80659', rang: 1, date: '11–23 sept.', ha: right}
-  - {id: '80329', rang: 3, va: top, dy: -0.2, dx: 0.0, ha: center}
-  - {id: '80003', rang: 2, etiquette: Acheux, va: bottom, dy: 0.7, dx: 1.2}
-  itineraires:
-  - {lieux: [croix_du_bac, '59043', '59295', berguette_gare, '62516', '62767', '62558'], courbure: 0.05}
-  - {lieux: ['62558', '62514', '62590', oppy, '80495', '80756', '80659'], courbures: [0.0, 0.12, 0.05, 0.05, 0.05, 0.05], pointes: [false, true, true, true, true, true], couleur: '#7a5a2a'}
-  legende:
-  - {type: fleche, texte: "25 août : du cantonnement au Ternois, par le train de Bailleul à Saint-Pol"}
-  - {type: fleche, couleur: '#7a5a2a', texte: '9–11 septembre : étapes à cheval de Marquay à Raincheval'}
-  - {type: ligne, texte: "Front de Flandre et d'Artois (été 1916) ; front de la Somme au 1er juillet 1916, en pointillé", epaisseur: 1.3}
-  notes:
-  - '† La Croix-du-Bac : cantonnement déduit de la continuité du récit ; liaisons schématiques.'
-
-- id: III
-  titre_imprime: false
-  surtitre: Chapitre III — 25 septembre – 6 octobre 1916
-  titre: La première permission à Toulouse
-  emprise: [1.33, 43.52, 1.56, 43.66]
-  taille_mm: [141, 122]
-  legende_mm: 21
-  echelle_km: 2
-  exageration: 5
-  couches_eau: [hydro_toulouse.geojson]
-  noms_cours_deau: [Garonne, Canal du Midi, Touch]
-  pos_cours_deau:
-    Garonne: [1.418, 43.545]
-    Canal du Midi: [1.472, 43.575]
-    Touch: [1.358, 43.575]
-  lieux:
-  - {id: '31555', rang: 1, etiquette: Toulouse (Capitole), ha: left, dx: 1.3, dy: 0.0, va: center}
-  - {id: '31069', rang: 2, ha: right, va: center, dx: -0.9, dy: 0.0}
-  - {id: purpan_amphitheatre, rang: 3, etiquette: 'Purpan (ruines ?)', ha: right}
-  - {id: lardenne, rang: 3, ha: center, va: top, dy: -0.2, dx: 0.0}
-  - {id: saint_etienne, rang: 3, etiquette: Saint-Étienne, ha: left, va: center, dy: 0.0, dx: 1.1}
-  - {id: terre_cabade, rang: 3, etiquette: Terre-Cabade, va: bottom, dy: 0.3, dx: 1.3}
-  - {id: cote_pavee, rang: 3, etiquette: Côte-Pavée, ha: left, va: top, dx: 1.1, dy: -0.1}
-  - {id: montaudran, rang: 3}
-  - {id: pouvourville, rang: 3}
-  - {id: pech_david_coteau, rang: 3, etiquette: Pech-David (coteau), ha: left, va: top, dx: 1.1, dy: -0.6}
-  legende:
-  - {type: point, texte: 'Toulouse (repère du Capitole)'}
-  - {type: cercle, texte: 'Lieux cités par le carnet (repères actuels)'}
-  notes:
-  - 'Voyage : Acheux-Varennes (25 sept.), Paris (26 sept.), Toulouse (27 sept.) ; retour par Paris (4–5 oct.).'
-  - 'Purpan : identification proposée des ruines ; Pech-David : repère de coteau, non point précis de la promenade.'
-  sources: "Fond : relief d'après Copernicus DEM GLO-30 (© DLR e.V. 2010–2014 et © Airbus Defence and Space GmbH 2014–2018, programme Copernicus), cours d'eau et canaux IGN BD TOPO (Licence Ouverte 2.0) ; repères de Purpan et de la Côte-Pavée © contributeurs OpenStreetMap (ODbL) ; projection Lambert-93."
+  - {lieu: Béthune, nom: Béthune, ha: left}
+  - {lieu: Arras, nom: Arras, ha: right}
+  - {lieu: Doullens, nom: Doullens, ha: right}
+  parcours:
+  - {points: [croix_du_bac, '59043', '59295', berguette_gare, '62516', '62767'], courbures: [0.1, 0.1, 0.05, 0.05, 0.03], trait: '--', retraits: [[2.3, 1.2], [1.2, 1.2], [1.2, 1.0], [1.0, 1.2], [1.2, 2.6]]}
+  - {points: ['62767', '62558'], courbures: [-0.35], retraits: [[1.9, 2.0]]}
+  - {points: ['62558', '62590', oppy, '80495', '80756', '80659'], courbures: [0.12, 0.05, 0.05, 0.08, 0.1], retraits: [[2.3, 2.6], [2.3, 2.6], [2.3, 1.2], [1.2, 1.2], [1.0, 2.6]]}
+  - {points: ['80659', '80329'], courbure: 0.2}
 
 - id: IV
-  titre_imprime: false
-  surtitre: Chapitre IV — 6 octobre – 30 novembre 1916
-  titre: L'automne sur l'Ancre
-  emprise: [1.96, 49.88, 2.96, 50.22]
-  taille_mm: [141, 122]
-  legende_mm: 29
-  echelle_km: 10
-  exageration: 7
-  zone_allemande: artois_somme_1916_11
+  type: region
+  emprise: [2.03, 49.875, 2.90, 50.245]
+  taille_mm: [141, 98]
+  exageration: 8
+  bois: [somme_villages]
+  villages: [somme_villages]
+  routes: [somme_routes]
   cours_deau: [Somme, Ancre, Hallue, Authie, Nièvre]
-  pos_cours_deau:
-    Somme: [2.15, 49.94]
-    Authie: [2.25, 50.19]
-    Hallue: [2.42, 49.97]
-    Ancre: [2.58, 49.955]
+  noms_eau: {Somme: [2.16, 49.930, -36], Authie: [2.27, 50.186, -14], Hallue: [2.4365, 49.965, 74], Ancre: [2.565, 49.958, 34]}
+  echelle_km: 10
+  echelle_pos: [0.045, 0.06]
+  situation: [0.012, 0.735, 24]
   fronts:
-  - {id: somme_1916_07_01, style: pointille, epaisseur: 1.0}
-  - {id: artois_somme_1916_11, epaisseur: 1.6, etiquette: 'front du 18 nov. 1916', etiquette_pos: [2.735, 50.15]}
-  contexte:
-  - {id: Thiepval, ha: left, va: bottom, dx: 0.77, dy: 0.2}
-  - {id: Beaumont-Hamel, ha: right, va: top, dx: -0.3, dy: -1.7}
-  - {id: Pozières}
-  - {id: Bapaume}
-  - {id: Corbie, ha: left, va: top, dx: 0.77, dy: -0.2}
+  - {id: artois_somme_1916_11, zone: true, etiquette: "front du\n18 novembre 1916", pos: [2.775, 50.155], rotation: 0}
+  - {id: somme_1916_07_01, style: pointille, etiquette: "front au début\nde juillet 1916", pos: [2.755, 49.900], rotation: 0}
+  etapes:
+  - {n: 1, lieu: barlette, nom: Barlette, date: 6–15 octobre, ha: center, dy: -4.9}
+  - {n: 2, lieu: '80071', nom: Beauval, date: 15 octobre, ha: center, dy: 4.9}
+  - {n: 3, lieu: '80820', nom: Warloy-Baillon, date: 16 octobre, ha: center, dy: -4.7}
+  - {n: 4, lieu: '80129', nom: Bouzincourt, date: 17–19 octobre, ha: right, dy: 1.6}
+  - {n: 5, lieu: '80016', nom: Albert, date: "19 octobre –\n2 novembre", ha: left, dy: -1.6}
+  - {n: 6, lieu: '80003', nom: Acheux, date: "dès le\n2 novembre", ha: center, dy: 6.4}
   lieux:
-  - {id: barlette, rang: 2, ha: right, date: '6–14 oct.'}
-  - {id: '80086', rang: 3}
-  - {id: '80071', rang: 2, date: 15 oct., ha: center, va: bottom, dx: 0.0, dy: 0.6}
-  - {id: '80070', rang: 3}
-  - {id: '80645', rang: 3, ha: right, va: center, dx: -0.9, dy: 0.0}
-  - {id: '80820', rang: 2, date: 16 oct., ha: center, va: top, dx: 0.0, dy: -0.6}
-  - {id: '80733', rang: 3, etiquette: Senlis, ha: right, va: bottom, dx: -0.7, dy: 0.3}
-  - {id: '80129', rang: 2, etiquette: 'Bouzincourt †', date: '17–18 oct.', ha: left, va: center, dx: 1.0, dy: 0.2}
-  - {id: '80425', rang: 2, etiquette: 'Hédauville †', ha: right, va: bottom, dx: -1.0, dy: 0.6}
-  - {id: '80016', rang: 1, etiquette: "Albert\n(briqueteries)", date: 19 oct. – 2 nov., ha: left, va: top, dx: 0.77, dy: -0.2}
-  - {id: '80003', rang: 1, etiquette: Acheux, date: dès le 2 nov., ha: center, va: bottom, dy: 0.6, dx: 0.0}
-  - {id: '80659', rang: 3, ha: left, va: top, dx: 0.77, dy: -0.2}
-  - {id: '80253', rang: 2}
-  - {id: '80021', rang: 2, ha: center, va: top, dx: 0.0, dy: -0.6}
-  - {id: '80207', rang: 3, ha: right, va: bottom, dx: -0.77, dy: 0.2}
-  - {id: martinsart, rang: 3, ha: center, va: bottom, dx: 0.0, dy: 0.6}
-  itineraires:
-  - {lieux: [barlette, '80071', '80820', '80129', '80016', '80003'], courbures: [0.08, 0.08, 0.22, 0.45, -0.25]}
-  legende:
-  - {type: point, texte: 'Séjours principaux : camp des briqueteries d’Albert, puis Acheux ; les points désignent le bourg'}
-  - {type: fleche, texte: 'Étapes successives attestées par le carnet (15 oct. – 2 nov. 1916) ; liaisons schématiques'}
-  - {type: ligne, texte: 'Front au 18 novembre 1916, fin de la bataille de la Somme (tracé schématique)', epaisseur: 1.6}
-  - {type: zone, texte: "Zone tenue par l'armée allemande au 18 novembre 1916"}
-  - {type: ligne, texte: 'Front au 1er juillet 1916 (tracé schématique)', epaisseur: 1.0, dashes: [1.2, 1.4]}
-  notes:
-  - '† Bouzincourt et Hédauville : repères des bourgs ; le camp entre eux n’est pas localisé précisément.'
+  - {lieu: '80253', nom: Doullens, ha: left}
+  - {lieu: '80086', nom: Bernaville, ha: right}
+  - {lieu: '80070', nom: Beauquesne, ha: right}
+  - {lieu: '80659', nom: Raincheval, ha: left, dy: 0.9}
+  - {lieu: '80202', nom: Coisy, ha: left}
+  - {lieu: '80431', nom: Hérissart, ha: right}
+  - {lieu: '80615', nom: La Boisselle, ha: left, dy: 0.3}
+  contexte:
+  - {lieu: '80021', nom: Amiens, ha: center, dy: -2.1, taille: 7.6}
+  - {lieu: Thiepval, nom: Thiepval, ha: left, dy: 0.6}
+  - {lieu: Beaumont-Hamel, nom: "Beaumont-\nHamel", ha: right, dx: 0.4, dy: 3.0}
+  - {lieu: Bapaume, nom: Bapaume, ha: center, dy: 1.8}
+  parcours:
+  - {points: [barlette, '80071', '80820', '80129', '80016'], courbures: [0.05, 0.1, 0.15, 0.25]}
+  - {points: ['80016', '80003'], courbure: 0.28}
 
 - id: V
-  titre_imprime: false
-  surtitre: Chapitre V — 1er décembre 1916 – 25 janvier 1917
-  titre: L'hiver à Acheux-en-Amiénois
-  emprise: [2.28, 49.99, 2.78, 50.21]
-  taille_mm: [141, 122]
-  legende_mm: 28
+  type: region
+  emprise: [2.20, 49.845, 2.82, 50.20]
+  taille_mm: [141, 112]
+  exageration: 9
+  bois: [somme_villages]
+  villages: [somme_villages]
+  routes: [somme_routes]
+  cours_deau: [Ancre, Hallue, Authie, Somme]
+  noms_eau: {Authie: [2.425, 50.141, -14], Hallue: [2.4365, 49.960, 74], Ancre: [2.575, 49.962, 32], Somme: [2.40, 49.893, 0]}
   echelle_km: 5
-  exageration: 8
-  zone_allemande: artois_somme_1916_11
-  cours_deau: [Ancre, Hallue, Authie]
+  echelle_pos: [0.71, 0.05]
+  situation: [0.012, 0.77, 24]
   fronts:
-  - {id: artois_somme_1916_11, epaisseur: 1.5, etiquette: "front au 18 nov. 1916", etiquette_pos: [2.657, 50.115]}
+  - {id: artois_somme_1916_11, zone: true, etiquette: "front de\nl'hiver 1916–1917", pos: [2.765, 50.125], rotation: 0}
+  etapes:
+  - {n: 1, lieu: '80003', nom: Acheux, date: le logement et le bureau, ha: left, dy: 0.5}
+  - {n: 2, lieu: '80659', nom: Raincheval, date: Purchase Board, ha: right, dy: -3.2}
+  - {n: 3, lieu: '80493', nom: Louvencourt, date: 24 déc. et 2 janv., ha: center, dy: 4.9}
+  - {n: 4, lieu: '80070', nom: Beauquesne, date: 26 déc. et 5 janv., ha: right}
+  - {n: 5, lieu: '80766', nom: Toutencourt, date: 13 décembre, ha: left}
+  - {n: 6, lieu: '80021', nom: Amiens, date: 3 janvier, ha: left}
+  - {n: 7, lieu: '80253', nom: Doullens, date: 15 janvier, ha: left}
+  lieux:
+  - {lieu: '80266', nom: Englebelmer, ha: left}
+  - {lieu: Bayencourt, nom: Bayencourt, ha: left}
+  - {lieu: '80043', nom: Authie, ha: center, dy: 2.0}
+  - {lieu: '80028', nom: Arquèves, ha: center, dx: 1.4, dy: 1.9}
+  - {lieu: belle_eglise, nom: Belle-Église, ha: center, dy: -1.9}
+  - {lieu: '80686', nom: Rubempré, ha: right, dy: -1.0}
+  - {lieu: '80733', nom: Senlis, ha: left}
+  - {lieu: '80425', nom: Hédauville, ha: left}
+  - {lieu: Buire-sur-l'Ancre, nom: Buire, ha: left}
+  - {lieu: Franvillers, nom: Franvillers, ha: left}
+  - {lieu: '80431', nom: Hérissart, ha: right, dy: 0.6}
+  - {lieu: Marcelcave, nom: Marcelcave, ha: right}
+  - {lieu: Corbie, nom: Corbie, ha: right, dy: 0.8}
   contexte:
-  - {id: Beaumont-Hamel, ha: right, va: bottom, dx: -0.9, dy: 0.3}
-  - {id: Thiepval}
-  - {id: Mailly-Maillet}
-  lieux:
-  - {id: '80003', rang: 1, etiquette: Acheux}
-  - {id: '80659', rang: 2, ha: right, dx: -1.3}
-  - {id: '80493', rang: 2}
-  - {id: '80070', rang: 3, ha: right}
-  - {id: '80766', rang: 2, ha: right}
-  - {id: '80645', rang: 3, ha: right}
-  - {id: '80686', rang: 3, ha: right}
-  - {id: '80043', rang: 3, ha: center, va: bottom, dx: 0.0, dy: 0.6}
-  - {id: '80705', rang: 3, etiquette: Saint-Léger}
-  - {id: '80028', rang: 3, ha: center, va: top, dx: 0.0, dy: -0.9}
-  - {id: belle_eglise, rang: 3, etiquette: Belle-Église, ha: left, va: bottom, dx: 0.4, dy: 0.5}
-  - {id: '80470', rang: 3, ha: center, va: top, dx: 0.0, dy: -0.6}
-  - {id: '80425', rang: 3}
-  - {id: '80266', rang: 3}
-  - {id: Bertrancourt, rang: 3}
-  - {id: '80733', rang: 3}
-  - {id: '80420', rang: 3}
-  - {id: '80431', rang: 3}
-  - {id: Bayencourt, rang: 3}
-  - {id: Coigneux, rang: 3, ha: center, va: bottom, dx: 0.0, dy: 0.6}
-  - {id: '80776', rang: 3}
-  legende:
-  - {type: point, texte: 'Acheux (repère du bourg)'}
-  - {type: cercle, texte: "Villages des tournées d'achats et des promenades, autres lieux cités (repères des bourgs)"}
-  - {type: repere, texte: 'Repères de contexte (en gris)'}
-  - {type: ligne, texte: "Front au 18 novembre 1916, situation de référence (tracé schématique)", epaisseur: 1.5}
-  - {type: zone, texte: "Zone tenue par l'armée allemande au 18 novembre 1916"}
-
-- id: VI
-  titre_imprime: false
-  surtitre: Chapitre VI — 26 janvier – 7 février 1917
-  titre: La seconde permission
-  relief: national
-  pays: true
-  emprise: [0.2, 42.9, 4.6, 50.25]
-  taille_mm: [141, 122]
-  legende_mm: 26
-  echelle_km: 100
-  couches_eau: [ne_fleuves_france.geojson]
-  cours_deau: [Seine, Loire, Garonne, Tarn, Allier, Dordogne, Lot, Somme, Aude, Orb, Aveyron, Marne, Oise, Yonne]
-  noms_cours_deau: [Seine, Loire, Garonne, Tarn, Allier]
-  pos_cours_deau:
-    Seine: [1.35, 49.30]
-    Loire: [0.95, 47.42]
-    Allier: [3.28, 46.60]
-    Garonne: [0.75, 44.15]
-    Tarn: [2.15, 43.92]
-  lieux:
-  - {id: '80003', rang: 2, etiquette: Acheux}
-  - {id: '80021', rang: 3, ha: right}
-  - {id: '75056', rang: 1, etiquette: Paris, ha: right, va: top, dx: -1.53, dy: -0.2}
-  - {id: '31555', rang: 1, ha: right}
-  - {id: '12145', rang: 1}
-  - {id: '11069', rang: 3, ha: right, va: top, dy: -0.2, dx: -1.53}
-  - {id: '34032', rang: 3, va: center, dy: 0.0, ha: left, dx: 0.9}
-  - {id: '34028', rang: 3, ha: right, va: center, dx: -0.9, dy: 0.0}
-  - {id: '15187', rang: 3, ha: right, va: center, dx: -0.9, dy: 0.0}
-  - {id: '43040', rang: 3, ha: right, va: center, dx: -1.3, dy: 0.0}
-  - {id: '63113', rang: 3, ha: left, va: center, dx: 1.3, dy: 0.0}
-  - {id: '03118', rang: 3, ha: right, va: center, dx: -0.9, dy: 0.0}
-  - {id: '45155', rang: 3, ha: right, va: top, dx: -0.77, dy: -0.2}
-  - {id: '45208', rang: 3, ha: left, va: top, dx: 1.1, dy: -0.2}
-  - {id: '91174', rang: 3, ha: left, va: bottom, dx: 1.1, dy: 0.2}
-  itineraires:
-  - {lieux: ['80003', '80021', '75056', '31555'], courbure: 0.06}
-  - {lieux: ['31555', '11069', '34032', '34028', '12145'], courbure: 0.05, couleur: '#7a5a2a'}
-  - {lieux: ['12145', '15187', '43040', '63113', '03118', '45155', '45208', '91174', '75056'], courbure: 0.04, couleur: '#4d6b3a'}
-  - {lieux: ['75056', '80021', '80003'], courbure: 0.06, couleur: '#4d6b3a'}
-  legende:
-  - {type: fleche, texte: "26–28 janvier : d'Acheux à Toulouse par Amiens et Paris"}
-  - {type: fleche, couleur: '#7a5a2a', texte: '3 février : de Toulouse à Millau par Carcassonne, Béziers et Bédarieux'}
-  - {type: fleche, couleur: '#4d6b3a', texte: '5–7 février : retour par Saint-Flour, Clermont-Ferrand, Gien et Paris jusqu’à Acheux'}
-  notes:
-  - 'Les flèches relient les étapes nommées ; elles ne restituent pas le tracé des voies ferrées.'
-  sources: "Fond : relief ombré Natural Earth (Gray Earth, domaine public), fleuves et frontières actuelles Natural Earth 1:10 m ; projection Lambert-93."
+  - {lieu: '80016', nom: Albert, ha: left}
+  - {lieu: Beaumont-Hamel, nom: Beaumont-Hamel, ha: right, dy: 1.5}
 
 - id: VII
-  titre_imprime: false
-  surtitre: Chapitre VII — 7 février – 30 avril 1917
-  titre: Hérissart et le printemps de 1917
-  emprise: [2.18, 49.93, 2.98, 50.24]
-  taille_mm: [141, 122]
-  legende_mm: 32
-  echelle_km: 10
-  exageration: 7
-  zone_allemande: artois_somme_1916_11
-  cours_deau: [Somme, Ancre, Hallue, Authie]
-  pos_cours_deau:
-    Somme: [2.75, 49.94]
-    Ancre: [2.655, 50.025]
-    Hallue: [2.44, 49.945]
+  type: region
+  emprise: [2.20, 49.90, 2.86, 50.18]
+  taille_mm: [141, 100]
+  exageration: 9
+  bois: [somme_villages]
+  villages: [somme_villages]
+  routes: [somme_routes]
+  cours_deau: [Ancre, Hallue, Authie, Somme]
+  noms_eau: {Authie: [2.30, 50.170, -18], Hallue: [2.4365, 49.945, 74], Ancre: [2.6755, 50.032, 80], Somme: [2.70, 49.916, 0]}
+  echelle_km: 5
+  echelle_pos: [0.045, 0.05]
+  situation: [0.012, 0.74, 24]
   fronts:
-  - {id: artois_somme_1916_11, epaisseur: 1.4, etiquette: "front au 18 nov. 1916", etiquette_pos: [2.69, 50.145]}
-  contexte:
-  - {id: Bapaume}
-  - {id: Doullens}
-  - {id: Amiens, ha: center, va: top, dx: 0.0, dy: -0.2}
+  - {id: artois_somme_1916_11, zone: true, etiquette: "front jusqu'au repli\nallemand de mars 1917", pos: [2.765, 50.145], rotation: 0}
+  etapes:
+  - {n: 1, lieu: '80003', nom: Acheux, date: 7 février, ha: left}
+  - {n: 2, lieu: '80431', nom: Hérissart, date: 7 février – 30 avril, ha: right, dy: 1.6}
+  - {n: 3, lieu: '80766', nom: Toutencourt, date: "la Mission, la solde", ha: left, dy: 1.6}
+  - {n: 4, lieu: '80016', nom: Albert, date: "10 février, l'ancienne compagnie", ha: left}
+  - {n: 5, lieu: '80672', nom: Ribemont, date: "20 avril, les Colart", ha: left, dy: -2.4}
   lieux:
-  - {id: '80431', rang: 1, ha: right}
-  - {id: '80766', rang: 2}
-  - {id: '80645', rang: 2, ha: right}
-  - {id: '80686', rang: 3, ha: right}
-  - {id: '80624', rang: 3, ha: right}
-  - {id: '80553', rang: 3, ha: right}
-  - {id: '80562', rang: 3, ha: right, va: center, dx: -0.9, dy: 0.0}
-  - {id: '80798', rang: 3, ha: right}
-  - {id: '80207', rang: 2, ha: center, va: bottom, dx: 0.0, dy: 0.2}
-  - {id: '80820', rang: 3}
-  - {id: '80659', rang: 3, ha: right, va: bottom, dx: -0.77, dy: 0.2}
-  - {id: '80003', rang: 2, etiquette: Acheux}
-  - {id: '80733', rang: 3}
-  - {id: '80016', rang: 2}
-  - {id: '80043', rang: 3, ha: right, va: top, dx: -0.77, dy: -0.2}
-  - {id: '80066', rang: 3, etiquette: "Beaucourt-\nsur-l'Hallue", ha: center, va: bottom, dx: -0.3, dy: 0.8}
-  - {id: '80056', rang: 3, va: center, dy: 0.0, ha: left, dx: 0.9}
-  - {id: '80351', rang: 3, ha: right}
-  - {id: '80672', rang: 3, ha: right, va: center, dx: -0.9, dy: 0.0}
-  itineraires:
-  - {lieux: ['80003', '80659', '80645', '80431'], courbure: 0.05}
-  legende:
-  - {type: point, texte: 'Hérissart, siège du Purchase Board'}
-  - {type: cercle, texte: 'Villages des tournées et autres lieux cités'}
-  - {type: fleche, texte: '7 février : installation à Hérissart'}
-  - {type: ligne, texte: "Front au 18 novembre 1916, avant le repli allemand de mars 1917 (tracé schématique)", epaisseur: 1.4}
-  - {type: zone, texte: "Zone tenue par l'armée allemande au 18 novembre 1916"}
+  - {lieu: '80659', nom: Raincheval, ha: right}
+  - {lieu: '80168', nom: Candas, ha: right}
+  - {lieu: '80645', nom: Puchevillers, ha: right}
+  - {lieu: '80686', nom: Rubempré, ha: right, dy: -0.8}
+  - {lieu: '80043', nom: Authie, ha: left}
+  - {lieu: '80207', nom: Contay, ha: left, dy: 0.5}
+  - {lieu: '80820', nom: Warloy-Baillon, ha: left}
+  - {lieu: '80733', nom: Senlis, ha: left}
+  - {lieu: '80066', nom: Beaucourt, ha: right, dy: 0.6}
+  - {lieu: '80351', nom: Fréchencourt, ha: right}
+  - {lieu: '80624', nom: Pierregot, ha: right}
+  - {lieu: '80562', nom: Montigny, ha: left, dy: -0.4}
+  - {lieu: '80429', nom: Hénencourt, ha: left}
+  - {lieu: Buire-sur-l'Ancre, nom: Buire, ha: left}
+  contexte:
+  - {lieu: Bapaume, nom: Bapaume, ha: right}
+  - {lieu: '80021', nom: Amiens, ha: left}
+  parcours:
+  - {points: ['80003', '80431'], courbure: 0.18}
+
+- id: III_voyage
+  type: france
+  emprise: [0.45, 42.75, 3.7, 50.7]
+  taille_mm: [47, 104]
+  couches_eau: [ne_fleuves_france.geojson]
+  cours_deau: [Seine, Loire, Garonne, Tarn, Allier, Dordogne, Somme, Lot]
+  noms_eau: {Loire: [1.15, 47.55, 20], Garonne: [0.80, 44.13, -38], Seine: [1.35, 49.18, -28]}
+  echelle_km: 100
+  echelle_pos: [0.10, 0.945]
+  nord: false
+  fronts:
+  - {id: artois_somme_1916_11}
+  etapes:
+  - {n: 1, lieu: '80003', nom: Acheux, date: 25 sept., ha: left}
+  - {n: 2, lieu: '75056', nom: Paris, date: 26 sept., ha: left, dy: 1.4}
+  - {n: 3, lieu: '31555', nom: Toulouse, date: 27 sept. – 4 oct., ha: left, dy: 0.6}
+  lieux:
+  - {lieu: '80021', nom: Amiens, ha: right}
+  parcours:
+  - {points: ['80003', '75056'], courbure: 0.0}
+  - {points: ['75056', '31555'], courbure: 0.10}
+  - {points: ['31555', '75056'], courbure: 0.10, couleur: '#8a6a2f', trait: '--'}
+  textes:
+  - {pos: [3.0, 50.55], texte: le front, taille: 6.6, couleur: '#a2321f', ha: left}
+  - {pos: [2.25, 46.2], texte: "au retour,\n4–5 oct.", taille: 7.0, couleur: '#7a5c25', ha: left}
+
+- id: III_toulouse
+  type: plan
+  plan: toulouse
+  emprise: [1.4365, 43.5855, 1.4765, 43.6135]
+  taille_mm: [91, 104]
+  echelle_km: 0.5
+  echelle_pos: [0.06, 0.045]
+  nord_pos: [0.95, 0.94]
+  noms_eau: {Garonne: [1.4385, 43.5925, 68], Canal du Midi: [1.4597, 43.5975, -75]}
+  etapes:
+  - {n: a, lieu: [1.44565, 43.59624], nom: Rue de Languedoc, date: son appartement, ha: left, dy: -2.2}
+  - {n: b, lieu: [1.4725, 43.5890], nom: Sainte-Marie, date: "Marguerite,\nchez les Crouzet", ha: right, dy: 0.6}
+  - {n: c, lieu: [1.45035, 43.59978], nom: Saint-Étienne, date: la messe, ha: left, dy: 1.6}
+  - {n: d, lieu: [1.4453, 43.59805], nom: Les Carmes, date: le bijoutier, ha: left, dy: -0.2}
+  - {n: e, lieu: [1.46318, 43.60797], nom: Terre-Cabade, date: les serments, ha: center, dy: -4.6}
+  - {n: f, lieu: [1.45323, 43.61189], nom: Gare Matabiau, ha: left, dy: 0.4}
+  - {n: g, lieu: [1.44206, 43.60851], nom: Saint-Sernin, date: janvier 1917, ha: left}
+  - {n: h, lieu: [1.44215, 43.60013], nom: Assézat, date: janvier 1917, ha: center, dy: 4.9}
+  textes:
+  - {pos: [1.4431, 43.6046], texte: Capitole, taille: 6.4}
+
+- id: VI_voyage
+  type: france
+  emprise: [0.45, 42.75, 3.7, 50.7]
+  taille_mm: [47, 104]
+  couches_eau: [ne_fleuves_france.geojson]
+  cours_deau: [Seine, Loire, Garonne, Tarn, Allier, Dordogne, Somme, Lot]
+  noms_eau: {Loire: [1.15, 47.55, 20], Garonne: [0.80, 44.13, -38], Seine: [1.35, 49.18, -28]}
+  echelle_km: 100
+  echelle_pos: [0.10, 0.945]
+  nord: false
+  fronts:
+  - {id: artois_somme_1916_11}
+  etapes:
+  - {n: 1, lieu: '80003', nom: Acheux, date: 26 janv., ha: left}
+  - {n: 2, lieu: '75056', nom: Paris, date: 27 janv., ha: right}
+  - {n: 3, lieu: '31555', nom: Toulouse, date: 28 janv., ha: center, dy: -4.9}
+  - {n: 4, lieu: '12145', nom: Millau, date: 3–5 févr., ha: right, dy: 0.8}
+  - {n: 5, lieu: '15187', nom: Saint-Flour, date: la nuit, ha: right}
+  lieux:
+  - {lieu: '45155', nom: Gien, ha: left}
+  - {lieu: '34032', nom: Béziers, ha: left}
+  parcours:
+  - {points: ['80003', '75056'], courbure: 0.0}
+  - {points: ['75056', '31555'], courbure: 0.12}
+  - {points: ['31555', '34032', '12145'], courbures: [0.12, 0.12], retraits: [[2.3, 1.0], [1.0, 2.6]]}
+  - {points: ['12145', '15187', '45155', '75056'], courbures: [0.05, 0.03, 0.05], couleur: '#8a6a2f', trait: '--', retraits: [[2.3, 2.6], [2.3, 1.0], [1.0, 2.6]]}
+  textes:
+  - {pos: [3.0, 50.55], texte: le front, taille: 6.6, couleur: '#a2321f', ha: left}
+  - {pos: [2.95, 46.3], texte: "au retour,\n5–6 févr.", taille: 7.0, couleur: '#7a5c25', ha: left}
+
+- id: VI_millau
+  type: plan
+  plan: millau
+  emprise: [3.0685, 44.0935, 3.0875, 44.1085]
+  taille_mm: [91, 104]
+  facteur_rues: 1.7
+  echelle_km: 0.2
+  echelle_pos: [0.06, 0.045]
+  nord_pos: [0.95, 0.94]
+  noms_eau: {Tarn: [3.0745, 44.0944, 14]}
+  etapes:
+  - {n: a, lieu: [3.07471, 44.10274], nom: Gare, date: 3 février, ha: right}
+  - {n: b, lieu: [3.07726, 44.1036], nom: Les Calmels, date: "10, rue Alfred-Guibert", ha: left, dy: 0.4}
+  - {n: c, lieu: [3.07863, 44.09697], nom: La maison Combes, date: rue Saint-Martin, ha: left}
+  - {n: d, lieu: [3.0781, 44.10631], nom: Cimetière, date: "5 février, « seuls »", ha: left}
+  - {n: e, lieu: [3.080168, 44.101158], nom: Sacré-Cœur, date: "le mariage, 25 oct. 1917", ha: left}
+
+- id: vie
+  type: france
+  emprise: [-4.9, 41.3, 9.8, 51.2]
+  taille_mm: [141, 146]
+  couches_eau: [ne_fleuves_france.geojson]
+  cours_deau: [Seine, Loire, Garonne, Tarn, Rhône, Somme, Allier, Dordogne, Lot]
+  noms_eau: {Loire: [0.55, 47.52, 12], Garonne: [-0.02, 44.46, -42], Seine: [3.45, 48.62, 6], Rhône: [4.72, 45.46, 86]}
+  echelle_km: 200
+  echelle_pos: [0.05, 0.045]
+  fronts:
+  - {id: artois_somme_1916_11, etiquette: "le front", pos: [3.55, 50.25], ha: left}
+  etapes:
+  - {n: 1, lieu: '12145', nom: Millau, date: "1876 ; mariage, 1917", ha: left, dy: 0.4}
+  - {n: 2, lieu: '31555', nom: Toulouse, date: "études ; 1937–1970", ha: right, dy: -0.6}
+  - {n: 3, lieu: [1.533, 45.159], nom: "Brive ?", date: vers 1900, ha: left}
+  - {n: 4, lieu: [0.8218, 48.3217], nom: Nogent-le-Rotrou, date: jusqu'en 1914, ha: right}
+  - {n: 5, lieu: [5.93, 43.124], nom: Toulon, date: mars–mai 1915, ha: left, dy: 0.6}
+  - {n: 6, lieu: '80003', nom: Acheux, date: "le carnet, 1916–1917", ha: right}
+  - {n: 7, lieu: [1.4117, 49.2460], nom: Les Andelys, date: 1918–1919, ha: right, dy: 0.6}
+  - {n: 8, lieu: [1.355, 44.0176], nom: Montauban, date: 1919–1937, ha: right, dy: 1.0}
+  - {n: 9, lieu: [3.2756, 44.8014], nom: Saint-Chély-d'Apcher, date: "les étés ; 1970", ha: left, dy: 0.6}
+  lieux:
+  - {lieu: '75056', nom: Paris, ha: left, taille: 7.6}
+  - {lieu: [0.7211, 45.1848], nom: "Périgueux\n(Françoise)", ha: center, dy: 3.1}
+  - {lieu: [-0.6638, 45.1286], nom: "Blaye ?", ha: right, dy: -0.6}
+  - {lieu: [9.1494, 42.3061], nom: "Corte ?", ha: center, dy: 2.1}
+  contexte:
+  - {lieu: [2.5732, 44.3506], nom: Rodez, ha: center, dy: 1.8}
+  textes:
+  - {pos: [-1.05, 50.62], texte: "vers Nottingham ?\nquatre ans, avant 1907", taille: 7.2, couleur: '#2f4b6e'}
+  - {pos: [7.0, 41.72], texte: "vers Carthage,\noù mourut Maria en 1903", taille: 7.2, couleur: '#2f4b6e'}
+  - {pos: [-2.9, 45.8], texte: "Océan\nAtlantique", taille: 7.5, couleur: '#6f8796'}
+  - {pos: [4.6, 42.55], texte: "Méditerranée", taille: 7.5, couleur: '#6f8796'}
+
+- id: carnet
+  type: region
+  frontiere: true
+  emprise: [2.02, 49.86, 3.02, 50.86]
+  taille_mm: [141, 178]
+  exageration: 7
+  bois: [somme_villages, flandre_villages]
+  villages: [somme_villages, flandre_villages]
+  routes: [nord_routes]
+  cours_deau: [Somme, Ancre, Hallue, Authie, Lys, Ternoise, Canche, Scarpe]
+  noms_eau: {Somme: [2.13, 49.952, -36], Authie: [2.16, 50.265, -22], Canche: [2.14, 50.35, -20], Lys: [2.62, 50.6365, 3], Ancre: [2.565, 49.958, 34]}
+  echelle_km: 10
+  echelle_pos: [0.045, 0.035]
+  situation: [0.012, 0.85, 24]
+  fronts:
+  - {id: artois_somme_1916_11, zone: true, etiquette: "front de 1916", pos: [2.90, 50.40], rotation: 90}
+  - {id: hindenburg_1917, style: tirets, couleur: '#5a5048', etiquette: "ligne Hindenburg,\nmars 1917", pos: [2.945, 50.255], rotation: 0}
+  etapes:
+  - {n: I, lieu: '59366', nom: Lynde, date: juillet, ha: right}
+  - {n: I, lieu: '59535', nom: Saint-Jans-Cappel, date: juillet – août, ha: right}
+  - {n: I, lieu: croix_du_bac, nom: La Croix-du-Bac, date: août, ha: right}
+  - {n: II, lieu: '62558', nom: Marquay, date: août – septembre, ha: left}
+  - {n: II, lieu: '80659', nom: Raincheval, date: septembre, ha: right, dy: 1.2}
+  - {n: IV, lieu: barlette, nom: Barlette, date: octobre, ha: left}
+  - {n: IV, lieu: '80016', nom: Albert, date: octobre, ha: left}
+  - {n: V, lieu: '80003', nom: Acheux, date: "nov. – janvier", ha: left, dy: 1.0}
+  - {n: VII, lieu: '80431', nom: Hérissart, date: février – avril, ha: right, dy: -0.6}
+  lieux:
+  - {lieu: '80021', nom: Amiens, ha: center, dy: -2.1, taille: 7.6}
+  - {lieu: '80253', nom: Doullens, ha: left}
+  - {lieu: '62767', nom: Saint-Pol, ha: right}
+  - {lieu: '59043', nom: Bailleul, ha: left, dy: 0.8}
+  - {lieu: '59295', nom: Hazebrouck, ha: center, dy: -2.0}
+  contexte:
+  - {lieu: ypres, nom: Ypres, ha: left}
+  - {lieu: Armentières, nom: Armentières, ha: left}
+  - {lieu: Béthune, nom: Béthune, ha: left}
+  - {lieu: Arras, nom: Arras, ha: right}
+  - {lieu: Bapaume, nom: Bapaume, ha: left}

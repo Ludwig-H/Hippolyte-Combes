@@ -160,3 +160,28 @@ collation_2026_12:
   avant: intermittentes. Après-midi neige et grêle
   apres: intermittentes. après-midi neige et grêle
   justification: 'Confirmé au zoom contrasté ×2 : l''initiale est un petit « a » minuscule arrondi strictement dans la hauteur d''œil, identique au « a » de « après-midi » l. 21 et nettement plus petit que le grand « A » majuscule en « 4 » d''« Après-midi » l. 4 et d''« Averses » l. 17.'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 3
+    avant: temperature se rechauffe, soleil ardent
+    apres: température se réchauffe, soleil ardent
+    preuve: 'passe finale du 23 décembre : Un crochet courbe est soudé à gauche de la tête du c, qui montre ainsi deux pointes.'
+  - ligne: 12
+    avant: \ind Après-midi, course à Pierregot
+    apres: \ind après-midi, course à Pierregot
+    preuve: 'passe finale du 23 décembre : L''a est un petit a à trait d''attaque courbe, de même forme que celui de « auto » ligne 21, sans la taille de l''A d''« Averses » ni la forme pointue de l''« Après » de la ligne 4.'
+  - ligne: 13
+    avant: Tout le jour, et le soir surtout, pluies très fortes
+    apres: Tout le jour, et le soir surtout, pluie très forte
+  - ligne: 18
+    avant: intermittentes. après-midi neige et grêle
+    apres: intermittentes. après-midi, neigé et grêlé
+    preuve: 'deux accents de même forme, décalés à droite : l''un sur le t de « et », l''autre après « grêlé »'
+  - ligne: 20
+    avant: \ind C'est de nouveau l'hiver \trait
+    apres: \ind C'est de nouveau l'hiver
+  - ligne: 22
+    avant: \ind Frechencourt & Rubempré
+    apres: \ind Fréchencourt & Rubempré
+    preuve: 'passe finale du 23 décembre : Un crochet épais descend du dessus de l''e et se soude à la tête du c ; il est distinct du jambage venu de la ligne du dessus.'

@@ -183,3 +183,51 @@ collation_2026_12:
   avant: \ind[2] Fin journée Ensoleillée et \addm{très belle}
   apres: \ind[2] Fin journée Ensoleillée et \addm{tres belle}
   justification: Sur les zooms brut et contrasté, l'espace au-dessus de « t-r-e-s » dans l'ajout marginal de gauche est totalement vierge (ni accent grave ni barre de t), à la différence des « très » nettement accentués des l. 9, 11 et 15 sur la même page.
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 2
+    avant: et arrivé j'à la blanchisserie Barbry –
+    apres: et arrivés j'à la blanchisserie Barbry –
+  - ligne: 3
+    avant: Puis dirigé sur Fleurbaix. Au centre du
+    apres: \ind Puis dirigés vers Fleurbaix. Au centre du
+  - ligne: 4
+    avant: village (tourné à dr. et remonté lentement rue
+    apres: village, tourné à dr. et remonté lentement rue
+  - ligne: 5
+    avant: dont presque tte les maisons ont reçu des
+    apres: dont presque ttes les maisons ont reçu des
+  - ligne: 7
+    avant: \ind Continué ensuite sur Armentières – \add{Arrivé par gare, l. est compt déserte}
+    apres: \ind Continué ensuite vers Armentières,
+  - ligne: 8
+    avant: Parcouru principaux quartiers –
+    apres: \add{Arrivés par gare, l. est compt déserte} Parcouru principaux quartiers.
+  - ligne: 9
+    avant: Ville importante, riche – très b maisons
+    apres: Ville importante, riche – très b. maisons
+  - ligne: 13
+    avant: d'appartement mises à nu –
+    apres: d'appartements mises à nu –
+  - ligne: 16
+    avant: Toiture abattue
+    apres: Statue abattue –
+  - ligne: 17
+    avant: La + des immeubles inoccupés
+    apres: \ind La + des immeubles inoccupés,
+  - ligne: 18
+    avant: abandonnés par leur habitants \add{Ecossais}
+    apres: abandonnés par leurs habitants
+  - ligne: 19
+    avant: null
+    apres: \ind[2] Ecossais
+  - ligne: 20
+    avant: Rentré par gd route – Arrêté à
+    apres: \ind Rentré par gd route – Arrêtés à
+  - ligne: 22
+    avant: \ind[2] Fin journée Ensoleillée et \addm{tres belle}
+    apres: \ind[2] Fin journée ensoleillée et
+  - ligne: 23
+    avant: null
+    apres: très belle

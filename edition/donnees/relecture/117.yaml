@@ -250,3 +250,56 @@ collation_2026_12:
   avant: + 22 fr —
   apres: + 22 fr. —
   justification: 'Confirmé sur zoom natif 2× et contrasté (0.65–1.00, 0.83–0.98) : à droite du « r » de « 22 fr » figure un point abréviatif appuyé à l''encre violette (petite goutte oblique), nettement séparé par du papier blanc de l''attaque gauche du tiret long « — » (légèrement plus bas), jumeau exact en forme, inclinaison et encre du point abréviatif de « = 88 fr. — » juste au-dessous à la l. 24.'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: 30 \sl{Sam.} \hfill \sl{Dec^{bre} /16}
+    apres: 30 \sl{Sam.} \hfill \sl{Déc^{re} /16}
+  - ligne: 3
+    avant: Temperature d'1 douceur exceptionnelle. Air tiède
+    apres: Température d'1 douceur exceptionnelle. Air tiède
+    preuve: 'passe finale du 23 décembre : Un crochet net dépasse à gauche du sommet du r, après le e : accent glissé et soudé.'
+  - ligne: 4
+    avant: Matinée course en auto (Sunbeam) à Franvillers,
+    apres: Matinée, course en auto (Sunbeam) à Franvillers,
+    preuve: 'passe finale du 23 décembre : Un trait courbe de virgule, isolé, est posé bas entre « Matinée » et « course ».'
+  - ligne: 5
+    avant: où revu trio de vieux, \inc{débonnaire} \inc{incultes},
+    apres: où revu trio de vieux, Léandre Méaulte,
+  - ligne: 6
+    avant: extrêm^{t} sympathiques, refugiés de Martinsart
+    apres: extrêm^{t} sympathiques, réfugiés de Martinsart
+    preuve: 'passe finale du 23 décembre : Un crochet est soudé à gauche de la tête du f, juste après le premier e, distinct de la haste épaisse.'
+  - ligne: 7
+    avant: \ind A Senlis, devant l'ordonnance, mot
+    apres: \ind A Senlis, devant l'ordnance, mot
+  - ligne: 8
+    avant: très regrettable du cap Williams. A l'arrivée à Acheux
+    apres: très regrettable, du cap Williams. A l'arrivée à Achx
+    preuve: 'passe finale du 23 décembre : Un trait oblique descendant sous la ligne suit la finale de « regrettable », détaché de « du ».'
+  - ligne: 16
+    avant: 'Aussitot après lunch, partis en auto : Belle'
+    apres: 'Aussitôt après lunch, partis en auto : Belle'
+    preuve: 'passe finale du 23 décembre : Une bosse d''encre distincte surmonte la barre du t à gauche de la haste, au-dessus du o : circonflexe soudé à la barre.'
+  - ligne: 18
+    avant: Legère brume estompe paysages lointains
+    apres: Légère brume estompe paysages lointains
+    preuve: 'passe finale du 23 décembre : Un crochet dépasse à gauche du sommet du g, après le premier e, en plus du trait net posé sur la fin du mot.'
+  - ligne: 19
+    avant: \ind[2] Mon jeune cap^{ne}, attitude gênee et
+    apres: \ind[2] Mon jeune cap^{ne}, attitude gênée et
+    preuve: 'passe finale du 23 décembre : Deux signes sont tracés : un accent épais au-dessus du premier n et un second, plus fin, soudé à la tête du e après le n.'
+  - ligne: 20
+    avant: presque humiliée, contrite – Parle à \inc{peine} paraît
+    apres: presque humiliée, contrite – Parle à peine
+  - ligne: 21
+    avant: et n'ose plus me regarder en face (\add{très} déprimé
+    apres: et n'ose plus me regarder en face (\add{paraît très} déprimé
+  - ligne: 22
+    avant: \ind Soir, Y.M.C.A hut, assisté \fr{1}{2} seance. —
+    apres: \ind Soir, Y.M.C.A hut, assisté \fr{1}{2} service. —
+  - ligne: 23
+    avant: '\crochet{2}— Depenses mess : 45^{f} + 10^{f} + 1^{f} + 22 fr. —'
+    apres: '\crochet{2}— Dépenses mess : 45^{f} + 10^{f} + 1^{f} + 22 fr. —'
+    preuve: 'passe finale du 23 décembre : Un crochet courbe bien visible est soudé à gauche du sommet du p, après le e.'

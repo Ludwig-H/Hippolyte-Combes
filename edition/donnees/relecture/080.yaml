@@ -160,3 +160,26 @@ collation_2026_12:
   avant: très forte canonnade \trait
   apres: très forte canonnade
   justification: 'Confirmé sur zoom HD [0.00 0.78 0.99 0.93] : après « canonnade », fin et court délié final plongeant d''à peine 1,5 à 2 largeurs de lettre (~5 % de page, arrêté vers x ≈ 0,61), sans levée de plume ni trait de remplissage.'
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: \sl{Jeudi 19} \hfill \sl{Oct^{bre}/16}
+    apres: \sl{Jeudi 19} \hfill \sl{Oct^{re}/16}
+  - ligne: 3
+    avant: Reveillé par orage \trait
+    apres: \ind Réveillé par \inc{Myer}
+  - ligne: 10
+    avant: Quitté camp vers 11^{H}. Monté s/ 1 wagon
+    apres: Quitté camp vers 11^{H}. Monté s/ 1 wagon.
+    preuve: 'passe finale du 23 décembre : Le délié final du n bute au bord de la page sur une pastille ronde et épaisse, alors que les autres finales de la page s''effilent : point soudé à la lettre.'
+  - ligne: 14
+    avant: sous pluie battante \trait
+    apres: sous pluie battante.
+    preuve: 'passe finale du 23 décembre : Le trait oblique est le délié final du e, court et sans levée de plume, non un trait tiré au bout de la ligne ; un point net et isolé suit à droite, comme après « eau » l. 9 (l''autre point, plus bas, '
+  - ligne: 15
+    avant: \ind Reussi par trouver petite chambre \inc{ds}
+    apres: \ind Réussi par trouver petite chambre, à
+  - ligne: 20
+    avant: '\ind — Cartes ples d''Albert : 20c'
+    apres: '\ind — Cartes ples d''Albert : 20 c'

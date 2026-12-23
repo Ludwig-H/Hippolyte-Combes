@@ -166,3 +166,31 @@ collation_2026_12:
   avant: affr^{t}
   apres: affrt
   justification: Aux zooms natif et contrasté (zoom HD), le « t » final de « affrt » est lié par le bas au « r » et repose intégralement sur la ligne de base au même niveau que « a », « r » et la base de « boueuses », avec le même module et la même hauteur de barre que les « t » ordinaires de « quitté » juste dessous (l. 15) — à l'opposé des vrais « ^{t} » suscrits flottant nettement au-dessus de la ligne (« fort^{t} » cl. 172 l. 13, « ext^{t} » cl. 174 l. 23). Erreur avérée de collation_2026_11.
+lecture_a_l_aveugle_2026_12:
+  methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
+  changements:
+  - ligne: 2
+    avant: \ind Tt jour, pluie \inc{pr} intermitt^{ce}. Rues & routes,
+    apres: \ind tt jour, pluie \add{par} intermitt^{ces}. Rues & routes,
+  - ligne: 3
+    avant: etat lamentable, transformées en cloaque.
+    apres: état lamentable, transformées en cloaques.
+  - ligne: 5
+    avant: \ind Monin, arrivé village av sa Coy pr cantonner
+    apres: \ind Monin, arrivé village avec sa Coy pr cantonner
+  - ligne: 7
+    avant: plus. heures, après-midi. L'ai trouvé vieilli, enlaidi, \inc{usé}.
+    apres: plus. heures, après-midi. L'ai trouvé vieilli, enlaidi, usé.
+  - ligne: 13
+    avant: après-midi, venus à Puchevillers. Routes detrempées,
+    apres: après-midi, venus à Puchevillers. Routes détrempées,
+    preuve: 'passe finale du 23 décembre : Un crochet courbe bien formé est accroché à gauche du sommet du t, distinct de toute barre : accent du premier e glissé à droite.'
+  - ligne: 16
+    avant: restés \add{presq} sans troupes. Village, redevenu très calme. —
+    apres: restés \add{presque} sans troupes. Village, redevenu très calme. —
+  - ligne: 19
+    avant: Froid assz vif. Pluie & neige, intermittentes \trait
+    apres: Froid assz vif. Pluie & neige, intermittentes
+  - ligne: 21
+    avant: Temps funebre. Ciel nuageux. Horizon, noyé ds
+    apres: Temps sombre. Ciel nuageux. Horizon, noyé ds
