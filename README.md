@@ -24,7 +24,7 @@ Le texte seul, dans [`transcriptions/`](transcriptions/) : [`livre_journal_lectu
 
 ## Refaire le livre
 
-Il faut XeLaTeX (TeX Live) avec les polices Libertinus, et Python 3 avec `pyyaml`, `pillow`, `numpy`, `matplotlib`, `shapely`, `pyproj`, `tifffile`, `imagecodecs`, `fonttools` et `pymupdf`.
+Il faut XeLaTeX (TeX Live) avec les polices Libertinus (et Libre Bodoni pour la couverture), et Python 3 avec `pyyaml`, `pillow`, `numpy`, `matplotlib`, `shapely`, `pyproj`, `tifffile`, `imagecodecs`, `fonttools` et `pymupdf`.
 
 ```bash
 edition/construire.sh

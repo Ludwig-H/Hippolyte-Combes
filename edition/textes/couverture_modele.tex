@@ -9,7 +9,7 @@
 \usepackage[french]{babel}
 \usepackage{microtype}
 \frenchspacing
-\newfontfamily\LJaffiche{LibertinusSerifDisplay-Regular.otf}[Ligatures={Common,TeX},LetterSpace=3]
+\newfontfamily\LJaffiche{LibreBodoni-Regular.otf}[Ligatures={Common,TeX},LetterSpace=11,WordSpace=1.5]
 \definecolor{noir}{HTML}{1E1B1C}
 \definecolor{rouge}{HTML}{B3202B}
 \definecolor{papier}{HTML}{F5EDD9}
@@ -21,26 +21,27 @@
 \special{pdf: put @thispage << /TrimBox [@ROGNE@] >>}%
 \begin{tikzpicture}[remember picture,overlay,x=1mm,y=1mm,shift={([shift={(3mm,3mm)}]current page.south west)},every node/.style={inner sep=0},color=noir]
   \fill[papier] (-3,-3) rectangle (343+\LJdos,243);
-  % --- quatrième : portrait et citation, le carnet, le livre
-  \node[anchor=north west] at (26,208.5) {\includegraphics[width=52mm]{illustrations/couverture_portrait.jpg}};
-  \node[anchor=south west,align=left,text width=60mm] at (86,147.4) {\fontsize{14}{20.5}\selectfont\itshape\raggedright
-    \leavevmode\llap{«~}Fin de journée mélancolique :\\arpenté longtemps, seul,\\les petites allées des jardins\\potagers devant \textup{my cottage}.~»\\[2.2mm]
-    \normalfont\fontsize{10.5}{12}\selectfont 27~juillet 1916};
-  \node[anchor=north,align=justify,text width=118mm] at (85,135) {\fontsize{11}{15.6}\selectfont\hyphenpenalty=2000\emergencystretch=6mm
-    On suit Hippolyte Combes dans son quotidien, du 25~juillet 1916 au 30~avril 1917. Quarante ans, professeur d'anglais, passé par les Irish Guards, il sert d'interprète au ravitaillement de l'armée britannique, de la Flandre à la Somme. Il cherche des lits pour les officiers et du fourrage pour les chevaux. Il patauge, il gèle, il compte ses sous, il entend le canon toute la nuit. Il rumine, s'emporte contre son lieutenant, «~cet idiot de Curtis~», puis se secoue : «~Me fous de tout.~» Une forêt, un concert, un ciel plein d'étoiles, et l'humeur revient. Il y a aussi Marguerite Calmels, sa fiancée. À Noël, une lettre d'elle le hante, il pense à rompre ; un mois plus tard, il traverse la France pour la rejoindre. Ils se marieront en octobre 1917.\par\vspace{3.2mm}
-    Ce livre donne le carnet en entier. Chacune de ses 184~pages est reproduite en regard de sa transcription, ligne à ligne, abréviations, ratures et comptes compris ; des notes et un commentaire expliquent les lieux, les gens et la guerre alentour. Chacun des sept chapitres s'ouvre sur une carte. Autour du carnet : l'histoire des Combes et des Calmels, leurs photographies, des lettres de guerre, le plan d'un livre de souvenirs resté en chantier, un glossaire et deux index, des personnes et des lieux.\par};
+  % --- quatrième : citation, portrait, le carnet, le livre ; même axe, même hauteur et même largeur que le cadre de la première
+  \node[anchor=north,align=center,text width=134mm] at (85,216.6) {\fontsize{13}{19.5}\selectfont\itshape
+    «~Fin de journée mélancolique : arpenté longtemps, seul,\\les petites allées des jardins potagers devant \textup{my cottage}.~»\\[2.2mm]
+    \normalfont\fontsize{10}{12}\selectfont 27~juillet 1916};
+  \node[anchor=north] at (85,187.6) {\includegraphics[width=50mm]{illustrations/couverture_portrait.jpg}};
+  \node[anchor=north,align=justify,text width=120.6mm] at (85,116.6) {\fontsize{11.3}{16.2}\selectfont\hyphenpenalty=2000\emergencystretch=6mm
+    On suit Hippolyte Combes dans son quotidien, du 25~juillet 1916 au 30~avril 1917. Quarante ans, professeur d'anglais, passé par les Irish Guards, il est interprète au ravitaillement de l'armée britannique, de la Flandre à la Somme. Il patauge, gèle, compte ses sous, peste contre «~cet idiot de Curtis~», son lieutenant. Mais il marche aussi, et s'enivre «~de grand air et d'espace~». Il visite des églises, des châteaux, la cathédrale d'Amiens, va au concert, s'attarde sous les étoiles. Et deux permissions lui rendent Marguerite Calmels, sa fiancée, à Toulouse et à Millau : promenades, confidences, serments. Ils se marieront en octobre 1917.\par\vspace{3.4mm}
+    Ce livre donne le carnet en entier : ses 184~pages, reproduites en regard de leur transcription, avec des notes, un commentaire, des cartes et des annexes. Les documents de la famille et les archives, françaises et britanniques, replacent l'homme parmi les siens et le carnet dans la guerre.\par};
   % --- dos (se lit de bas en haut) : nom au pied, titre au milieu, années en tête
-  \node[rotate=90,anchor=base west] at (171.7+\LJdos/2,22) {\fontsize{14}{14}\selectfont\addfontfeatures{LetterSpace=7}\scshape Hippolyte Combes};
+  \node[rotate=90,anchor=base west] at (171.7+\LJdos/2,24) {\LJaffiche\fontsize{11}{11}\selectfont HIPPOLYTE COMBES};
   \LJmain[90]{(170.9+\LJdos/2,128)}{rouge}{@TITREDOS@}
-  \node[rotate=90,anchor=base east] at (171.7+\LJdos/2,218) {\fontsize{12.5}{12.5}\selectfont 1916--1917};
-  % --- première : cadre, nom, titre et dates, sous-titre
+  \node[rotate=90,anchor=base east] at (171.7+\LJdos/2,223) {\LJaffiche\fontsize{11}{11}\selectfont 1916–1917};
+  % --- première : cadre, nom, titre et dates, sous-titre ; proportions relevées sur des couvertures de la collection
   \begin{scope}[shift={(170+\LJdos,0)}]
-    \draw[noir,line width=0.9pt] (10,10) rectangle (160,230);
-    \draw[rouge,line width=0.7pt] (12,12) rectangle (158,228) (13.1,13.1) rectangle (156.9,226.9);
-    \node at (85,194) {\LJaffiche\fontsize{19}{19}\selectfont HIPPOLYTE COMBES};
+    \draw[noir,line width=0.9pt] (18,24) rectangle (152,223);
+    \draw[rouge,line width=0.7pt] (23.2,29.2) rectangle (146.8,217.8) (24.7,30.7) rectangle (145.3,216.3);
+    \node at (85,203.5) {\LJaffiche\fontsize{16.5}{17}\selectfont HIPPOLYTE COMBES};
     \LJmain{(85,@YTITRE@)}{rouge}{@TITRE@}
     \LJmain{(85.3,@YDATES@)}{noir}{@DATES@}
-    \node[anchor=base] at (85,33) {\fontsize{12.5}{13}\selectfont\itshape Carnet d'un interprète auprès de l'armée britannique};
+    \node[anchor=base] at (85,46.5) {\LJaffiche\fontsize{8.6}{9}\selectfont CARNET D'UN INTERPRÈTE};
+    \node[anchor=base] at (85,41.5) {\LJaffiche\fontsize{8.6}{9}\selectfont AUPRÈS DE L'ARMÉE BRITANNIQUE};
   \end{scope}
 \end{tikzpicture}
 \end{document}
