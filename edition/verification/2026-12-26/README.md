@@ -15,7 +15,7 @@ Demande de Louis : relire intégralement le livre après la révision du 25 déc
 | Doubles pages du livre regardées une à une | 233 |
 | Pages modifiées relues une dernière fois en entier (texte, notes, commentaire) | 157, 13 détails repris |
 | Mots de lecture incertaine / illisibles / rayés | 66 / 1 / 5 |
-| Livre | 464 pages (29 cahiers de 16), 170 × 240 mm |
+| Livre | 480 pages (30 cahiers de 16), 170 × 240 mm |
 
 ## 2. La lecture du carnet
 
@@ -74,7 +74,11 @@ Il en reste cinq, toutes certaines : ff. 4 v°, 59 v°, 62 r°, 67 r° et 73 v°
 
 ## 5. Format, couverture, fichier d'impression
 
-- **Format 170 × 240 mm** (au lieu de 160 × 226) : c'est un format courant chez les imprimeurs, et la marge intérieure passe de 10,5 à 17 mm, ce qu'il faut pour un livre collé de 464 pages. Le bloc de texte et la pagination n'ont pas bougé.
+- **Format 170 × 240 mm** (au lieu de 160 × 226) : c'est un format courant chez les imprimeurs, et la marge intérieure passe de 10,5 à 17 mm, ce qu'il faut pour un livre collé de cette épaisseur. Le bloc de texte n'a pas bougé.
+- **Annexes agrandies** : 8 points, c'était trop petit une fois imprimé. Le texte des annexes passe de 9 à 10 points, les notes, le glossaire, la bibliographie et les index de 8 à 9,5, la concordance de 7,4 à 9,4 ; chaque annexe commence en haut d'une page. Le livre passe de 464 à 480 pages ; les pages du carnet et de l'introduction ne changent pas.
+- **Arbres et portraits ronds** : l'arbre des Combes va jusqu'à Pierre-Alain et Louis Hauseux, et perd sa légende. Les 21 portraits ronds sont recadrés sur la tête entière (`src/medaillons.py`).
+- **Apparat allégé** : 58 notes « mot noirci par l'encre, non rayé » supprimées, 25 autres raccourcies, de même qu'une phrase de l'introduction, un exemple de la planche d'écriture et une dizaine de notes des lettres. C'était utile pour relire, pas pour lire.
+- **À confirmer par la famille** : deux portraits de profil de l'album, donnés pour Marguerite Calmels (à la fourrure ; en ovale), sont rangés sous le nom de sa sœur Madeleine dans un autre dossier (`biographie_et_famille/biographie/Madeleine Calmels.pdf`). Les portraits ronds de Marguerite viennent donc de la photographie de son mariage, qui est sûre.
 - **Couverture** : `edition/couverture.pdf`, écrite par `src/couverture.py`. Fond crème, un filet noir et deux filets rouges, dans l'esprit de la collection « Blanche » de Gallimard, sans nom ni sigle d'éditeur ; les proportions sont relevées sur huit couvertures réelles (1917 à 2024) ; le titre est placé 1 cm plus bas que chez elles, parce qu'aucun sigle ne leste le bas de la page ; le nom et la légende sont en petites lettres capitales espacées (Libre Bodoni). Le titre (en rouge), les dates et les deux traits (en noir) sont de la main d'Hippolyte : ils viennent de la couverture du carnet, isolés de la photographie et convertis en tracés vectoriels (`src/autographes.py`, `illustrations/autographe_*.svg`). Rien n'est redessiné à la main ; le tracé, superposé à la photographie, suit l'encre. En quatrième : son portrait d'interprète et, à côté, centrée sur la hauteur de la photographie, une citation du 27 juillet 1916 (f. 2 r°), où « my cottage » garde l'anglais du carnet ; puis un paragraphe sur ses journées et un autre sur le livre. Les Irish Guards y sont donnés pour une affectation antérieure (mai 1915), d'après le sommaire de ses *Feuillets de Route* et la tradition familiale. Dos de 26 mm, réglable (`--dos MM`).
 - **Fichier d'impression** : `bash construire.sh --impression` écrit `edition/impression/livre_journal_impression.pdf`, le même livre avec des fac-similés à 321 points par pouce au moins (244 Mo). `src/verifier_impression.py` contrôle que le texte est identique page à page. Ce fichier n'est pas versionné.
 

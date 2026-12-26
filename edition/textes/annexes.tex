@@ -1,13 +1,17 @@
 % Annexes
 \LJpageimpaire\pagenumbering{Roman}% annexes : chiffres romains majuscules
+% Corps des annexes, de l'index et des notes : plus grands qu'ailleurs, pour rester lisibles une fois imprimés.
+\renewcommand{\small}{\fontsize{10pt}{12.6pt}\selectfont}%
+\renewcommand{\footnotesize}{\fontsize{9.5pt}{11.7pt}\selectfont}%
+\renewcommand{\scriptsize}{\fontsize{8.2pt}{9.6pt}\selectfont}%
 \renewcommand{\LJmois}{Annexes}\renewcommand{\LJfolio}{\rightmark}
 \chapter*{Annexes}\addcontentsline{toc}{chapter}{Annexes}
 \setcounter{section}{0}\setcounter{footnote}{0}
 \raggedbottom % lettres : figures et notes nombreuses ; pas de blancs étirés au milieu des pages
 \renewcommand{\LJcourant}{Lettres et pièces de guerre}\input{textes/annexe_lettres.tex}
 \flushbottom
-\renewcommand{\LJcourant}{État signalétique et des services}\input{textes/annexe_services.tex}
-\renewcommand{\LJcourant}{Abréviations du carnet}\input{textes/annexe_abreviations.tex}
-\renewcommand{\LJcourant}{Glossaire}\input{textes/annexe_glossaire.tex}
-\renewcommand{\LJcourant}{Sources et bibliographie}\input{textes/annexe_bibliographie.tex}
-\renewcommand{\LJcourant}{Sources des illustrations}\input{textes/annexe_illustrations.tex}
+\clearpage\renewcommand{\LJcourant}{État signalétique et des services}\input{textes/annexe_services.tex}
+\clearpage\renewcommand{\LJcourant}{Abréviations du carnet}\input{textes/annexe_abreviations.tex}
+\clearpage\renewcommand{\LJcourant}{Glossaire}\input{textes/annexe_glossaire.tex}
+\clearpage\renewcommand{\LJcourant}{Sources et bibliographie}\input{textes/annexe_bibliographie.tex}
+\clearpage\renewcommand{\LJcourant}{Sources des illustrations}\input{textes/annexe_illustrations.tex}
