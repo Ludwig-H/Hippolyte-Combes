@@ -20,7 +20,7 @@ transcription: |
   \blanc{2}
   \sl{9 Ma} —
   \ind[2] Hier & avant-hier, courses en auto
-  matin & soir, Arquèves, Raincheval, St. Léger \inc{&c}
+  matin & soir, Arquèves, Raincheval, St. Léger \inc{etc}
   \ind aujourdhui, pareillement. Matinée
   avec M. \inc{Guibet}, à Raincheval...
   \ind Après-midi, à Hédauville, route de
@@ -54,9 +54,9 @@ apparat:
   type: compte
   note: 70~centimes, unité omise
 - ligne: 14
-  lemme: \inc{&c}
+  lemme: \inc{etc}
   type: lecture
-  note: « etc. » ; signe incertain, serré au bord de la page
+  note: mot serré au bord de la page
 - ligne: 16
   lemme: \inc{Guibet}
   type: lecture

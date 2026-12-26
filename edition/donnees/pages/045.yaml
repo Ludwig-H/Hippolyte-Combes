@@ -16,7 +16,7 @@ transcription: |
   où elle était
   \sur{\inc{Retour}}{\inc{Repassé}} par Forceville à Acheux – où
   enfin retrouvé mission fr^{se} de notre divn
-  Au retour, fait route en c^{ie} de \inc{Brammar}
+  Au retour, fait route en c^{ie} de \inc{Drammar}
   Temps affreux. Cape traversée par la pluie
   Habits trempés. Souliers remplis d'eau
   En outre, dérangt d'entrailles, depuis
@@ -33,7 +33,7 @@ lecture: |
   = Lundi 18 septembre 1916
   Tout le jour, pluie très forte. Reçu hier soir message ; obligé de venir à la Mission française. Malgré averses incessantes, parti à cheval vers 1 heure et demie. Tout l'après-midi par monts et par vaux, sur routes boueuses.
   À Hédauville, appris que la 18e division, contremandée, n'a pas quitté Acheux. La 49e division restée où elle était. Repassé (?) par Forceville à Acheux, où enfin retrouvé Mission française de notre division.
-  Au retour, fait route en compagnie de Brammar (?). Temps affreux. Cape traversée par la pluie. Habits trempés. Souliers remplis d'eau.
+  Au retour, fait route en compagnie de Drammar (?). Temps affreux. Cape traversée par la pluie. Habits trempés. Souliers remplis d'eau.
   En outre, dérangement d'entrailles, depuis quelques jours, par suite du changement de régime : mess d'officiers. Rentré chambre, mal à l'aise. Selles fréquentes. Rendu enfin le repas de midi, qui me chargeait l'estomac. Couché de bonne heure.
   $ Pourboire à Connelly, mon groom : 2 F.
 apparat:
@@ -52,11 +52,11 @@ apparat:
 - ligne: 10
   lemme: \sur{\inc{Retour}}{\inc{Repassé}}
   type: surcharge
-  note: deux mots l'un sur l'autre, « Retour » et « Repassé » ; ordre incertain
+  note: écrit sur « Retour », ou l'inverse
 - ligne: 12
-  lemme: \inc{Brammar}
+  lemme: \inc{Drammar}
   type: lecture
-  note: 'nom incertain ; autres lectures : Brammas, Reaumar'
+  note: 'nom incertain ; autres lectures : Dearman, Brammar'
 - ligne: 15
   lemme: dérangt
   type: abreviation
@@ -70,6 +70,6 @@ apparat:
   type: abreviation
   note: bonne
 historique: |
-  La 18\textsuperscript{e}~division est celle d'Hippolyte. Le message vient sans doute du bureau de la Mission française (voir f.~5~r\textsuperscript{o}). Hippolyte cherche d'abord ce bureau à Hédauville, à près de 10~km de Raincheval : l'état-major de la division devait peut-être s'y installer, mais son départ est annulé. Il n'y viendra que le 25~septembre (Nichols 1922, p.~79). La 49\textsuperscript{e} est la division dont la 18\textsuperscript{e} reprendra les tranchées, le 21, au sud de Thiepval (\textit{ibid.}). Brammar n'est pas identifié. Hippolyte mange au mess des officiers depuis le 12 (voir f.~21~v\textsuperscript{o}).
+  La 18\textsuperscript{e}~division est celle d'Hippolyte. Le message vient sans doute du bureau de la Mission française (voir f.~5~r\textsuperscript{o}). Hippolyte cherche d'abord ce bureau à Hédauville, à près de 10~km de Raincheval : l'état-major de la division devait peut-être s'y installer, mais son départ est annulé. Il n'y viendra que le 25~septembre (Nichols 1922, p.~79). La 49\textsuperscript{e} est la division dont la 18\textsuperscript{e} reprendra les tranchées, le 21, au sud de Thiepval (\textit{ibid.}). Son compagnon de route n'est pas identifié. Hippolyte mange au mess des officiers depuis le 12 (voir f.~21~v\textsuperscript{o}).
 sources:
 - Nichols, G. H. F., The 18th Division in the Great War, Édimbourg et Londres, Blackwood, 1922, p. 79.

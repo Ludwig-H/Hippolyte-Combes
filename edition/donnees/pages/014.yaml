@@ -9,12 +9,12 @@ transcription: |
   \ind Chaleur accablante
   Toute matinée, avec cet idiot de C^{tis}, cherché
   nouvx billets et messroom pour mes offs
-  \addm{\inc{Suis}} Libre avant midi – mais alors harassé
+  \addm{\inc{Enfin}} Libre avant midi – mais alors harassé
   de fatigue –
   \ind Quand venu prendre mes rations, trouvé
-  Coy partie. \inc{Berning} m'a appris que tte la Coy
+  Coy partie. \inc{Downing} m'a appris que tte la Coy
   \ind shifté ce matin, à \sur{7}{\inc{9}}^{H} – Damn !
-  \addm{\inc{changé}} à l'autre extrêmité village –
+  \addm{champs} à l'autre extrêmité village –
   \ind Dû aussi changer de quartier. Me
   suis installé maison au dessus Postoffice
   route de Bac St Maur, assz g^{de} chambre
@@ -27,8 +27,8 @@ transcription: |
   \ind 1 litre bière : 30c
 lecture: |
   = Lundi 7 août 1916
-  Chaleur accablante. Toute la matinée, avec cet idiot de Curtis, cherché nouveaux billets et salle de mess pour mes officiers. Suis (?) libre avant midi, mais alors harassé de fatigue.
-  Quand venu prendre mes rations, trouvé la compagnie partie. Berning (?) m'a appris que toute la compagnie avait déménagé ce matin, à 9 heures (?). Bon sang ! Changé (?) à l'autre extrémité du village.
+  Chaleur accablante. Toute la matinée, avec cet idiot de Curtis, cherché nouveaux billets et salle de mess pour mes officiers. Enfin (?) libre avant midi, mais alors harassé de fatigue.
+  Quand venu prendre mes rations, trouvé la compagnie partie. Downing (?) m'a appris que toute la compagnie avait déménagé ce matin, à 9 heures (?). Bon sang ! Aux champs, à l'autre extrémité du village.
   Dû aussi changer de quartier. Me suis installé dans la maison au-dessus du bureau de poste, route de Bac-Saint-Maur : assez grande chambre au premier étage. Y ai couché dès ce soir.
   Terminé la journée avec Monin.
   $ Payé à ma propriétaire, pour la cuisine (2 jours) : 1,50 F. Œufs et lait : 75 c. Un litre de bière : 30 c.
@@ -42,13 +42,13 @@ apparat:
   type: emprunt
   note: salle du mess, la table des officiers
 - ligne: 5
-  lemme: \inc{Suis}
+  lemme: \inc{Enfin}
   type: lecture
-  note: 'ajouté en marge ; autre lecture : Enfin'
+  note: 'ajouté en marge ; autre lecture : Suis'
 - ligne: 8
-  lemme: \inc{Berning}
+  lemme: \inc{Downing}
   type: lecture
-  note: 'autre lecture : Boning'
+  note: 'autre lecture : Doning'
 - ligne: 9
   lemme: shifté
   type: emprunt
@@ -61,10 +61,6 @@ apparat:
   lemme: Damn !
   type: emprunt
   note: 'juron : « Bon sang ! »'
-- ligne: 10
-  lemme: \inc{changé}
-  type: lecture
-  note: 'ajouté en marge ; autre lecture : champs'
 - ligne: 12
   lemme: Postoffice
   type: emprunt
@@ -74,5 +70,5 @@ apparat:
   type: emprunt
   note: pour deux jours
 historique: |
-  Les \textit{billets} sont les logements chez l'habitant ; l'interprète les cherche avec un officier (voir f.~1~v\textsuperscript{o}). Hippolyte n'est admis au mess qu'en septembre (voir f.~21~v\textsuperscript{o}) : le \textit{cooking} payé à sa logeuse est sans doute la cuisson de ses rations. Berning (lecture incertaine) est peut-être celui pour qui il achète un chapelet à Toulouse, le 2~octobre (voir f.~30~r\textsuperscript{o}).
+  Les \textit{billets} sont les logements chez l'habitant ; l'interprète les cherche avec un officier (voir f.~1~v\textsuperscript{o}). Hippolyte n'est admis au mess qu'en septembre (voir f.~21~v\textsuperscript{o}) : le \textit{cooking} payé à sa logeuse est sans doute la cuisson de ses rations.
 sources: []

@@ -47,7 +47,7 @@ apparat:
   type: ajout
   note: « grande », ajouté après coup devant « Place »
 - ligne: 10
-  lemme: \inc{délicat}
+  lemme: \del{\inc{délicat}}
   type: lecture
   note: 'mot rayé de boucles ; lecture très incertaine ; autre lecture : « admirable »'
 - ligne: 11

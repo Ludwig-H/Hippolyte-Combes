@@ -54,7 +54,7 @@ apparat:
   type: emprunt
   note: voiture anglaise, de marque Sunbeam
 - ligne: 7
-  lemme: coteaux
+  lemme: \del{coteaux}
   type: rature
   note: mot rayé, remplacé par « pente »
 - ligne: 12
@@ -66,9 +66,9 @@ apparat:
   type: graphie
   note: pour « notamment »
 - ligne: 22
-  lemme: tourmente
+  lemme: 2 tourmente 1
   type: signe
-  note: 'les chiffres 2 et 1 inversent les mots : lire « tourmente de neige fine »'
+  note: 'les chiffres 2 et 1, ajoutés dans l''interligne, inversent les mots : lire « tourmente de neige fine »'
 - ligne: 24
   lemme: considt
   type: abreviation

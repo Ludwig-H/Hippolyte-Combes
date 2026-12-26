@@ -13,9 +13,9 @@ transcription: |
   \ind après-midi, venu à Doullens, avec cap. W^{m} —
   Nouvel interprète, arrivé, très sympathique
   \ind Vers 6^{H} s., allé à pied Toutencourt, Mission F^{se}.
-  mar^{l} logis \inc{Spanger} m'a conduit chz le cap
-  \inc{Renondeau}, l. a demandé divers renseign^{ts}.
-  mar^{l} logis \inc{Spanger} m'a promis de me
+  mar^{l} logis \inc{Spranger} m'a conduit chz le cap
+  Renondeau, l. a demandé divers renseign^{ts}.
+  mar^{l} logis \inc{Spranger} m'a promis de me
   faire donner bon poste —.
   \ind Fini journée au mess, en c^{ie} nouvel interpte
   \blanc{2}
@@ -38,7 +38,7 @@ lecture: |
   Tout le jour, soufflé bise glaciale. Ciel resté nuageux.
   Matinée, entièrement libre. Nouvel officier arrivé, australien, plutôt vulgaire.
   Après-midi, venu à Doullens, avec capitaine Williams. Nouvel interprète, arrivé, très sympathique.
-  Vers 6 heures du soir, allé à pied à Toutencourt, Mission française. Maréchal des logis Spanger (?) m'a conduit chez le capitaine Renondeau (?), lequel a demandé divers renseignements. Maréchal des logis Spanger m'a promis de me faire donner bon poste.
+  Vers 6 heures du soir, allé à pied à Toutencourt, Mission française. Maréchal des logis Spranger (?) m'a conduit chez le capitaine Renondeau, lequel a demandé divers renseignements. Maréchal des logis Spranger m'a promis de me faire donner bon poste.
   Fini journée au mess, en compagnie du nouvel interprète.
   $ À Doullens, papeterie : 3 F + 1,50 F. Cartes postales : 15 c. 2 boîtes de pastilles de chlorate : 1 F. Quête pour les blessés (hôpital auxiliaire) : 50 c.
   = Mercredi 7 mars 1917
@@ -60,19 +60,15 @@ apparat:
   type: abreviation
   note: maréchal des logis (sergent, dans les troupes à cheval)
 - ligne: 9
-  lemme: \inc{Spanger}
+  lemme: \inc{Spranger}
   type: lecture
-  note: 'autres lectures : Spauger, Spranger'
-- ligne: 10
-  lemme: \inc{Renondeau}
-  type: lecture
-  note: 'autre lecture : Renouleau'
+  note: 'autre lecture : Spanger'
 - ligne: 10
   lemme: l. a
   type: abreviation
   note: lequel a
 - ligne: 11
-  lemme: \inc{Spanger}
+  lemme: \inc{Spranger}
   type: lecture
   note: lecture incertaine, comme à la l.~9
 - ligne: 16

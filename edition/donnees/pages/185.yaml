@@ -21,7 +21,7 @@ transcription: |
   \ind Journée très belle. C'est enfin le printemps !
   matin, partis en auto. En arrivant à Contay,
   avarie, 2 ressorts cassés. Dû retourner à
-  Hérissart, d'abord à pied, puis \inc{1} lift sur 1
+  Hérissart, d'abord à pied, puis \inc{a} lift sur 1
   water-cart \trait
   \ind Liberté matin et soir.
   Après-midi, promenade en cie L^{t} Gilbert
@@ -44,9 +44,9 @@ apparat:
   type: abreviation
   note: commencement
 - ligne: 16
-  lemme: \inc{1} lift
+  lemme: \inc{a} lift
   type: lecture
-  note: 'deux petits traits devant « lift » : sans doute 1 repassé ; autre lecture : un'
+  note: 'article anglais ; autre lecture : 1'
 - ligne: 16
   lemme: lift
   type: emprunt

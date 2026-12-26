@@ -17,7 +17,7 @@ transcription: |
   \blanc{1}
   \sl{Sam. 10.}
   \ind[2] Sur pied dès 7^{H}.
-  Dû sortir aussitôt pr aller aux \inc{L^{ns}} des M.T.,
+  Dû sortir aussitôt pr aller aux \inc{Q^{rs}} des M.T.,
   at the end of the road.
   nuit & matinée, froid vif, très pénétrant
   Gelé toujrs très fort
@@ -31,7 +31,7 @@ lecture: |
   + Après-midi, dans l'auto du lieutenant Crompton, venu à Toutencourt. Bureau de la Mission française : appris que désormais serai administré par l'armée et payé les 3 et 18 de chaque mois. Retour sur un lorry.
   Écrit dans la salle de café de la maison où [j'ai ma] chambre. Vers 6 heures du soir, avec le capitaine Williams, dans les fermes pour acheter paille et foin.
   = Samedi 10 février 1917
-  Sur pied dès 7 heures. Dû sortir aussitôt pour aller aux lignes (?) du transport automobile, au bout de la route. Nuit et matinée, froid vif, très pénétrant. Gelé toujours très fort.
+  Sur pied dès 7 heures. Dû sortir aussitôt pour aller au cantonnement (?) du transport automobile, au bout de la route. Nuit et matinée, froid vif, très pénétrant. Gelé toujours très fort.
   Après le petit déjeuner, partis en auto à Martinsart. Dévalé routes en pente. Des deux côtés, champs couverts de neige durcie. Soleil se lève, de plus en plus chaud.
   Au château de Martinsart, reçus par M. et Mme Vasse, très aimables. Village rempli de troupes anglaises.
 apparat:
@@ -40,9 +40,9 @@ apparat:
   type: abreviation
   note: capitaine Williams
 - ligne: 12
-  lemme: \inc{L^{ns}}
+  lemme: \inc{Q^{rs}}
   type: lecture
-  note: 'lecture incertaine ; sans doute \textit{Lines}, « lignes » : le parc des véhicules'
+  note: 'sans doute \textit{Quarters}, le cantonnement ; autre lecture : L\textsuperscript{ns} (\textit{Lines})'
 - ligne: 12
   lemme: M.T.
   type: abreviation

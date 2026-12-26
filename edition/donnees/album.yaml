@@ -5,7 +5,7 @@ rangees:
 - id: millau
   plafond: 47
   images:
-  - {image: francois_combes, legende: "François Combes (1789--1855), menuisier-ébéniste : portrait mortuaire."}
+  - {image: francois_combes_cadre, legende: "François Combes (1789--1855), menuisier-ébéniste : portrait mortuaire."}
   - {image: pere_avocat, legende: "Son fils Hippolyte (1825--1899), avocat."}
   - {image: anais_alric, legende: "Anaïs Alric (1838--1907), sa femme, âgée."}
   - {image: parents_et_hippolyte, legende: "Les parents et leur fils Hippolyte."}
@@ -32,12 +32,12 @@ rangees:
   images:
   - {image: gabriel_calmels, legende: "Gabriel Calmels (1852--1921), médecin."}
   - {image: valentine_cartairade, legende: "Valentine Cartairade (1858--1943), sa femme."}
-  - {image: madeleine_calmels, legende: "Madeleine, l'aînée, M\\textsuperscript{me}~Vincens."}
+  - {image: madeleine_calmels, legende: "Madeleine, l'aînée des filles, M\\textsuperscript{me}~Vincens."}
   - {image: mimi_calmels, legende: "Anne-Marie, « Mimi » (1888--1975)."}
 - id: marguerite
   plafond: 48
   images:
-  - {image: marguerite_1917, legende: "Marguerite en 1917."}
+  - {image: marguerite_1917, legende: "Marguerite à vingt-cinq ans."}
   - {image: marguerite_profil, legende: "Marguerite Calmels."}
   - {image: cousins_calmels, legende: "Cousins et cousines, vers 1912. Marguerite est assise dans l'herbe, à droite ; Mimi, debout, à gauche."}
 - id: uniforme
@@ -59,7 +59,7 @@ rangees:
   images:
   - {image: hippolyte_valentine, legende: "Hippolyte et Valentine, vers 1919."}
   - {image: montauban_1922, legende: "Montauban, vers 1922 : François, Valentine, Joseph."}
-  - {image: montauban_1924, legende: "1924 : Valentine, François, Jean, Joseph."}
+  - {image: montauban_1924, legende: "1924 : François, Valentine, Jean, Joseph."}
   - {image: joseph_michel_1930, legende: "Joseph et Michel, 1930."}
 - id: fratrie
   plafond: 62
@@ -80,7 +80,7 @@ rangees:
 - id: guerre
   plafond: 50
   images:
-  - {image: toulon_artillerie_1915, legende: "Toulon, printemps 1915 : la batterie d'Hippolyte, le 10\\textsuperscript{e}~régiment d'artillerie à pied."}
+  - {image: toulon_artillerie_1915, legende: "Toulon, printemps 1915 : canonniers de la 39\\textsuperscript{e}~batterie du 10\\textsuperscript{e}~régiment d'artillerie à pied."}
   - {image: andelys_ecole_militaire, legende: "Les Andelys, 1918--1919 : la carte postale où Hippolyte a écrit « Ma chambre »."}
 - id: vacances
   plafond: 52

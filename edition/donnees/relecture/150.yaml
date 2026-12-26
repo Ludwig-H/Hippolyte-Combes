@@ -235,3 +235,10 @@ relecture_aveugle_2026_12_26:
     avant: \ind Après-midi, ds l'auto du Lieut^{t} Crougton,
     apres: \ind Après-midi, ds l'auto du Lieut^{t} Crompton,
     preuve: trois lecteurs séparés, toutes les occurrences du nom comparées
+lectures_incertaines_2026_12_26:
+  methode: passages incertains lus à l'aveugle par deux déchiffreurs, jugés sur l'image agrandie, puis revus un à un
+  changements:
+  - ligne: 12
+    avant: Dû sortir aussitôt pr aller aux \inc{L^{ns}} des M.T.,
+    apres: Dû sortir aussitôt pr aller aux \inc{Q^{rs}} des M.T.,
+    preuve: 'panse fermée et queue : Q ; deux lectures à l''aveugle concordantes'

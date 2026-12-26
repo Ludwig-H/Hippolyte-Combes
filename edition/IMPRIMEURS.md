@@ -21,7 +21,7 @@ Prix relevés le 26 décembre 2026 sur les calculateurs des imprimeurs, pour ce 
 ## Avant de commander
 
 1. Demander l'épaisseur du dos pour le papier choisi (environ 25 mm chez Sprint24, et non 27), puis refaire la couverture : `python3 src/couverture.py --dos MM`.
-2. Envoyer `edition/impression/livre_journal_impression.pdf` (haute définition, 244 Mo, absent de GitHub) et `edition/couverture.pdf`.
+2. Envoyer `edition/impression/livre_journal_impression.pdf` (haute définition, 245 Mo, absent de GitHub) et `edition/couverture.pdf`.
 3. Prendre pour le brouillon exactement les réglages du tirage. Y vérifier les couleurs des fac-similés, la marge au pli et le dos.
 
 ## Réserves

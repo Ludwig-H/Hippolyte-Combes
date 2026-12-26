@@ -48,10 +48,6 @@ apparat:
   lemme: my
   type: emprunt
   note: mon
-- ligne: 19
-  lemme: carnets
-  type: disposition
-  note: le petit signe qui suit ce mot est le f de « 4 f 20 », à la ligne suivante
 - ligne: 20
   lemme: C. P.
   type: abreviation

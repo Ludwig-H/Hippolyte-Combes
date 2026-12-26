@@ -21,7 +21,7 @@ transcription: |
   \filet
   \sl{14 Ma^{rdi}} — Tout hier, et principt matin, ainsi
   \ind qu'auj'dhui, très fort bombardt – du
-  Côté de Beaumont Vu passer de \inc{x} blessés
+  Côté de Beaumont Vu passer de x blessés
   transportés s/ fourgons, carts & cars —
   \ind Courses à Raincheval, Doullens et Frévent
   Partis 8^{H} \fr{1}{2} m., rentrés 5^{H} soir.
@@ -58,9 +58,9 @@ apparat:
   type: abreviation
   note: bombardement
 - ligne: 15
-  lemme: de \inc{x}
-  type: lecture
-  note: 'x : sans doute « un grand nombre de » ; autre lecture : deux'
+  lemme: x
+  type: signe
+  note: sans doute « un grand nombre de »
 - ligne: 16
   lemme: carts & cars
   type: emprunt

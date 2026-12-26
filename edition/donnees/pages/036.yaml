@@ -8,7 +8,7 @@ transcription: |
   \sl{3 D.} \hfill Sept^{bre} /16
   \ind Champs d'avoine non encore \trait
   fauchés, tout jaunes – et épis
-  \inc{bruissement} monotone, sous la caresse
+  bruissement monotone, sous la caresse
   de la brise –
   \blanc{14}
   \droite 3 \inc{boug.} & 1 pain – 60^{c}
@@ -22,10 +22,6 @@ lecture: |
   $ 3 bougies (?) et 1 pain : 60 c.
   $ À Saint-Pol, cartes postales : 30 c + 25 c. Carte du département de la Somme : 70 c. Géographie du Pas-de-Calais : 35 c. 1 boîte de savon pour selle : 1,50 F. Divers : 30 c. 1 éponge : 60 c. Un quart de livre de chocolat Poulain : 1 F (?).
 apparat:
-- ligne: 4
-  lemme: \inc{bruissement}
-  type: lecture
-  note: 'autre lecture : bruissaient'
 - ligne: 6
   lemme: \inc{boug.}
   type: lecture

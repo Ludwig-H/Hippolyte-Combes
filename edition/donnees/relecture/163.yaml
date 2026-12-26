@@ -288,3 +288,18 @@ relecture_aveugle_2026_12_26:
     avant: \inc{Renondeau}, l. a demandé divers renseig^{ts}.
     apres: \inc{Renondeau}, l. a demandé divers renseign^{ts}.
     preuve: lecture à l'aveugle et deux juges
+lectures_incertaines_2026_12_26:
+  methode: passages incertains lus à l'aveugle par deux déchiffreurs, jugés sur l'image agrandie, puis revus un à un
+  changements:
+  - ligne: 9
+    avant: mar^{l} logis \inc{Spanger} m'a conduit chz le cap
+    apres: mar^{l} logis \inc{Spranger} m'a conduit chz le cap
+    preuve: petit jambage distinct entre p et a ; deux lectures à l'aveugle concordantes
+  - ligne: 11
+    avant: mar^{l} logis \inc{Spanger} m'a promis de me
+    apres: mar^{l} logis \inc{Spranger} m'a promis de me
+    preuve: petit jambage distinct entre p et a ; deux lectures à l'aveugle concordantes
+  - ligne: 10
+    avant: \inc{Renondeau}, l. a demandé divers renseign^{ts}.
+    apres: Renondeau, l. a demandé divers renseign^{ts}.
+    preuve: deux lectures à l'aveugle concordantes

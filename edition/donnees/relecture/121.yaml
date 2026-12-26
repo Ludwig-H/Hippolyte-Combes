@@ -266,3 +266,10 @@ relecture_aveugle_2026_12_26:
     avant: avec M. \inc{Guihet}, à Raincheval...
     apres: avec M. \inc{Guibet}, à Raincheval...
     preuve: trois lecteurs séparés, toutes les occurrences du nom comparées
+lectures_incertaines_2026_12_26:
+  methode: passages incertains lus à l'aveugle par deux déchiffreurs, jugés sur l'image agrandie, puis revus un à un
+  changements:
+  - ligne: 14
+    avant: matin & soir, Arquèves, Raincheval, St. Léger \inc{&c}
+    apres: matin & soir, Arquèves, Raincheval, St. Léger \inc{etc}
+    preuve: e, long t oblique, petite boucle, comme à la l. 10

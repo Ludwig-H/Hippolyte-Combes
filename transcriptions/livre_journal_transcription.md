@@ -23,7 +23,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
   4      Toujours même ciel gris et bas : ciel de
   5  Flandre Beaux arbres élancés aux branches
   6  retombantes entourent pâturages ou champs
-  7  d'avoine et de blé – Épis très hauts &amp; ondoyants [?]
+  7  d'avoine et de blé – Épis très hauts &amp; nuages [?]
   8  Mélancolie éparse à travers atmosphère
   9  Matin, venu à pied, avec fantasque
  10  lieut<sup>t</sup> Curtis au village de Sercus, où notre
@@ -375,12 +375,12 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
   2      Chaleur accablante
   3  Toute matinée, avec cet idiot de C<sup>tis</sup>, cherché
   4  nouvx billets et messroom pour mes offs
-  5  \Suis [?]/ (en marge) Libre avant midi – mais alors harassé
+  5  \Enfin [?]/ (en marge) Libre avant midi – mais alors harassé
   6  de fatigue –
   7      Quand venu prendre mes rations, trouvé
-  8  Coy partie. Berning [?] m'a appris que tte la Coy
+  8  Coy partie. Downing [?] m'a appris que tte la Coy
   9      shifté ce matin, à 9 [?] [sur 7]<sup>H</sup> – Damn !
- 10  \changé [?]/ (en marge) à l'autre extrêmité village –
+ 10  \champs/ (en marge) à l'autre extrêmité village –
  11      Dû aussi changer de quartier. Me
  12  suis installé maison au dessus Postoffice
  13  route de Bac St Maur, assz g<sup>de</sup> chambre
@@ -959,7 +959,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
   1  <ins>3 D.</ins>      Sept<sup>bre</sup> /16
   2      Champs d'avoine non encore  ——
   3  fauchés, tout jaunes – et épis
-  4  bruissement [?] monotone, sous la caresse
+  4  bruissement monotone, sous la caresse
   5  de la brise –
 
   6  3 boug. [?] &amp; 1 pain – 60<sup>c</sup>
@@ -1067,7 +1067,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
   3  3 brigades division défilé avant ns
   4  Très lente chevauchée , arrêts fréquents
   5  et prolongés.
-  6  Passé par Ligny - St-Locher [?]
+  6  Passé par Ligny - St-Locher
   7  puis atteint plateau où trench mortar
   8  school , et d'où vue panoramique
   9  contrée environnante
@@ -1253,7 +1253,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
   9  où elle était
  10  Repassé [?] [sur Retour [?]] par Forceville à Acheux – où
  11  enfin retrouvé mission fr<sup>se</sup> de notre divn
- 12  Au retour, fait route en c<sup>ie</sup> de Brammar [?]
+ 12  Au retour, fait route en c<sup>ie</sup> de Drammar [?]
  13  Temps affreux. Cape traversée par la pluie
  14  Habits trempés. Souliers remplis d'eau
  15  En outre, dérangt d'entrailles, depuis
@@ -1741,7 +1741,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
 
 ## f. 32 r° — Mercredi 4 octobre 1916 (soir et nuit)
 
-*Toulouse (Haute-Garonne) ; Paris*
+*Toulouse (Haute-Garonne)*
 
 <pre>
   1  M<sup>te</sup> &amp; moi, très      <ins>Mer. 4</ins>      <ins>Oct<sup>bre</sup> 16</ins>
@@ -1999,7 +1999,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
  13  chassées par le vent  ——
  14          Après-midi, course à
  15  cheval avec Cap. Pavit au village de
- 16  Prouville, distant de    kils . .
+ 16  Prouville, distant de  kils . .
  17      Soir, au diner, appris que ns
  18  shifterons dimanche. Regret de partir !
 </pre>
@@ -2612,7 +2612,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
      ————————————
  13  <ins>14 Ma<sup>rdi</sup></ins> — Tout hier, et principt matin, ainsi
  14      qu'auj'dhui, très fort bombardt – du
- 15  Côté de Beaumont Vu passer de x [?] blessés
+ 15  Côté de Beaumont Vu passer de x blessés
  16  transportés s/ fourgons, carts &amp; cars —
  17      Courses à Raincheval, Doullens et Frévent
  18  Partis 8<sup>H</sup> 1/2 m., rentrés 5<sup>H</sup> soir.
@@ -2668,7 +2668,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
   5  soufflé et soulevé routes nuages de poussière
   6      Toute matinée, roulé en auto. Authie,
   7  coquet bourg au fond d'1 vallon –
-  8  Orville et Amplier. – Sites assez cf [?].
+  8  Orville et Amplier. – Sites assez q [?].
   9  Après-midi, liberté complète
  10  A 6<sup>H</sup> 45, venu hut de Y.M.C.A. et entendu
  11  conférence s/ Russie – – .
@@ -2791,7 +2791,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
 
 ## f. 52 r° — Mardi 28 – jeudi 30 novembre 1916
 
-*Acheux-en-Amiénois, Martinsart (Mesnil-Martinsart), Raincheval et Hérissart (Somme)*
+*Acheux-en-Amiénois, Martinsart, Raincheval, Puchevillers, Rubempré, Septenville, Pierregot et Hérissart (Somme)*
 
 <pre>
   1  28 <ins>Ma.</ins>      <ins>Nov<sup>b</sup> 1916</ins>
@@ -2848,7 +2848,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
  18      Nuit, gelé très fort<sup>t</sup>. Temps sec &amp; froid
  19  Pas de bise.
  20      Tout le jour, resté à Acheux  ——
- 21  Vers 1<sup>h</sup> après midi, Cap. Williams, arrive, \tout/ essoufflé \rouge [?]/
+ 21  Vers 1<sup>h</sup> après midi, Cap. Williams, arrive, \bureau [?]/ \tout/ essoufflé
  22  Il vient remplacer L<sup>t</sup> Curtis. Etonnement profond
  23  Curtis, à Martinsart. A son retour, tout
  24      appris : absol<sup>t</sup> découragé — Que faire ?
@@ -2858,7 +2858,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
 
 ## f. 53 r° — Dimanche 3 – lundi 4 décembre 1916
 
-*Acheux-en-Amiénois, Corbie, Marcelcave et Belle-Église (Arquèves, Somme)*
+*Acheux-en-Amiénois, Septenville (Rubempré), Hérissart, Marcelcave, Corbie, Villers-Bretonneux, Warfusée-Abancourt, Belle-Église (Arquèves) et Louvencourt (Somme)*
 
 <pre>
   1  3 <ins>Dim.</ins>      — <ins>Décbre 1916</ins>
@@ -2892,7 +2892,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
 
 ## f. 53 v° — Mardi 5 – mercredi 6 décembre 1916
 
-*Acheux-en-Amiénois, Authie, Bayencourt, Coigneux et Louvencourt (Somme)*
+*Acheux-en-Amiénois, Authie, Bayencourt, Coigneux, Louvencourt et Raincheval (Somme)*
 
 <pre>
   1  5 <ins>Mardi.</ins>      Déc<sup>bre</sup> <ins>1916</ins>
@@ -2920,7 +2920,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
 
 ## f. 54 r° — Jeudi 7 – vendredi 8 décembre 1916
 
-*Acheux-en-Amiénois, Belle-Église (Arquèves), Englebelmer et Saint-Léger-lès-Authie (Somme)*
+*Acheux-en-Amiénois, Belle-Église (Arquèves), Hédauville, Englebelmer et Saint-Léger-lès-Authie (Somme)*
 
 <pre>
   1  7 <ins>Jeudi</ins>.      — <ins>Déc<sup>bre</sup> 1916</ins> —
@@ -3054,7 +3054,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
   1  19 <ins>Mar.</ins>      = <ins>Déc<sup>bre</sup> 1916</ins> –
   2          Matinée, course à Belle. Eglise,
   3  et Raincheval, où dû attendre lgs devant
-  4  Army P. Board. Village abst [?] désert \très cahoté ds l'auto./
+  4  Army P. Board. Village abst désert \très cahoté ds l'auto./
   5      Après-midi, resté à Acheux, office
   6  &amp; mon billet. Neige tombée à gros flocons
   7      Come d'habitude, passé soirée au
@@ -3309,7 +3309,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
   9  rue, très animé –
  10      Soir, concert des XIII corps Archie, à la
  11  Y.M.C.A. Hut. 2<sup>e</sup> partie programme, n<sup>os</sup> excellents
- 12  chants – duos très f. [?]
+ 12  chants – duos très q [?].
  13  — Hair cut : 15c
  14  — Concert Y.M.C.A : 30c
      ————————————
@@ -3346,7 +3346,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
 
  12  <ins>9 Ma</ins> —
  13          Hier &amp; avant-hier, courses en auto
- 14  matin &amp; soir, Arquèves, Raincheval, St. Léger &amp;c [?]
+ 14  matin &amp; soir, Arquèves, Raincheval, St. Léger etc [?]
  15      aujourdhui, pareillement. Matinée
  16  avec M. Guibet [?], à Raincheval...
  17      Après-midi, à Hédauville, route de
@@ -3395,7 +3395,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
 
 ## f. 61 v° — Samedi 13 – lundi 15 janvier 1917
 
-*Acheux-en-Amiénois, Beaucourt-sur-l'Hallue, Montigny-sur-l'Hallue, Louvencourt, Saint-Léger-lès-Authie et Doullens (Somme)*
+*Acheux-en-Amiénois, Beaucourt-sur-l'Hallue, Montigny-sur-l'Hallue, Louvencourt, Saint-Léger-lès-Authie, Raincheval, Beauquesne et Doullens (Somme)*
 
 <pre>
   1  <ins>13 Sam.</ins>      <ins>Janv. '17</ins>
@@ -4043,7 +4043,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
 
 ## f. 73 r° — Mercredi 7 février 1917
 
-*Amiens, Doullens, Louvencourt et Acheux-en-Amiénois (Somme)*
+*Amiens, Louvencourt et Acheux-en-Amiénois (Somme)*
 
 <pre>
   1  <ins>Merc. 7</ins> –      <ins>Février 1917</ins>
@@ -4077,7 +4077,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
 <pre>
   1  merc. <ins>7 (suite)</ins>      <ins>Février 1917</ins>
   2      En me rendant à notre office,
-  3  Mme Delitte [?], qui me suivait, m'a appelé et
+  3  Mme Achille [?], qui me suivait, m'a appelé et
   4  m'a appris que Cap. William, quitté Acheux
   5  pour <del>Toute [?]</del> Hérissart. Venu aussitôt Mission
   6  française, ai trouvé un mot du cap W<sup>m</sup>.
@@ -4171,7 +4171,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
 
  10  <ins>Sam. 10.</ins>
  11          Sur pied dès 7<sup>H</sup>.
- 12  Dû sortir aussitôt pr aller aux L<sup>ns</sup> [?] des M.T.,
+ 12  Dû sortir aussitôt pr aller aux Q<sup>rs</sup> [?] des M.T.,
  13  at the end of the road.
  14  nuit &amp; matinée, froid vif, très pénétrant
  15  Gelé toujrs très fort
@@ -4556,7 +4556,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
  22      matin, course à Montigny &amp; à Fréchencourt
  23  après-midi, à Rubempré &amp; Puchevillers. au
  24  retour, fait 1500 m. à pied sur plateau —
- 25      Appris arrivée très prochaine off<sup>r</sup> australien, avec son [?]
+ 25      Appris arrivée très prochaine off<sup>r</sup> australien, avec son
  26  interprète, pour ns remplacer. Très content de quitter le P. B. [?]
  27      nuit, merv<sup>t</sup> ciel étoilé, pleine lune — superbe !
 </pre>
@@ -4574,9 +4574,9 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
   6      après-midi, venu à Doullens, avec cap. W<sup>m</sup> —
   7  Nouvel interprète, arrivé, très sympathique
   8      Vers 6<sup>H</sup> s., allé à pied Toutencourt, Mission F<sup>se</sup>.
-  9  mar<sup>l</sup> logis Spanger [?] m'a conduit chz le cap
- 10  Renondeau [?], l. a demandé divers renseign<sup>ts</sup>.
- 11  mar<sup>l</sup> logis Spanger [?] m'a promis de me
+  9  mar<sup>l</sup> logis Spranger [?] m'a conduit chz le cap
+ 10  Renondeau, l. a demandé divers renseign<sup>ts</sup>.
+ 11  mar<sup>l</sup> logis Spranger [?] m'a promis de me
  12  faire donner bon poste —.
  13      Fini journée au mess, en c<sup>ie</sup> nouvel interpte
 
@@ -4695,7 +4695,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
 
 <pre>
   1  <ins>Dim. 11</ins> (Fin)      <ins>Mars 1917</ins>
-  2  2 fenêtres. Impressions de calme &amp; silence, fécondes [?]
+  2  2 fenêtres. Impressions de calme &amp; silence, favorables [?]
   3  à rêverie &amp; étude
   4      matin, vrai printemps. Soleil très chaud.
   5  après-midi, averses &amp; brume
@@ -5036,7 +5036,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
  24      admiré paysage
 </pre>
 
-## f. 89 r° — Dimanche 8 – mardi 10 avril 1917 (Pâques)
+## f. 89 r° — Dimanche 8 (Pâques) – mardi 10 avril 1917
 
 *Hérissart, Toutencourt, Harponville, Rubempré, Beauquesne, Pierregot, Belle-Église (Arquèves), Fréchencourt et Contay (Somme)*
 
@@ -5183,7 +5183,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
  11  A Toutencourt : solde : 78<sup>f</sup> 75<sup>c</sup>
  12  Fait porter d'Amiens, par B<sup>te</sup> Denis :
  13  A. Martin : Promenade ds Amiens : 1<sup>f</sup> 75
- 14  et gdes cartes pr écrire [?] vues cath<sup>le</sup> : 2<sup>f</sup> 75 c
+ 14  et gdes cartes pr stéré [?] vues cath<sup>le</sup> : 2<sup>f</sup> 75 c
 
  15  22 <ins>Dimanche</ins> –
  16              Enfin, très belle journée. Soleil
@@ -5249,7 +5249,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
 
   9  27 <ins>Ven.</ins>
  10      Matin, course à Contay, Harponville &amp; Varennes,
- 11  où revu avec plaisir famille Mértreux [?] –
+ 11  où revu avec plaisir famille Mécheux [?] –
  12  Après-midi, Pierregot &amp; Rubempré Rentré
  13  seul à pied de Rubempré, l'auto, continuant
  14  sur Varennes —
@@ -5279,7 +5279,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
  13      Journée très belle. C'est enfin le printemps !
  14  matin, partis en auto. En arrivant à Contay,
  15  avarie, 2 ressorts cassés. Dû retourner à
- 16  Hérissart, d'abord à pied, puis 1 [?] lift sur 1
+ 16  Hérissart, d'abord à pied, puis a [?] lift sur 1
  17  water-cart  ——
  18      Liberté matin et soir.
  19  Après-midi, promenade en cie L<sup>t</sup> Gilbert

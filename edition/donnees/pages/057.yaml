@@ -56,10 +56,6 @@ apparat:
   lemme: Lauraguais
   type: graphie
   note: pour « Lauragais »
-- ligne: 17
-  lemme: Revenu
-  type: disposition
-  note: la boucle qui précède ce mot est la tête du C majuscule de « Cimetière » à la ligne suivante
 - ligne: 19
   lemme: Terre-Corbade
   type: graphie
@@ -77,7 +73,7 @@ apparat:
   type: emprunt
   note: bonbons et gâteaux
 historique: |
-  À Terre-Cabade, le « temple grec » est peut-être le tombeau d'Aristide Bergès (Wikipédia). Le père Marie-Antoine est un capucin toulousain, mort en 1907 (\textit{L'Express du Midi}, 11~févr. 1907, p.~2). « Josèphe » est Joséphine, sœur aînée d'Hippolyte, morte en octobre 1914 selon la tradition familiale. Le « gd ami » est très probablement le père Alfred d'Adhémar de Cransac, jésuite toulousain, mort le 16~septembre 1914 (\textit{L'Express du Midi}, 18~sept. 1914, p.~2) : sa photographie fut épinglée sur la robe mortuaire de Joséphine (\mbox{PC-Bio}). On ne sait pas s'il repose dans le caveau des jésuites.
+  À Terre-Cabade, le « temple grec » est peut-être le tombeau d'Aristide Bergès (Wikipédia). Le père Marie-Antoine est un capucin toulousain, mort en 1907 (\textit{L'Express du Midi}, 11~févr. 1907, p.~2). « Josèphe » est Joséphine, une sœur aînée d'Hippolyte, morte en octobre 1914 selon la tradition familiale. Le « gd ami » est très probablement le père Alfred d'Adhémar de Cransac, jésuite toulousain, mort le 16~septembre 1914 (\textit{L'Express du Midi}, 18~sept. 1914, p.~2) : sa photographie fut épinglée sur la robe mortuaire de Joséphine (\mbox{PC-Bio}). On ne sait pas s'il repose dans le caveau des jésuites.
 sources:
 - Wikipédia, « Cimetière de Terre-Cabade ».
 - L'Express du Midi (Toulouse), 11 février 1907, p. 2 (obsèques du P. Marie-Antoine).

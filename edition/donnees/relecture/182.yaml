@@ -319,3 +319,10 @@ relecture_aveugle_2026_12_26:
     avant: 'Très pittoresques points de vue : lointains bleuâtres,'
     apres: 'Très pittoresque points de vue : lointains bleuâtres,'
     preuve: lecture à l'aveugle et trois juges
+lectures_incertaines_2026_12_26:
+  methode: passages incertains lus à l'aveugle par deux déchiffreurs, jugés sur l'image agrandie, puis revus un à un
+  changements:
+  - ligne: 14
+    avant: 'et gdes cartes pr \inc{écrire} vues cath^{le} : 2^{f} 75 c'
+    apres: 'et gdes cartes pr \inc{stéré} vues cath^{le} : 2^{f} 75 c'
+    preuve: deux hampes au début, pas de point d'i

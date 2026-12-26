@@ -11,7 +11,7 @@ transcription: |
   \ind Toujours même ciel gris et bas : ciel de
   Flandre Beaux arbres élancés aux branches
   retombantes entourent pâturages ou champs
-  d'avoine et de blé – Épis très hauts & \inc{ondoyants}
+  d'avoine et de blé – Épis très hauts & \inc{nuages}
   Mélancolie éparse à travers atmosphère
   Matin, venu à pied, avec fantasque
   lieut^{t} Curtis au village de Sercus, où notre
@@ -31,7 +31,7 @@ transcription: |
 lecture: |
   = Mardi 25 juillet 1916
   Levé dès 8 heures du matin. Bien reposé. Toute la nuit, pensé très vivement à Marguerite.
-  Toujours même ciel gris et bas : ciel de Flandre. Beaux arbres élancés, aux branches retombantes, entourent pâturages ou champs d'avoine et de blé. Épis très hauts et ondoyants (?). Mélancolie éparse à travers l'atmosphère.
+  Toujours même ciel gris et bas : ciel de Flandre. Beaux arbres élancés, aux branches retombantes, entourent pâturages ou champs d'avoine et de blé. Épis très hauts et nuages (?). Mélancolie éparse à travers l'atmosphère.
   Matin, venu à pied, avec le fantasque lieutenant Curtis, au village de Sercus, où notre ravitaillement se fait devant le cimetière qui entoure une église très curieuse.
   Après-midi, bien reposé dans ma chambre, quand terminé le déménagement sur le derrière, à cause de l'arrivée de 36 officiers des Royal Fusiliers.
   Visité longuement l'église du village : remarqué 2 rangs de statues (en plâtre, en bois) sous les orgues.
@@ -39,9 +39,9 @@ lecture: |
   $ À Mme Backer, pour le repas d'hier et 4 œufs : 1,50 F. Divers : 15 c.
 apparat:
 - ligne: 7
-  lemme: \inc{ondoyants}
+  lemme: \inc{nuages}
   type: lecture
-  note: 'mot tassé au bord, très incertain ; autres lectures : serrés, nuages'
+  note: 'mot tassé au bord, très incertain ; autres lectures : ondoyants, maigres'
 - ligne: 15
   lemme: R. Fus^{rs}
   type: abreviation

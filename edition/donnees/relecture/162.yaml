@@ -304,3 +304,10 @@ relecture_aveugle_2026_12_26:
     avant: \ind Appris arrivée très prochaine off^{r} australien, av \inc{son}
     apres: \ind Appris arrivée très prochaine off^{r} australien, avec \inc{son}
     preuve: même tracé que « avec » aux ff. 88 v°, 89 v° et 90 v° (contrôle final du 26 décembre)
+lectures_incertaines_2026_12_26:
+  methode: passages incertains lus à l'aveugle par deux déchiffreurs, jugés sur l'image agrandie, puis revus un à un
+  changements:
+  - ligne: 25
+    avant: \ind Appris arrivée très prochaine off^{r} australien, avec \inc{son}
+    apres: \ind Appris arrivée très prochaine off^{r} australien, avec son
+    preuve: deux lectures à l'aveugle concordantes

@@ -254,3 +254,10 @@ relecture_aveugle_2026_12_26:
     avant: '\droite (Nugget) boot polish : \inc{30}c'
     apres: '\droite (Nugget) boot polish : \inc{80}c'
     preuve: lecture à l'aveugle et trois juges
+lectures_incertaines_2026_12_26:
+  methode: passages incertains lus à l'aveugle par deux déchiffreurs, jugés sur l'image agrandie, puis revus un à un
+  changements:
+  - ligne: 21
+    avant: Vers 1^{h} après midi, Cap. Williams, arrive, \add{tout} essoufflé \add{\inc{rouge}}
+    apres: Vers 1^{h} après midi, Cap. Williams, arrive, \add{\inc{bureau}} \add{tout} essoufflé
+    preuve: b, u, r, puis finale plate, comme « bureau » au f. 48 v° ; la descente prise pour un g est l'f de « profond »

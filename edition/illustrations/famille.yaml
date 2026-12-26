@@ -29,7 +29,7 @@ fiche_matricule.jpg:
   origine: papiers militaires
 marguerite_1917.jpg:
   legende: Marguerite Calmels à vingt-cinq ans (1917).
-  origine: "portraits et lieux de famille : Marguerite Calmels 25 ans.jpg ; le même cliché est rangé sous « Madeleine Calmels » dans biographie/Madeleine Calmels.pdf (p. 1) : à confirmer par la famille"
+  origine: "biographie/Madeleine Calmels.pdf, p. 1 (numérisation de janvier 2024, la plus nette). Identité : portraits et lieux de famille, « Marguerite Calmels 25 ans.jpg » (janvier 2026), enregistré avec son pendant « Hippolyte Combes 21ans 1897.jpg » ; ces deux portraits ne viennent pas des études de Pierre Combes. Le nom de Madeleine dans le titre du PDF est resté sans appui"
 mariage_millau_1917.jpg:
   legende: Mariage d'Hippolyte Combes et de Marguerite Calmels, Millau, 25 octobre 1917.
   origine: état civil et actes familiaux
@@ -64,6 +64,9 @@ vignette_couverture.jpg:
 francois_combes.jpg:
   legende: "François Combes (1789--1855), menuisier-ébéniste, portrait mortuaire."
   origine: "Livre de Pierre Combes, 3e partie, fichier 1, image 4"
+francois_combes_cadre.jpg:
+  legende: "François Combes (1789--1855), menuisier-ébéniste, portrait mortuaire (sans les marges du fichier)."
+  origine: "tiré de francois_combes.jpg"
 parents_et_hippolyte.jpg:
   legende: "Hippolyte Combes père, Anaïs Alric et leur fils Hippolyte."
   origine: "Livre de Pierre Combes, 3e partie, fichier 1, image 5"
@@ -116,7 +119,7 @@ montauban_1922.jpg:
   legende: "Montauban, vers 1922 : François, Valentine, Joseph."
   origine: "Livre de Pierre Combes, 3e partie, fichier 1, image 30"
 montauban_1924.jpg:
-  legende: "Montauban, 1924 : Valentine, François, Jean, Joseph."
+  legende: "Montauban, 1924 : François, Valentine, Jean, Joseph."
   origine: "Livre de Pierre Combes, 3e partie, fichier 1, image 31"
 sept_enfants.jpg:
   legende: "Les sept enfants, vers 1935."
@@ -150,7 +153,7 @@ madeleine_calmels.jpg:
   origine: "Livre de Pierre Combes, annexe, image 29"
 marguerite_profil.jpg:
   legende: "Marguerite Calmels, de profil."
-  origine: "Livre de Pierre Combes, annexe, image 30, légendé Marguerite ; rangé sous « Madeleine Calmels » dans biographie/Madeleine Calmels.pdf (p. 2) : à confirmer par la famille"
+  origine: "Livre de Pierre Combes, annexe, image 30, légendé « Marguerite Calmels (1892 – 1974) » par Pierre Combes, en 2020 et en 2023, à côté du portrait de Madeleine. Le même cliché est rangé avec le précédent dans biographie/Madeleine Calmels.pdf (p. 2)"
 cousins_calmels.jpg:
   legende: "Cousins et cousines Calmels, vers 1912."
   origine: "portraits et lieux : image001.png"
@@ -159,7 +162,7 @@ cousins_calmels_mur.jpg:
   origine: "portraits et lieux : Calmels.png"
 caousou_1945.jpg:
   legende: "Les professeurs du Caousou, Toulouse, 1944--1945."
-  origine: "portraits et lieux : Hippolyte_Combes_Caousou.jpg"
+  origine: "portraits et lieux : Le Caousou 2.jpg (brochure de l'école, 1944-1945)"
 hippolyte_angleterre.jpg:
   legende: "Hippolyte Combes en Angleterre, années 1930."
   origine: "portraits et lieux : H Combes Cambridge années 30.jpg"

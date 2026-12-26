@@ -232,3 +232,10 @@ jugement_2026_12_26:
   - ligne: 4
     avant: Vers 5^{H} \fr{1}{4}, sortis en auto, course à Pierregot
     apres: Vers 5^{H} 1/4, sortis en auto, course à Pierregot
+lectures_incertaines_2026_12_26:
+  methode: passages incertains lus à l'aveugle par deux déchiffreurs, jugés sur l'image agrandie, puis revus un à un
+  changements:
+  - ligne: 16
+    avant: Hérissart, d'abord à pied, puis \inc{1} lift sur 1
+    apres: Hérissart, d'abord à pied, puis \inc{a} lift sur 1
+    preuve: deux traits liés en haut ; le chiffre 1 est un trait simple, comme à la fin de la ligne

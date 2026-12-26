@@ -12,7 +12,7 @@ transcription: |
   soufflé et soulevé routes nuages de poussière
   \ind Toute matinée, roulé en auto. Authie,
   coquet bourg au fond d'1 vallon –
-  Orville et Amplier. – Sites assez \inc{cf}.
+  Orville et Amplier. – Sites assez \inc{q}.
   Après-midi, liberté complète
   A 6^{H} 45, venu hut de Y.M.C.A. et entendu
   conférence s/ Russie – – .
@@ -34,7 +34,7 @@ transcription: |
 lecture: |
   = Vendredi 17 novembre 1916
   Nuit, gelé très fortement. Sol durci. Vitres couvertes d'arabesques. À la mi-journée, soleil brillé, mais bise glaciale [a] soufflé et soulevé [sur les] routes des nuages de poussière.
-  Toute la matinée, roulé en auto. Authie, coquet bourg au fond d'un vallon. Orville et Amplier. Sites assez […].
+  Toute la matinée, roulé en auto. Authie, coquet bourg au fond d'un vallon. Orville et Amplier. Sites assez quelconques (?).
   Après-midi, liberté complète. À 6 h 45, venu à la baraque de la Y.M.C.A. et entendu une conférence sur la Russie.
   Comme tous les soirs précédents, nuit noire, bombardement très violent dans le lointain.
   = Samedi 18 novembre 1916
@@ -52,9 +52,9 @@ apparat:
   type: abreviation
   note: au milieu du jour
 - ligne: 8
-  lemme: \inc{cf}.
+  lemme: \inc{q}
   type: lecture
-  note: 'abréviation non comprise ; autre lecture : ef.'
+  note: sans doute « quelconques »
 - ligne: 10
   lemme: hut
   type: emprunt

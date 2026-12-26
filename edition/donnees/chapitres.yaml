@@ -8,7 +8,7 @@ chapitres:
   periode: 25~juillet – 12~août 1916
   cartes: [carte_I]
   parcours:
-  - {n: 1, texte: "\\textbf{Lynde}, 25--28~juillet. Trente-six officiers à loger ; chambre chez M\\textsuperscript{me}~Boucher."}
+  - {n: 1, texte: "\\textbf{Lynde}, 25--28~juillet. Trente-six officiers à loger ; chambre, sans doute chez M\\textsuperscript{me}~Boucher."}
   - {n: 2, texte: "\\textbf{Près de Saint-Jans-Cappel}, 28~juillet -- 4~août. Grenier de ferme, corvées de fourrage, promenades à Bailleul."}
   - {n: 3, texte: "\\textbf{La Croix-du-Bac}, à partir du 5~août. Au bord de la Lys, à portée de canon ; chambre au-dessus de la poste."}
 - numero: II
@@ -76,7 +76,7 @@ chapitres:
   - {n: 2, texte: "\\textbf{Paris}, 27~janvier. Déjeuner à Neuilly, chez M\\textsuperscript{me}~Faure."}
   - {n: 3, texte: "\\textbf{Toulouse}, 28~janvier -- 3~février. Retrouvailles avec Marguerite."}
   - {n: 4, texte: "\\textbf{Millau}, 3--5~février. Séjour chez les Calmels."}
-  - {n: 5, texte: "\\textbf{Saint-Flour}, nuit du 5 au 6~février, dans un wagon à l'arrêt."}
+  - {n: 5, texte: "\\textbf{Saint-Flour}, nuit du 5 au 6~février, en salle d'attente puis dans un wagon."}
   - {n: a, texte: "\\textbf{La gare}, arrivée le 3~février à 22~h~30."}
   - {n: b, texte: "\\textbf{10, rue Alfred-Guibert} : maison des Calmels."}
   - {n: c, texte: "\\textbf{Rue Saint-Martin} : maison des Combes."}

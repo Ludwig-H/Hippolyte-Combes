@@ -10,7 +10,7 @@ transcription: |
   3 brigades division défilé avant ns
   Très lente chevauchée , arrêts fréquents
   et prolongés.
-  Passé par Ligny - St-\inc{Locher}
+  Passé par Ligny - St-Locher
   puis atteint plateau où trench mortar
   school , et d'où vue panoramique
   contrée environnante
@@ -37,9 +37,9 @@ lecture: |
   $ Donné 3 F à M. Dupuis, à Marquay, et 1 pourboire aux grooms.
 apparat:
 - ligne: 6
-  lemme: St-\inc{Locher}
-  type: lecture
-  note: 'autre lecture : St-Lochel ; pour Ligny-Saint-Flochel'
+  lemme: St-Locher
+  type: graphie
+  note: pour Ligny-Saint-Flochel
 - ligne: 7
   lemme: trench mortar
   type: emprunt
@@ -47,7 +47,7 @@ apparat:
 - ligne: 19
   lemme: messer
   type: emprunt
-  note: prendre ses repas au mess (verbe tiré de l'anglais mess)
+  note: prendre ses repas au mess (verbe tiré de l'anglais \textit{mess})
 historique: |
   La compagnie part pour la Somme, en trois étapes (voir ff.~20~v\textsuperscript{o} et 21~r\textsuperscript{o}). Les trois brigades d'infanterie passent d'abord ; les voitures de ravitaillement, comme celles de la compagnie, suivent (JMO~7/Bedf, 9~sept. 1916). Un mois plus tôt, le 9~août, le roi George~V visitait l'école de mortiers de tranchée de Ligny-Saint-Flochel (IWM Q~961). Le capitaine West commande la 152\textsuperscript{e}~compagnie, celle d'Hippolyte (Nichols 1922, p.~110). Trois jours plus tard, il l'admettra au mess « à titre définitif » (voir f.~21~v\textsuperscript{o}). M.~Dupuis est sans doute son logeur de Marquay (voir f.~15~r\textsuperscript{o}).
 sources:

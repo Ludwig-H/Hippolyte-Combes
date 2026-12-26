@@ -67,8 +67,8 @@ cartes:
   - {n: 7, lieu: '80329', nom: Forceville, date: 23–25 septembre, ha: center, dy: -4.3}
   lieux:
   - {lieu: '59043', nom: Bailleul, ha: left, dy: 1.0}
-  - {lieu: '59295', nom: Hazebrouck, ha: center, dy: 2.0}
-  - {lieu: Armentières, nom: Armentières, ha: left}
+  - {lieu: '59295', nom: Hazebrouck, ha: right}
+  - {lieu: Armentières, nom: Armentières, ha: center, dx: -2.6, dy: 1.9}
   - {lieu: Estaires, nom: Estaires, ha: right, dy: -0.8}
   - {lieu: berguette_gare, nom: Berguette, ha: right}
   - {lieu: '62516', nom: Lillers, ha: left}
@@ -86,7 +86,7 @@ cartes:
 
 - id: IV
   type: region
-  emprise: [2.03, 49.875, 2.90, 50.245]
+  emprise: [2.03, 49.875, 2.885, 50.245]
   taille_mm: [141, 98]
   exageration: 8
   bois: [somme_villages]
@@ -99,7 +99,7 @@ cartes:
   situation: [0.012, 0.735, 24]
   fronts:
   - {id: artois_somme_1916_11, zone: true, etiquette: "front du\n18 novembre 1916", pos: [2.775, 50.155], rotation: 0}
-  - {id: somme_1916_07_01, style: pointille, etiquette: "front au début\nde juillet 1916", pos: [2.755, 49.900], rotation: 0}
+  - {id: somme_1916_07_01, style: pointille, etiquette: "front au début\nde juillet 1916", pos: [2.747, 49.900], rotation: 0}
   etapes:
   - {n: 1, lieu: barlette, nom: Barlette, date: 6–15 octobre, ha: center, dy: -4.9}
   - {n: 2, lieu: '80071', nom: Beauval, date: 15 octobre, ha: center, dy: 4.9}
@@ -118,7 +118,7 @@ cartes:
   contexte:
   - {lieu: '80021', nom: Amiens, ha: center, dy: -2.1, taille: 7.6}
   - {lieu: Thiepval, nom: Thiepval, ha: left, dy: 0.6}
-  - {lieu: Beaumont-Hamel, nom: "Beaumont-\nHamel", ha: right, dx: 0.4, dy: 3.0}
+  - {lieu: Beaumont-Hamel, nom: "Beaumont-\nHamel", ha: right, dx: -2.0, dy: 0}
   - {lieu: Bapaume, nom: Bapaume, ha: center, dy: 1.8}
   parcours:
   - {points: [barlette, '80071', '80820', '80129', '80016'], courbures: [0.05, 0.1, 0.15, 0.25]}
@@ -179,7 +179,7 @@ cartes:
   echelle_pos: [0.045, 0.05]
   situation: [0.012, 0.74, 24]
   fronts:
-  - {id: artois_somme_1916_11, zone: true, etiquette: "front jusqu'au repli\nallemand de mars 1917", pos: [2.765, 50.145], rotation: 0}
+  - {id: artois_somme_1916_11, zone: true, etiquette: "front de\nl'hiver 1916–1917", pos: [2.765, 50.145], rotation: 0}
   etapes:
   - {n: 1, lieu: '80003', nom: Acheux, date: 7 février, ha: left}
   - {n: 2, lieu: '80431', nom: Hérissart, date: 7 février – 30 avril, ha: right, dy: 1.6}
@@ -220,7 +220,7 @@ cartes:
   fronts:
   - {id: artois_somme_1916_11}
   etapes:
-  - {n: 1, lieu: '80003', nom: Acheux, date: 25 sept., ha: left}
+  - {n: 1, lieu: '80003', nom: Acheux, date: 25 sept., ha: left, dx: 4.5}
   - {n: 2, lieu: '75056', nom: Paris, date: 26 sept., ha: left, dy: 1.4}
   - {n: 3, lieu: '31555', nom: Toulouse, date: 27 sept. – 4 oct., ha: left, dy: 0.6}
   lieux:
@@ -241,7 +241,7 @@ cartes:
   echelle_km: 0.5
   echelle_pos: [0.06, 0.045]
   nord_pos: [0.95, 0.94]
-  noms_eau: {Garonne: [1.4385, 43.5925, 68], Canal du Midi: [1.4597, 43.5975, -75]}
+  noms_eau: {Garonne: [1.4385, 43.5925, 68], Canal du Midi: [1.4603, 43.5852, -74]}
   etapes:
   - {n: a, lieu: [1.44565, 43.59624], nom: Rue de Languedoc, date: son appartement, ha: left, dy: -2.2}
   - {n: b, lieu: [1.4725, 43.5890], nom: Sainte-Marie, date: "Marguerite,\nchez les Crouzet", ha: right, dy: 0.6}
@@ -277,7 +277,7 @@ cartes:
   - {lieu: '34032', nom: Béziers, ha: left}
   parcours:
   - {points: ['80003', '75056'], courbure: 0.0}
-  - {points: ['75056', '31555'], courbure: 0.12}
+  - {points: ['75056', '31555'], courbure: 0.20}
   - {points: ['31555', '34032', '12145'], courbures: [0.12, 0.12], retraits: [[2.3, 1.0], [1.0, 2.6]]}
   - {points: ['12145', '15187', '45155', '75056'], courbures: [0.05, 0.03, 0.05], couleur: '#8a6a2f', trait: '--', retraits: [[2.3, 2.6], [2.3, 1.0], [1.0, 2.6]]}
   textes:
@@ -293,7 +293,7 @@ cartes:
   echelle_km: 0.2
   echelle_pos: [0.06, 0.045]
   nord_pos: [0.95, 0.94]
-  noms_eau: {Tarn: [3.0745, 44.0944, 14]}
+  noms_eau: {Tarn: [3.0788, 44.0945, -8]}
   etapes:
   - {n: a, lieu: [3.07471, 44.10274], nom: Gare, date: 3 février, ha: right}
   - {n: b, lieu: [3.07726, 44.1036], nom: Les Calmels, date: "10, rue Alfred-Guibert", ha: left, dy: 0.4}
@@ -311,12 +311,12 @@ cartes:
   echelle_km: 200
   echelle_pos: [0.05, 0.045]
   fronts:
-  - {id: artois_somme_1916_11, etiquette: "le front", pos: [3.55, 50.25], ha: left}
+  - {id: artois_somme_1916_11, etiquette: "le front,\nd'Ypres à la Somme", pos: [3.62, 49.72], ha: left}
   etapes:
   - {n: 1, lieu: '12145', nom: Millau, date: "1876 ; mariage, 1917", ha: left, dy: 0.4}
   - {n: 2, lieu: '31555', nom: Toulouse, date: "études ; 1937–1970", ha: right, dy: -0.6}
   - {n: 3, lieu: [1.533, 45.159], nom: "Brive ?", date: vers 1900, ha: left}
-  - {n: 4, lieu: [0.8218, 48.3217], nom: Nogent-le-Rotrou, date: jusqu'en 1914, ha: right}
+  - {n: 4, lieu: [0.8218, 48.3217], nom: Nogent-le-Rotrou, date: jusqu'en 1915, ha: right}
   - {n: 5, lieu: [5.93, 43.124], nom: Toulon, date: mars–mai 1915, ha: left, dy: 0.6}
   - {n: 6, lieu: '80003', nom: Acheux, date: "le carnet, 1916–1917", ha: right}
   - {n: 7, lieu: [1.4117, 49.2460], nom: Les Andelys, date: 1918–1919, ha: right, dy: 0.6}
@@ -350,7 +350,7 @@ cartes:
   echelle_pos: [0.045, 0.035]
   situation: [0.012, 0.85, 24]
   fronts:
-  - {id: artois_somme_1916_11, zone: true, etiquette: "front de 1916", pos: [2.90, 50.40], rotation: 90}
+  - {id: artois_somme_1916_11, zone: true, etiquette: "front de novembre 1916", pos: [2.90, 50.40], rotation: 90}
   - {id: hindenburg_1917, style: tirets, couleur: '#5a5048', etiquette: "ligne Hindenburg,\nmars 1917", pos: [2.945, 50.255], rotation: 0}
   etapes:
   - {n: I, lieu: '59366', nom: Lynde, date: juillet, ha: right}
@@ -369,8 +369,8 @@ cartes:
   - {lieu: '59043', nom: Bailleul, ha: left, dy: 0.8}
   - {lieu: '59295', nom: Hazebrouck, ha: center, dy: -2.0}
   contexte:
-  - {lieu: ypres, nom: Ypres, ha: left}
-  - {lieu: Armentières, nom: Armentières, ha: left}
+  - {lieu: ypres, nom: Ypres, ha: right}
+  - {lieu: Armentières, nom: Armentières, ha: center, dx: -1.6, dy: 1.9}
   - {lieu: Béthune, nom: Béthune, ha: left}
   - {lieu: Arras, nom: Arras, ha: right}
   - {lieu: Bapaume, nom: Bapaume, ha: left}

@@ -61,10 +61,6 @@ apparat:
   type: abreviation
   note: au milieu
 - ligne: 25
-  lemme: \inc{remarquable}
-  type: lecture
-  note: lecture probable
-- ligne: 25
   lemme: 15c
   type: lecture
   note: 'lecture probable ; autre lecture : 75c'

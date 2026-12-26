@@ -280,3 +280,10 @@ relecture_aveugle_2026_12_26:
     avant: Septenville, ferme Moulard. —
     apres: Septonville, ferme Moulard. —
     preuve: trois lecteurs séparés, toutes les occurrences du nom comparées
+lectures_incertaines_2026_12_26:
+  methode: passages incertains lus à l'aveugle par deux déchiffreurs, jugés sur l'image agrandie, puis revus un à un
+  changements:
+  - ligne: 12
+    avant: chants – duos très \inc{f.}
+    apres: chants – duos très \inc{q}.
+    preuve: même signe qu'au f. 50 r°, l. 8

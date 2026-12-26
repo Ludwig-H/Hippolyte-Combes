@@ -10,7 +10,7 @@ Le carnet en français courant : orthographe rétablie, abréviations développ�
 
 Levé dès 8 heures du matin. Bien reposé. Toute la nuit, pensé très vivement à Marguerite.
 
-Toujours même ciel gris et bas : ciel de Flandre. Beaux arbres élancés, aux branches retombantes, entourent pâturages ou champs d'avoine et de blé. Épis très hauts et ondoyants (?). Mélancolie éparse à travers l'atmosphère.
+Toujours même ciel gris et bas : ciel de Flandre. Beaux arbres élancés, aux branches retombantes, entourent pâturages ou champs d'avoine et de blé. Épis très hauts et nuages (?). Mélancolie éparse à travers l'atmosphère.
 
 Matin, venu à pied, avec le fantasque lieutenant Curtis, au village de Sercus, où notre ravitaillement se fait devant le cimetière qui entoure une église très curieuse.
 
@@ -92,7 +92,7 @@ Fin du jour, promené et assis dans champs attenants à ma ferme. Sur crête boi
 
 ### Mardi 1er août 1916 <sub>(f. 4 r°)</sub>
 
-Toujours même température enfiévrante. Été torride. La moitié du jour, impossible de s'aventurer sur les routes.
+Toujours même température enfiévrante. Été torride. Au milieu du jour, impossible de s'aventurer sur les routes.
 
 Liberté entière tout le jour. Resté dans ma mansarde, où ménagé installation sommaire.
 
@@ -164,9 +164,9 @@ Installation provisoire où je suis.
 
 ### Lundi 7 août 1916 <sub>(f. 7 v°)</sub>
 
-Chaleur accablante. Toute la matinée, avec cet idiot de Curtis, cherché nouveaux billets et salle de mess pour mes officiers. Suis (?) libre avant midi, mais alors harassé de fatigue.
+Chaleur accablante. Toute la matinée, avec cet idiot de Curtis, cherché nouveaux billets et salle de mess pour mes officiers. Enfin (?) libre avant midi, mais alors harassé de fatigue.
 
-Quand venu prendre mes rations, trouvé la compagnie partie. Berning (?) m'a appris que toute la compagnie avait déménagé ce matin, à 9 heures (?). Bon sang ! Changé (?) à l'autre extrémité du village.
+Quand venu prendre mes rations, trouvé la compagnie partie. Downing (?) m'a appris que toute la compagnie avait déménagé ce matin, à 9 heures (?). Bon sang ! Aux champs, à l'autre extrémité du village.
 
 Dû aussi changer de quartier. Me suis installé dans la maison au-dessus du bureau de poste, route de Bac-Saint-Maur : assez grande chambre au premier étage. Y ai couché dès ce soir.
 
@@ -294,7 +294,7 @@ Journée assez belle. Soleil brillant matin et soir. Ciel couvert pendant un cer
 
 Allégé mes bagages en expédiant un sac à Nogent. Matin, venu à cheval à Steenwerck.
 
-*Dépenses. Au propriétaire : 5 F (cuisine, blanchissage et 2 œufs). À mon groom : 2 F. Divers : 10 c.*
+*Dépenses. À ma propriétaire (?) : 5 F (cuisine, blanchissage et 2 œufs). À mon groom : 2 F. Divers : 10 c.*
 
 ### Mardi 22 août 1916 <sub>(f. 12 v°)</sub>
 
@@ -576,7 +576,7 @@ Tout le jour, pluie très forte. Reçu hier soir message ; obligé de venir à l
 
 À Hédauville, appris que la 18e division, contremandée, n'a pas quitté Acheux. La 49e division restée où elle était. Repassé (?) par Forceville à Acheux, où enfin retrouvé Mission française de notre division.
 
-Au retour, fait route en compagnie de Brammar (?). Temps affreux. Cape traversée par la pluie. Habits trempés. Souliers remplis d'eau.
+Au retour, fait route en compagnie de Drammar (?). Temps affreux. Cape traversée par la pluie. Habits trempés. Souliers remplis d'eau.
 
 En outre, dérangement d'entrailles, depuis quelques jours, par suite du changement de régime : mess d'officiers. Rentré chambre, mal à l'aise. Selles fréquentes. Rendu enfin le repas de midi, qui me chargeait l'estomac. Couché de bonne heure.
 
@@ -596,7 +596,7 @@ Fin de journée assez belle.
 
 ### Vendredi 22 septembre 1916 <sub>(f. 24 r°)</sub>
 
-Enfin, temps splendide. Ciel d'un bleu intense. Soleil ardent la moitié du jour.
+Enfin, temps splendide. Ciel d'un bleu intense. Soleil ardent au milieu du jour.
 
 Après-midi, promené jusqu'à la station de Raincheval et me suis renseigné sur l'horaire des trains. Au retour, assisté à un match de football, sur une prairie à côté des parcs à chevaux du Bedfordshire : maillots rouge vif, maillots blancs ; à l'arrière-plan, très beaux arbres.
 
@@ -1250,7 +1250,7 @@ Matin et après-midi, en auto : Raincheval, Louvencourt, Toutencourt, etc. Déje
 
 Nuit, gelé très fortement. Sol durci. Vitres couvertes d'arabesques. À la mi-journée, soleil brillé, mais bise glaciale [a] soufflé et soulevé [sur les] routes des nuages de poussière.
 
-Toute la matinée, roulé en auto. Authie, coquet bourg au fond d'un vallon. Orville et Amplier. Sites assez […].
+Toute la matinée, roulé en auto. Authie, coquet bourg au fond d'un vallon. Orville et Amplier. Sites assez quelconques (?).
 
 Après-midi, liberté complète. À 6 h 45, venu à la baraque de la Y.M.C.A. et entendu une conférence sur la Russie.
 
@@ -1366,7 +1366,7 @@ Au retour, arrêté à Toutencourt et monté au bureau de la Mission française,
 
 Nuit, gelé très fortement. Temps sec et froid. Pas de bise.
 
-Tout le jour, resté à Acheux. Vers 1 heure après midi, le capitaine Williams arrive, tout essoufflé, rouge (?). Il vient remplacer le lieutenant Curtis. Étonnement profond. Curtis, à Martinsart. À son retour, tout appris : absolument découragé. Que faire ?
+Tout le jour, resté à Acheux. Vers 1 heure après midi, le capitaine Williams arrive au bureau (?), tout essoufflé. Il vient remplacer le lieutenant Curtis. Étonnement profond. Curtis, à Martinsart. À son retour, tout appris : absolument découragé. Que faire ?
 
 Soir, venu au bureau de la Mission et vu le capitaine de [nom laissé en blanc].
 
@@ -1664,7 +1664,7 @@ Nuit, merveilleux clair de lune (entière) et quelques étoiles.
 
 Resté longtemps dans ma chambre, matin et surtout après-midi, à ranger mes affaires, ou à regarder le spectacle du mouvement de la rue, très animé.
 
-Soir, concert des « Archie » du XIIIe corps, à la baraque de la Y.M.C.A. Deuxième partie du programme, numéros excellents : chants, duos très fins (?).
+Soir, concert des « Archie » du XIIIe corps, à la baraque de la Y.M.C.A. Deuxième partie du programme, numéros excellents ; chants et duos très quelconques (?).
 
 *Dépenses. Coupe de cheveux : 15 c. Concert Y.M.C.A. : 30 c.*
 
@@ -2046,7 +2046,7 @@ Enfin parti, train de Doullens, 6 h 7. Train, lenteur désespérante. Arrêts pr
 
 En gare de Louvencourt, 2 taubes [ont] plané, évolué dans le ciel bleu, juste au-dessus de la voie. Obus éclataient tout autour de ces avions, et taches blanches.
 
-Arrivé à Acheux vers 1 heure et demie du soir. Me suis rendu à pied à mon ancien billet. M. et Mme Coulmont m'ont offert déjeuner sommaire. Après m'être rasé, lavé, brossé, sorti, <sub>(f. 73 v°)</sub> en me rendant à notre bureau, Mme Delitte (?), qui me suivait, m'a appelé et m'a appris que le capitaine Williams [avait] quitté Acheux pour Hérissart. Venu aussitôt à la Mission française, ai trouvé un mot du capitaine Williams. Lui ai téléphoné du bureau de la Mission pour lui annoncer mon arrivée.
+Arrivé à Acheux vers 1 heure et demie du soir. Me suis rendu à pied à mon ancien billet. M. et Mme Coulmont m'ont offert déjeuner sommaire. Après m'être rasé, lavé, brossé, sorti, <sub>(f. 73 v°)</sub> en me rendant à notre bureau, Mme Achille (?), qui me suivait, m'a appelé et m'a appris que le capitaine Williams [avait] quitté Acheux pour Hérissart. Venu aussitôt à la Mission française, ai trouvé un mot du capitaine Williams. Lui ai téléphoné du bureau de la Mission pour lui annoncer mon arrivée.
 
 Rentré chez les Coulmont, auxquels annoncé la nouvelle. Atterré. Refait en hâte mes paquets. Attendu l'auto, arrivée vers 5 heures et demie. Quitté le village d'Acheux, et surtout la maison, avec un serrement de cœur.
 
@@ -2084,7 +2084,7 @@ Matinée, liberté complète. Mais trop transi pour pouvoir écrire dans ma cham
 
 ### Samedi 10 février 1917
 
-Sur pied dès 7 heures. Dû sortir aussitôt pour aller aux lignes (?) du transport automobile, au bout de la route. Nuit et matinée, froid vif, très pénétrant. Gelé toujours très fort.
+Sur pied dès 7 heures. Dû sortir aussitôt pour aller au cantonnement (?) du transport automobile, au bout de la route. Nuit et matinée, froid vif, très pénétrant. Gelé toujours très fort.
 
 Après le petit déjeuner, partis en auto à Martinsart. Dévalé routes en pente. Des deux côtés, champs couverts de neige durcie. Soleil se lève, de plus en plus chaud.
 
@@ -2336,7 +2336,7 @@ Matinée, entièrement libre. Nouvel officier arrivé, australien, plutôt vulga
 
 Après-midi, venu à Doullens, avec capitaine Williams. Nouvel interprète, arrivé, très sympathique.
 
-Vers 6 heures du soir, allé à pied à Toutencourt, Mission française. Maréchal des logis Spanger (?) m'a conduit chez le capitaine Renondeau (?), lequel a demandé divers renseignements. Maréchal des logis Spanger m'a promis de me faire donner bon poste.
+Vers 6 heures du soir, allé à pied à Toutencourt, Mission française. Maréchal des logis Spranger (?) m'a conduit chez le capitaine Renondeau, lequel a demandé divers renseignements. Maréchal des logis Spranger m'a promis de me faire donner bon poste.
 
 Fini journée au mess, en compagnie du nouvel interprète.
 
@@ -2396,7 +2396,7 @@ Mais au bureau de la Mission, appris que, sur demande instante du major Levy, je
 
 Reparti de Toutencourt vers midi sur un lorry. Descendu au tournant de Puchevillers et porté tous mes paquets au billet 220. M'y suis installé définitivement, après le départ de l'interprète Valet.
 
-Liberté entière l'après-midi. Achevé de m'installer pour le mieux dans ma nouvelle chambre. Y suis rentré aussitôt après dîner. M'y trouve très bien. Deux tables pour écrire. <sub>(f. 83 v°)</sub> Deux fenêtres. Impressions de calme et de silence, fécondes (?) à rêverie et étude.
+Liberté entière l'après-midi. Achevé de m'installer pour le mieux dans ma nouvelle chambre. Y suis rentré aussitôt après dîner. M'y trouve très bien. Deux tables pour écrire. <sub>(f. 83 v°)</sub> Deux fenêtres. Impressions de calme et de silence, favorables (?) à rêverie et étude.
 
 Matin, vrai printemps. Soleil très chaud. Après-midi, averses et brume.
 
@@ -2722,7 +2722,7 @@ Course en auto à Buire, Albert et Millencourt, Contay. Cherché vainement paill
 
 *Dépenses. À Toutencourt, solde : 78,75 F.*
 
-*Dépenses. Fait porter d'Amiens, par Baptiste (?) Denis : A. Martin, « Promenade dans Amiens » : 1,75 F ; et grandes cartes pour écrire (?), vues de la cathédrale : 2,75 F.*
+*Dépenses. Fait porter d'Amiens, par Baptiste (?) Denis : A. Martin, « Promenade dans Amiens » : 1,75 F ; et grandes cartes pour stéréoscope (?), vues de la cathédrale : 2,75 F.*
 
 ### Dimanche 22 avril 1917
 
@@ -2764,7 +2764,7 @@ Après dîner, très agréable promenade, petit chemin de Puchevillers, le long 
 
 ### Vendredi 27 avril 1917
 
-Matin, course à Contay, Harponville et Varennes, où revu avec plaisir la famille Mertreux (?).
+Matin, course à Contay, Harponville et Varennes, où revu avec plaisir la famille Mécheux (?).
 
 Après-midi, Pierregot et Rubempré. Rentré seul à pied de Rubempré, l'auto continuant sur Varennes.
 

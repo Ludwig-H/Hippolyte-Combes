@@ -337,7 +337,7 @@
 % #1 feuillet (ex. « f. 18 r° ») ; #2 cliché (non affiché) ; #3 date ; #4 lieux ; #5 sommaire
 \newcommand{\LJentete}[5]{%
   \noindent{\small\scshape #1}\quad{\small #3}\par
-  \ifx\relax#4\relax\else\noindent{\footnotesize\itshape #4}\par\fi
+  \ifx\relax#4\relax\else{\rightskip=0pt plus 1fil\hyphenpenalty=10000\exhyphenpenalty=10000\noindent{\footnotesize\itshape #4}\par}\fi
   \ifx\relax#5\relax\else\noindent{\footnotesize\color{LJgris}#5}\par\fi
   \vspace{0.6mm}\noindent{\color{LJgris}\rule{\textwidth}{0.35pt}}\par\vspace{1.4mm}}
 

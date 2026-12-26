@@ -234,3 +234,10 @@ relecture_aveugle_2026_12_26:
     avant: Molliens-au-Bois. Auto Wolsey, conduite par
     apres: Mollien-au-Bois. Auto Wolsey, conduite par
     preuve: lecture à l'aveugle et trois juges
+lectures_incertaines_2026_12_26:
+  methode: passages incertains lus à l'aveugle par deux déchiffreurs, jugés sur l'image agrandie, puis revus un à un
+  changements:
+  - ligne: 2
+    avant: 2 fenêtres. Impressions de calme & silence, \inc{fécondes}
+    apres: 2 fenêtres. Impressions de calme & silence, \inc{favorables}
+    preuve: deux lectures à l'aveugle concordantes ; pas d'accent

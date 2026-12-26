@@ -6,7 +6,7 @@ lieux: Hérissart, Toutencourt, Contay, Beaucourt-sur-l'Hallue, Molliens-au-Bois
 titre: Chambre calme et silencieuse ; courses en auto avec un chauffeur australien
 transcription: |
   \sl{Dim. 11} (Fin) \hfill \sl{Mars 1917}
-  2 fenêtres. Impressions de calme & silence, \inc{fécondes}
+  2 fenêtres. Impressions de calme & silence, \inc{favorables}
   à rêverie & étude
   \ind matin, vrai printemps. Soleil très chaud.
   après-midi, averses & brume
@@ -27,7 +27,7 @@ transcription: |
   \crochet{2}Toutencourt : Exp. F. Canteen : 2 tins of
   Calvert's Tooth Powder : 1^{f} 15c \hfill . . .
 lecture: |
-  + Deux fenêtres. Impressions de calme et de silence, fécondes (?) à rêverie et étude.
+  + Deux fenêtres. Impressions de calme et de silence, favorables (?) à rêverie et étude.
   Matin, vrai printemps. Soleil très chaud. Après-midi, averses et brume.
   $ À Hérissart, tommy [qui m'a] aidé à porter les sacs : 50 c.
   = Lundi 12 mars 1917
@@ -38,9 +38,9 @@ lecture: |
   $ Toutencourt, cantine du corps expéditionnaire : 2 boîtes de poudre dentifrice Calvert : 1,15 F.
 apparat:
 - ligne: 2
-  lemme: \inc{fécondes}
+  lemme: \inc{favorables}
   type: lecture
-  note: 'autre lecture : favorables'
+  note: 'autre lecture : fécondes'
 - ligne: 12
   lemme: Wolsey
   type: graphie

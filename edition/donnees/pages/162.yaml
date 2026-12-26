@@ -30,7 +30,7 @@ transcription: |
   \ind matin, course à Montigny & à Fréchencourt
   après-midi, à Rubempré & Puchevillers. au
   retour, fait 1500 m. à pied sur plateau —
-  \ind Appris arrivée très prochaine off^{r} australien, avec \inc{son}
+  \ind Appris arrivée très prochaine off^{r} australien, avec son
   interprète, pour ns remplacer. Très content de quitter le \inc{P. B.}
   \ind nuit, merv^{t} ciel étoilé, pleine lune — superbe !
 lecture: |
@@ -58,10 +58,6 @@ apparat:
   lemme: Cap
   type: abreviation
   note: capitaine (Williams)
-- ligne: 25
-  lemme: \inc{son}
-  type: lecture
-  note: 'au bord de la page ; autre lecture : un'
 - ligne: 26
   lemme: \inc{P. B.}
   type: lecture

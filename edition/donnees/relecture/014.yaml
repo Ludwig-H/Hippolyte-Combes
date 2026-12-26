@@ -243,3 +243,18 @@ relecture_aveugle_2026_12_26:
     avant: '\ind[2] Payé à ma proprié : cooking : 1 \fr{1}{2}'
     apres: '\ind[2] Payé à ma proprio : cooking : 1 \fr{1}{2}'
     preuve: lecture à l'aveugle et trois juges
+lectures_incertaines_2026_12_26:
+  methode: passages incertains lus à l'aveugle par deux déchiffreurs, jugés sur l'image agrandie, puis revus un à un
+  changements:
+  - ligne: 5
+    avant: \addm{\inc{Suis}} Libre avant midi – mais alors harassé
+    apres: \addm{\inc{Enfin}} Libre avant midi – mais alors harassé
+    preuve: haste à boucle au milieu du mot, finale en -in
+  - ligne: 8
+    avant: Coy partie. \inc{Berning} m'a appris que tte la Coy
+    apres: Coy partie. \inc{Downing} m'a appris que tte la Coy
+    preuve: initiale à une seule panse, comme le D de « Damn » à la ligne suivante
+  - ligne: 10
+    avant: \addm{\inc{changé}} à l'autre extrêmité village –
+    apres: \addm{champs} à l'autre extrêmité village –
+    preuve: même tracé que « champs » au f. 1 r°, l. 6

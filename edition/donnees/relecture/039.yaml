@@ -247,3 +247,10 @@ relecture_aveugle_2026_12_26:
     avant: \ind Impression de calme reposant jardin
     apres: \ind Impressions de calme reposant jardin
     preuve: lecture à l'aveugle et trois juges
+lectures_incertaines_2026_12_26:
+  methode: passages incertains lus à l'aveugle par deux déchiffreurs, jugés sur l'image agrandie, puis revus un à un
+  changements:
+  - ligne: 6
+    avant: Passé par Ligny - St-\inc{Locher}
+    apres: Passé par Ligny - St-Locher
+    preuve: deux lectures à l'aveugle concordantes

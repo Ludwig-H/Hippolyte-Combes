@@ -240,3 +240,10 @@ jugement_2026_12_26:
   - ligne: 25
     avant: '\crochet{1}— Albert : solde : 88^{f} 75. — 3 C^{tes} p^{les} : 30c'
     apres: '\crochet{1}— Albert : solde : 78^{f} 75. — 3 C^{tes} p^{les} : 30c'
+lectures_incertaines_2026_12_26:
+  methode: passages incertains lus à l'aveugle par deux déchiffreurs, jugés sur l'image agrandie, puis revus un à un
+  changements:
+  - ligne: 8
+    avant: Orville et Amplier. – Sites assez \inc{cf}.
+    apres: Orville et Amplier. – Sites assez \inc{q}.
+    preuve: petite panse, longue haste, point ; même signe au f. 60 r°, l. 12

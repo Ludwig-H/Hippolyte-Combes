@@ -8,7 +8,7 @@ transcription: |
   19 \sl{Mar.} \hfill = \sl{Déc^{bre} 1916} –
   \ind[2] Matinée, course à Belle. Eglise,
   et Raincheval, où dû attendre lgs devant
-  Army P. Board. Village \inc{abst} désert \add{très cahoté ds l'auto.}
+  Army P. Board. Village abst désert \add{très cahoté ds l'auto.}
   \ind Après-midi, resté à Acheux, office
   & mon billet. Neige tombée à gros flocons
   \ind Come d'habitude, passé soirée au
@@ -46,13 +46,13 @@ apparat:
   type: emprunt
   note: \textit{Army Purchase Board}, bureau d'achats de l'armée britannique
 - ligne: 4
-  lemme: \inc{abst}
-  type: lecture
-  note: '« absolument » abrégé ; autre lecture : était'
+  lemme: abst
+  type: abreviation
+  note: absolument
 - ligne: 4
   lemme: très cahoté ds l'auto.
   type: ajout
-  note: écrit après coup entre les lignes
+  note: ajouté après coup entre les lignes
 - ligne: 8
   lemme: rez-de-ch.
   type: abreviation
@@ -78,4 +78,4 @@ apparat:
   type: emprunt
   note: à l'avant, près de Jessie
 historique: |
-  Raincheval est le siège de l'\textit{Army Purchase Board}, que le major Levy dirige sans doute (voir f.~46~r\textsuperscript{o}). Les « propriét\textsuperscript{res} », avec qui Hippolyte passe ses soirées, sont sans doute les Coulmont, ses logeurs (voir f.~51~r\textsuperscript{o}). Jessie est sans doute le chauffeur (voir f.~24~v\textsuperscript{o}). La solde est versée par le bureau de la Mission française au XIII\textsuperscript{e}~corps, dont Hippolyte dépend depuis le 1\textsuperscript{er}~décembre (voir f.~52~v\textsuperscript{o}). Les 84~F font seize jours à 5,25~F (voir f.~40~r\textsuperscript{o}).
+  Raincheval est le siège de l'\textit{Army Purchase Board}, que le major Levy dirige sans doute (voir f.~46~r\textsuperscript{o}). Les « propriét\textsuperscript{res} », avec qui Hippolyte passe ses soirées, sont sans doute les Coulmont, ses logeurs (voir f.~51~r\textsuperscript{o}). Jessie est sans doute le chauffeur (voir f.~24~v\textsuperscript{o}). La solde est versée par le bureau de la Mission française auprès du XIII\textsuperscript{e}~corps, dont Hippolyte dépend depuis le 1\textsuperscript{er}~décembre (voir f.~52~v\textsuperscript{o}). Les 84~F font seize jours à 5,25~F (voir f.~40~r\textsuperscript{o}).

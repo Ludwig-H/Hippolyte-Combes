@@ -11,8 +11,8 @@
   "titre": "La couverture, avec le titre écrit de sa main",
   "transcription": "\\centre Livre - Journal\n\\filet[c]{0.19}\n\\centre Du 25 juillet 1916\n\\centre Au 30 avril 1917\n\\filet[c]{0.40}\n",
   "apparat": [],
-  "critique": "Titre et dates semblent tracés d'un seul jet, donc après le 30~avril 1917.\n",
-  "historique": "« Livre-journal » est un terme de comptabilité : le registre que tout commerçant doit tenir « jour par jour » (Code de commerce, 1807, art.~8). Le carnet en garde la forme : chaque journée donne le récit puis, sous un trait, les dépenses (voir f.~1~r\\textsuperscript{o}). Les dates de la couverture sont celles de la première et de la dernière page. Hippolyte tenait aussi un « Journal » sur feuilles volantes, auquel il renvoie le 4~février 1917 (voir f.~71~r\\textsuperscript{o}) ; on ne l'a pas retrouvé.\n",
+  "critique": "Titre et dates semblent tracés d'un seul jet, donc au plus tôt le 30~avril 1917.\n",
+  "historique": "« Livre-journal » est un terme de comptabilité : le registre que tout commerçant doit tenir « jour par jour » (Code de commerce, 1807, art.~8). Le carnet en garde la forme : chaque journée donne le récit puis, le plus souvent sous un trait, les dépenses quand il y en a (voir f.~1~r\\textsuperscript{o}). Les dates de la couverture sont celles de la première et de la dernière page. Hippolyte tenait aussi un « Journal » sur feuilles volantes, auquel il renvoie le 4~février 1917 (voir f.~71~r\\textsuperscript{o}) ; on ne l'a pas retrouvé.\n",
   "sources": [
    "Code de commerce, Paris, 1807, livre I, titre II « Des livres de commerce », art. 8."
   ]
@@ -28,14 +28,14 @@
   "mois": "Juillet 1916",
   "lieux": "Lynde et Sercus (Nord)",
   "titre": "Ciel de Flandre ; ravitaillement à Sercus ; arrivée de trente-six officiers",
-  "transcription": "\\sl{25 Ma.} \\hfill \\sl{Juillet 1916}\n\\ind[3] Levé dès 8^{H} m \\hfill Bien repose\nToute nuit, pensé tres vivement à Margte \\trait\n\\ind Toujours même ciel gris et bas : ciel de\nFlandre Beaux arbres élancés aux branches\nretombantes entourent pâturages ou champs\nd'avoine et de blé – Épis très hauts & \\inc{ondoyants}\nMélancolie éparse à travers atmosphère\nMatin, venu à pied, avec fantasque\nlieut^{t} Curtis au village de Sercus, où notre\nravitaillement se fait devant cimetière qui\nentoure église très curieuse \\trait\n\\ind Après-midi, bien reposé chambre – quand\nterminé déménagement sur le derrière à\ncause de l'arrivée 36 off. des R. Fus^{rs} –\n\\ind Visité longuement église village : remarqué\n2 rangs de statues (en plâtre, en bois) sous les\norgues\n\\ind[2] Vers 7^{H} \\fr{1}{2} s., visite des dames du château\net les ai conduites au mess de mes off.\n\\filet\nA Mme Backer, pour repas d'hier & 4 œufs : 1^{f} 50\nVaria : 15 c\n",
-  "lecture": "= Mardi 25 juillet 1916\nLevé dès 8 heures du matin. Bien reposé. Toute la nuit, pensé très vivement à Marguerite.\nToujours même ciel gris et bas : ciel de Flandre. Beaux arbres élancés, aux branches retombantes, entourent pâturages ou champs d'avoine et de blé. Épis très hauts et ondoyants (?). Mélancolie éparse à travers l'atmosphère.\nMatin, venu à pied, avec le fantasque lieutenant Curtis, au village de Sercus, où notre ravitaillement se fait devant le cimetière qui entoure une église très curieuse.\nAprès-midi, bien reposé dans ma chambre, quand terminé le déménagement sur le derrière, à cause de l'arrivée de 36 officiers des Royal Fusiliers.\nVisité longuement l'église du village : remarqué 2 rangs de statues (en plâtre, en bois) sous les orgues.\nVers 7 heures et demie du soir, visite des dames du château, et les ai conduites au mess de mes officiers.\n$ À Mme Backer, pour le repas d'hier et 4 œufs : 1,50 F. Divers : 15 c.\n",
+  "transcription": "\\sl{25 Ma.} \\hfill \\sl{Juillet 1916}\n\\ind[3] Levé dès 8^{H} m \\hfill Bien repose\nToute nuit, pensé tres vivement à Margte \\trait\n\\ind Toujours même ciel gris et bas : ciel de\nFlandre Beaux arbres élancés aux branches\nretombantes entourent pâturages ou champs\nd'avoine et de blé – Épis très hauts & \\inc{nuages}\nMélancolie éparse à travers atmosphère\nMatin, venu à pied, avec fantasque\nlieut^{t} Curtis au village de Sercus, où notre\nravitaillement se fait devant cimetière qui\nentoure église très curieuse \\trait\n\\ind Après-midi, bien reposé chambre – quand\nterminé déménagement sur le derrière à\ncause de l'arrivée 36 off. des R. Fus^{rs} –\n\\ind Visité longuement église village : remarqué\n2 rangs de statues (en plâtre, en bois) sous les\norgues\n\\ind[2] Vers 7^{H} \\fr{1}{2} s., visite des dames du château\net les ai conduites au mess de mes off.\n\\filet\nA Mme Backer, pour repas d'hier & 4 œufs : 1^{f} 50\nVaria : 15 c\n",
+  "lecture": "= Mardi 25 juillet 1916\nLevé dès 8 heures du matin. Bien reposé. Toute la nuit, pensé très vivement à Marguerite.\nToujours même ciel gris et bas : ciel de Flandre. Beaux arbres élancés, aux branches retombantes, entourent pâturages ou champs d'avoine et de blé. Épis très hauts et nuages (?). Mélancolie éparse à travers l'atmosphère.\nMatin, venu à pied, avec le fantasque lieutenant Curtis, au village de Sercus, où notre ravitaillement se fait devant le cimetière qui entoure une église très curieuse.\nAprès-midi, bien reposé dans ma chambre, quand terminé le déménagement sur le derrière, à cause de l'arrivée de 36 officiers des Royal Fusiliers.\nVisité longuement l'église du village : remarqué 2 rangs de statues (en plâtre, en bois) sous les orgues.\nVers 7 heures et demie du soir, visite des dames du château, et les ai conduites au mess de mes officiers.\n$ À Mme Backer, pour le repas d'hier et 4 œufs : 1,50 F. Divers : 15 c.\n",
   "apparat": [
    {
     "ligne": 7,
-    "lemme": "\\inc{ondoyants}",
+    "lemme": "\\inc{nuages}",
     "type": "lecture",
-    "note": "mot tassé au bord, très incertain ; autres lectures : serrés, nuages"
+    "note": "mot tassé au bord, très incertain ; autres lectures : ondoyants, maigres"
    },
    {
     "ligne": 15,
@@ -131,12 +131,6 @@
     "note": "mon"
    },
    {
-    "ligne": 19,
-    "lemme": "carnets",
-    "type": "disposition",
-    "note": "le petit signe qui suit ce mot est le f de « 4 f 20 », à la ligne suivante"
-   },
-   {
     "ligne": 20,
     "lemme": "C. P.",
     "type": "abreviation",
@@ -195,7 +189,7 @@
     "note": "pour Lynde (Nord)"
    }
   ],
-  "historique": "La compagnie suit la brigade qu'elle ravitaille, en marche ce jour-là vers Bailleul par Hazebrouck. Un bataillon de cette brigade note une journée très chaude, qui a durement fatigué les hommes (JMO~7/Bedf, 28~juill. 1916). La ferme d'arrivée est vraisemblablement près de Saint-Jans-Cappel (voir f.~3~r\\textsuperscript{o}), à 22~km de Lynde à vol d'oiseau. Hippolyte y loge au grenier jusqu'au 5~août. M\\textsuperscript{me} Boucher est sa logeuse à Lynde. Le \\textit{groom} est le soldat qui soigne son cheval (Fernand-Laurent 1917, p.~64) ; sans doute déjà Connelly (voir f.~6~r\\textsuperscript{o}).\n",
+  "historique": "La compagnie suit la brigade qu'elle ravitaille, en marche ce jour-là vers Bailleul par Hazebrouck. Un bataillon de cette brigade note une journée très chaude, qui a durement fatigué les hommes (JMO~7/Bedf, 28~juill. 1916). La ferme d'arrivée est vraisemblablement près de Saint-Jans-Cappel (voir f.~3~r\\textsuperscript{o}), à 22~km de Lynde à vol d'oiseau. Hippolyte y loge au grenier jusqu'au 5~août. M\\textsuperscript{me} Boucher est sans doute sa logeuse à Lynde. Le \\textit{groom} est le soldat qui soigne son cheval (Fernand-Laurent 1917, p.~64) ; sans doute déjà Connelly (voir f.~6~r\\textsuperscript{o}).\n",
   "sources": [
    "Bedfordshire Archives Service, X550/8/1/1607 : War Diary, 7th (Service) Battalion, Bedfordshire Regiment, juillet 1916 (28 juillet).",
    "Fernand-Laurent, Chez nos alliés britanniques, préface de F. de Tessan, Paris, Boivin, 1917, p. 64."
@@ -316,7 +310,7 @@
   "lieux": "Saint-Jans-Cappel et Bailleul (Nord)",
   "titre": "Chaleur torride ; installation au grenier ; promenade à Bailleul et menus achats",
   "transcription": "\\sl{Mar 1^{er}} \\hfill \\sl{Août 1916 –}\n\\ind Tjours même tempér^{re} enfiévrante. Eté\ntorride \\fr{1}{2} jour, impossible s'aventurer sur\nles routes\nLiberté entière tt le jour. Resté ds mon\ngarret, où ménagé installation sommaire.\n\\ind Après-midi, promenade à Bailleul.\nParti à 4^{H}. Mis 30 m. pour parcourir distance\nPetite ville. Place assez semblable à celle d'Hazebrouck\net de Béthune Parcouru rues principales et\nregardé longuement église & hôtel de ville etc\n\\ind Retour vers 6^{H} – – Chaleur accablante \\trait\n\\blanc{2}\n\\filet\nPayé à fermière : lait et bière : hier : 20c\n\\ind et aujourd hui . 20 c. +10c – +10c\nA Bailleul : cartes ples : 50c., 60c., 0.10 varia\n\\ind[2] \" : 4 pattes cuivre pr. guêtres : 1^{f} 20c\n\\filet\n\\blanc{8}\n",
-  "lecture": "= Mardi 1er août 1916\nToujours même température enfiévrante. Été torride. La moitié du jour, impossible de s'aventurer sur les routes.\nLiberté entière tout le jour. Resté dans ma mansarde, où ménagé installation sommaire.\nAprès-midi, promenade à Bailleul. Parti à 4 heures. Mis 30 minutes pour parcourir la distance. Petite ville. Place assez semblable à celles d'Hazebrouck et de Béthune. Parcouru rues principales et regardé longuement église et hôtel de ville, etc. Retour vers 6 heures. Chaleur accablante.\n$ Payé à la fermière, lait et bière : hier, 20 c ; et aujourd'hui, 20 c + 10 c + 10 c.\n$ À Bailleul : cartes postales, 50 c et 60 c ; divers, 10 c ; 4 pattes de cuivre pour guêtres, 1,20 F.\n",
+  "lecture": "= Mardi 1er août 1916\nToujours même température enfiévrante. Été torride. Au milieu du jour, impossible de s'aventurer sur les routes.\nLiberté entière tout le jour. Resté dans ma mansarde, où ménagé installation sommaire.\nAprès-midi, promenade à Bailleul. Parti à 4 heures. Mis 30 minutes pour parcourir la distance. Petite ville. Place assez semblable à celles d'Hazebrouck et de Béthune. Parcouru rues principales et regardé longuement église et hôtel de ville, etc. Retour vers 6 heures. Chaleur accablante.\n$ Payé à la fermière, lait et bière : hier, 20 c ; et aujourd'hui, 20 c + 10 c + 10 c.\n$ À Bailleul : cartes postales, 50 c et 60 c ; divers, 10 c ; 4 pattes de cuivre pour guêtres, 1,20 F.\n",
   "apparat": [
    {
     "ligne": 6,
@@ -365,7 +359,7 @@
    },
    {
     "ligne": 10,
-    "lemme": "\\inc{délicat}",
+    "lemme": "\\del{\\inc{délicat}}",
     "type": "lecture",
     "note": "mot rayé de boucles ; lecture très incertaine ; autre lecture : « admirable »"
    },
@@ -575,8 +569,8 @@
   "mois": "Août 1916",
   "lieux": "La Croix-du-Bac (Steenwerck, Nord)",
   "titre": "Logements à chercher avec Curtis ; la compagnie a déménagé ; chambre au-dessus de la poste",
-  "transcription": "\\sl{Lundi 7 –} \\hfill Août \\sl{1916}\n\\ind Chaleur accablante\nToute matinée, avec cet idiot de C^{tis}, cherché\nnouvx billets et messroom pour mes offs\n\\addm{\\inc{Suis}} Libre avant midi – mais alors harassé\nde fatigue –\n\\ind Quand venu prendre mes rations, trouvé\nCoy partie. \\inc{Berning} m'a appris que tte la Coy\n\\ind shifté ce matin, à \\sur{7}{\\inc{9}}^{H} – Damn !\n\\addm{\\inc{changé}} à l'autre extrêmité village –\n\\ind Dû aussi changer de quartier. Me\nsuis installé maison au dessus Postoffice\nroute de Bac St Maur, assz g^{de} chambre\nau 1^{er} étage. Y couché dès ce soir.\n\\ind Terminé journée avec Monin\n\\blanc{3}\n\\filet\n\\ind[2] Payé à ma proprio : cooking : 1 \\fr{1}{2}\n\\ind[2] Œufs & lait : 75 c \\hfill (2 days)\n\\ind 1 litre bière : 30c\n",
-  "lecture": "= Lundi 7 août 1916\nChaleur accablante. Toute la matinée, avec cet idiot de Curtis, cherché nouveaux billets et salle de mess pour mes officiers. Suis (?) libre avant midi, mais alors harassé de fatigue.\nQuand venu prendre mes rations, trouvé la compagnie partie. Berning (?) m'a appris que toute la compagnie avait déménagé ce matin, à 9 heures (?). Bon sang ! Changé (?) à l'autre extrémité du village.\nDû aussi changer de quartier. Me suis installé dans la maison au-dessus du bureau de poste, route de Bac-Saint-Maur : assez grande chambre au premier étage. Y ai couché dès ce soir.\nTerminé la journée avec Monin.\n$ Payé à ma propriétaire, pour la cuisine (2 jours) : 1,50 F. Œufs et lait : 75 c. Un litre de bière : 30 c.\n",
+  "transcription": "\\sl{Lundi 7 –} \\hfill Août \\sl{1916}\n\\ind Chaleur accablante\nToute matinée, avec cet idiot de C^{tis}, cherché\nnouvx billets et messroom pour mes offs\n\\addm{\\inc{Enfin}} Libre avant midi – mais alors harassé\nde fatigue –\n\\ind Quand venu prendre mes rations, trouvé\nCoy partie. \\inc{Downing} m'a appris que tte la Coy\n\\ind shifté ce matin, à \\sur{7}{\\inc{9}}^{H} – Damn !\n\\addm{champs} à l'autre extrêmité village –\n\\ind Dû aussi changer de quartier. Me\nsuis installé maison au dessus Postoffice\nroute de Bac St Maur, assz g^{de} chambre\nau 1^{er} étage. Y couché dès ce soir.\n\\ind Terminé journée avec Monin\n\\blanc{3}\n\\filet\n\\ind[2] Payé à ma proprio : cooking : 1 \\fr{1}{2}\n\\ind[2] Œufs & lait : 75 c \\hfill (2 days)\n\\ind 1 litre bière : 30c\n",
+  "lecture": "= Lundi 7 août 1916\nChaleur accablante. Toute la matinée, avec cet idiot de Curtis, cherché nouveaux billets et salle de mess pour mes officiers. Enfin (?) libre avant midi, mais alors harassé de fatigue.\nQuand venu prendre mes rations, trouvé la compagnie partie. Downing (?) m'a appris que toute la compagnie avait déménagé ce matin, à 9 heures (?). Bon sang ! Aux champs, à l'autre extrémité du village.\nDû aussi changer de quartier. Me suis installé dans la maison au-dessus du bureau de poste, route de Bac-Saint-Maur : assez grande chambre au premier étage. Y ai couché dès ce soir.\nTerminé la journée avec Monin.\n$ Payé à ma propriétaire, pour la cuisine (2 jours) : 1,50 F. Œufs et lait : 75 c. Un litre de bière : 30 c.\n",
   "apparat": [
    {
     "ligne": 4,
@@ -592,15 +586,15 @@
    },
    {
     "ligne": 5,
-    "lemme": "\\inc{Suis}",
+    "lemme": "\\inc{Enfin}",
     "type": "lecture",
-    "note": "ajouté en marge ; autre lecture : Enfin"
+    "note": "ajouté en marge ; autre lecture : Suis"
    },
    {
     "ligne": 8,
-    "lemme": "\\inc{Berning}",
+    "lemme": "\\inc{Downing}",
     "type": "lecture",
-    "note": "autre lecture : Boning"
+    "note": "autre lecture : Doning"
    },
    {
     "ligne": 9,
@@ -621,12 +615,6 @@
     "note": "juron : « Bon sang ! »"
    },
    {
-    "ligne": 10,
-    "lemme": "\\inc{changé}",
-    "type": "lecture",
-    "note": "ajouté en marge ; autre lecture : champs"
-   },
-   {
     "ligne": 12,
     "lemme": "Postoffice",
     "type": "emprunt",
@@ -639,7 +627,7 @@
     "note": "pour deux jours"
    }
   ],
-  "historique": "Les \\textit{billets} sont les logements chez l'habitant ; l'interprète les cherche avec un officier (voir f.~1~v\\textsuperscript{o}). Hippolyte n'est admis au mess qu'en septembre (voir f.~21~v\\textsuperscript{o}) : le \\textit{cooking} payé à sa logeuse est sans doute la cuisson de ses rations. Berning (lecture incertaine) est peut-être celui pour qui il achète un chapelet à Toulouse, le 2~octobre (voir f.~30~r\\textsuperscript{o}).\n",
+  "historique": "Les \\textit{billets} sont les logements chez l'habitant ; l'interprète les cherche avec un officier (voir f.~1~v\\textsuperscript{o}). Hippolyte n'est admis au mess qu'en septembre (voir f.~21~v\\textsuperscript{o}) : le \\textit{cooking} payé à sa logeuse est sans doute la cuisson de ses rations.\n",
   "sources": []
  },
  {
@@ -963,7 +951,7 @@
   "lieux": "La Croix-du-Bac (Steenwerck, Nord)",
   "titre": "Fourrage vert avec Curtis ; moral redevenu excellent ; sac expédié à Nogent",
   "transcription": "\\sl{20 D} – \\hfill \\sl{Août 1916}\n\\ind Tour à tour averses & sunshine \\trait\nPartie de l'après-midi, assez beau –\nAvec cet idiot de C^{tis}, to the fields for\ngreen forage, puis café et rhum chz\nle propri, M. Barbry y C^{tis} amené\nadjudants Sapin & Schumacher.\n\\ind Bien reposé chambre fin journée\nMoral redevenu excellent Réagi contre\ndépression des jours précédents – Me f.s de tt. –\n\\ind Prépare déjà départ semaine prochaine\nde ma fenêtre, haute & large, découvre\ngds horizons : prairies, champs, boqueteaux\nPaysage d'1 banalité & platitude extrême\n\\filet\n21 \\sl{L.} Journée assez belle. Soleil, brillt\nmatin & soir. Ciel couvert pendant 1 c. temps\nFin jour très belle merv^{x} sunset, que\nj'ai admiré de ma fenêtre. Lignes de\nnuages, frangés d'or étincelant\n\\ind Allégé mes bagages en\nexpédiant 1 sac à Nogent –\n\\ind Matin, venu à cheval à Steenwerck\n\\crochet{2} — A Proprio : \\sur{2}{5}^{f} (cooking, washing & 2 eggs)\nA mon groom : 2^{f} — \\hfill Varia : 10c —\n",
-  "lecture": "= Dimanche 20 août 1916\nTour à tour, averses et soleil. Partie de l'après-midi, assez beau.\nAvec cet idiot de Curtis, aux champs pour chercher du fourrage vert, puis café et rhum chez le propriétaire, M. Barbry. Curtis y a amené les adjudants Sapin et Schumacher.\nBien reposé dans ma chambre en fin de journée. Moral redevenu excellent. Réagi contre la dépression des jours précédents. Me fous de tout.\nPrépare déjà le départ de la semaine prochaine. De ma fenêtre, haute et large, découvre de grands horizons : prairies, champs, boqueteaux. Paysage d'une banalité et d'une platitude extrêmes.\n= Lundi 21 août 1916\nJournée assez belle. Soleil brillant matin et soir. Ciel couvert pendant un certain temps. Fin du jour très belle : merveilleux coucher de soleil, que j'ai admiré de ma fenêtre. Lignes de nuages, frangés d'or étincelant.\nAllégé mes bagages en expédiant un sac à Nogent. Matin, venu à cheval à Steenwerck.\n$ Au propriétaire : 5 F (cuisine, blanchissage et 2 œufs). À mon groom : 2 F. Divers : 10 c.\n",
+  "lecture": "= Dimanche 20 août 1916\nTour à tour, averses et soleil. Partie de l'après-midi, assez beau.\nAvec cet idiot de Curtis, aux champs pour chercher du fourrage vert, puis café et rhum chez le propriétaire, M. Barbry. Curtis y a amené les adjudants Sapin et Schumacher.\nBien reposé dans ma chambre en fin de journée. Moral redevenu excellent. Réagi contre la dépression des jours précédents. Me fous de tout.\nPrépare déjà le départ de la semaine prochaine. De ma fenêtre, haute et large, découvre de grands horizons : prairies, champs, boqueteaux. Paysage d'une banalité et d'une platitude extrêmes.\n= Lundi 21 août 1916\nJournée assez belle. Soleil brillant matin et soir. Ciel couvert pendant un certain temps. Fin du jour très belle : merveilleux coucher de soleil, que j'ai admiré de ma fenêtre. Lignes de nuages, frangés d'or étincelant.\nAllégé mes bagages en expédiant un sac à Nogent. Matin, venu à cheval à Steenwerck.\n$ À ma propriétaire (?) : 5 F (cuisine, blanchissage et 2 œufs). À mon groom : 2 F. Divers : 10 c.\n",
   "apparat": [
    {
     "ligne": 2,
@@ -1388,7 +1376,7 @@
     "ligne": 19,
     "lemme": "0^{f}80",
     "type": "autre",
-    "note": "montant récrit au-dessous ; à ne compter qu'une fois"
+    "note": "montant récrit au-dessous"
    }
   ],
   "historique": "Saint-Pol, à 6~km de Marquay, compte 4~243~habitants en 1911 (Cassini/EHESS). « Rocourt » est sans doute un lieu-dit voisin de Marquay (voir f.~19~v\\textsuperscript{o}) ; il n'est pas situé. L'église est l'ancienne chapelle des Carmes, datée de 1682, non de 1697 (base Mérimée) ; bombardée en 1943--1944, elle a été remplacée (base Palissy). Benoît Labre, pèlerin mendiant né à Amettes, est béatifié en 1860 et canonisé en 1881 (Delany 1907) : la plaque, qui le dit « bienheureux », date sans doute d'entre-temps. Cette nuit de prière n'est pas attestée ailleurs.\n",
@@ -1485,15 +1473,9 @@
   "mois": "Septembre 1916",
   "lieux": "Marquay et Saint-Pol-sur-Ternoise (Pas-de-Calais)",
   "titre": "Champs d'avoine sous la brise ; achats à Saint-Pol",
-  "transcription": "\\sl{3 D.} \\hfill Sept^{bre} /16\n\\ind Champs d'avoine non encore \\trait\nfauchés, tout jaunes – et épis\n\\inc{bruissement} monotone, sous la caresse\nde la brise –\n\\blanc{14}\n\\droite 3 \\inc{boug.} & 1 pain – 60^{c}\n\\filet\n\\sl{A Saint-Pol} : c^{tes} p^{les} : 30c. \\hfill + 25\n\\ind Carte du dép^{t} Somme : 70c. \\add{Géogr. : du Pas de Calais : 35}\n1 boîte de saddle soap : 1^{f} 50 \\hfill Varia : 30c\n1 éponge : 60 . . — 1/4 livre choc^{t} Poulain : \\inc{1^{f}}\n",
+  "transcription": "\\sl{3 D.} \\hfill Sept^{bre} /16\n\\ind Champs d'avoine non encore \\trait\nfauchés, tout jaunes – et épis\nbruissement monotone, sous la caresse\nde la brise –\n\\blanc{14}\n\\droite 3 \\inc{boug.} & 1 pain – 60^{c}\n\\filet\n\\sl{A Saint-Pol} : c^{tes} p^{les} : 30c. \\hfill + 25\n\\ind Carte du dép^{t} Somme : 70c. \\add{Géogr. : du Pas de Calais : 35}\n1 boîte de saddle soap : 1^{f} 50 \\hfill Varia : 30c\n1 éponge : 60 . . — 1/4 livre choc^{t} Poulain : \\inc{1^{f}}\n",
   "lecture": "+ Champs d'avoine non encore fauchés, tout jaunes ; et épis, bruissement monotone sous la caresse de la brise.\n$ 3 bougies (?) et 1 pain : 60 c.\n$ À Saint-Pol, cartes postales : 30 c + 25 c. Carte du département de la Somme : 70 c. Géographie du Pas-de-Calais : 35 c. 1 boîte de savon pour selle : 1,50 F. Divers : 30 c. 1 éponge : 60 c. Un quart de livre de chocolat Poulain : 1 F (?).\n",
   "apparat": [
-   {
-    "ligne": 4,
-    "lemme": "\\inc{bruissement}",
-    "type": "lecture",
-    "note": "autre lecture : bruissaient"
-   },
    {
     "ligne": 6,
     "lemme": "\\inc{boug.}",
@@ -1608,12 +1590,6 @@
    },
    {
     "ligne": 25,
-    "lemme": "\\inc{remarquable}",
-    "type": "lecture",
-    "note": "lecture probable"
-   },
-   {
-    "ligne": 25,
     "lemme": "15c",
     "type": "lecture",
     "note": "lecture probable ; autre lecture : 75c"
@@ -1683,14 +1659,14 @@
   "mois": "Septembre 1916",
   "lieux": "Marquay, Ligny-Saint-Flochel et Monts-en-Ternois (Pas-de-Calais)",
   "titre": "Départ de Marquay ; étape à Monts-en-Ternois ; invité au mess par le capitaine West",
-  "transcription": "\\sl{Sam}. 9. \\hfill \\sl{Sept^{re} /16}\nQuitté Marquay vers 9^{H} \\fr{1}{2} matin.\n3 brigades division défilé avant ns\nTrès lente chevauchée , arrêts fréquents\net prolongés.\nPassé par Ligny - St-\\inc{Locher}\npuis atteint plateau où trench mortar\nschool , et d'où vue panoramique\ncontrée environnante\nTemps tt à fait beau – Soleil supportable\nPas de poussière routes\n\\ind Vers 1^{H} s., terminé 1^{ère} étape , au\nhameau de Monts-en-Ternois.\nCantonnés ds g^{de} ferme , à l'ext^{té} du\nvillage – maison d'habitation , ancien\nmonastère –\n\\ind Impressions de calme reposant jardin\nfleuri – allongé s/ pelouse\n\\ind Invité par Cap. West à messer avec offs\ntt le jour.\nDormi sur 2 bancs de jardins ds la laiterie\nexcellente nuit.\n— donné 3^{f} à M. Dupuis à Marquay —\n\\ind[2] & 1 tip aux grooms —\n",
+  "transcription": "\\sl{Sam}. 9. \\hfill \\sl{Sept^{re} /16}\nQuitté Marquay vers 9^{H} \\fr{1}{2} matin.\n3 brigades division défilé avant ns\nTrès lente chevauchée , arrêts fréquents\net prolongés.\nPassé par Ligny - St-Locher\npuis atteint plateau où trench mortar\nschool , et d'où vue panoramique\ncontrée environnante\nTemps tt à fait beau – Soleil supportable\nPas de poussière routes\n\\ind Vers 1^{H} s., terminé 1^{ère} étape , au\nhameau de Monts-en-Ternois.\nCantonnés ds g^{de} ferme , à l'ext^{té} du\nvillage – maison d'habitation , ancien\nmonastère –\n\\ind Impressions de calme reposant jardin\nfleuri – allongé s/ pelouse\n\\ind Invité par Cap. West à messer avec offs\ntt le jour.\nDormi sur 2 bancs de jardins ds la laiterie\nexcellente nuit.\n— donné 3^{f} à M. Dupuis à Marquay —\n\\ind[2] & 1 tip aux grooms —\n",
   "lecture": "= Samedi 9 septembre 1916\nQuitté Marquay vers 9 heures et demie du matin. 3 brigades de la division ont défilé avant nous. Très lente chevauchée, arrêts fréquents et prolongés. Passé par Ligny-Saint-Flochel, puis atteint un plateau où [se trouve une] école de mortiers de tranchée, et d'où vue panoramique sur la contrée environnante. Temps tout à fait beau. Soleil supportable. Pas de poussière sur les routes.\nVers 1 heure du soir, terminé la première étape, au hameau de Monts-en-Ternois. Cantonnés dans grande ferme, à l'extrémité du village ; maison d'habitation : ancien monastère. Impressions de calme reposant, jardin fleuri ; allongé sur pelouse.\nInvité par le capitaine West à prendre mes repas au mess avec les officiers tout le jour. Dormi sur 2 bancs de jardin dans la laiterie : excellente nuit.\n$ Donné 3 F à M. Dupuis, à Marquay, et 1 pourboire aux grooms.\n",
   "apparat": [
    {
     "ligne": 6,
-    "lemme": "St-\\inc{Locher}",
-    "type": "lecture",
-    "note": "autre lecture : St-Lochel ; pour Ligny-Saint-Flochel"
+    "lemme": "St-Locher",
+    "type": "graphie",
+    "note": "pour Ligny-Saint-Flochel"
    },
    {
     "ligne": 7,
@@ -1702,7 +1678,7 @@
     "ligne": 19,
     "lemme": "messer",
     "type": "emprunt",
-    "note": "prendre ses repas au mess (verbe tiré de l'anglais mess)"
+    "note": "prendre ses repas au mess (verbe tiré de l'anglais \\textit{mess})"
    }
   ],
   "historique": "La compagnie part pour la Somme, en trois étapes (voir ff.~20~v\\textsuperscript{o} et 21~r\\textsuperscript{o}). Les trois brigades d'infanterie passent d'abord ; les voitures de ravitaillement, comme celles de la compagnie, suivent (JMO~7/Bedf, 9~sept. 1916). Un mois plus tôt, le 9~août, le roi George~V visitait l'école de mortiers de tranchée de Ligny-Saint-Flochel (IWM Q~961). Le capitaine West commande la 152\\textsuperscript{e}~compagnie, celle d'Hippolyte (Nichols 1922, p.~110). Trois jours plus tard, il l'admettra au mess « à titre définitif » (voir f.~21~v\\textsuperscript{o}). M.~Dupuis est sans doute son logeur de Marquay (voir f.~15~r\\textsuperscript{o}).\n",
@@ -1878,7 +1854,7 @@
    }
   ],
   "critique": "Aucune entrée pour le samedi 16~septembre ; la page suivante passe au dimanche 17.",
-  "historique": "Acheux abrite l'état-major de la division jusqu'au 25~septembre (Nichols 1922, p.~79). Le bureau de la Mission française y réunit les interprètes (\\textit{Blackwood's Magazine}, juin 1917, p.~940). Leroux en est sans doute un ; Hippolyte l'avait déjà rencontré en Flandre le 29~juillet (voir f.~3~r\\textsuperscript{o}). La « station » est sans doute la gare de Raincheval-Arquèves, sur la ligne d'Albert à Doullens (CFD Somme). \\textit{Canada in Flanders} raconte la guerre des troupes canadiennes ; il se vend un shilling, environ 1,26~F au cours d'avant-guerre, soit à peu près le prix noté ici (Aitken 1916 ; March 1925, p.~141).\n",
+  "historique": "Acheux abrite l'état-major de la division jusqu'au 25~septembre (Nichols 1922, p.~79). Dans chaque division, le bureau de la Mission française est le siège des interprètes (\\textit{Blackwood's Magazine}, juin 1917, p.~940). Leroux en est sans doute un ; Hippolyte l'avait déjà rencontré en Flandre le 29~juillet (voir f.~3~r\\textsuperscript{o}). La « station » est sans doute la gare de Raincheval-Arquèves, sur la ligne d'Albert à Doullens (CFD Somme). \\textit{Canada in Flanders} raconte la guerre des troupes canadiennes ; il se vend un shilling, environ 1,26~F au cours d'avant-guerre, soit à peu près le prix noté ici (Aitken 1916 ; March 1925, p.~141).\n",
   "sources": [
    "Nichols, G. H. F., The 18th Division in the Great War, Édimbourg et Londres, Blackwood, 1922, p. 79.",
    "« Claims », par « A Divisional Claims Officer », Blackwood's Magazine, vol. 201, n° 1220, juin 1917, p. 933-941.",
@@ -1960,8 +1936,8 @@
   "mois": "Septembre 1916",
   "lieux": "Raincheval, Hédauville, Forceville et Acheux-en-Amiénois (Somme)",
   "titre": "Sous la pluie à la Mission d'Acheux, par Hédauville et Forceville ; malaise",
-  "transcription": "\\sl{18 Lundi} \\hfill \\sl{Sept^{bre} 1916}\n\\ind Tout le jour, pluie très forte\nReçu hier soir message ; obligé venir mission\nfr^{se}. Malgré averses incessantes, parti\nà cheval vers 1^{H} \\fr{1}{2}. Tout l'après-midi par\nmonts & par vaux, sur routes boueuses\nA Hédauville, appris que XVIII^{e} divn, contreman\\lac\net pas quitté Acheux – La 49^{ie} divn resté\noù elle était\n\\sur{\\inc{Retour}}{\\inc{Repassé}} par Forceville à Acheux – où\nenfin retrouvé mission fr^{se} de notre divn\nAu retour, fait route en c^{ie} de \\inc{Brammar}\nTemps affreux. Cape traversée par la pluie\nHabits trempés. Souliers remplis d'eau\nEn outre, dérangt d'entrailles, depuis\nqq jours, par suite changemt de régime\n, mess d'offrs\n\\ind Rentré chambre, mal à l'aise. Selles\nfréquentes. Rendu enfin repas de midi\nqui me chargeait l'estomac \\trait\n\\ind Couché de be heure \\trait\n\\blanc{2}\n\\filet\nTip à Connelly, mon groom : 2^{f} —\n",
-  "lecture": "= Lundi 18 septembre 1916\nTout le jour, pluie très forte. Reçu hier soir message ; obligé de venir à la Mission française. Malgré averses incessantes, parti à cheval vers 1 heure et demie. Tout l'après-midi par monts et par vaux, sur routes boueuses.\nÀ Hédauville, appris que la 18e division, contremandée, n'a pas quitté Acheux. La 49e division restée où elle était. Repassé (?) par Forceville à Acheux, où enfin retrouvé Mission française de notre division.\nAu retour, fait route en compagnie de Brammar (?). Temps affreux. Cape traversée par la pluie. Habits trempés. Souliers remplis d'eau.\nEn outre, dérangement d'entrailles, depuis quelques jours, par suite du changement de régime : mess d'officiers. Rentré chambre, mal à l'aise. Selles fréquentes. Rendu enfin le repas de midi, qui me chargeait l'estomac. Couché de bonne heure.\n$ Pourboire à Connelly, mon groom : 2 F.\n",
+  "transcription": "\\sl{18 Lundi} \\hfill \\sl{Sept^{bre} 1916}\n\\ind Tout le jour, pluie très forte\nReçu hier soir message ; obligé venir mission\nfr^{se}. Malgré averses incessantes, parti\nà cheval vers 1^{H} \\fr{1}{2}. Tout l'après-midi par\nmonts & par vaux, sur routes boueuses\nA Hédauville, appris que XVIII^{e} divn, contreman\\lac\net pas quitté Acheux – La 49^{ie} divn resté\noù elle était\n\\sur{\\inc{Retour}}{\\inc{Repassé}} par Forceville à Acheux – où\nenfin retrouvé mission fr^{se} de notre divn\nAu retour, fait route en c^{ie} de \\inc{Drammar}\nTemps affreux. Cape traversée par la pluie\nHabits trempés. Souliers remplis d'eau\nEn outre, dérangt d'entrailles, depuis\nqq jours, par suite changemt de régime\n, mess d'offrs\n\\ind Rentré chambre, mal à l'aise. Selles\nfréquentes. Rendu enfin repas de midi\nqui me chargeait l'estomac \\trait\n\\ind Couché de be heure \\trait\n\\blanc{2}\n\\filet\nTip à Connelly, mon groom : 2^{f} —\n",
+  "lecture": "= Lundi 18 septembre 1916\nTout le jour, pluie très forte. Reçu hier soir message ; obligé de venir à la Mission française. Malgré averses incessantes, parti à cheval vers 1 heure et demie. Tout l'après-midi par monts et par vaux, sur routes boueuses.\nÀ Hédauville, appris que la 18e division, contremandée, n'a pas quitté Acheux. La 49e division restée où elle était. Repassé (?) par Forceville à Acheux, où enfin retrouvé Mission française de notre division.\nAu retour, fait route en compagnie de Drammar (?). Temps affreux. Cape traversée par la pluie. Habits trempés. Souliers remplis d'eau.\nEn outre, dérangement d'entrailles, depuis quelques jours, par suite du changement de régime : mess d'officiers. Rentré chambre, mal à l'aise. Selles fréquentes. Rendu enfin le repas de midi, qui me chargeait l'estomac. Couché de bonne heure.\n$ Pourboire à Connelly, mon groom : 2 F.\n",
   "apparat": [
    {
     "ligne": 7,
@@ -1985,13 +1961,13 @@
     "ligne": 10,
     "lemme": "\\sur{\\inc{Retour}}{\\inc{Repassé}}",
     "type": "surcharge",
-    "note": "deux mots l'un sur l'autre, « Retour » et « Repassé » ; ordre incertain"
+    "note": "écrit sur « Retour », ou l'inverse"
    },
    {
     "ligne": 12,
-    "lemme": "\\inc{Brammar}",
+    "lemme": "\\inc{Drammar}",
     "type": "lecture",
-    "note": "nom incertain ; autres lectures : Brammas, Reaumar"
+    "note": "nom incertain ; autres lectures : Dearman, Brammar"
    },
    {
     "ligne": 15,
@@ -2012,7 +1988,7 @@
     "note": "bonne"
    }
   ],
-  "historique": "La 18\\textsuperscript{e}~division est celle d'Hippolyte. Le message vient sans doute du bureau de la Mission française (voir f.~5~r\\textsuperscript{o}). Hippolyte cherche d'abord ce bureau à Hédauville, à près de 10~km de Raincheval : l'état-major de la division devait peut-être s'y installer, mais son départ est annulé. Il n'y viendra que le 25~septembre (Nichols 1922, p.~79). La 49\\textsuperscript{e} est la division dont la 18\\textsuperscript{e} reprendra les tranchées, le 21, au sud de Thiepval (\\textit{ibid.}). Brammar n'est pas identifié. Hippolyte mange au mess des officiers depuis le 12 (voir f.~21~v\\textsuperscript{o}).\n",
+  "historique": "La 18\\textsuperscript{e}~division est celle d'Hippolyte. Le message vient sans doute du bureau de la Mission française (voir f.~5~r\\textsuperscript{o}). Hippolyte cherche d'abord ce bureau à Hédauville, à près de 10~km de Raincheval : l'état-major de la division devait peut-être s'y installer, mais son départ est annulé. Il n'y viendra que le 25~septembre (Nichols 1922, p.~79). La 49\\textsuperscript{e} est la division dont la 18\\textsuperscript{e} reprendra les tranchées, le 21, au sud de Thiepval (\\textit{ibid.}). Son compagnon de route n'est pas identifié. Hippolyte mange au mess des officiers depuis le 12 (voir f.~21~v\\textsuperscript{o}).\n",
   "sources": [
    "Nichols, G. H. F., The 18th Division in the Great War, Édimbourg et Londres, Blackwood, 1922, p. 79."
   ]
@@ -2039,7 +2015,7 @@
    }
   ],
   "critique": "Aucune entrée pour les 19 et 20~septembre.",
-  "historique": "Le bureau de la Mission française est la « maisonnette toile \\& planches » déjà vue le 14 dans le parc du château d'Acheux (voir f.~22~r\\textsuperscript{o}). Hippolyte y touche sa solde de quinzaine : 78,75~F, soit 15~jours à 5,25~F, comme le 5~septembre à Roëllecourt (voir f.~18~v\\textsuperscript{o}). Le réseau routier de la région, « peu nombreux et médiocre » selon l'histoire officielle britannique, devait servir à plus de 400~000~hommes et 100~000~chevaux (OH~\\mbox{1916-I}, p.~271).\n",
+  "historique": "Le bureau de la Mission française est la « maisonnette toile \\& planches » déjà vue le 14 dans le parc du château d'Acheux (voir f.~22~r\\textsuperscript{o}). Hippolyte y touche sa solde de quinzaine : 78,75~F, soit 15~jours à 5,25~F, comme le 5~septembre à Roëllecourt (voir f.~18~v\\textsuperscript{o}). Dans cette région, où il avait fallu loger plus de 400~000~hommes et 100~000~chevaux pour l'offensive du 1\\textsuperscript{er}~juillet, les routes sont « peu nombreuses et médiocres », selon l'histoire officielle britannique (OH~\\mbox{1916-I}, p.~271).\n",
   "sources": [
    "Edmonds, J. E., Military Operations, France and Belgium, 1916, vol. I, Londres, Macmillan, 1932, p. 271."
   ]
@@ -2056,7 +2032,7 @@
   "lieux": "Raincheval (Somme)",
   "titre": "Horaire des trains ; match de football ; ordre de partir le lendemain",
   "transcription": "\\sl{22 Ve} – Enfin, temps splendide \\hfill \\sl{Sept^{bre} /16}\nciel d'1 bleu intense – Soleil ardent \\fr{1}{2} jour\nAprès-midi, promené j-à la station de\nRaincheval et me suis renseigné horaire trains\nAu retour, assisté match de football –\ns/ prairie à côté horse-lines des Bedfr\nmaillots rouge vif, \" blancs – à l'arrière\n-plan, très beaux arbres\\trait\n\\ind Come tournais en face château, cap\nPavit m'a appris que ns are moving demain.\ng^{de} déception — & mélancolie —\nDernière nuit chambre, préoccupé\npaquets à faire et voyage à Toulse\ndépart le 25\n\\blanc{4}\nNuit très sombre qq stars au ciel noir.\n\\filet[g]{0.15}\n\\ind 2 tins of coffee milk, à la\n\\ind[2] Cantine : 3^{f} 50 —\n\\ind Eggs & food : 1^{f} 10\n",
-  "lecture": "= Vendredi 22 septembre 1916\nEnfin, temps splendide. Ciel d'un bleu intense. Soleil ardent la moitié du jour.\nAprès-midi, promené jusqu'à la station de Raincheval et me suis renseigné sur l'horaire des trains. Au retour, assisté à un match de football, sur une prairie à côté des parcs à chevaux du Bedfordshire : maillots rouge vif, maillots blancs ; à l'arrière-plan, très beaux arbres.\nComme je tournais en face du château, le capitaine Pavitt m'a appris que nous partons demain. Grande déception et mélancolie.\nDernière nuit dans la chambre, préoccupé : paquets à faire et voyage à Toulouse, départ le 25.\nNuit très sombre, quelques étoiles au ciel noir.\n$ 2 boîtes de café au lait, à la cantine : 3,50 F. Œufs et nourriture : 1,10 F.\n",
+  "lecture": "= Vendredi 22 septembre 1916\nEnfin, temps splendide. Ciel d'un bleu intense. Soleil ardent au milieu du jour.\nAprès-midi, promené jusqu'à la station de Raincheval et me suis renseigné sur l'horaire des trains. Au retour, assisté à un match de football, sur une prairie à côté des parcs à chevaux du Bedfordshire : maillots rouge vif, maillots blancs ; à l'arrière-plan, très beaux arbres.\nComme je tournais en face du château, le capitaine Pavitt m'a appris que nous partons demain. Grande déception et mélancolie.\nDernière nuit dans la chambre, préoccupé : paquets à faire et voyage à Toulouse, départ le 25.\nNuit très sombre, quelques étoiles au ciel noir.\n$ 2 boîtes de café au lait, à la cantine : 3,50 F. Œufs et nourriture : 1,10 F.\n",
   "apparat": [
    {
     "ligne": 6,
@@ -2613,12 +2589,6 @@
     "note": "pour « Lauragais »"
    },
    {
-    "ligne": 17,
-    "lemme": "Revenu",
-    "type": "disposition",
-    "note": "la boucle qui précède ce mot est la tête du C majuscule de « Cimetière » à la ligne suivante"
-   },
-   {
     "ligne": 19,
     "lemme": "Terre-Corbade",
     "type": "graphie",
@@ -2643,7 +2613,7 @@
     "note": "bonbons et gâteaux"
    }
   ],
-  "historique": "À Terre-Cabade, le « temple grec » est peut-être le tombeau d'Aristide Bergès (Wikipédia). Le père Marie-Antoine est un capucin toulousain, mort en 1907 (\\textit{L'Express du Midi}, 11~févr. 1907, p.~2). « Josèphe » est Joséphine, sœur aînée d'Hippolyte, morte en octobre 1914 selon la tradition familiale. Le « gd ami » est très probablement le père Alfred d'Adhémar de Cransac, jésuite toulousain, mort le 16~septembre 1914 (\\textit{L'Express du Midi}, 18~sept. 1914, p.~2) : sa photographie fut épinglée sur la robe mortuaire de Joséphine (\\mbox{PC-Bio}). On ne sait pas s'il repose dans le caveau des jésuites.\n",
+  "historique": "À Terre-Cabade, le « temple grec » est peut-être le tombeau d'Aristide Bergès (Wikipédia). Le père Marie-Antoine est un capucin toulousain, mort en 1907 (\\textit{L'Express du Midi}, 11~févr. 1907, p.~2). « Josèphe » est Joséphine, une sœur aînée d'Hippolyte, morte en octobre 1914 selon la tradition familiale. Le « gd ami » est très probablement le père Alfred d'Adhémar de Cransac, jésuite toulousain, mort le 16~septembre 1914 (\\textit{L'Express du Midi}, 18~sept. 1914, p.~2) : sa photographie fut épinglée sur la robe mortuaire de Joséphine (\\mbox{PC-Bio}). On ne sait pas s'il repose dans le caveau des jésuites.\n",
   "sources": [
    "Wikipédia, « Cimetière de Terre-Cabade ».",
    "L'Express du Midi (Toulouse), 11 février 1907, p. 2 (obsèques du P. Marie-Antoine).",
@@ -2712,7 +2682,7 @@
     "note": "lecture incertaine ; autre lecture : Bernuy"
    }
   ],
-  "historique": "La mère de Marguerite est Valentine Cartairade (1858--1943), femme du D\\textsuperscript{r} Gabriel Calmels, médecin à Millau (acte de naissance de Marguerite, 1892 ; PC-Annexe). La chapelle Notre-Dame-de-Nazareth, rue Philippe-Féral, est près de l'appartement (base Mérimée). Le tram de la Côte-Pavée les ramène vers la maison des Crouzet (voir f.~27~v\\textsuperscript{o}). Le soir, Jean redescend avec Hippolyte, comme la veille (voir f.~29~v\\textsuperscript{o}). Berning (lecture incertaine) est peut-être celui qui, le 7~août, lui avait appris le déménagement de la compagnie (voir f.~7~v\\textsuperscript{o}).\n",
+  "historique": "La mère de Marguerite est Valentine Cartairade (1858--1943), femme du D\\textsuperscript{r} Gabriel Calmels, médecin à Millau (acte de naissance de Marguerite, 1892 ; PC-Annexe). La chapelle Notre-Dame-de-Nazareth, rue Philippe-Féral, est près de l'appartement (base Mérimée). Le tram de la Côte-Pavée les ramène vers la maison des Crouzet (voir f.~27~v\\textsuperscript{o}). Le soir, Jean redescend avec Hippolyte, comme la veille (voir f.~29~v\\textsuperscript{o}).\n",
   "sources": [
    "Acte de naissance de Marie Marguerite Calmels, Millau, n° 137, 16 avril 1892 (archives familiales).",
    "Combes, P., Une étude de la famille Combes de Castelnau-Pégayrols, annexe 2, « Les Calmels » (PC-Annexe ; archives familiales).",
@@ -2856,7 +2826,7 @@
    }
   ],
   "critique": "La journée continue au f.~32~r\\textsuperscript{o}.",
-  "historique": "Hippolyte passe d'abord à la gare, sans doute pour acheter son billet, puis aux Thermes pour un bain : les deux figurent dans les comptes du jour (voir f.~32~r\\textsuperscript{o}). L'oncle est Émile Crouzet (v.~1842--1926), ancien agent de change à Millau (\\textit{Le Télégramme}, 24~déc. 1926, p.~4). Il a environ 74~ans, d'où sans doute le « ménagement ».\n",
+  "historique": "Hippolyte passe d'abord à la gare, sans doute pour acheter son billet, puis aux Thermes pour un bain : les deux figurent dans les comptes du jour (voir f.~32~r\\textsuperscript{o}). L'oncle est Émile Crouzet (v.~1842--1926), ancien agent de change à Millau (acte de naissance de Marguerite, 1892 ; \\textit{Le Télégramme}, 24~déc. 1926, p.~4). Il a environ 74~ans, d'où sans doute le « ménagement ».\n",
   "sources": [
    "Le Télégramme (Toulouse), 24 décembre 1926, p. 4."
   ]
@@ -2870,7 +2840,7 @@
   "folio": "f. 32 r°",
   "date": "Mercredi 4 octobre 1916 (soir et nuit)",
   "mois": "Octobre 1916",
-  "lieux": "Toulouse (Haute-Garonne) ; Paris",
+  "lieux": "Toulouse (Haute-Garonne)",
   "titre": "Adieux à Marguerite ; nuit en train vers Paris",
   "transcription": "M^{te} & moi, très \\hfill \\sl{Mer. 4} \\hfill \\sl{Oct^{bre} 16}\némus. . .\nTrain, démarré vers 8^{H} s —\nVoyagé toute la nuit – n'ai pu\nm'assoupir 1 peu que sur le\nmatin.\n\\blanc{8}\n\\filet\nHier, 2 images pr S^{r} Thérèse. — : 40 c\n& Fleurs pour M^{te} : 1^{f} 10\n— Trams : 20, 10, 30 c\n\\ind Billet 3^{e} cl. pr. Orsay : 11^{f} 15\n\\ind Bain, aux Thermes — : 90 + 10 c\n\\ind Etrenne à Marie, bonne des\n\\ind[2] Crouzet : 5^{f} —\n",
   "lecture": "+ Marguerite et moi, très émus…\nTrain démarré vers 8 heures du soir. Voyagé toute la nuit. N'ai pu m'assoupir un peu que sur le matin.\n$ Hier, deux images pour Sœur Thérèse : 40 c, et fleurs pour Marguerite : 1,10 F.\n$ Trams : 20 c, 10 c, 30 c. Billet de 3e classe pour Orsay : 11,15 F. Bain, aux Thermes : 90 c + 10 c. Étrenne à Marie, bonne des Crouzet : 5 F.\n",
@@ -3134,7 +3104,7 @@
   "transcription": "\\sl{Dim. 8.} \\hfill \\sl{Oct^{bre} 1916}\n\\ind Installation terminée . . .\nJouis repos complet village paisible\ntout le jour, ciel couvert de nuages\nque le vent chassait avec violence\n\\ind Après-midi, venu à Bernaville,\nau bureau de la mission fr^{se} –\nAller & retour à pied. Violentes rafales\nPays très verdoyant & boisé –\n\\blanc{9}\n\\filet\nA Bernaville, solde & indemnité : 78^{f} 75\n",
   "lecture": "= Dimanche 8 octobre 1916\nInstallation terminée… Jouis d'un repos complet, village paisible. Tout le jour, ciel couvert de nuages que le vent chassait avec violence.\nAprès-midi, venu à Bernaville, au bureau de la Mission française. Aller et retour à pied. Violentes rafales. Pays très verdoyant et boisé.\n$ À Bernaville, solde et indemnité : 78,75 F.\n",
   "apparat": [],
-  "historique": "La solde est versée par le bureau de la Mission française, où Hippolyte a remis son titre de permission l'avant-veille (voir f.~34~r\\textsuperscript{o}). Les 78,75~F font quinze jours à 5,25~F, comme les 5 et 21~septembre (voir ff.~18~v\\textsuperscript{o} et 23~v\\textsuperscript{o}). C'est sans doute la première quinzaine d'octobre, payée entière malgré sa permission. Ses six jours d'absence ne lui seront retenus que le 3~novembre : 30~F (voir f.~46~r\\textsuperscript{o}).\n",
+  "historique": "La solde est versée par le bureau de la Mission française, où Hippolyte a remis son titre de permission l'avant-veille (voir f.~34~r\\textsuperscript{o}). Les 78,75~F font quinze jours à 5,25~F, comme les 5 et 21~septembre (voir ff.~18~v\\textsuperscript{o} et 23~v\\textsuperscript{o}). C'est sans doute la première quinzaine d'octobre, payée entière malgré sa permission. Ses six jours de permission ne lui seront retenus que le 3~novembre : 30~F (voir f.~46~r\\textsuperscript{o}).\n",
   "sources": []
  },
  {
@@ -3251,7 +3221,7 @@
   "mois": "Octobre 1916",
   "lieux": "Barlette (Ribeaucourt) et Prouville (Somme)",
   "titre": "Transport de luzerne ; course à cheval à Prouville ; départ annoncé pour dimanche",
-  "transcription": "\\sl{Jeudi 12} \\hfill \\sl{Oct^{bre} /16}\n\\ind Temps pluvieux \\trait\nAprès-midi, conduit limber & G.S.\nwagons ds 1 gd champ où luzerne\ncoupée —\nA l'aller & au retour, me suis\nattardé ds bois : vent soufflant\nen rafales produisait 1 bruit de\nhoule. – Resté lgs à écouter cette\nsymphonie très forte \\trait\n\\blanc{2}\n\\filet\n\\sl{Ven. 13.} \\hfill Tjours ciel bas et gris\nde cendre. grosses nuées courent,\nchassées par le vent \\trait\n\\ind[2] Après-midi, course à\ncheval avec Cap. Pavit au village de\nProuville, distant de    kils . .\n\\ind Soir, au diner, appris que ns\nshifterons dimanche. Regret de partir !\n",
+  "transcription": "\\sl{Jeudi 12} \\hfill \\sl{Oct^{bre} /16}\n\\ind Temps pluvieux \\trait\nAprès-midi, conduit limber & G.S.\nwagons ds 1 gd champ où luzerne\ncoupée —\nA l'aller & au retour, me suis\nattardé ds bois : vent soufflant\nen rafales produisait 1 bruit de\nhoule. – Resté lgs à écouter cette\nsymphonie très forte \\trait\n\\blanc{2}\n\\filet\n\\sl{Ven. 13.} \\hfill Tjours ciel bas et gris\nde cendre. grosses nuées courent,\nchassées par le vent \\trait\n\\ind[2] Après-midi, course à\ncheval avec Cap. Pavit au village de\nProuville, distant de  kils . .\n\\ind Soir, au diner, appris que ns\nshifterons dimanche. Regret de partir !\n",
   "lecture": "= Jeudi 12 octobre 1916\nTemps pluvieux.\nAprès-midi, conduit chariot léger et chariots militaires dans un grand champ où luzerne coupée.\nÀ l'aller et au retour, me suis attardé dans les bois : le vent soufflant en rafales produisait un bruit de houle. Resté longtemps à écouter cette symphonie très forte.\n= Vendredi 13 octobre 1916\nToujours ciel bas et gris de cendre. Grosses nuées courent, chassées par le vent.\nAprès-midi, course à cheval avec le capitaine Pavitt au village de Prouville, distant de [nombre laissé en blanc] kilomètres.\nSoir, au dîner, appris que nous déménagerons dimanche. Regret de partir !\n",
   "apparat": [
    {
@@ -3268,7 +3238,7 @@
    },
    {
     "ligne": 16,
-    "lemme": "de    kils",
+    "lemme": "kils",
     "type": "disposition",
     "note": "nombre laissé en blanc"
    },
@@ -3910,7 +3880,7 @@
   "date": "Mardi 31 octobre 1916",
   "mois": "Octobre 1916",
   "lieux": "Albert (Somme)",
-  "titre": "Éclaircie après les rafales, nuit étoilée ; Albert bombardé tout le jour",
+  "titre": "Éclaircie après les rafales, nuit étoilée ; Albert bombardée tout le jour",
   "transcription": "\\sl{31 Ma} \\hfill \\sl{Oct – /16}\n\\ind Matin, rafales peu à peu chassé\nnuages. Tout l'après-midi, enfin, soleil\nreparu. Belle fin de journée.\nNuit étoilée.\n\\ind Durant jour entier ; ville bombardée.\n\\blanc{18}\n",
   "lecture": "= Mardi 31 octobre 1916\nMatin, les rafales [ont] peu à peu chassé les nuages. Tout l'après-midi, enfin, soleil reparu. Belle fin de journée. Nuit étoilée.\nDurant le jour entier, ville bombardée.\n",
   "apparat": [],
@@ -4274,7 +4244,7 @@
   "date": "Mercredi 8 – jeudi 9 novembre 1916",
   "mois": "Novembre 1916",
   "lieux": "Acheux-en-Amiénois, Forceville, Albert, Varennes, Warloy-Baillon, Senlis-le-Sec et Léalvillers (Somme)",
-  "titre": "Courses en auto ; thé à son ancienne compagnie ; Albert bombardé",
+  "titre": "Courses en auto ; thé à son ancienne compagnie ; Albert bombardée",
   "transcription": "\\ind \\sl{8 me} \\hfill \\sl{Novbre 1916}\n\\ind[2] matin course en\nauto à Forceville – avec major Hughes & Curtis\n\\ind Après lunch, venu en auto à Albert – en\npassant par Varennes – Warloy – Senlis.\nSoleil, brillé 1 peu. Délicieux promenade\n\\ind Venu bureau mission fr^{se} et demandé\nrenseignements\nRetour s/ 1 lorry\n\\blanc{2}\n\\sl{9 J.} matin & soir, temps couvert\n\\ind \\fr{1}{2} jour, enfin, soleil brillé – durant\nqq heures\n\\ind Après-midi, course en auto à Varennes,\npar Lealvillers – et dû revenir, par Acheux\nPuis continué j-à Albert \\trait\nCampagne ensoleillée – mais routes\naffreust boueuses\n\\ind Resté pour le thé au mess-hut\nde la 152 Coy, s/ plateau au sol\ntransformé en marécage — Alors, ciel\néclairci, qq étoiles, pleine lune magnifique\n\\ind Bombardement commencé sur Albert \\trait\n",
   "lecture": "= Mercredi 8 novembre 1916\nMatin, course en auto à Forceville, avec le major Hughes et Curtis.\nAprès le déjeuner, venu en auto à Albert, en passant par Varennes, Warloy, Senlis. Soleil brillé un peu. Délicieuse promenade.\nVenu au bureau de la Mission française et demandé des renseignements.\nRetour sur un lorry.\n= Jeudi 9 novembre 1916\nMatin et soir, temps couvert.\nÀ la mi-journée, enfin, soleil brillé durant quelques heures.\nAprès-midi, course en auto à Varennes, par Léalvillers, et dû revenir par Acheux. Puis continué jusqu'à Albert.\nCampagne ensoleillée, mais routes affreusement boueuses.\nResté pour le thé à la baraque du mess de la 152e compagnie, sur un plateau au sol transformé en marécage. Alors, ciel éclairci, quelques étoiles, pleine lune magnifique.\nBombardement commencé sur Albert.\n",
   "apparat": [
@@ -4386,7 +4356,7 @@
   "mois": "Novembre 1916",
   "lieux": "Acheux-en-Amiénois, Beaucourt-sur-l'Hallue, Varennes, Contay, Raincheval et Doullens (Somme) ; Frévent (Pas-de-Calais)",
   "titre": "Course à Beaucourt ; bombardement vers Beaumont ; blessés ; Doullens et Frévent",
-  "transcription": "\\sl{Dim. 12.} \\hfill \\sl{Novembre 1916}\n\\ind[2] assez belle journée. Matin & soir, brouillards\nRoutes mauvaises. Sol mou, pétri \\add{& liquide} sillons\nprofonds par les innombrables véhicules qui\nle labourent\n\\ind Matin, liberté complète –\n\\ind Après-midi, course en auto à Beaucourt,\npar Varennes & Contay. Brume s'est levée\npeu à peu. Paysage anglais. Arbres étiques\nFeuillages jaune marron semant les routes\n\\blanc{1}\n\\crochet{2}— Journal semaine : 40 c\nCasque peint khaki : 1^{f} —\n\\filet\n\\sl{14 Ma^{rdi}} — Tout hier, et principt matin, ainsi\n\\ind qu'auj'dhui, très fort bombardt – du\nCôté de Beaumont Vu passer de \\inc{x} blessés\ntransportés s/ fourgons, carts & cars —\n\\ind Courses à Raincheval, Doullens et Frévent\nPartis 8^{H} \\fr{1}{2} m., rentrés 5^{H} soir.\nciel nuageux – pluie menacé tt le jour.\nA Doullens, grande foire\n\\ind A Frévent, promené passim — Petite\nville assez coquette – Entré église, catéchismes 1^{ère} commun. –\n— Boutons simili cuir : 4^{f} 75 (10 gros \\add{0.40}, 3 petits \\add{0.25^{c}}\n\\equerreg{2}Cartes p^{les} : 40c. 1^{f} 50 et 10c\nDéjeuner à l'hôtel d'Amiens, ma part : 7 fr\n",
+  "transcription": "\\sl{Dim. 12.} \\hfill \\sl{Novembre 1916}\n\\ind[2] assez belle journée. Matin & soir, brouillards\nRoutes mauvaises. Sol mou, pétri \\add{& liquide} sillons\nprofonds par les innombrables véhicules qui\nle labourent\n\\ind Matin, liberté complète –\n\\ind Après-midi, course en auto à Beaucourt,\npar Varennes & Contay. Brume s'est levée\npeu à peu. Paysage anglais. Arbres étiques\nFeuillages jaune marron semant les routes\n\\blanc{1}\n\\crochet{2}— Journal semaine : 40 c\nCasque peint khaki : 1^{f} —\n\\filet\n\\sl{14 Ma^{rdi}} — Tout hier, et principt matin, ainsi\n\\ind qu'auj'dhui, très fort bombardt – du\nCôté de Beaumont Vu passer de x blessés\ntransportés s/ fourgons, carts & cars —\n\\ind Courses à Raincheval, Doullens et Frévent\nPartis 8^{H} \\fr{1}{2} m., rentrés 5^{H} soir.\nciel nuageux – pluie menacé tt le jour.\nA Doullens, grande foire\n\\ind A Frévent, promené passim — Petite\nville assez coquette – Entré église, catéchismes 1^{ère} commun. –\n— Boutons simili cuir : 4^{f} 75 (10 gros \\add{0.40}, 3 petits \\add{0.25^{c}}\n\\equerreg{2}Cartes p^{les} : 40c. 1^{f} 50 et 10c\nDéjeuner à l'hôtel d'Amiens, ma part : 7 fr\n",
   "lecture": "= Dimanche 12 novembre 1916\nAssez belle journée. Matin et soir, brouillards. Routes mauvaises. Sol mou, pétri et liquide, sillons profonds [creusés] par les innombrables véhicules qui le labourent.\nMatin, liberté complète.\nAprès-midi, course en auto à Beaucourt, par Varennes et Contay. Brume s'est levée peu à peu. Paysage anglais. Arbres étiques. Feuillages jaune marron semant les routes.\n$ Journal, semaine : 40 c. Casque peint en kaki : 1 F.\n= Mardi 14 novembre 1916\nTout hier, et principalement le matin, ainsi qu'aujourd'hui, très fort bombardement du côté de Beaumont. Vu passer de nombreux (?) blessés, transportés sur fourgons, charrettes et autos.\nCourses à Raincheval, Doullens et Frévent. Partis à 8 heures et demie du matin, rentrés à 5 heures du soir. Ciel nuageux ; pluie [a] menacé tout le jour.\nÀ Doullens, grande foire.\nÀ Frévent, promené çà et là. Petite ville assez coquette. Entré à l'église : catéchismes de première communion.\n$ Boutons simili-cuir : 4,75 F (10 gros à 40 c, 3 petits à 25 c). Cartes postales : 40 c, 1,50 F et 10 c. Déjeuner à l'hôtel d'Amiens, ma part : 7 F.\n",
   "apparat": [
    {
@@ -4409,9 +4379,9 @@
    },
    {
     "ligne": 15,
-    "lemme": "de \\inc{x}",
-    "type": "lecture",
-    "note": "x : sans doute « un grand nombre de » ; autre lecture : deux"
+    "lemme": "x",
+    "type": "signe",
+    "note": "sans doute « un grand nombre de »"
    },
    {
     "ligne": 16,
@@ -4519,8 +4489,8 @@
   "mois": "Novembre 1916",
   "lieux": "Acheux-en-Amiénois, Authie et Albert (Somme) ; Orville et Amplier (Pas-de-Calais)",
   "titre": "Gel ; Authie, Orville, Amplier ; conférence sur la Russie ; canonnade et neige",
-  "transcription": "\\sl{17 Ven.} \\hfill \\sl{Nov^{bre} –16}\n\\ind[2] Nuit gelé très\nfort^{t} Sol, durci. Vitres, couvertes d'arabesques\n\\fr{1}{2} jour, soleil brillé, mais bise glaciale\nsoufflé et soulevé routes nuages de poussière\n\\ind Toute matinée, roulé en auto. Authie,\ncoquet bourg au fond d'1 vallon –\nOrville et Amplier. – Sites assez \\inc{cf}.\nAprès-midi, liberté complète\nA 6^{H} 45, venu hut de Y.M.C.A. et entendu\nconférence s/ Russie – – .\n\\ind Come ts les soirs précédents, nuit noire\nbombardement très violent ds le lointain –\n\\filet\n\\sl{18 Sam.} Durant tte nuit & + fort^{t} encore\n\\ind[2] aux 1^{ères} heures jour, très violente\ncanonnade, ds le lointain. Fenêtres & portes,\nvibrant sans arrêt Obus éclatent à coups\nde + en + précipités : on dirait énormes vagues\ndéferlant s/ roches avec 1 bruit de tonnerre\n\\ind[2] Matinée, venu à Albert. aller &\nretour, sur 1 lorry – –\n\\ind Neige tombé matin — 1^{ère} neige,\nmais peu à peu, fondue sous pluie fine\nRoutes détrempées, vraies fondrières\n\\crochet{1}\\equerred{1}— Albert : solde : 78^{f} 75. — 3 C^{tes} p^{les} : 30c\n",
-  "lecture": "= Vendredi 17 novembre 1916\nNuit, gelé très fortement. Sol durci. Vitres couvertes d'arabesques. À la mi-journée, soleil brillé, mais bise glaciale [a] soufflé et soulevé [sur les] routes des nuages de poussière.\nToute la matinée, roulé en auto. Authie, coquet bourg au fond d'un vallon. Orville et Amplier. Sites assez […].\nAprès-midi, liberté complète. À 6 h 45, venu à la baraque de la Y.M.C.A. et entendu une conférence sur la Russie.\nComme tous les soirs précédents, nuit noire, bombardement très violent dans le lointain.\n= Samedi 18 novembre 1916\nDurant toute la nuit, et plus fortement encore aux premières heures du jour, très violente canonnade dans le lointain. Fenêtres et portes vibrant sans arrêt. Obus éclatent à coups de plus en plus précipités : on dirait d'énormes vagues déferlant sur des roches avec un bruit de tonnerre.\nMatinée, venu à Albert, aller et retour, sur un lorry.\nNeige tombée le matin : première neige, mais peu à peu fondue sous une pluie fine. Routes détrempées, vraies fondrières.\n$ Albert : solde : 78,75 F. 3 cartes postales : 30 c.\n",
+  "transcription": "\\sl{17 Ven.} \\hfill \\sl{Nov^{bre} –16}\n\\ind[2] Nuit gelé très\nfort^{t} Sol, durci. Vitres, couvertes d'arabesques\n\\fr{1}{2} jour, soleil brillé, mais bise glaciale\nsoufflé et soulevé routes nuages de poussière\n\\ind Toute matinée, roulé en auto. Authie,\ncoquet bourg au fond d'1 vallon –\nOrville et Amplier. – Sites assez \\inc{q}.\nAprès-midi, liberté complète\nA 6^{H} 45, venu hut de Y.M.C.A. et entendu\nconférence s/ Russie – – .\n\\ind Come ts les soirs précédents, nuit noire\nbombardement très violent ds le lointain –\n\\filet\n\\sl{18 Sam.} Durant tte nuit & + fort^{t} encore\n\\ind[2] aux 1^{ères} heures jour, très violente\ncanonnade, ds le lointain. Fenêtres & portes,\nvibrant sans arrêt Obus éclatent à coups\nde + en + précipités : on dirait énormes vagues\ndéferlant s/ roches avec 1 bruit de tonnerre\n\\ind[2] Matinée, venu à Albert. aller &\nretour, sur 1 lorry – –\n\\ind Neige tombé matin — 1^{ère} neige,\nmais peu à peu, fondue sous pluie fine\nRoutes détrempées, vraies fondrières\n\\crochet{1}\\equerred{1}— Albert : solde : 78^{f} 75. — 3 C^{tes} p^{les} : 30c\n",
+  "lecture": "= Vendredi 17 novembre 1916\nNuit, gelé très fortement. Sol durci. Vitres couvertes d'arabesques. À la mi-journée, soleil brillé, mais bise glaciale [a] soufflé et soulevé [sur les] routes des nuages de poussière.\nToute la matinée, roulé en auto. Authie, coquet bourg au fond d'un vallon. Orville et Amplier. Sites assez quelconques (?).\nAprès-midi, liberté complète. À 6 h 45, venu à la baraque de la Y.M.C.A. et entendu une conférence sur la Russie.\nComme tous les soirs précédents, nuit noire, bombardement très violent dans le lointain.\n= Samedi 18 novembre 1916\nDurant toute la nuit, et plus fortement encore aux premières heures du jour, très violente canonnade dans le lointain. Fenêtres et portes vibrant sans arrêt. Obus éclatent à coups de plus en plus précipités : on dirait d'énormes vagues déferlant sur des roches avec un bruit de tonnerre.\nMatinée, venu à Albert, aller et retour, sur un lorry.\nNeige tombée le matin : première neige, mais peu à peu fondue sous une pluie fine. Routes détrempées, vraies fondrières.\n$ Albert : solde : 78,75 F. 3 cartes postales : 30 c.\n",
   "apparat": [
    {
     "ligne": 3,
@@ -4536,9 +4506,9 @@
    },
    {
     "ligne": 8,
-    "lemme": "\\inc{cf}.",
+    "lemme": "\\inc{q}",
     "type": "lecture",
-    "note": "abréviation non comprise ; autre lecture : ef."
+    "note": "sans doute « quelconques »"
    },
    {
     "ligne": 10,
@@ -4768,7 +4738,7 @@
   "folio": "f. 52 r°",
   "date": "Mardi 28 – jeudi 30 novembre 1916",
   "mois": "Novembre 1916",
-  "lieux": "Acheux-en-Amiénois, Martinsart (Mesnil-Martinsart), Raincheval et Hérissart (Somme)",
+  "lieux": "Acheux-en-Amiénois, Martinsart, Raincheval, Puchevillers, Rubempré, Septenville, Pierregot et Hérissart (Somme)",
   "titre": "Thé au château de Martinsart ; brouillard ; dîner au nouveau mess",
   "transcription": "28 \\sl{Ma.} \\hfill \\sl{Nov^{b} 1916}\n\\ind[2] Tjours même temps : brouillard & pluie.\nRoutes, état lamentable \\hfill Matin, Vers 20 obus\naprès-midi, course en auto à Martinsart\nChateau, reçu aimabt par M. & Mme Vasse ;\net pris thé avec eux – \\hfill Gros canon, tt\nproche, en action.\nTraversé régions plates, terrains défoncés\nConvois de ttes sortes –\nau retour, nuit noire, éclairs bleuâtres\nà l'horizon - canonnade \\trait\n\\blanc{1}\n\\sl{29 Me}\n\\ind Matin, très épais brouillard\naprès-midi, longue course en auto : Raincheval\nPuchevillers, Rubempré et Septonville & Pierregot\nBrouillard se lève, de + en + dense et enveloppe\npaysage. arbres, fantomatiques au \\fr{1}{2} des champs —\n\\droite Moulins à\n\\ind[2] — Washing : 70 c — \\hfill (vent)\n\\sl{30 J} – \\hfill Temps couvert\n\\ind[2] matinée, à Acheux - \\hfill & brouillard\nAprès-midi, course en auto : Septonville\n\\add{aller} & au retour. arrêt à Hérissart. Y pris thé\nRentré Acheux vers 7^{H} s\nSoir, diné 1^{ère} fois au nouveau mess\n\\inc{HQ} C, chambre du L^{t} Curtis.\n",
   "lecture": "= Mardi 28 novembre 1916\nToujours même temps : brouillard et pluie. Routes, état lamentable. Matin, environ 20 obus.\nAprès-midi, course en auto à Martinsart, au château. Reçu aimablement par M. et Mme Vasse, et pris le thé avec eux. Gros canon, tout proche, en action.\nTraversé régions plates, terrains défoncés. Convois de toutes sortes. Au retour, nuit noire, éclairs bleuâtres à l'horizon. Canonnade.\n= Mercredi 29 novembre 1916\nMatin, très épais brouillard. Après-midi, longue course en auto : Raincheval, Puchevillers, Rubempré, Septenville et Pierregot. Brouillard se lève, de plus en plus dense, et enveloppe le paysage. Arbres fantomatiques au milieu des champs. Moulins à vent.\n$ Blanchissage : 70 c.\n= Jeudi 30 novembre 1916\nTemps couvert et brouillard. Matinée à Acheux.\nAprès-midi, course en auto : Septenville. À l'aller et au retour, arrêt à Hérissart. Y pris le thé. Rentré à Acheux vers 7 heures du soir.\nSoir, dîné pour la première fois au nouveau mess, quartier général C (?), chambre du lieutenant Curtis.\n",
@@ -4822,8 +4792,8 @@
   "mois": "Décembre 1916",
   "lieux": "Acheux-en-Amiénois, Franvillers, Buire-sur-l'Ancre et Toutencourt (Somme)",
   "titre": "Retour au régiment en vue ; le capitaine Williams remplace Curtis",
-  "transcription": "\\sl{1^{er} Ven.} \\hfill Décembre \\sl{1916}\nMatinée perdue à ne rien faire. office & billet\nAprès early lunch, partis en auto. Venus\nà Franvillers, puis à Buire s/ Ancre pour\naffaires à traiter\n\\ind Plaisir à revoir région de Ribemont-Heilly\nAu retour, arrêté à Toutencourt & monté\nbureau mission Fr^{se}, 5^{ème} armée, cap. Fresson\nTrouvé message à Acheux — présenté au\nbureau M. F^{e} XIII^{e} corps et pris en charge\nPerspective réintégration prochaine ds\nrégiment d'origine ! —\n\\crochet{2}\\ind[2] — A Curtis, pour ma part de\ndépenses du mess, à Acheux : 70^{f}\n\\ind[2] (novembre) Tin of black\n\\droite (Nugget) boot polish : \\inc{80}c\n\\sl{2 Samedi}\n\\ind Nuit, gelé très fort^{t}. Temps sec & froid\nPas de bise.\n\\ind Tout le jour, resté à Acheux \\trait\nVers 1^{h} après midi, Cap. Williams, arrive, \\add{tout} essoufflé \\add{\\inc{rouge}}\nIl vient remplacer L^{t} Curtis. Etonnement profond\nCurtis, à Martinsart. A son retour, tout\n\\ind appris : absol^{t} découragé — Que faire ?\n\\ind Soir, venu au bureau mission &\n\\ind[2] vu Cap. de\n",
-  "lecture": "= Vendredi 1er décembre 1916\nMatinée perdue à ne rien faire. Bureau et billet. Après un déjeuner pris de bonne heure, partis en auto. Venus à Franvillers, puis à Buire-sur-l'Ancre, pour affaires à traiter.\nPlaisir à revoir la région de Ribemont-Heilly.\nAu retour, arrêté à Toutencourt et monté au bureau de la Mission française, Ve armée, capitaine Fresson. Trouvé message à Acheux. Présenté au bureau de la Mission française du XIIIe corps et pris en charge. Perspective de réintégration prochaine dans le régiment d'origine !\n$ À Curtis, pour ma part de dépenses du mess à Acheux (novembre) : 70 F. Boîte de cirage noir (Nugget) : 80 c (?).\n= Samedi 2 décembre 1916\nNuit, gelé très fortement. Temps sec et froid. Pas de bise.\nTout le jour, resté à Acheux. Vers 1 heure après midi, le capitaine Williams arrive, tout essoufflé, rouge (?). Il vient remplacer le lieutenant Curtis. Étonnement profond. Curtis, à Martinsart. À son retour, tout appris : absolument découragé. Que faire ?\nSoir, venu au bureau de la Mission et vu le capitaine de [nom laissé en blanc].\n",
+  "transcription": "\\sl{1^{er} Ven.} \\hfill Décembre \\sl{1916}\nMatinée perdue à ne rien faire. office & billet\nAprès early lunch, partis en auto. Venus\nà Franvillers, puis à Buire s/ Ancre pour\naffaires à traiter\n\\ind Plaisir à revoir région de Ribemont-Heilly\nAu retour, arrêté à Toutencourt & monté\nbureau mission Fr^{se}, 5^{ème} armée, cap. Fresson\nTrouvé message à Acheux — présenté au\nbureau M. F^{e} XIII^{e} corps et pris en charge\nPerspective réintégration prochaine ds\nrégiment d'origine ! —\n\\crochet{2}\\ind[2] — A Curtis, pour ma part de\ndépenses du mess, à Acheux : 70^{f}\n\\ind[2] (novembre) Tin of black\n\\droite (Nugget) boot polish : \\inc{80}c\n\\sl{2 Samedi}\n\\ind Nuit, gelé très fort^{t}. Temps sec & froid\nPas de bise.\n\\ind Tout le jour, resté à Acheux \\trait\nVers 1^{h} après midi, Cap. Williams, arrive, \\add{\\inc{bureau}} \\add{tout} essoufflé\nIl vient remplacer L^{t} Curtis. Etonnement profond\nCurtis, à Martinsart. A son retour, tout\n\\ind appris : absol^{t} découragé — Que faire ?\n\\ind Soir, venu au bureau mission &\n\\ind[2] vu Cap. de\n",
+  "lecture": "= Vendredi 1er décembre 1916\nMatinée perdue à ne rien faire. Bureau et billet. Après un déjeuner pris de bonne heure, partis en auto. Venus à Franvillers, puis à Buire-sur-l'Ancre, pour affaires à traiter.\nPlaisir à revoir la région de Ribemont-Heilly.\nAu retour, arrêté à Toutencourt et monté au bureau de la Mission française, Ve armée, capitaine Fresson. Trouvé message à Acheux. Présenté au bureau de la Mission française du XIIIe corps et pris en charge. Perspective de réintégration prochaine dans le régiment d'origine !\n$ À Curtis, pour ma part de dépenses du mess à Acheux (novembre) : 70 F. Boîte de cirage noir (Nugget) : 80 c (?).\n= Samedi 2 décembre 1916\nNuit, gelé très fortement. Temps sec et froid. Pas de bise.\nTout le jour, resté à Acheux. Vers 1 heure après midi, le capitaine Williams arrive au bureau (?), tout essoufflé. Il vient remplacer le lieutenant Curtis. Étonnement profond. Curtis, à Martinsart. À son retour, tout appris : absolument découragé. Que faire ?\nSoir, venu au bureau de la Mission et vu le capitaine de [nom laissé en blanc].\n",
   "apparat": [
    {
     "ligne": 3,
@@ -4851,9 +4821,9 @@
    },
    {
     "ligne": 21,
-    "lemme": "\\inc{rouge}",
+    "lemme": "\\inc{bureau}",
     "type": "lecture",
-    "note": "mot serré sous la ligne ; autre lecture : large"
+    "note": "ajouté sous la ligne ; autre lecture : rouge"
    },
    {
     "ligne": 24,
@@ -4884,7 +4854,7 @@
   "folio": "f. 53 r°",
   "date": "Dimanche 3 – lundi 4 décembre 1916",
   "mois": "Décembre 1916",
-  "lieux": "Acheux-en-Amiénois, Corbie, Marcelcave et Belle-Église (Arquèves, Somme)",
+  "lieux": "Acheux-en-Amiénois, Septenville (Rubempré), Hérissart, Marcelcave, Corbie, Villers-Bretonneux, Warfusée-Abancourt, Belle-Église (Arquèves) et Louvencourt (Somme)",
   "titre": "En auto jusqu'à Marcelcave, dans la brume ; Walsh invité à dîner",
   "transcription": "3 \\sl{Dim.} \\hfill — \\sl{Décbre 1916}\n\\ind Nuit très froide. Gelé 1 peu moins que nuit\nprécédente\n\\ind Journée bien remplie & fatigante. Partis vers\n8^{H} \\fr{1}{2} m. et rentrés seulement à 6^{H} \\fr{1}{2} s —\nLongues courses en auto, matin & soir\nSeptonville et Hérissart. Déjeuné chz Lieut^{t} Walsh\nAprès lunch, venus j-à Marcelcave Poussé\nà Corbie et Villers-Bretonneux –\nRetour par Warfusée-Ablincourt.\nTt jour, brume glaciale enveloppé choses.\nMoulins squelettiques au \\fr{1}{2} des champs . . .\nHeures mornes en auto : pu ruminer &\nobserver à loisir . – .\n\\crochet{3}\\ind – A Hérissart, 2 bocks : 30 c\nAu bureau mission XIII^{e} corps, Acheux.\ntouché solde : 78^{f} 75 c \\hfill (prochaine, le 17)\n\\filet[d]{0.8}\n4 \\sl{L} Matinée, dégelé rapid^{t} et\n\\ind routes, redevenues boueuses —\nTout le matin, ds les champs de Mme \\inc{Guerley}\nsoleil brillé 1 peu –\nAprès-midi, courses en auto à\nferme de Belle Eglise (Arquèves) et à Louvencourt\n\\ind Rentré pour le thé et dès lors liberté\nLt Walsh & son interprète, invités à diner\nCapt. William, Charmant et de + en + sympathique\n",
   "lecture": "= Dimanche 3 décembre 1916\nNuit très froide. Gelé un peu moins que la nuit précédente.\nJournée bien remplie et fatigante. Partis vers 8 heures et demie du matin et rentrés seulement à 6 heures et demie du soir. Longues courses en auto, matin et soir : Septenville et Hérissart. Déjeuné chez le lieutenant Walsh. Après le déjeuner, venus jusqu'à Marcelcave. Poussé à Corbie et Villers-Bretonneux. Retour par Warfusée-Abancourt.\nTout le jour, une brume glaciale [a] enveloppé les choses. Moulins squelettiques au milieu des champs… Heures mornes en auto : pu ruminer et observer à loisir…\n$ À Hérissart, 2 bocks : 30 c.\n$ Au bureau de la Mission du XIIIe corps, à Acheux, touché solde : 78,75 F (prochaine, le 17).\n= Lundi 4 décembre 1916\nMatinée, dégelé rapidement, et routes redevenues boueuses. Tout le matin, dans les champs de Mme Guerley (?). Soleil brillé un peu.\nAprès-midi, courses en auto à la ferme de Belle-Église (Arquèves) et à Louvencourt. Rentré pour le thé et, dès lors, liberté.\nLe lieutenant Walsh et son interprète, invités à dîner. Capitaine Williams, charmant et de plus en plus sympathique.\n",
@@ -4934,7 +4904,7 @@
   "folio": "f. 53 v°",
   "date": "Mardi 5 – mercredi 6 décembre 1916",
   "mois": "Décembre 1916",
-  "lieux": "Acheux-en-Amiénois, Authie, Bayencourt, Coigneux et Louvencourt (Somme)",
+  "lieux": "Acheux-en-Amiénois, Authie, Bayencourt, Coigneux, Louvencourt et Raincheval (Somme)",
   "titre": "Champs dévastés près d'Hébuterne ; départ de Curtis ; Williams, vingt ans",
   "transcription": "5 \\sl{Mardi.} \\hfill Déc^{bre} \\sl{1916}\nMatinée, liberté complète \\trait\naprès-midi, course à Authie, puis à\nBayencourt, près d'Hébuterne, à 3 kilomètres\nde Gommecourt (Boches). Dépassé le village. Champs\ndévastés. obus non éclatés . – Village de Coigneux\nbp de toits squelettiques, + de tuiles, à la\nsuite de bombardements\n\\ind Brume épaisse et, par moments, pluie\nfine Après diner, adieux avec Lieut^{t}\nCurtis qui doit repartir, demain matin, pour\nrejoindre la 152 Coy A.S.C.\n\\blanc{1}\n\\sl{6 merc.} \\hfill Levé 6^{H} m. \\hfill – L^{t} Curtis, parti vers\n7^{H}15 m — & sans laisser de regret – A brainless\nass — Matin, course à Louvencourt, Raincheval\n\\droite etc\n\\ind Nouvel off^{r}, Cap. Williams, 20 ans ! après\nrepas soir, s'est 1 peu raconté. Avant\nla guerre, était office boy à 50 £ a year\n\\blanc{4}\n",
   "lecture": "= Mardi 5 décembre 1916\nMatinée, liberté complète. Après-midi, course à Authie, puis à Bayencourt, près d'Hébuterne, à 3 kilomètres de Gommecourt (Boches). Dépassé le village. Champs dévastés, obus non éclatés. Village de Coigneux : beaucoup de toits squelettiques, plus de tuiles, à la suite de bombardements.\nBrume épaisse et, par moments, pluie fine.\nAprès dîner, adieux avec le lieutenant Curtis, qui doit repartir demain matin pour rejoindre la 152e compagnie A.S.C.\n= Mercredi 6 décembre 1916\nLevé 6 heures du matin. Le lieutenant Curtis, parti vers 7 h 15 du matin, et sans laisser de regret. Un âne sans cervelle.\nMatin, course à Louvencourt, Raincheval, etc.\nNouvel officier, capitaine Williams, 20 ans ! Après le repas du soir, s'est un peu raconté. Avant la guerre, était garçon de bureau à 50 livres par an.\n",
@@ -4979,7 +4949,7 @@
   "folio": "f. 54 r°",
   "date": "Jeudi 7 – vendredi 8 décembre 1916",
   "mois": "Décembre 1916",
-  "lieux": "Acheux-en-Amiénois, Belle-Église (Arquèves), Englebelmer et Saint-Léger-lès-Authie (Somme)",
+  "lieux": "Acheux-en-Amiénois, Belle-Église (Arquèves), Hédauville, Englebelmer et Saint-Léger-lès-Authie (Somme)",
   "titre": "Englebelmer désert, au bruit du canon ; à Arquèves, début du battage",
   "transcription": "7 \\sl{Jeudi}. \\hfill — \\sl{Déc^{bre} 1916} —\n\\ind[2] Matin & après-midi, en\nauto. – Matin à Belle-Eglise, arquèves\noù dû attendre lgs retour du cap. W^{m},\nqui allé j-à Raincheval. Amusé par les\nenfants de la fermière belge, Mme Houtteman\n\\ind Après-midi, venus à Englebelmer, par\nHédauville, Resté près d'1 h ds ce village\nà peu près désert. Plus d'habitants. Rien\nque des anglais, qui restent ds leurs cantonnts\nAttendu lgs en auto, devant ferme où le\nTown major et lu Daily mail. A peu de\ndistance, Canons anglais ne cessaient point\nde tonner. après coup, vibrations métalliques\nrépercutées à travers l'espace. – comme 1 gémiss^{t}\n\\ind Diné seul, off. allé à Hérissart Rentré\ntôt ds ma chambre – Rue silencieuse\nCanonnade, intermittente\n\\ind Brume épaisse s'étend de + en +\n\\sl{8 Ve}\n\\ind[2] Tjs même temps. Ciel caché par\nbrouillard. Bruine intermittente – Routes, état\naffreux,\n\\ind Matinée, course à St-Léger-les-Authie,\nsous la pluie.\n\\ind Après-midi, ferme de Belle-Eglise, puis\narquèves : on a commencé à battre paille\n",
   "lecture": "= Jeudi 7 décembre 1916\nMatin et après-midi en auto. Matin, à Belle-Église, Arquèves, où dû attendre longtemps le retour du capitaine Williams, qui [était] allé jusqu'à Raincheval. Amusé par les enfants de la fermière belge, Mme Houtteman.\nAprès-midi, venus à Englebelmer, par Hédauville. Resté près d'une heure dans ce village à peu près désert. Plus d'habitants. Rien que des Anglais, qui restent dans leurs cantonnements. Attendu longtemps en auto, devant la ferme où [est] le Town Major, et lu le Daily Mail. À peu de distance, canons anglais ne cessaient point de tonner. Après coup, vibrations métalliques répercutées à travers l'espace, comme un gémissement.\nDîné seul, officier allé à Hérissart. Rentré tôt dans ma chambre. Rue silencieuse. Canonnade intermittente.\nBrume épaisse s'étend de plus en plus.\n= Vendredi 8 décembre 1916\nToujours même temps. Ciel caché par le brouillard. Bruine intermittente. Routes, état affreux.\nMatinée, course à Saint-Léger-lès-Authie, sous la pluie.\nAprès-midi, ferme de Belle-Église, puis Arquèves : on a commencé à battre la paille.\n",
@@ -5068,7 +5038,7 @@
     "ligne": 17,
     "lemme": "Dyssenterie",
     "type": "graphie",
-    "note": "pour « dysenterie »"
+    "note": "ancienne orthographe de « dysenterie »"
    },
    {
     "ligne": 21,
@@ -5165,7 +5135,7 @@
   "mois": "Décembre 1916",
   "lieux": "Acheux-en-Amiénois, Belle-Église (Arquèves), Raincheval et Beauquesne (Somme)",
   "titre": "Longue attente à Raincheval ; neige, puis gel « à pierre fendre »",
-  "transcription": "19 \\sl{Mar.} \\hfill = \\sl{Déc^{bre} 1916} –\n\\ind[2] Matinée, course à Belle. Eglise,\net Raincheval, où dû attendre lgs devant\nArmy P. Board. Village \\inc{abst} désert \\add{très cahoté ds l'auto.}\n\\ind Après-midi, resté à Acheux, office\n& mon billet. Neige tombée à gros flocons\n\\ind Come d'habitude, passé soirée au\nrez-de-ch., avec mes propriét^{res}.\n\\blanc{1}\n\\crochet{3}\\ind[2] — Bureau mission, XIIIe C., touché\nsolde etc — : 84 fr\n\\ind Carte : christmas - - : 70c.\n\\blanc{1}\n\\filet\n\\sl{20 Merc.} Nuit, gelé très fort^{t}. Sol durci.\n\\ind Froid sec et très pénétrant\nAprès-midi, en auto. Soleil pâle. Air\nglacial. Assis in front, near Jessie et\nmoins secoué que à l'arriere —\n\\ind Venu à Raincheval, Quesnoy & Beauquesne\nRentré nuit tombée : au ciel, étoiles très brillantes.\nGelé à pierre fendre –\n\\ind mais préfère mille fois ce g^{d} froid au temps\nbrouillard et pluie des semaines précédentes\n",
+  "transcription": "19 \\sl{Mar.} \\hfill = \\sl{Déc^{bre} 1916} –\n\\ind[2] Matinée, course à Belle. Eglise,\net Raincheval, où dû attendre lgs devant\nArmy P. Board. Village abst désert \\add{très cahoté ds l'auto.}\n\\ind Après-midi, resté à Acheux, office\n& mon billet. Neige tombée à gros flocons\n\\ind Come d'habitude, passé soirée au\nrez-de-ch., avec mes propriét^{res}.\n\\blanc{1}\n\\crochet{3}\\ind[2] — Bureau mission, XIIIe C., touché\nsolde etc — : 84 fr\n\\ind Carte : christmas - - : 70c.\n\\blanc{1}\n\\filet\n\\sl{20 Merc.} Nuit, gelé très fort^{t}. Sol durci.\n\\ind Froid sec et très pénétrant\nAprès-midi, en auto. Soleil pâle. Air\nglacial. Assis in front, near Jessie et\nmoins secoué que à l'arriere —\n\\ind Venu à Raincheval, Quesnoy & Beauquesne\nRentré nuit tombée : au ciel, étoiles très brillantes.\nGelé à pierre fendre –\n\\ind mais préfère mille fois ce g^{d} froid au temps\nbrouillard et pluie des semaines précédentes\n",
   "lecture": "= Mardi 19 décembre 1916\nMatinée, course à Belle-Église et Raincheval, où dû attendre longtemps devant l'Army Purchase Board. Village absolument (?) désert. Très cahoté dans l'auto.\nAprès-midi, resté à Acheux, au bureau et à mon billet. Neige tombée à gros flocons.\nComme d'habitude, passé la soirée au rez-de-chaussée, avec mes propriétaires.\n$ Bureau de la Mission, XIIIe corps, touché solde, etc. : 84 F.\n$ Carte de Noël : 70 c.\n= Mercredi 20 décembre 1916\nNuit, gelé très fortement. Sol durci. Froid sec et très pénétrant.\nAprès-midi, en auto. Soleil pâle. Air glacial. Assis à l'avant, près de Jessie, et moins secoué qu'à l'arrière.\nVenu à Raincheval, au Quesnoy et à Beauquesne. Rentré à la nuit tombée : au ciel, étoiles très brillantes. Gelé à pierre fendre, mais préfère mille fois ce grand froid au temps de brouillard et de pluie des semaines précédentes.\n",
   "apparat": [
    {
@@ -5176,15 +5146,15 @@
    },
    {
     "ligne": 4,
-    "lemme": "\\inc{abst}",
-    "type": "lecture",
-    "note": "« absolument » abrégé ; autre lecture : était"
+    "lemme": "abst",
+    "type": "abreviation",
+    "note": "absolument"
    },
    {
     "ligne": 4,
     "lemme": "très cahoté ds l'auto.",
     "type": "ajout",
-    "note": "écrit après coup entre les lignes"
+    "note": "ajouté après coup entre les lignes"
    },
    {
     "ligne": 8,
@@ -5223,7 +5193,7 @@
     "note": "à l'avant, près de Jessie"
    }
   ],
-  "historique": "Raincheval est le siège de l'\\textit{Army Purchase Board}, que le major Levy dirige sans doute (voir f.~46~r\\textsuperscript{o}). Les « propriét\\textsuperscript{res} », avec qui Hippolyte passe ses soirées, sont sans doute les Coulmont, ses logeurs (voir f.~51~r\\textsuperscript{o}). Jessie est sans doute le chauffeur (voir f.~24~v\\textsuperscript{o}). La solde est versée par le bureau de la Mission française au XIII\\textsuperscript{e}~corps, dont Hippolyte dépend depuis le 1\\textsuperscript{er}~décembre (voir f.~52~v\\textsuperscript{o}). Les 84~F font seize jours à 5,25~F (voir f.~40~r\\textsuperscript{o}).\n"
+  "historique": "Raincheval est le siège de l'\\textit{Army Purchase Board}, que le major Levy dirige sans doute (voir f.~46~r\\textsuperscript{o}). Les « propriét\\textsuperscript{res} », avec qui Hippolyte passe ses soirées, sont sans doute les Coulmont, ses logeurs (voir f.~51~r\\textsuperscript{o}). Jessie est sans doute le chauffeur (voir f.~24~v\\textsuperscript{o}). La solde est versée par le bureau de la Mission française auprès du XIII\\textsuperscript{e}~corps, dont Hippolyte dépend depuis le 1\\textsuperscript{er}~décembre (voir f.~52~v\\textsuperscript{o}). Les 84~F font seize jours à 5,25~F (voir f.~40~r\\textsuperscript{o}).\n"
  },
  {
   "cliche": 112,
@@ -5336,7 +5306,7 @@
     "note": "merveilleusement"
    }
   ],
-  "historique": "Le « propos fâcheux » est le « Bloody France » (maudite France) du capitaine Williams, la veille, à Louvencourt (voir f.~56~v\\textsuperscript{o}). Le carnet ne mentionne aucun rapport à la Mission française ; le 30, après un nouveau mot, Hippolyte s'explique avec le capitaine et obtient des excuses (voir f.~58~v\\textsuperscript{o}). La lettre de Marguerite du 17 ouvre une crise dans les fiançailles, inconnue de la tradition familiale ; elle s'efface à la permission de janvier (voir f.~66~v\\textsuperscript{o}). Les concerts de la Y.M.C.A. étaient donnés par des soldats amateurs (Fernand-Laurent 1917, p.~94--95).\n",
+  "historique": "Le « propos fâcheux » est le « Bloody France » (maudite France) du capitaine Williams, la veille, à Louvencourt (voir f.~56~v\\textsuperscript{o}). Le carnet ne mentionne aucun rapport à la Mission française ; le 30, après un nouveau mot, Hippolyte s'explique avec le capitaine et obtient des excuses (voir f.~58~v\\textsuperscript{o}). La lettre de Marguerite du 17 ouvre une crise dans les fiançailles, inconnue de la tradition familiale ; elle s'efface à la permission de janvier (voir f.~66~v\\textsuperscript{o}). Les concerts de la Y.M.C.A. étaient souvent donnés par des soldats amateurs (Fernand-Laurent 1917, p.~94--95).\n",
   "sources": [
    "Fernand-Laurent, Chez nos alliés britanniques, préface de F. de Tessan, Paris, Boivin, 1917, p. 94-95."
   ]
@@ -5611,7 +5581,7 @@
     "note": "3 repassé à la plume ; autre lecture : 9~F~75"
    }
   ],
-  "historique": "Montigny est sans doute Montigny-sur-l'Hallue. Hippolyte y retournera le 2~mars parler longuement avec le même docteur (voir f.~80~v\\textsuperscript{o}). Le capitaine Fresson est de la Mission française auprès de la V\\textsuperscript{e}~armée britannique ; Hippolyte l'avait vu à Toutencourt le 1\\textsuperscript{er}~décembre (voir f.~52~v\\textsuperscript{o}). L'Hôtel de la Paix est sans doute celui du 15, rue Duméril (Michelin, Amiens, 1919). Les portails de la cathédrale étaient alors protégés des bombes par des sacs de terre (Michelin, Amiens, 1919, p.~26--27).\n",
+  "historique": "Montigny est sans doute Montigny-sur-l'Hallue. Hippolyte y retournera le 2~mars parler longuement avec le même docteur (voir f.~80~v\\textsuperscript{o}). Le capitaine Fresson est de la Mission française auprès de la V\\textsuperscript{e}~armée britannique ; Hippolyte l'avait vu à Toutencourt le 1\\textsuperscript{er}~décembre (voir f.~52~v\\textsuperscript{o}). L'Hôtel de la Paix est sans doute celui du 15, rue Duméril (Michelin, \\textit{Amiens}, 1919). Les portails de la cathédrale étaient alors protégés des bombes par des sacs de terre (Michelin, \\textit{Amiens}, 1919, p.~26--27).\n",
   "sources": [
    "Michelin, Amiens before and during the War, Clermont-Ferrand, Michelin, 1919, p. 26-27 et liste des hôtels (renseignements au 1er mars 1919)."
   ]
@@ -5627,8 +5597,8 @@
   "mois": "Janvier 1917",
   "lieux": "Acheux-en-Amiénois, Septenville (Rubempré) et Beauquesne (Somme)",
   "titre": "Concert à Acheux ; à Beauquesne, contrat pour une batteuse ; clair de lune",
-  "transcription": "4 \\sl{Jeudi} \\hfill — \\sl{Janvier /17.}\n\\ind[2] Tout le jour, repos\nmatinée, fortes ondées. après-midi, ciel s'est\néclairci et tout ensoleillé –\nNuit, merv^{x} clair de lune (entière) et\nqq étoiles –\n\\ind Resté lgs chambre, matin & surtout après-\nmidi, à ranger affaires, ou regarder \\add{spectacle} mouvement\nrue, très animé –\n\\ind Soir, concert des XIII corps Archie, à la\nY.M.C.A. Hut. 2^{e} partie programme, n^{os} excellents\nchants – duos très \\inc{f.}\n\\crochet{2}— Hair cut : 15c\n— Concert Y.M.C.A : 30c\n\\filet\n5 \\sl{Ven} – Tout le jour., en course\nSeptonville, ferme Moulard. —\nBeauquesne : déjeuné avec L^{t} Walsh, L^{t} \\inc{Molloy}\n& son interprète au Café Continental.\nPuis passé contrat location batteuse a\nMme Copin.\n\\ind Rentré, nuit tombante. Merv^{x} clair\nde lune. Routes boueuses comme ruisselantes\nde lumière –\n\\blanc{3}\n\\equerre{1} Bureau Mission F^{se} XIIIe Corps Achx : 78^{f}75\n",
-  "lecture": "= Jeudi 4 janvier 1917\nTout le jour, repos. Matinée, fortes ondées. Après-midi, le ciel s'est éclairci et tout ensoleillé.\nNuit, merveilleux clair de lune (entière) et quelques étoiles.\nResté longtemps dans ma chambre, matin et surtout après-midi, à ranger mes affaires, ou à regarder le spectacle du mouvement de la rue, très animé.\nSoir, concert des « Archie » du XIIIe corps, à la baraque de la Y.M.C.A. Deuxième partie du programme, numéros excellents : chants, duos très fins (?).\n$ Coupe de cheveux : 15 c. Concert Y.M.C.A. : 30 c.\n= Vendredi 5 janvier 1917\nTout le jour, en course. Septenville, ferme Moulard. Beauquesne : déjeuné avec le lieutenant Walsh, le lieutenant Molloy (?) et son interprète, au Café Continental.\nPuis passé contrat de location d'une batteuse à Mme Copin.\nRentré, nuit tombante. Merveilleux clair de lune. Routes boueuses, comme ruisselantes de lumière.\n$ Bureau de la Mission française du XIIIe corps, Acheux [solde reçue] : 78,75 F.\n",
+  "transcription": "4 \\sl{Jeudi} \\hfill — \\sl{Janvier /17.}\n\\ind[2] Tout le jour, repos\nmatinée, fortes ondées. après-midi, ciel s'est\néclairci et tout ensoleillé –\nNuit, merv^{x} clair de lune (entière) et\nqq étoiles –\n\\ind Resté lgs chambre, matin & surtout après-\nmidi, à ranger affaires, ou regarder \\add{spectacle} mouvement\nrue, très animé –\n\\ind Soir, concert des XIII corps Archie, à la\nY.M.C.A. Hut. 2^{e} partie programme, n^{os} excellents\nchants – duos très \\inc{q}.\n\\crochet{2}— Hair cut : 15c\n— Concert Y.M.C.A : 30c\n\\filet\n5 \\sl{Ven} – Tout le jour., en course\nSeptonville, ferme Moulard. —\nBeauquesne : déjeuné avec L^{t} Walsh, L^{t} \\inc{Molloy}\n& son interprète au Café Continental.\nPuis passé contrat location batteuse a\nMme Copin.\n\\ind Rentré, nuit tombante. Merv^{x} clair\nde lune. Routes boueuses comme ruisselantes\nde lumière –\n\\blanc{3}\n\\equerre{1} Bureau Mission F^{se} XIIIe Corps Achx : 78^{f}75\n",
+  "lecture": "= Jeudi 4 janvier 1917\nTout le jour, repos. Matinée, fortes ondées. Après-midi, le ciel s'est éclairci et tout ensoleillé.\nNuit, merveilleux clair de lune (entière) et quelques étoiles.\nResté longtemps dans ma chambre, matin et surtout après-midi, à ranger mes affaires, ou à regarder le spectacle du mouvement de la rue, très animé.\nSoir, concert des « Archie » du XIIIe corps, à la baraque de la Y.M.C.A. Deuxième partie du programme, numéros excellents ; chants et duos très quelconques (?).\n$ Coupe de cheveux : 15 c. Concert Y.M.C.A. : 30 c.\n= Vendredi 5 janvier 1917\nTout le jour, en course. Septenville, ferme Moulard. Beauquesne : déjeuné avec le lieutenant Walsh, le lieutenant Molloy (?) et son interprète, au Café Continental.\nPuis passé contrat de location d'une batteuse à Mme Copin.\nRentré, nuit tombante. Merveilleux clair de lune. Routes boueuses, comme ruisselantes de lumière.\n$ Bureau de la Mission française du XIIIe corps, Acheux [solde reçue] : 78,75 F.\n",
   "apparat": [
    {
     "ligne": 5,
@@ -5656,9 +5626,9 @@
    },
    {
     "ligne": 12,
-    "lemme": "très \\inc{f.}",
+    "lemme": "\\inc{q}",
     "type": "lecture",
-    "note": "mot abrégé, incertain : « fins » ou « forts » ?"
+    "note": "sans doute « quelconques », comme au f.~50~r\\textsuperscript{o}"
    },
    {
     "ligne": 13,
@@ -5705,7 +5675,7 @@
   "mois": "Janvier 1917",
   "lieux": "Acheux-en-Amiénois, Louvencourt, Bertrancourt, Authie, Arquèves, Raincheval, Saint-Léger-lès-Authie et Hédauville (Somme)",
   "titre": "Routes encombrées ; la 150\\textsuperscript{th} Company retrouvée à Hédauville",
-  "transcription": "6 \\sl{Sam} \\hfill Janv. \\sl{1917}\n\\ind Très belle journée ensoleillée,\nmais 1 peu froide\n\\ind Matinée, course en auto à Louvencourt,\nBertrancourt et authie\naprès-midi, liberté entière —\nSoir, au concert Y.M.C.A. Programme\ndes 2 fois précédentes. Chants du jour. —\n\\ind Matinée, routes encombrées : déplacement\nde troupes, convois d'artillerie, de A.S.C. etc\n\\blanc{1}\n\\ind — Washing : 70. — \\hfill Concert Y.M.C.A. : 30c\n\\blanc{2}\n\\sl{9 Ma} —\n\\ind[2] Hier & avant-hier, courses en auto\nmatin & soir, Arquèves, Raincheval, St. Léger \\inc{&c}\n\\ind aujourdhui, pareillement. Matinée\navec M. \\inc{Guibet}, à Raincheval...\n\\ind Après-midi, à Hédauville, route de\nVarennes, où retrouvé 150 Coy, 18^{th} div^{on}\nds 1 terrain fangeux, à 50 m. de la route\n\\ind Monin, était out riding –\nTemps + froid, neigé 1 peu, puis pluie\nfine — Toute la nuit & durant journée,\ntrès violente canonnade\n\\ind — Avis de réception pour Imbert : 15c —\n",
+  "transcription": "6 \\sl{Sam} \\hfill Janv. \\sl{1917}\n\\ind Très belle journée ensoleillée,\nmais 1 peu froide\n\\ind Matinée, course en auto à Louvencourt,\nBertrancourt et authie\naprès-midi, liberté entière —\nSoir, au concert Y.M.C.A. Programme\ndes 2 fois précédentes. Chants du jour. —\n\\ind Matinée, routes encombrées : déplacement\nde troupes, convois d'artillerie, de A.S.C. etc\n\\blanc{1}\n\\ind — Washing : 70. — \\hfill Concert Y.M.C.A. : 30c\n\\blanc{2}\n\\sl{9 Ma} —\n\\ind[2] Hier & avant-hier, courses en auto\nmatin & soir, Arquèves, Raincheval, St. Léger \\inc{etc}\n\\ind aujourdhui, pareillement. Matinée\navec M. \\inc{Guibet}, à Raincheval...\n\\ind Après-midi, à Hédauville, route de\nVarennes, où retrouvé 150 Coy, 18^{th} div^{on}\nds 1 terrain fangeux, à 50 m. de la route\n\\ind Monin, était out riding –\nTemps + froid, neigé 1 peu, puis pluie\nfine — Toute la nuit & durant journée,\ntrès violente canonnade\n\\ind — Avis de réception pour Imbert : 15c —\n",
   "lecture": "= Samedi 6 janvier 1917\nTrès belle journée ensoleillée, mais un peu froide.\nMatinée, course en auto à Louvencourt, Bertrancourt et Authie. Après-midi, liberté entière.\nSoir, au concert Y.M.C.A. Programme des deux fois précédentes. Chants du jour.\nMatinée, routes encombrées : déplacement de troupes, convois d'artillerie, de l'Army Service Corps, etc.\n$ Blanchissage : 70 c. Concert Y.M.C.A. : 30 c.\n= Mardi 9 janvier 1917\nHier et avant-hier, courses en auto, matin et soir : Arquèves, Raincheval, Saint-Léger, etc.\nAujourd'hui, pareillement. Matinée avec M. Guibet (?), à Raincheval…\nAprès-midi, à Hédauville, route de Varennes, où retrouvé la 150e compagnie, 18e division, dans un terrain fangeux, à 50 mètres de la route. Monin était sorti à cheval.\nTemps plus froid, neigé un peu, puis pluie fine. Toute la nuit et durant la journée, très violente canonnade.\n$ Avis de réception pour Imbert : 15 c.\n",
   "apparat": [
    {
@@ -5722,9 +5692,9 @@
    },
    {
     "ligne": 14,
-    "lemme": "\\inc{&c}",
+    "lemme": "\\inc{etc}",
     "type": "lecture",
-    "note": "« etc. » ; signe incertain, serré au bord de la page"
+    "note": "mot serré au bord de la page"
    },
    {
     "ligne": 16,
@@ -5797,7 +5767,7 @@
   "folio": "f. 61 v°",
   "date": "Samedi 13 – lundi 15 janvier 1917",
   "mois": "Janvier 1917",
-  "lieux": "Acheux-en-Amiénois, Beaucourt-sur-l'Hallue, Montigny-sur-l'Hallue, Louvencourt, Saint-Léger-lès-Authie et Doullens (Somme)",
+  "lieux": "Acheux-en-Amiénois, Beaucourt-sur-l'Hallue, Montigny-sur-l'Hallue, Louvencourt, Saint-Léger-lès-Authie, Raincheval, Beauquesne et Doullens (Somme)",
   "titre": "Départ en permission fixé au 26 ; neige sur les arbres ; Doullens",
   "transcription": "\\sl{13 Sam.} \\hfill \\sl{Janv. '17}\n\\ind Tout le jour, pluie fine \\add{(neige fondue)} et\nbrouillard froid –\n\\ind Après-midi, course en auto à Beaucourt &\nMontigny.\n\\ind Matin, venu bureau mission V^{e} corps. Vu\ncap. Huguet : mon départ fixé définit^{t} au 26 ct —\n\\blanc{1}\n14 \\sl{D.} Neige tombé à gros flocons durant\nmatinée entière. Toits & arbres recouverts couche\nblanche. Branches ext^{t} jolies avec ce léger\nduvet – ainsi ouatées –\n\\ind[2] Après-midi, course à Louvencourt et\nà St-Léger –\n\\blanc{1}\n\\sl{15 L} Pluie fine, par intermittences\n\\ind Course à Doullens. Paysages, assez pittoresque\nau delà de Beauquesne – Champs couverts de\nneige – Masses sombres des arbres. Clochers &\nmaisons de village se détachent davantage\nau \\fr{1}{2} du blanc (Raincheval). Brume monte\n\\ind 2 h. de liberté à Doullens Visité ville.\narrêté église etc.\n\\equerre{2}— 2 douz. c^{tes} p^{les} : 1^{f} —. – Lunch = 1^{f} 50\n– 1 plaque chocolat : 65 c\n",
   "lecture": "= Samedi 13 janvier 1917\nTout le jour, pluie fine (neige fondue) et brouillard froid.\nAprès-midi, course en auto à Beaucourt et Montigny.\nMatin, venu au bureau de la Mission du Ve corps. Vu le capitaine Huguet : mon départ fixé définitivement au 26 courant.\n= Dimanche 14 janvier 1917\nNeige tombée à gros flocons durant la matinée entière. Toits et arbres recouverts d'une couche blanche. Branches extrêmement jolies avec ce léger duvet, ainsi ouatées.\nAprès-midi, course à Louvencourt et à Saint-Léger.\n= Lundi 15 janvier 1917\nPluie fine, par intermittences.\nCourse à Doullens. Paysages assez pittoresques au-delà de Beauquesne. Champs couverts de neige. Masses sombres des arbres. Clochers et maisons de village se détachent davantage au milieu du blanc (Raincheval). Brume monte.\n2 heures de liberté à Doullens. Visité la ville. Arrêté à l'église, etc.\n$ 2 douzaines de cartes postales : 1 F. Déjeuner : 1,50 F. 1 plaque de chocolat : 65 c.\n",
@@ -5861,7 +5831,7 @@
    },
    {
     "ligne": 7,
-    "lemme": "coteaux",
+    "lemme": "\\del{coteaux}",
     "type": "rature",
     "note": "mot rayé, remplacé par « pente »"
    },
@@ -5879,9 +5849,9 @@
    },
    {
     "ligne": 22,
-    "lemme": "tourmente",
+    "lemme": "2 tourmente 1",
     "type": "signe",
-    "note": "les chiffres 2 et 1 inversent les mots : lire « tourmente de neige fine »"
+    "note": "les chiffres 2 et 1, ajoutés dans l'interligne, inversent les mots : lire « tourmente de neige fine »"
    },
    {
     "ligne": 24,
@@ -6018,7 +5988,7 @@
    }
   ],
   "critique": "La journée du 23, commencée au recto (f.~63~r\\textsuperscript{o}), se termine en tête de page.\n",
-  "historique": "Au foyer de la Y.M.C.A. d'Acheux, Hippolyte a déjà entendu une conférence sur la Russie, le 17~novembre (voir f.~50~r\\textsuperscript{o}), et plusieurs concerts (voir ff.~58~r\\textsuperscript{o} et 60~r\\textsuperscript{o}) ; les conférences y sont gratuites (Yapp 1918, chap.~\\textsc{iv}). Le froid est au plus fort le 25~janvier : environ −9~°C (OH~\\mbox{1917-I}, p.~69). Les dépenses de mess, 89~F en tout, font plus de la moitié des 162,75~F reçus de la Mission française ce mois-là (voir ff.~60~r\\textsuperscript{o} et 62~v\\textsuperscript{o}). Le 26, Hippolyte part en permission (voir f.~64~r\\textsuperscript{o}).\n",
+  "historique": "Au foyer de la Y.M.C.A. d'Acheux, Hippolyte a déjà entendu une conférence sur la Russie, le 17~novembre (voir f.~50~r\\textsuperscript{o}), et plusieurs concerts (voir ff.~58~r\\textsuperscript{o} et 60~r\\textsuperscript{o}) ; les conférences y sont gratuites (Yapp 1918, chap.~\\textsc{iv}). Le 25~janvier, le thermomètre descend à environ −9~°C (OH~\\mbox{1917-I}, p.~69). Les dépenses de mess, 89~F en tout, font plus de la moitié des 162,75~F reçus de la Mission française ce mois-là (voir ff.~60~r\\textsuperscript{o} et 62~v\\textsuperscript{o}). Le 26, Hippolyte part en permission (voir f.~64~r\\textsuperscript{o}).\n",
   "sources": [
    "Yapp, A. K., The Romance of the Red Triangle, Londres, Hodder & Stoughton, 1918, chap. IV, « The Romance of Finance », p. 39-62.",
    "Falls, C., Military Operations, France and Belgium, 1917, vol. I, Londres, Macmillan, 1940, p. 69."
@@ -6146,7 +6116,7 @@
     "note": "cinq minutes"
    }
   ],
-  "historique": "Bailly n'est pas identifié ; Pont-à-Mousson est en Meurthe-et-Moselle. À Amiens, la Y.M.C.A. tenait près de la gare un foyer ouvert la nuit, avec thé, gâteaux et fruits (Fernand-Laurent 1917, p.~92--93). De la gare d'Orsay partent les trains de Toulouse (voir f.~26~v\\textsuperscript{o}). La ligne~1 du métro s'arrête alors à la Porte Maillot (Wikipédia), d'où la marche. Rue d'Armenonville habite M\\textsuperscript{me} Faure, cousine de Marguerite, la fiancée d'Hippolyte (voir f.~65~v\\textsuperscript{o}) ; une lettre qu'il écrit en novembre 1918 nomme aussi le 26 de cette rue (en annexe, p.~\\pageref{annexe:doc5}).\n",
+  "historique": "Bailly n'est pas identifié ; Pont-à-Mousson est en Meurthe-et-Moselle. À Amiens, la Y.M.C.A. tenait près de la gare un foyer ouvert la nuit, avec thé, gâteaux et fruits (Fernand-Laurent 1917, p.~92--93). De la gare d'Orsay partent les trains de Toulouse (voir f.~26~v\\textsuperscript{o}). La ligne~1 du métro s'arrête alors à la Porte Maillot (Wikipédia), d'où la marche. Rue d'Armenonville habite M\\textsuperscript{me} Faure, cousine de Marguerite, la fiancée d'Hippolyte (voir f.~65~v\\textsuperscript{o}) ; une lettre qu'il écrit en novembre 1918 nomme aussi le 26 de cette rue (en annexe, p.~\\pageref{annexe:doc5-armenonville}).\n",
   "sources": [
    "Fernand-Laurent, Chez nos alliés britanniques, préface de F. de Tessan, Paris, Boivin, 1917, p. 92-93.",
    "Wikipédia, « Ligne 1 du métro de Paris »."
@@ -6223,7 +6193,7 @@
     "ligne": 5,
     "lemme": "taxamètre",
     "type": "graphie",
-    "note": "pour « taximètre » : le compteur du fiacre"
+    "note": "ancienne forme de « taximètre » : le compteur du fiacre"
    },
    {
     "ligne": 10,
@@ -6280,7 +6250,7 @@
     "ligne": 9,
     "lemme": "\\sur{D}{Red}escendu",
     "type": "surcharge",
-    "note": "« Descendu » corrigé en « Redescendu »"
+    "note": "« Red » écrit sur le D de « Descendu »"
    }
   ],
   "historique": "Ces retrouvailles closent la crise de décembre, quand une lettre de Marguerite avait fait songer Hippolyte à rompre (voir ff.~56~v\\textsuperscript{o} et 57~r\\textsuperscript{o}). La « tante » est sans doute Élisabeth Calmels, sœur du père de Marguerite et femme d'Émile Crouzet (\\textit{L'Express du Midi}, 23~déc. 1926, p.~5 ; P. Combes, étude familiale, p.~106). Jean est sans doute l'abbé Jean Crouzet, leur fils (voir f.~29~v\\textsuperscript{o}). Madeleine est sans doute la sœur aînée de Marguerite. La presse dénonce alors « la crise des tramways électriques » (\\textit{Le Télégramme}, 30~janv. 1917, p.~3).\n",
@@ -6522,7 +6492,7 @@
     "note": "Toulouse"
    }
   ],
-  "historique": "Le dentiste, au nom peu lisible, n'est pas identifié ; Hippolyte y retourne et le paie le lendemain (voir f.~70~r\\textsuperscript{o}). Le remontoir (montre sans clef) est sans doute celui qu'il a choisi la veille (voir f.~68~v\\textsuperscript{o}). Le petit anneau se destine vraisemblablement au sautoir acheté en septembre 1916 pour Marguerite (voir f.~28~v\\textsuperscript{o}). Les pastilles de chlorate traitaient les maux de gorge. La veille, il se disait prêt à quitter Toulouse « sans regret ».\n",
+  "historique": "Le dentiste n'est pas identifié ; Hippolyte retourne chez lui et le paie le lendemain (voir f.~70~r\\textsuperscript{o}). Le remontoir (montre sans clef) est sans doute celui qu'il a choisi la veille (voir f.~68~v\\textsuperscript{o}). Le petit anneau est vraisemblablement destiné au sautoir acheté en septembre 1916 pour Marguerite (voir f.~28~v\\textsuperscript{o}). Les pastilles de chlorate traitaient les maux de gorge. La veille, il se disait prêt à quitter Toulouse « sans regret ».\n",
   "sources": []
  },
  {
@@ -6649,7 +6619,7 @@
     "ligne": 4,
     "lemme": "1 peu",
     "type": "lecture",
-    "note": "autre lecture possible : « 1 feu » (une lumière)"
+    "note": "autre lecture possible : « 1~feu » (une lumière)"
    }
   ],
   "critique": "La dernière phrase se poursuit en tête du f.~71~r\\textsuperscript{o}.\n",
@@ -6829,7 +6799,7 @@
   "folio": "f. 73 r°",
   "date": "Mercredi 7 février 1917",
   "mois": "Février 1917",
-  "lieux": "Amiens, Doullens, Louvencourt et Acheux-en-Amiénois (Somme)",
+  "lieux": "Amiens, Louvencourt et Acheux-en-Amiénois (Somme)",
   "titre": "Nuit en gare d'Amiens ; deux avions allemands au-dessus de Louvencourt ; retour à Acheux",
   "transcription": "\\sl{Merc. 7} – \\hfill \\sl{Février 1917}\nVoyagé compartiment surchauffé. Très serré.\nImpossible de fermer yeux. Froid de +\nen + vif. gelé très dur.\nA minuit \\add{30}, à Amiens.\nVenu à Y.M.C.A. hut, où me suis reposé\n1 h. et mangé un peu.\nResté 2 h. salles d'attente gare, absol^{t} combles\nEnfin parti train de Doullens 6^{H} 7m.\nTrain, lenteur désespérante. Arrêts\nprolongés à toutes les stations.\nPeu à peu soleil se lève, très frilleux\nciel d'1 bleu foncé, porté à l'espoir.\nEn gare de Louvencourt, 2 taubes,\nplané, évolué ciel bleu, juste au-\n-dessus voie. Obus éclataient tout autour\nde ces avions et tâches blanches\nArrivé à Acheux, vers 1^{H} \\fr{1}{2} s.\nme suis rendu à pied ancien billet.\nM. & Mme Coulemont m'ont offert déjeuner\nsommaire.\nAprès m'être rasé, lavé, brossé, sorti,\n",
   "lecture": "= Mercredi 7 février 1917\nVoyagé dans un compartiment surchauffé. Très serré. Impossible de fermer les yeux. Froid de plus en plus vif. Gelé très dur.\nÀ minuit 30, à Amiens. Venu au foyer de la Y.M.C.A., où me suis reposé 1 heure et mangé un peu. Resté 2 heures dans les salles d'attente de la gare, absolument combles.\nEnfin parti, train de Doullens, 6 h 7. Train, lenteur désespérante. Arrêts prolongés à toutes les stations. Peu à peu soleil se lève, très frileux ; ciel d'un bleu foncé. Porté à l'espoir.\nEn gare de Louvencourt, 2 taubes [ont] plané, évolué dans le ciel bleu, juste au-dessus de la voie. Obus éclataient tout autour de ces avions, et taches blanches.\nArrivé à Acheux vers 1 heure et demie du soir. Me suis rendu à pied à mon ancien billet. M. et Mme Coulmont m'ont offert déjeuner sommaire. Après m'être rasé, lavé, brossé, sorti,\n",
@@ -6894,14 +6864,14 @@
   "mois": "Février 1917",
   "lieux": "Acheux-en-Amiénois, Raincheval, Puchevillers et Hérissart (Somme)",
   "titre": "Williams parti pour Hérissart ; adieu à la maison d'Acheux ; chambre au café",
-  "transcription": "merc. \\sl{7 (suite)} \\hfill \\sl{Février 1917}\n\\ind En me rendant à notre office,\nMme \\inc{Delitte}, qui me suivait, m'a appelé et\nm'a appris que Cap. William, quitté Acheux\npour \\del{\\inc{Toute}} Hérissart. Venu aussitôt Mission\nfrançaise, ai trouvé un mot du cap W^{m}.\nLui ai téléphoné du bureau mission pour lui\nannoncer mon arrivée.\n\\ind Rentré chz les Coulmont, auxquels annoncé nouvelle.\nAtterré. reFait en hâte mes paquets. Attendu\nl'auto, qui arrivée vers \\sur{\\ill}{5}^{H} \\fr{1}{2}\nQuitté village d'Acheux et surtout maison\navec 1 serrement de cœur – –\n\\ind En auto à Hérissart, par Raincheval\n& Puchevillers\n\\ind Bise glaciale Froid intense.\nTown Major m'a donné petite chamb, n^{o} 74,\n1^{er} étage café Chatellain, angle rue. De ma\nfenêtre, assz belle vue sur la place et eglise\n\\ind Pleine lune brillait entre gds arbres..\nChangement plutôt pénible d'habitudes\n",
-  "lecture": "+ en me rendant à notre bureau, Mme Delitte (?), qui me suivait, m'a appelé et m'a appris que le capitaine Williams [avait] quitté Acheux pour Hérissart. Venu aussitôt à la Mission française, ai trouvé un mot du capitaine Williams. Lui ai téléphoné du bureau de la Mission pour lui annoncer mon arrivée.\nRentré chez les Coulmont, auxquels annoncé la nouvelle. Atterré. Refait en hâte mes paquets. Attendu l'auto, arrivée vers 5 heures et demie. Quitté le village d'Acheux, et surtout la maison, avec un serrement de cœur.\nEn auto à Hérissart, par Raincheval et Puchevillers. Bise glaciale. Froid intense.\nLe Town Major m'a donné une petite chambre, au n° 74, premier étage du café Chatellain, à l'angle de la rue. De ma fenêtre, assez belle vue sur la place et l'église. La pleine lune brillait entre de grands arbres. Changement plutôt pénible d'habitudes.\n",
+  "transcription": "merc. \\sl{7 (suite)} \\hfill \\sl{Février 1917}\n\\ind En me rendant à notre office,\nMme \\inc{Achille}, qui me suivait, m'a appelé et\nm'a appris que Cap. William, quitté Acheux\npour \\del{\\inc{Toute}} Hérissart. Venu aussitôt Mission\nfrançaise, ai trouvé un mot du cap W^{m}.\nLui ai téléphoné du bureau mission pour lui\nannoncer mon arrivée.\n\\ind Rentré chz les Coulmont, auxquels annoncé nouvelle.\nAtterré. reFait en hâte mes paquets. Attendu\nl'auto, qui arrivée vers \\sur{\\ill}{5}^{H} \\fr{1}{2}\nQuitté village d'Acheux et surtout maison\navec 1 serrement de cœur – –\n\\ind En auto à Hérissart, par Raincheval\n& Puchevillers\n\\ind Bise glaciale Froid intense.\nTown Major m'a donné petite chamb, n^{o} 74,\n1^{er} étage café Chatellain, angle rue. De ma\nfenêtre, assz belle vue sur la place et eglise\n\\ind Pleine lune brillait entre gds arbres..\nChangement plutôt pénible d'habitudes\n",
+  "lecture": "+ en me rendant à notre bureau, Mme Achille (?), qui me suivait, m'a appelé et m'a appris que le capitaine Williams [avait] quitté Acheux pour Hérissart. Venu aussitôt à la Mission française, ai trouvé un mot du capitaine Williams. Lui ai téléphoné du bureau de la Mission pour lui annoncer mon arrivée.\nRentré chez les Coulmont, auxquels annoncé la nouvelle. Atterré. Refait en hâte mes paquets. Attendu l'auto, arrivée vers 5 heures et demie. Quitté le village d'Acheux, et surtout la maison, avec un serrement de cœur.\nEn auto à Hérissart, par Raincheval et Puchevillers. Bise glaciale. Froid intense.\nLe Town Major m'a donné une petite chambre, au n° 74, premier étage du café Chatellain, à l'angle de la rue. De ma fenêtre, assez belle vue sur la place et l'église. La pleine lune brillait entre de grands arbres. Changement plutôt pénible d'habitudes.\n",
   "apparat": [
    {
     "ligne": 3,
-    "lemme": "\\inc{Delitte}",
+    "lemme": "\\inc{Achille}",
     "type": "lecture",
-    "note": "autre lecture : Delille"
+    "note": "autres lectures : Delitte, Delille"
    },
    {
     "ligne": 4,
@@ -7033,8 +7003,8 @@
   "mois": "Février 1917",
   "lieux": "Hérissart, Toutencourt et Martinsart (Mesnil-Martinsart, Somme)",
   "titre": "Solde désormais payée à Toutencourt ; visite au château de Martinsart",
-  "transcription": "—Vendredi \\sl{9 (suite)} — \\hfill \\sl{Février 1917}\n\\ind Après-midi, ds l'auto du Lieut^{t} Crompton,\nvenu à Toutencourt. Bureau Mission fr^{se}, appris\nque désormais serai administré par l'armée et\npayé les 3 et 18 de chaque mois.\nRetour sur 1 lorry.\nEcrit salle café maison où chambre\nVers 6^{H} s ; avec Cap. W^{m}, ds les fermes\npour acheter paille & foin.\n\\blanc{1}\n\\sl{Sam. 10.}\n\\ind[2] Sur pied dès 7^{H}.\nDû sortir aussitôt pr aller aux \\inc{L^{ns}} des M.T.,\nat the end of the road.\nnuit & matinée, froid vif, très pénétrant\nGelé toujrs très fort\n\\ind Après le breakfast, partis en auto à Martinsart.\nDévalé routes en pente. Des 2 côtés, champs couverts\nde neige durcie. Soleil se lève, de + en + chaud\n\\ind au château de Martinsart, reçus par\nM. & M^{me} Vassé, très aimables\nvillage, rempli de troupes anglaises\n",
-  "lecture": "+ Après-midi, dans l'auto du lieutenant Crompton, venu à Toutencourt. Bureau de la Mission française : appris que désormais serai administré par l'armée et payé les 3 et 18 de chaque mois. Retour sur un lorry.\nÉcrit dans la salle de café de la maison où [j'ai ma] chambre. Vers 6 heures du soir, avec le capitaine Williams, dans les fermes pour acheter paille et foin.\n= Samedi 10 février 1917\nSur pied dès 7 heures. Dû sortir aussitôt pour aller aux lignes (?) du transport automobile, au bout de la route. Nuit et matinée, froid vif, très pénétrant. Gelé toujours très fort.\nAprès le petit déjeuner, partis en auto à Martinsart. Dévalé routes en pente. Des deux côtés, champs couverts de neige durcie. Soleil se lève, de plus en plus chaud.\nAu château de Martinsart, reçus par M. et Mme Vasse, très aimables. Village rempli de troupes anglaises.\n",
+  "transcription": "—Vendredi \\sl{9 (suite)} — \\hfill \\sl{Février 1917}\n\\ind Après-midi, ds l'auto du Lieut^{t} Crompton,\nvenu à Toutencourt. Bureau Mission fr^{se}, appris\nque désormais serai administré par l'armée et\npayé les 3 et 18 de chaque mois.\nRetour sur 1 lorry.\nEcrit salle café maison où chambre\nVers 6^{H} s ; avec Cap. W^{m}, ds les fermes\npour acheter paille & foin.\n\\blanc{1}\n\\sl{Sam. 10.}\n\\ind[2] Sur pied dès 7^{H}.\nDû sortir aussitôt pr aller aux \\inc{Q^{rs}} des M.T.,\nat the end of the road.\nnuit & matinée, froid vif, très pénétrant\nGelé toujrs très fort\n\\ind Après le breakfast, partis en auto à Martinsart.\nDévalé routes en pente. Des 2 côtés, champs couverts\nde neige durcie. Soleil se lève, de + en + chaud\n\\ind au château de Martinsart, reçus par\nM. & M^{me} Vassé, très aimables\nvillage, rempli de troupes anglaises\n",
+  "lecture": "+ Après-midi, dans l'auto du lieutenant Crompton, venu à Toutencourt. Bureau de la Mission française : appris que désormais serai administré par l'armée et payé les 3 et 18 de chaque mois. Retour sur un lorry.\nÉcrit dans la salle de café de la maison où [j'ai ma] chambre. Vers 6 heures du soir, avec le capitaine Williams, dans les fermes pour acheter paille et foin.\n= Samedi 10 février 1917\nSur pied dès 7 heures. Dû sortir aussitôt pour aller au cantonnement (?) du transport automobile, au bout de la route. Nuit et matinée, froid vif, très pénétrant. Gelé toujours très fort.\nAprès le petit déjeuner, partis en auto à Martinsart. Dévalé routes en pente. Des deux côtés, champs couverts de neige durcie. Soleil se lève, de plus en plus chaud.\nAu château de Martinsart, reçus par M. et Mme Vasse, très aimables. Village rempli de troupes anglaises.\n",
   "apparat": [
    {
     "ligne": 8,
@@ -7044,9 +7014,9 @@
    },
    {
     "ligne": 12,
-    "lemme": "\\inc{L^{ns}}",
+    "lemme": "\\inc{Q^{rs}}",
     "type": "lecture",
-    "note": "lecture incertaine ; sans doute \\textit{Lines}, « lignes » : le parc des véhicules"
+    "note": "sans doute \\textit{Quarters}, le cantonnement ; autre lecture : L\\textsuperscript{ns} (\\textit{Lines})"
    },
    {
     "ligne": 12,
@@ -7102,7 +7072,7 @@
     "ligne": 13,
     "lemme": "\\inc{hébété}",
     "type": "lecture",
-    "note": "autres lectures : bête, bébête"
+    "note": "autres lectures : bestial, bête"
    },
    {
     "ligne": 18,
@@ -7263,7 +7233,7 @@
     "note": "merveilleusement"
    }
   ],
-  "historique": "Hippolyte travaille au \\textit{Purchase Board}, le bureau qui achète la paille et le fourrage de l'armée britannique ; en décembre, ce bureau siégeait à Raincheval (voir f.~56~r\\textsuperscript{o}). Le maire est celui d'Hérissart, où loge Hippolyte. Le voir fait partie du métier : l'interprète est le « trait d'union entre les Anglais et les habitants du pays » (Fernand-Laurent 1917, p.~\\textsc{xiv}). Beaucourt est sans doute Beaucourt-sur-l'Hallue, au sud d'Hérissart, et non Beaucourt-sur-l'Ancre, village détruit sur l'ancien front (voir f.~49~v\\textsuperscript{o}). Le dégel du 16 met fin au grand gel commencé vers le 14~janvier (OH~\\mbox{1917-I}, p.~66, 76).\n",
+  "historique": "Hippolyte travaille au \\textit{Purchase Board}, le bureau qui achète la paille et le fourrage de l'armée britannique ; en décembre, ce bureau siégeait à Raincheval (voir f.~56~r\\textsuperscript{o}). Le maire est celui d'Hérissart, où loge Hippolyte. Le voir fait partie du métier : l'interprète est le « trait d'union entre les Anglais et les habitants du pays » (Tessan, dans Fernand-Laurent 1917, p.~\\textsc{xiv}). Beaucourt est sans doute Beaucourt-sur-l'Hallue, au sud d'Hérissart, et non Beaucourt-sur-l'Ancre, village détruit sur l'ancien front (voir f.~49~v\\textsuperscript{o}). Le dégel du 16 met fin au grand gel commencé vers le 14~janvier (OH~\\mbox{1917-I}, p.~66, 76).\n",
   "sources": [
    "Falls, C., Military Operations, France and Belgium, 1917, vol. I, Londres, Macmillan, 1940, p. 66, 76.",
    "Fernand-Laurent, Chez nos alliés britanniques, préface de F. de Tessan, Paris, Boivin, 1917, p. XIV."
@@ -7567,7 +7537,7 @@
   "mois": "Mars 1917",
   "lieux": "Hérissart, Rubempré, Puchevillers, Toutencourt, Montigny-sur-l'Hallue et Fréchencourt (Somme)",
   "titre": "Paie réduite par la permission ; neige ; remplaçants australiens annoncés",
-  "transcription": "3 \\sl{Sam.} \\hfill — \\sl{Mars 1917} —\n\\ind matin & soir, brouillard\nglacial. ciel resté voilé de brume tout le jour.\n\\ind Matin, de 9^{H}30 à 1^{H}, à Rubempré et à\nPuchevillers (Paille ... etc.) & Town Major's office\n\\ind Après midi, liberté entière. Venu à pied\nà Toutencourt, mission fr^{se} & qq fermes\nRetour sur 1 lorry. Temps froid. Brouillard.\n\\ind Fini journée ds notre office, Hérissart, à lire\n\\ind[2] ou à écrire\n\\crochet{2}Toutencourt : Mission fr^{se} : 43^{f} 75 (retenue\n\\ind[2] de 35 fr. pour 7 jours de permission\n\\filet\n4 \\sl{Dim.} Nuit, gelé un peu.\nMatin & soir, froid un peu vif. Mais ds la\njournée, très beau temps, soleil est chaud.\n\\ind Cap & son ami, en ballade à\nFlixécourt. aussi, liberté entière.\nmatin & soir — \\hfill Washing : 60c\n5 \\sl{Lundi.} – au réveil, épaisse couche de\nneige recouvrait routes & toits. Branches\nd'arbres, très belles, sous leur ouate blanche\n\\ind matin, course à Montigny & à Fréchencourt\naprès-midi, à Rubempré & Puchevillers. au\nretour, fait 1500 m. à pied sur plateau —\n\\ind Appris arrivée très prochaine off^{r} australien, avec \\inc{son}\ninterprète, pour ns remplacer. Très content de quitter le \\inc{P. B.}\n\\ind nuit, merv^{t} ciel étoilé, pleine lune — superbe !\n",
+  "transcription": "3 \\sl{Sam.} \\hfill — \\sl{Mars 1917} —\n\\ind matin & soir, brouillard\nglacial. ciel resté voilé de brume tout le jour.\n\\ind Matin, de 9^{H}30 à 1^{H}, à Rubempré et à\nPuchevillers (Paille ... etc.) & Town Major's office\n\\ind Après midi, liberté entière. Venu à pied\nà Toutencourt, mission fr^{se} & qq fermes\nRetour sur 1 lorry. Temps froid. Brouillard.\n\\ind Fini journée ds notre office, Hérissart, à lire\n\\ind[2] ou à écrire\n\\crochet{2}Toutencourt : Mission fr^{se} : 43^{f} 75 (retenue\n\\ind[2] de 35 fr. pour 7 jours de permission\n\\filet\n4 \\sl{Dim.} Nuit, gelé un peu.\nMatin & soir, froid un peu vif. Mais ds la\njournée, très beau temps, soleil est chaud.\n\\ind Cap & son ami, en ballade à\nFlixécourt. aussi, liberté entière.\nmatin & soir — \\hfill Washing : 60c\n5 \\sl{Lundi.} – au réveil, épaisse couche de\nneige recouvrait routes & toits. Branches\nd'arbres, très belles, sous leur ouate blanche\n\\ind matin, course à Montigny & à Fréchencourt\naprès-midi, à Rubempré & Puchevillers. au\nretour, fait 1500 m. à pied sur plateau —\n\\ind Appris arrivée très prochaine off^{r} australien, avec son\ninterprète, pour ns remplacer. Très content de quitter le \\inc{P. B.}\n\\ind nuit, merv^{t} ciel étoilé, pleine lune — superbe !\n",
   "lecture": "= Samedi 3 mars 1917\nMatin et soir, brouillard glacial. Ciel resté voilé de brume tout le jour.\nMatin, de 9 h 30 à 1 heure, à Rubempré et à Puchevillers (paille, etc.) et au bureau du Town Major.\nAprès-midi, liberté entière. Venu à pied à Toutencourt, Mission française et quelques fermes. Retour sur un lorry. Temps froid. Brouillard.\nFini journée dans notre bureau, Hérissart, à lire ou à écrire.\n$ Toutencourt, Mission française [solde reçue] : 43,75 F (retenue de 35 F pour 7 jours de permission).\n= Dimanche 4 mars 1917\nNuit, gelé un peu. Matin et soir, froid un peu vif. Mais dans la journée, très beau temps, soleil est chaud.\nCapitaine et son ami, en balade à Flixecourt. Aussi, liberté entière, matin et soir.\n$ Blanchissage : 60 c.\n= Lundi 5 mars 1917\nAu réveil, épaisse couche de neige recouvrait routes et toits. Branches d'arbres, très belles, sous leur ouate blanche.\nMatin, course à Montigny et à Fréchencourt. Après-midi, à Rubempré et Puchevillers. Au retour, fait 1500 mètres à pied sur le plateau.\nAppris arrivée très prochaine d'un officier australien, avec son (?) interprète, pour nous remplacer. Très content de quitter le Purchase Board (?).\nNuit, ciel merveilleusement étoilé, pleine lune — superbe !\n",
   "apparat": [
    {
@@ -7581,12 +7551,6 @@
     "lemme": "Cap",
     "type": "abreviation",
     "note": "capitaine (Williams)"
-   },
-   {
-    "ligne": 25,
-    "lemme": "\\inc{son}",
-    "type": "lecture",
-    "note": "au bord de la page ; autre lecture : un"
    },
    {
     "ligne": 26,
@@ -7617,8 +7581,8 @@
   "mois": "Mars 1917",
   "lieux": "Hérissart, Doullens et Toutencourt (Somme)",
   "titre": "Officier australien et nouvel interprète ; Doullens ; démarche à la Mission",
-  "transcription": "6 \\sl{mardi} \\hfill — \\sl{Mars 1917} —\n\\ind Tout le jour, soufflé\nbise glaciale. Ciel resté nuageux.\nmatinée, entièr^{t} libre Nouvel off. arrivé,\naustralien, plutot vulgaire.\n\\ind après-midi, venu à Doullens, avec cap. W^{m} —\nNouvel interprète, arrivé, très sympathique\n\\ind Vers 6^{H} s., allé à pied Toutencourt, Mission F^{se}.\nmar^{l} logis \\inc{Spanger} m'a conduit chz le cap\n\\inc{Renondeau}, l. a demandé divers renseign^{ts}.\nmar^{l} logis \\inc{Spanger} m'a promis de me\nfaire donner bon poste —.\n\\ind Fini journée au mess, en c^{ie} nouvel interpte\n\\blanc{2}\n\\crochet{3}A Doullens : papeterie : 3^{f} + 1^{f} 50\nCartes ples : 15 c. – 2 boîtes pastilles chlorate : 1^{f}\n\\droite Quête pour Wounded : 50c\n\\droite (Hôpital auxil^{re})\n7 \\sl{Mercredi}\n\\ind Matin & soir, inoccupé.\nPréparé lentement paquets & sacs.\nCiel resté couvert. Bise glaciale. Après-midi,\nvent soufflé en violentes rafales et fait\nbruit de tempête à travers branches des\narbres\n\\ind Courte promenade vers 4^{H}, autour\net ds les environs village. \\hfill Visité cimetière\n\\ind Temps funèbre\n",
-  "lecture": "= Mardi 6 mars 1917\nTout le jour, soufflé bise glaciale. Ciel resté nuageux.\nMatinée, entièrement libre. Nouvel officier arrivé, australien, plutôt vulgaire.\nAprès-midi, venu à Doullens, avec capitaine Williams. Nouvel interprète, arrivé, très sympathique.\nVers 6 heures du soir, allé à pied à Toutencourt, Mission française. Maréchal des logis Spanger (?) m'a conduit chez le capitaine Renondeau (?), lequel a demandé divers renseignements. Maréchal des logis Spanger m'a promis de me faire donner bon poste.\nFini journée au mess, en compagnie du nouvel interprète.\n$ À Doullens, papeterie : 3 F + 1,50 F. Cartes postales : 15 c. 2 boîtes de pastilles de chlorate : 1 F. Quête pour les blessés (hôpital auxiliaire) : 50 c.\n= Mercredi 7 mars 1917\nMatin et soir, inoccupé. Préparé lentement paquets et sacs.\nCiel resté couvert. Bise glaciale. Après-midi, vent soufflé en violentes rafales et fait bruit de tempête à travers branches des arbres.\nCourte promenade vers 4 heures, autour et dans les environs du village. Visité cimetière.\nTemps funèbre.\n",
+  "transcription": "6 \\sl{mardi} \\hfill — \\sl{Mars 1917} —\n\\ind Tout le jour, soufflé\nbise glaciale. Ciel resté nuageux.\nmatinée, entièr^{t} libre Nouvel off. arrivé,\naustralien, plutot vulgaire.\n\\ind après-midi, venu à Doullens, avec cap. W^{m} —\nNouvel interprète, arrivé, très sympathique\n\\ind Vers 6^{H} s., allé à pied Toutencourt, Mission F^{se}.\nmar^{l} logis \\inc{Spranger} m'a conduit chz le cap\nRenondeau, l. a demandé divers renseign^{ts}.\nmar^{l} logis \\inc{Spranger} m'a promis de me\nfaire donner bon poste —.\n\\ind Fini journée au mess, en c^{ie} nouvel interpte\n\\blanc{2}\n\\crochet{3}A Doullens : papeterie : 3^{f} + 1^{f} 50\nCartes ples : 15 c. – 2 boîtes pastilles chlorate : 1^{f}\n\\droite Quête pour Wounded : 50c\n\\droite (Hôpital auxil^{re})\n7 \\sl{Mercredi}\n\\ind Matin & soir, inoccupé.\nPréparé lentement paquets & sacs.\nCiel resté couvert. Bise glaciale. Après-midi,\nvent soufflé en violentes rafales et fait\nbruit de tempête à travers branches des\narbres\n\\ind Courte promenade vers 4^{H}, autour\net ds les environs village. \\hfill Visité cimetière\n\\ind Temps funèbre\n",
+  "lecture": "= Mardi 6 mars 1917\nTout le jour, soufflé bise glaciale. Ciel resté nuageux.\nMatinée, entièrement libre. Nouvel officier arrivé, australien, plutôt vulgaire.\nAprès-midi, venu à Doullens, avec capitaine Williams. Nouvel interprète, arrivé, très sympathique.\nVers 6 heures du soir, allé à pied à Toutencourt, Mission française. Maréchal des logis Spranger (?) m'a conduit chez le capitaine Renondeau, lequel a demandé divers renseignements. Maréchal des logis Spranger m'a promis de me faire donner bon poste.\nFini journée au mess, en compagnie du nouvel interprète.\n$ À Doullens, papeterie : 3 F + 1,50 F. Cartes postales : 15 c. 2 boîtes de pastilles de chlorate : 1 F. Quête pour les blessés (hôpital auxiliaire) : 50 c.\n= Mercredi 7 mars 1917\nMatin et soir, inoccupé. Préparé lentement paquets et sacs.\nCiel resté couvert. Bise glaciale. Après-midi, vent soufflé en violentes rafales et fait bruit de tempête à travers branches des arbres.\nCourte promenade vers 4 heures, autour et dans les environs du village. Visité cimetière.\nTemps funèbre.\n",
   "apparat": [
    {
     "ligne": 4,
@@ -7640,15 +7604,9 @@
    },
    {
     "ligne": 9,
-    "lemme": "\\inc{Spanger}",
+    "lemme": "\\inc{Spranger}",
     "type": "lecture",
-    "note": "autres lectures : Spauger, Spranger"
-   },
-   {
-    "ligne": 10,
-    "lemme": "\\inc{Renondeau}",
-    "type": "lecture",
-    "note": "autre lecture : Renouleau"
+    "note": "autre lecture : Spanger"
    },
    {
     "ligne": 10,
@@ -7658,7 +7616,7 @@
    },
    {
     "ligne": 11,
-    "lemme": "\\inc{Spanger}",
+    "lemme": "\\inc{Spranger}",
     "type": "lecture",
     "note": "lecture incertaine, comme à la l.~9"
    },
@@ -7861,14 +7819,14 @@
   "mois": "Mars 1917",
   "lieux": "Hérissart, Toutencourt, Contay, Beaucourt-sur-l'Hallue, Molliens-au-Bois, Puchevillers et Raincheval (Somme)",
   "titre": "Chambre calme et silencieuse ; courses en auto avec un chauffeur australien",
-  "transcription": "\\sl{Dim. 11} (Fin) \\hfill \\sl{Mars 1917}\n2 fenêtres. Impressions de calme & silence, \\inc{fécondes}\nà rêverie & étude\n\\ind matin, vrai printemps. Soleil très chaud.\naprès-midi, averses & brume\n\\blanc{1}\n\\crochet{1}A Hérissart, tommy aidé porter sacs : 50c\n\\filet\n\\sl{Lundi} 12 – Levé 7^{H} m. – très bonne nuit.\nAchevé de m'installer nouvelle maison. Y serai bien.\n\\ind Tout le jour, temps brumeux & par moments,\npluie fine\n\\ind Matinée. courses à \\add{Toutencourt,} Contay, Beaucourt &\nMollien-au-Bois. Auto Wolsey, conduite par\n1 australien, moins confortable que le Vauxhall\nde Jessie.\n\\ind Tout l'après-midi, à Puchevillers, puis\nRaincheval Canteen.\n\\blanc{8}\n\\crochet{2}Toutencourt : Exp. F. Canteen : 2 tins of\nCalvert's Tooth Powder : 1^{f} 15c \\hfill . . .\n",
-  "lecture": "+ Deux fenêtres. Impressions de calme et de silence, fécondes (?) à rêverie et étude.\nMatin, vrai printemps. Soleil très chaud. Après-midi, averses et brume.\n$ À Hérissart, tommy [qui m'a] aidé à porter les sacs : 50 c.\n= Lundi 12 mars 1917\nLevé à 7 heures du matin. Très bonne nuit. Achevé de m'installer dans la nouvelle maison. Y serai bien.\nTout le jour, temps brumeux et, par moments, pluie fine.\nMatinée, courses à Toutencourt, Contay, Beaucourt et Molliens-au-Bois. Auto Wolseley, conduite par un Australien, moins confortable que la Vauxhall de Jessie.\nTout l'après-midi, à Puchevillers, puis à la cantine de Raincheval.\n$ Toutencourt, cantine du corps expéditionnaire : 2 boîtes de poudre dentifrice Calvert : 1,15 F.\n",
+  "transcription": "\\sl{Dim. 11} (Fin) \\hfill \\sl{Mars 1917}\n2 fenêtres. Impressions de calme & silence, \\inc{favorables}\nà rêverie & étude\n\\ind matin, vrai printemps. Soleil très chaud.\naprès-midi, averses & brume\n\\blanc{1}\n\\crochet{1}A Hérissart, tommy aidé porter sacs : 50c\n\\filet\n\\sl{Lundi} 12 – Levé 7^{H} m. – très bonne nuit.\nAchevé de m'installer nouvelle maison. Y serai bien.\n\\ind Tout le jour, temps brumeux & par moments,\npluie fine\n\\ind Matinée. courses à \\add{Toutencourt,} Contay, Beaucourt &\nMollien-au-Bois. Auto Wolsey, conduite par\n1 australien, moins confortable que le Vauxhall\nde Jessie.\n\\ind Tout l'après-midi, à Puchevillers, puis\nRaincheval Canteen.\n\\blanc{8}\n\\crochet{2}Toutencourt : Exp. F. Canteen : 2 tins of\nCalvert's Tooth Powder : 1^{f} 15c \\hfill . . .\n",
+  "lecture": "+ Deux fenêtres. Impressions de calme et de silence, favorables (?) à rêverie et étude.\nMatin, vrai printemps. Soleil très chaud. Après-midi, averses et brume.\n$ À Hérissart, tommy [qui m'a] aidé à porter les sacs : 50 c.\n= Lundi 12 mars 1917\nLevé à 7 heures du matin. Très bonne nuit. Achevé de m'installer dans la nouvelle maison. Y serai bien.\nTout le jour, temps brumeux et, par moments, pluie fine.\nMatinée, courses à Toutencourt, Contay, Beaucourt et Molliens-au-Bois. Auto Wolseley, conduite par un Australien, moins confortable que la Vauxhall de Jessie.\nTout l'après-midi, à Puchevillers, puis à la cantine de Raincheval.\n$ Toutencourt, cantine du corps expéditionnaire : 2 boîtes de poudre dentifrice Calvert : 1,15 F.\n",
   "apparat": [
    {
     "ligne": 2,
-    "lemme": "\\inc{fécondes}",
+    "lemme": "\\inc{favorables}",
     "type": "lecture",
-    "note": "autre lecture : favorables"
+    "note": "autre lecture : fécondes"
    },
    {
     "ligne": 12,
@@ -8071,7 +8029,7 @@
     "note": "secrétaire militaire"
    }
   ],
-  "historique": "La Mission française paie Hippolyte le 3 et le 18 du mois (voir f.~75~r\\textsuperscript{o}). Les 84~F font sans doute seize jours à 5,25~F (voir f.~40~r\\textsuperscript{o}). La chambre à deux lits est sans doute celle du billet~220 (voir f.~83~r\\textsuperscript{o}) ; l'officier de passage en repart le 20 (voir f.~85~v\\textsuperscript{o}). Sa division, la \\textit{Royal Naval Division}, avait été formée en 1914 avec des hommes de la marine. Relevée du front au début de mars, elle gagne alors l'Artois en passant près de Contay, à 5~km d'Hérissart (Jerrold 1923, p.~220--221).\n",
+  "historique": "La Mission française paie Hippolyte le 3 et le 18 du mois (voir f.~75~r\\textsuperscript{o}). Les 84~F font sans doute seize jours à 5,25~F (voir f.~40~r\\textsuperscript{o}). La chambre à deux lits est sans doute celle du billet~220 (voir f.~83~r\\textsuperscript{o}) ; l'officier de passage en repart le 20 (voir f.~85~v\\textsuperscript{o}). Sa division, la \\textit{Royal Naval Division}, avait été formée en 1914 avec des hommes de la marine. Relevée du front au début de mars, elle part le 18 pour l'Artois et passe près de Contay, à 5~km d'Hérissart (Jerrold 1923, p.~220--221).\n",
   "sources": [
    "Jerrold, D., The Royal Naval Division, Londres, Hutchinson, 1923, p. 220-221."
   ]
@@ -8430,7 +8388,7 @@
   "feuillet": 89,
   "face": "r",
   "folio": "f. 89 r°",
-  "date": "Dimanche 8 – mardi 10 avril 1917 (Pâques)",
+  "date": "Dimanche 8 (Pâques) – mardi 10 avril 1917",
   "mois": "Avril 1917",
   "lieux": "Hérissart, Toutencourt, Harponville, Rubempré, Beauquesne, Pierregot, Belle-Église (Arquèves), Fréchencourt et Contay (Somme)",
   "titre": "Pâques au soleil, visite au notaire ; puis grêle, neige et routes défoncées",
@@ -8612,7 +8570,7 @@
     "note": "embourbés, immobilisés"
    }
   ],
-  "historique": "Bresle, Laviéville et Hénencourt avaient logé des troupes pendant la bataille de la Somme (OH~\\mbox{1916-II}, p.~301). « Fin juillet 1915 » surprend : la division d'Hippolyte n'arrive près d'Albert qu'en août 1915 (Becke 1938, p.~84 ; Nichols 1922, p.~15--16). Elle quitte la Somme le 21~juillet 1916 (JMO~7/Bedf) ; il pense peut-être à cette année-là. Les Colart, non identifiés, sont sans doute de ces « connaissances très sympathiques » laissées à Ribemont, où sa division avait passé l'hiver 1915--1916 (voir ff.~76~v\\textsuperscript{o} et 84~v\\textsuperscript{o}).\n",
+  "historique": "Bresle, Laviéville et Hénencourt avaient logé des troupes pendant la bataille de la Somme (OH~\\mbox{1916-II}, p.~301). « Fin juillet 1915 » surprend : la division d'Hippolyte n'arrive près d'Albert qu'en août 1915 (Becke 1938, p.~84 ; Nichols 1922, p.~15--16). Elle quitte le front de la Somme le 21~juillet 1916 (JMO~7/Bedf) ; il pense peut-être à cette année-là. Les Colart, non identifiés, sont sans doute de ces « connaissances très sympathiques » laissées à Ribemont, où sa division avait passé l'hiver 1915--1916 (voir ff.~76~v\\textsuperscript{o} et 84~v\\textsuperscript{o}).\n",
   "sources": [
    "Miles, W., Military Operations, France and Belgium, 1916, vol. II, Londres, Macmillan, 1938, p. 301.",
    "Becke, A. F., Order of Battle of Divisions, part 3A : New Army Divisions (9-26), Londres, HMSO, 1938, p. 84.",
@@ -8631,8 +8589,8 @@
   "mois": "Avril 1917",
   "lieux": "Hérissart, Toutencourt, Buire-sur-l'Ancre, Albert, Millencourt, Contay, Molliens-au-Bois et Pierregot (Somme)",
   "titre": "Canonnade vers Arras ; solde à Toutencourt ; visite d'un moulin à vent",
-  "transcription": "21 \\sl{Samedi}. \\hfill — Avril \\sl{1917} —\n\\ind Toute nuit, violente canonnade\nsud d'Arras.\n\\ind Encore assez belle journée. Temps doux. Ciel couvert\nmatin, avant breakfast, venu à pied, en 40 m.,\nà Toutencourt, pour toucher solde. Dû revenir à\npied.\nCourse en auto à Buire, Albert & Millencourt,\nContay. Cherché vainement paille à acheter\nAprès-midi, liberté entière.\n\\blanc{1}\n\\crochet{4}A Toutencourt : solde : 78^{f} 75^{c}\nFait porter d'Amiens, par B^{te} Denis :\nA. Martin : Promenade ds Amiens : 1^{f} 75\net gdes cartes pr \\inc{écrire} vues cath^{le} : 2^{f} 75 c\n\\blanc{1}\n22 \\sl{Dimanche} –\n\\ind[3] Enfin, très belle journée. Soleil\nmais vent très froid.\nMatinée, course à Toutencourt, Molliens-au-Bois\net Pierregot. – Visité gd moulin à vent route de Pierregot \\add{(très intéressant}\nAprès-midi, liberté. Promenade agréable\nsur la route d'Esbart, anti-aircraft battery\nTrès pittoresque points de vue : lointains bleuâtres,\nmasses du bois rouillés —\n\\blanc{1}\nDurant jour, et surtout tte la nuit, roulement\nininterrompu violente canonnade vers le nord,\ndu côté d'Arras\n",
-  "lecture": "= Samedi 21 avril 1917\nToute la nuit, violente canonnade au sud d'Arras.\nEncore assez belle journée. Temps doux, ciel couvert. Matin, avant le petit déjeuner, venu à pied, en 40 minutes, à Toutencourt, pour toucher solde. Dû revenir à pied.\nCourse en auto à Buire, Albert et Millencourt, Contay. Cherché vainement paille à acheter. Après-midi, liberté entière.\n$ À Toutencourt, solde : 78,75 F.\n$ Fait porter d'Amiens, par Baptiste (?) Denis : A. Martin, « Promenade dans Amiens » : 1,75 F ; et grandes cartes pour écrire (?), vues de la cathédrale : 2,75 F.\n= Dimanche 22 avril 1917\nEnfin, très belle journée. Soleil, mais vent très froid.\nMatinée, course à Toutencourt, Molliens-au-Bois et Pierregot. Visité grand moulin à vent, route de Pierregot (très intéressant).\nAprès-midi, liberté. Promenade agréable sur la route d'Esbart ; batterie antiaérienne. Très pittoresques points de vue : lointains bleuâtres, masses du bois rouillés.\nDurant le jour, et surtout toute la nuit, roulement ininterrompu, violente canonnade vers le nord, du côté d'Arras.\n",
+  "transcription": "21 \\sl{Samedi}. \\hfill — Avril \\sl{1917} —\n\\ind Toute nuit, violente canonnade\nsud d'Arras.\n\\ind Encore assez belle journée. Temps doux. Ciel couvert\nmatin, avant breakfast, venu à pied, en 40 m.,\nà Toutencourt, pour toucher solde. Dû revenir à\npied.\nCourse en auto à Buire, Albert & Millencourt,\nContay. Cherché vainement paille à acheter\nAprès-midi, liberté entière.\n\\blanc{1}\n\\crochet{4}A Toutencourt : solde : 78^{f} 75^{c}\nFait porter d'Amiens, par B^{te} Denis :\nA. Martin : Promenade ds Amiens : 1^{f} 75\net gdes cartes pr \\inc{stéré} vues cath^{le} : 2^{f} 75 c\n\\blanc{1}\n22 \\sl{Dimanche} –\n\\ind[3] Enfin, très belle journée. Soleil\nmais vent très froid.\nMatinée, course à Toutencourt, Molliens-au-Bois\net Pierregot. – Visité gd moulin à vent route de Pierregot \\add{(très intéressant}\nAprès-midi, liberté. Promenade agréable\nsur la route d'Esbart, anti-aircraft battery\nTrès pittoresque points de vue : lointains bleuâtres,\nmasses du bois rouillés —\n\\blanc{1}\nDurant jour, et surtout tte la nuit, roulement\nininterrompu violente canonnade vers le nord,\ndu côté d'Arras\n",
+  "lecture": "= Samedi 21 avril 1917\nToute la nuit, violente canonnade au sud d'Arras.\nEncore assez belle journée. Temps doux, ciel couvert. Matin, avant le petit déjeuner, venu à pied, en 40 minutes, à Toutencourt, pour toucher solde. Dû revenir à pied.\nCourse en auto à Buire, Albert et Millencourt, Contay. Cherché vainement paille à acheter. Après-midi, liberté entière.\n$ À Toutencourt, solde : 78,75 F.\n$ Fait porter d'Amiens, par Baptiste (?) Denis : A. Martin, « Promenade dans Amiens » : 1,75 F ; et grandes cartes pour stéréoscope (?), vues de la cathédrale : 2,75 F.\n= Dimanche 22 avril 1917\nEnfin, très belle journée. Soleil, mais vent très froid.\nMatinée, course à Toutencourt, Molliens-au-Bois et Pierregot. Visité grand moulin à vent, route de Pierregot (très intéressant).\nAprès-midi, liberté. Promenade agréable sur la route d'Esbart ; batterie antiaérienne. Très pittoresques points de vue : lointains bleuâtres, masses du bois rouillés.\nDurant le jour, et surtout toute la nuit, roulement ininterrompu, violente canonnade vers le nord, du côté d'Arras.\n",
   "apparat": [
    {
     "ligne": 5,
@@ -8648,9 +8606,9 @@
    },
    {
     "ligne": 14,
-    "lemme": "\\inc{écrire}",
+    "lemme": "\\inc{stéré}",
     "type": "lecture",
-    "note": "autres lectures : lettre, série"
+    "note": "sans doute « stéréoscope » ; autre lecture : écrire"
    },
    {
     "ligne": 14,
@@ -8720,8 +8678,8 @@
   "mois": "Avril 1917",
   "lieux": "Hérissart, Contay, Puchevillers, Harponville, Pierregot, Varennes et Rubempré (Somme)",
   "titre": "Promenade le long des tranchées ; retour à pied de Rubempré",
-  "transcription": "\\sl{26 jeudi}. \\hfill — \\sl{Avril 1917} —\n\\ind Matinée, temps nuageux\nFin après-midi, soleil brille. Fin de journée très\nbelle Courses à Contay. Puchevillers & Pierregot\nAprès dinner, très agréable promenade petit\nchemin de Puchevillers, le long des dug-outs et\ndes tranchées. Ciel bleu, chaud soleil.\n\\ind Nuit merveill^{t} etoilée –\n\\blanc{3}\n27 \\sl{Ven.}\n\\ind Matin, course à Contay, Harponville & Varennes,\noù revu avec plaisir famille \\inc{Mértreux} –\nAprès-midi, Pierregot & Rubempré Rentré\nseul à pied de Rubempré, l'auto, continuant\nsur Varennes —\n\\ind Tout le jour, temps nuageux, 1 peu froid.\n\\ind Soirée, chz les Denis, à Hérissart\n\\blanc{4}\n",
-  "lecture": "= Jeudi 26 avril 1917\nMatinée, temps nuageux. Fin de l'après-midi, soleil brille. Fin de journée très belle. Courses à Contay, Puchevillers et Pierregot.\nAprès dîner, très agréable promenade, petit chemin de Puchevillers, le long des abris et des tranchées. Ciel bleu, chaud soleil. Nuit merveilleusement étoilée.\n= Vendredi 27 avril 1917\nMatin, course à Contay, Harponville et Varennes, où revu avec plaisir la famille Mertreux (?).\nAprès-midi, Pierregot et Rubempré. Rentré seul à pied de Rubempré, l'auto continuant sur Varennes.\nTout le jour, temps nuageux, un peu froid. Soirée chez les Denis, à Hérissart.\n",
+  "transcription": "\\sl{26 jeudi}. \\hfill — \\sl{Avril 1917} —\n\\ind Matinée, temps nuageux\nFin après-midi, soleil brille. Fin de journée très\nbelle Courses à Contay. Puchevillers & Pierregot\nAprès dinner, très agréable promenade petit\nchemin de Puchevillers, le long des dug-outs et\ndes tranchées. Ciel bleu, chaud soleil.\n\\ind Nuit merveill^{t} etoilée –\n\\blanc{3}\n27 \\sl{Ven.}\n\\ind Matin, course à Contay, Harponville & Varennes,\noù revu avec plaisir famille \\inc{Mécheux} –\nAprès-midi, Pierregot & Rubempré Rentré\nseul à pied de Rubempré, l'auto, continuant\nsur Varennes —\n\\ind Tout le jour, temps nuageux, 1 peu froid.\n\\ind Soirée, chz les Denis, à Hérissart\n\\blanc{4}\n",
+  "lecture": "= Jeudi 26 avril 1917\nMatinée, temps nuageux. Fin de l'après-midi, soleil brille. Fin de journée très belle. Courses à Contay, Puchevillers et Pierregot.\nAprès dîner, très agréable promenade, petit chemin de Puchevillers, le long des abris et des tranchées. Ciel bleu, chaud soleil. Nuit merveilleusement étoilée.\n= Vendredi 27 avril 1917\nMatin, course à Contay, Harponville et Varennes, où revu avec plaisir la famille Mécheux (?).\nAprès-midi, Pierregot et Rubempré. Rentré seul à pied de Rubempré, l'auto continuant sur Varennes.\nTout le jour, temps nuageux, un peu froid. Soirée chez les Denis, à Hérissart.\n",
   "apparat": [
    {
     "ligne": 6,
@@ -8737,9 +8695,9 @@
    },
    {
     "ligne": 11,
-    "lemme": "\\inc{Mértreux}",
+    "lemme": "\\inc{Mécheux}",
     "type": "lecture",
-    "note": "autre lecture : Mortreux"
+    "note": "autre lecture : Mercheux"
    }
   ],
   "historique": "Les abris et les tranchées du chemin de Puchevillers sont peut-être, comme les tranchées vues près de Toutencourt le 27~février, des terrains d'exercice ou des défenses de l'arrière (voir f.~80~r\\textsuperscript{o}). À Varennes, près d'Acheux, Hippolyte était venu dès novembre 1916 (voir f.~48~r\\textsuperscript{o}) ; la famille qu'il y revoit n'est pas identifiée.\n"
@@ -8755,7 +8713,7 @@
   "mois": "Avril 1917",
   "lieux": "Hérissart, Pierregot, Contay et Mirvaux (Somme)",
   "titre": "Départ annoncé pour Candas ; auto en panne à Contay ; promenade avec Gilbert",
-  "transcription": "\\sl{28 Samedi.} \\hfill — \\sl{Avril 1917} —\n\\ind Comm^{t} jour, temps couvert\nFin matinée et tout le jour, très beau soleil.\nVers 5^{H} 1/4, sortis en auto, course à Pierregot\noff., retour de Bernaville, m'a appris que\nbientôt ns quitterons le village et ns irons à\nCandas. Regretterai bp les points de vue\net panoramas circulaires des environs d'Hérissart\n\\ind c'est la guerre\n\\ind Après lunch, très agréable promenade\nen pleine campagne \\trait\n\\blanc{3}\n\\sl{29 Dim.}\n\\ind Journée très belle. C'est enfin le printemps !\nmatin, partis en auto. En arrivant à Contay,\navarie, 2 ressorts cassés. Dû retourner à\nHérissart, d'abord à pied, puis \\inc{1} lift sur 1\nwater-cart \\trait\n\\ind Liberté matin et soir.\nAprès-midi, promenade en cie L^{t} Gilbert\nsur route Mirvaux. Assis sur l'herbe rebord\ntalus en pleins champs et causé 1 peu de tout\nFin jour magnifique Beau sunset \\trait\nNuit superbe, merv^{t} étoilée et claire\n",
+  "transcription": "\\sl{28 Samedi.} \\hfill — \\sl{Avril 1917} —\n\\ind Comm^{t} jour, temps couvert\nFin matinée et tout le jour, très beau soleil.\nVers 5^{H} 1/4, sortis en auto, course à Pierregot\noff., retour de Bernaville, m'a appris que\nbientôt ns quitterons le village et ns irons à\nCandas. Regretterai bp les points de vue\net panoramas circulaires des environs d'Hérissart\n\\ind c'est la guerre\n\\ind Après lunch, très agréable promenade\nen pleine campagne \\trait\n\\blanc{3}\n\\sl{29 Dim.}\n\\ind Journée très belle. C'est enfin le printemps !\nmatin, partis en auto. En arrivant à Contay,\navarie, 2 ressorts cassés. Dû retourner à\nHérissart, d'abord à pied, puis \\inc{a} lift sur 1\nwater-cart \\trait\n\\ind Liberté matin et soir.\nAprès-midi, promenade en cie L^{t} Gilbert\nsur route Mirvaux. Assis sur l'herbe rebord\ntalus en pleins champs et causé 1 peu de tout\nFin jour magnifique Beau sunset \\trait\nNuit superbe, merv^{t} étoilée et claire\n",
   "lecture": "= Samedi 28 avril 1917\nCommencement du jour, temps couvert. Fin de matinée et tout le jour, très beau soleil. Vers 5 h 15, sortis en auto, course à Pierregot.\nL'officier, de retour de Bernaville, m'a appris que bientôt nous quitterons le village et nous irons à Candas. Regretterai beaucoup les points de vue et panoramas circulaires des environs d'Hérissart. C'est la guerre.\nAprès déjeuner, très agréable promenade en pleine campagne.\n= Dimanche 29 avril 1917\nJournée très belle. C'est enfin le printemps ! Matin, partis en auto. En arrivant à Contay, avarie, deux ressorts cassés. Dû retourner à Hérissart, d'abord à pied, puis pris à bord d'une voiture-citerne à eau.\nLiberté matin et soir. Après-midi, promenade en compagnie du lieutenant Gilbert sur la route de Mirvaux. Assis sur l'herbe, au rebord d'un talus en pleins champs, et causé un peu de tout.\nFin du jour magnifique. Beau coucher de soleil. Nuit superbe, merveilleusement étoilée et claire.\n",
   "apparat": [
    {
@@ -8766,9 +8724,9 @@
    },
    {
     "ligne": 16,
-    "lemme": "\\inc{1} lift",
+    "lemme": "\\inc{a} lift",
     "type": "lecture",
-    "note": "deux petits traits devant « lift » : sans doute 1 repassé ; autre lecture : un"
+    "note": "article anglais ; autre lecture : 1"
    },
    {
     "ligne": 16,

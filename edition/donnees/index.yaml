@@ -72,11 +72,9 @@ personnes:
 - id: barning
   nom: Berning
   court: Berning
-  notice: sans doute un militaire de la compagnie ; peut-être aussi celui pour qui Hippolyte achète un chapelet à Toulouse le 2~octobre 1916 ; lecture incertaine
+  notice: celui pour qui Hippolyte achète un chapelet à Toulouse le 2~octobre 1916 ; lecture incertaine
   formes: []
   attestations:
-  - - 14
-    - 8
   - - 59
     - 20
 - id: bienaime
@@ -100,7 +98,7 @@ personnes:
 - id: donse
   nom: Boucher (M\textsuperscript{me})
   court: M\textsuperscript{me}~Boucher
-  notice: logeuse d'Hippolyte à Lynde
+  notice: sans doute logeuse d'Hippolyte à Lynde
   formes: []
   attestations:
   - - 5
@@ -113,10 +111,10 @@ personnes:
   attestations:
   - - 151
     - 4
-- id: brammas
-  nom: Brammar
-  court: Brammar
-  notice: compagnon de route, d'Acheux à Raincheval ; lecture incertaine (Brammas ? Reaumar ?) ; non identifié
+- id: drammar
+  nom: Drammar
+  court: Drammar
+  notice: compagnon de route, d'Acheux à Raincheval ; lecture incertaine (Dearman ? Brammar ?) ; non identifié
   formes: []
   attestations:
   - - 45
@@ -535,10 +533,10 @@ personnes:
     - 11
   - - 107
     - 13
-- id: delille
-  nom: Delitte (M\textsuperscript{me})
-  court: M\textsuperscript{me}~Delitte
-  notice: habitante d'Acheux, non identifiée ; lecture incertaine (Delille ?)
+- id: achille
+  nom: Achille (M\textsuperscript{me})
+  court: M\textsuperscript{me}~Achille
+  notice: habitante d'Acheux, non identifiée ; lecture incertaine (Delitte ? Delille ?)
   formes: []
   attestations:
   - - 147
@@ -607,6 +605,14 @@ personnes:
     - 7
   - - 161
     - 20
+- id: downing
+  nom: Downing
+  court: Downing
+  notice: sans doute un militaire de la compagnie ; lecture incertaine (Doning ?)
+  formes: []
+  attestations:
+  - - 14
+    - 8
 - id: duchateau
   nom: Duchâteau (M.)
   court: M.~Duchâteau
@@ -704,7 +710,7 @@ personnes:
 - id: fisher
   nom: Fisher
   court: Fisher
-  notice: soldat de la 152\textsuperscript{e}~compagnie
+  notice: sans doute soldat de la 152\textsuperscript{e}~compagnie
   formes: []
   attestations:
   - - 26
@@ -1159,10 +1165,10 @@ personnes:
   formes: []
   attestations: []
   renvoi: Calmels, Valentine, née Cartairade
-- id: mortreux
-  nom: Mertreux (famille)
-  court: Mertreux
-  notice: famille de Varennes ; lecture incertaine (Mortreux ?)
+- id: mecheux
+  nom: Mécheux (famille)
+  court: Mécheux
+  notice: famille de Varennes ; lecture incertaine (Mercheux ?)
   formes: []
   attestations:
   - - 184
@@ -1348,7 +1354,7 @@ personnes:
 - id: renouleau
   nom: Renondeau (capitaine)
   court: Renondeau
-  notice: officier de la Mission française à Toutencourt ; lecture incertaine (Renouleau ?)
+  notice: officier de la Mission française à Toutencourt
   formes: []
   attestations:
   - - 163
@@ -1411,10 +1417,10 @@ personnes:
     - 21
   - - 158
     - 13
-- id: spanger
-  nom: Spanger (maréchal des logis)
-  court: Spanger
-  notice: de la Mission française à Toutencourt ; lecture incertaine (Spauger, Spranger ?)
+- id: spranger
+  nom: Spranger (maréchal des logis)
+  court: Spranger
+  notice: de la Mission française à Toutencourt ; lecture incertaine (Spanger ?)
   formes: []
   attestations:
   - - 163
@@ -1609,6 +1615,8 @@ personnes:
     - 4
   - - 109
     - 12
+  - - 111
+    - 21
   - - 112
     - 18
   - - 114

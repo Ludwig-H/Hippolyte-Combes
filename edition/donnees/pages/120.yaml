@@ -16,7 +16,7 @@ transcription: |
   rue, très animé –
   \ind Soir, concert des XIII corps Archie, à la
   Y.M.C.A. Hut. 2^{e} partie programme, n^{os} excellents
-  chants – duos très \inc{f.}
+  chants – duos très \inc{q}.
   \crochet{2}— Hair cut : 15c
   — Concert Y.M.C.A : 30c
   \filet
@@ -36,7 +36,7 @@ lecture: |
   Tout le jour, repos. Matinée, fortes ondées. Après-midi, le ciel s'est éclairci et tout ensoleillé.
   Nuit, merveilleux clair de lune (entière) et quelques étoiles.
   Resté longtemps dans ma chambre, matin et surtout après-midi, à ranger mes affaires, ou à regarder le spectacle du mouvement de la rue, très animé.
-  Soir, concert des « Archie » du XIIIe corps, à la baraque de la Y.M.C.A. Deuxième partie du programme, numéros excellents : chants, duos très fins (?).
+  Soir, concert des « Archie » du XIIIe corps, à la baraque de la Y.M.C.A. Deuxième partie du programme, numéros excellents ; chants et duos très quelconques (?).
   $ Coupe de cheveux : 15 c. Concert Y.M.C.A. : 30 c.
   = Vendredi 5 janvier 1917
   Tout le jour, en course. Septenville, ferme Moulard. Beauquesne : déjeuné avec le lieutenant Walsh, le lieutenant Molloy (?) et son interprète, au Café Continental.
@@ -61,9 +61,9 @@ apparat:
   type: abreviation
   note: numéros
 - ligne: 12
-  lemme: très \inc{f.}
+  lemme: \inc{q}
   type: lecture
-  note: 'mot abrégé, incertain : « fins » ou « forts » ?'
+  note: sans doute « quelconques », comme au f.~50~r\textsuperscript{o}
 - ligne: 13
   lemme: Hair cut
   type: emprunt

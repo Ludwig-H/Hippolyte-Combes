@@ -25,7 +25,7 @@ transcription: |
   \ind Nuit, gelé très fort^{t}. Temps sec & froid
   Pas de bise.
   \ind Tout le jour, resté à Acheux \trait
-  Vers 1^{h} après midi, Cap. Williams, arrive, \add{tout} essoufflé \add{\inc{rouge}}
+  Vers 1^{h} après midi, Cap. Williams, arrive, \add{\inc{bureau}} \add{tout} essoufflé
   Il vient remplacer L^{t} Curtis. Etonnement profond
   Curtis, à Martinsart. A son retour, tout
   \ind appris : absol^{t} découragé — Que faire ?
@@ -39,7 +39,7 @@ lecture: |
   $ À Curtis, pour ma part de dépenses du mess à Acheux (novembre) : 70 F. Boîte de cirage noir (Nugget) : 80 c (?).
   = Samedi 2 décembre 1916
   Nuit, gelé très fortement. Temps sec et froid. Pas de bise.
-  Tout le jour, resté à Acheux. Vers 1 heure après midi, le capitaine Williams arrive, tout essoufflé, rouge (?). Il vient remplacer le lieutenant Curtis. Étonnement profond. Curtis, à Martinsart. À son retour, tout appris : absolument découragé. Que faire ?
+  Tout le jour, resté à Acheux. Vers 1 heure après midi, le capitaine Williams arrive au bureau (?), tout essoufflé. Il vient remplacer le lieutenant Curtis. Étonnement profond. Curtis, à Martinsart. À son retour, tout appris : absolument découragé. Que faire ?
   Soir, venu au bureau de la Mission et vu le capitaine de [nom laissé en blanc].
 apparat:
 - ligne: 3
@@ -59,9 +59,9 @@ apparat:
   type: lecture
   note: 'autre lecture : 30 c'
 - ligne: 21
-  lemme: \inc{rouge}
+  lemme: \inc{bureau}
   type: lecture
-  note: 'mot serré sous la ligne ; autre lecture : large'
+  note: 'ajouté sous la ligne ; autre lecture : rouge'
 - ligne: 24
   lemme: absol^{t}
   type: abreviation

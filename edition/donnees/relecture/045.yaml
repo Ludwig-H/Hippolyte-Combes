@@ -213,3 +213,10 @@ lecture_a_l_aveugle_2026_12:
   - ligne: 21
     avant: \ind Couché de b heure \trait
     apres: \ind Couché de be heure \trait
+lectures_incertaines_2026_12_26:
+  methode: passages incertains lus à l'aveugle par deux déchiffreurs, jugés sur l'image agrandie, puis revus un à un
+  changements:
+  - ligne: 12
+    avant: Au retour, fait route en c^{ie} de \inc{Brammar}
+    apres: Au retour, fait route en c^{ie} de \inc{Drammar}
+    preuve: 'initiale à une seule panse et boucle au pied : D'

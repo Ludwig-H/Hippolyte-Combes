@@ -271,3 +271,10 @@ relecture_aveugle_2026_12_26:
     avant: \ind Rentré chz les \inc{Carlumont}, auxquels annoncé nouvelle.
     apres: \ind Rentré chz les Coulmont, auxquels annoncé nouvelle.
     preuve: trois lecteurs séparés, toutes les occurrences du nom comparées
+lectures_incertaines_2026_12_26:
+  methode: passages incertains lus à l'aveugle par deux déchiffreurs, jugés sur l'image agrandie, puis revus un à un
+  changements:
+  - ligne: 3
+    avant: Mme \inc{Delitte}, qui me suivait, m'a appelé et
+    apres: Mme \inc{Achille}, qui me suivait, m'a appelé et
+    preuve: initiale identique à l'A d'« Amiens » (f. 64 v°)

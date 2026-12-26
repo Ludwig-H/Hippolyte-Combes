@@ -266,3 +266,10 @@ jugement_2026_12_26:
   - ligne: 22
     avant: 'Varia : 75 c'
     apres: 'Varia : 15 c'
+lectures_incertaines_2026_12_26:
+  methode: passages incertains lus à l'aveugle par deux déchiffreurs, jugés sur l'image agrandie, puis revus un à un
+  changements:
+  - ligne: 7
+    avant: d'avoine et de blé – Épis très hauts & \inc{ondoyants}
+    apres: d'avoine et de blé – Épis très hauts & \inc{nuages}
+    preuve: 'ni haste de d ni haste de t : quatre jambages, a, g, s'

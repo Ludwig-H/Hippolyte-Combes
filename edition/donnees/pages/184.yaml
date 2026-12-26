@@ -16,7 +16,7 @@ transcription: |
   \blanc{3}
   27 \sl{Ven.}
   \ind Matin, course à Contay, Harponville & Varennes,
-  où revu avec plaisir famille \inc{Mértreux} –
+  où revu avec plaisir famille \inc{Mécheux} –
   Après-midi, Pierregot & Rubempré Rentré
   seul à pied de Rubempré, l'auto, continuant
   sur Varennes —
@@ -28,7 +28,7 @@ lecture: |
   Matinée, temps nuageux. Fin de l'après-midi, soleil brille. Fin de journée très belle. Courses à Contay, Puchevillers et Pierregot.
   Après dîner, très agréable promenade, petit chemin de Puchevillers, le long des abris et des tranchées. Ciel bleu, chaud soleil. Nuit merveilleusement étoilée.
   = Vendredi 27 avril 1917
-  Matin, course à Contay, Harponville et Varennes, où revu avec plaisir la famille Mertreux (?).
+  Matin, course à Contay, Harponville et Varennes, où revu avec plaisir la famille Mécheux (?).
   Après-midi, Pierregot et Rubempré. Rentré seul à pied de Rubempré, l'auto continuant sur Varennes.
   Tout le jour, temps nuageux, un peu froid. Soirée chez les Denis, à Hérissart.
 apparat:
@@ -41,8 +41,8 @@ apparat:
   type: abreviation
   note: merveilleusement
 - ligne: 11
-  lemme: \inc{Mértreux}
+  lemme: \inc{Mécheux}
   type: lecture
-  note: 'autre lecture : Mortreux'
+  note: 'autre lecture : Mercheux'
 historique: |
   Les abris et les tranchées du chemin de Puchevillers sont peut-être, comme les tranchées vues près de Toutencourt le 27~février, des terrains d'exercice ou des défenses de l'arrière (voir f.~80~r\textsuperscript{o}). À Varennes, près d'Acheux, Hippolyte était venu dès novembre 1916 (voir f.~48~r\textsuperscript{o}) ; la famille qu'il y revoit n'est pas identifiée.
