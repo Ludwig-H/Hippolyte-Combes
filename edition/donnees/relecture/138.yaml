@@ -253,3 +253,10 @@ lecture_a_l_aveugle_2026_12:
   - ligne: 16
     avant: Quitte à regret Tl^{s}, sacrifiant 3 jours entiers
     apres: Quitté à regret T^{se}, sacrifiant 3 jours entiers
+relecture_2026_12_25:
+  methode: relecture visuelle complète des 185 clichés et vérification par zooms HD 1:1/3x (RVB + contraste) sur les scans bruts (25 décembre 2026)
+  changements:
+  - ligne: 4
+    avant: \inc{Sevray}
+    apres: \inc{Lersay}
+    preuve: 'zoom HD 1:1 comparé au cl. 140 l. 2 et au L de « Labarthe » (l. 7) : initiale L nette'

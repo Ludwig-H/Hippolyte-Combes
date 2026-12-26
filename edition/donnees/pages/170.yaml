@@ -48,10 +48,6 @@ apparat:
   lemme: g^{d}-messe
   type: abreviation
   note: grand-messe
-- ligne: 6
-  lemme: prône
-  type: autre
-  note: sermon de la messe
 - ligne: 9
   lemme: workshops
   type: emprunt

@@ -219,3 +219,10 @@ lecture_a_l_aveugle_2026_12:
     avant: (Death or Glory Boys, 17^{th} Lancers)
     apres: (Death or Glory Boys, 17^{th} lancers)
     preuve: 'passe finale du 23 décembre : Initiale à simple boucle haute, sans la boucle ni le trait de base du L majuscule de « Liberté » sur la même page.'
+relecture_2026_12_25:
+  methode: relecture visuelle complète des 185 clichés et contre-expertise par zooms HD bruts (4x–6x) sur scans_haute_qualite/ (25–26 décembre 2026)
+  changements:
+  - ligne: 2
+    avant: Lieut 63^{rd}
+    apres: Lieut^{t} 63^{rd}
+    preuve: 'zoom HD brut : second « t » nettement suscrit'

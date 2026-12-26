@@ -223,3 +223,10 @@ lecture_a_l_aveugle_2026_12:
     avant: Arbres seculaires – routes & sentiers à
     apres: Arbres séculaires – routes & sentiers à
     preuve: 'passe finale du 23 décembre : Un crochet haut et bien marqué coiffe le c et se soude à sa tête, juste après le e.'
+relecture_2026_12_25:
+  methode: relecture visuelle complète des 185 clichés et vérification par zooms HD 1:1/3x (RVB + contraste) sur les scans bruts (25 décembre 2026)
+  changements:
+  - ligne: 11
+    avant: journaux.
+    apres: jornx.
+    preuve: 'zoom HD 1:1 : abréviation « jornx. » en cinq lettres suivie d''un point'

@@ -5,7 +5,7 @@ mois: Novembre 1916
 lieux: Acheux-en-Amiénois, Albert, Raincheval, Louvencourt, Toutencourt et Hérissart (Somme)
 titre: Canonnade ; Mission française d'Albert ; déjeuner chez le lieutenant Walsh
 transcription: |
-  \sl{15 Mer} Toute la nuit, encore \hfill Nov^{bre} \sl{1916}
+  \sl{15 Ma} Toute la nuit, encore \hfill Nov^{bre} \sl{1916}
   et durant journée, principt à l'aube, très
   violente canonnade vers Beaucourt s/-Ancre —
   \ind Très belle journée ensoleillée.
@@ -40,6 +40,10 @@ lecture: |
   Soleil brillé la journée entière. Gelé fortement durant la nuit. Bise froide.
   Matin et après-midi, en auto : Raincheval, Louvencourt, Toutencourt, etc. Déjeuné à Hérissart, chez le lieutenant Walsh et avec son interprète. Fort apprécié ce dernier, M. [nom laissé en blanc], directeur d'une usine (Weiss) près de Paris. Intelligent et distingué.
 apparat:
+- ligne: 1
+  lemme: 15 Ma
+  type: correction
+  note: 'lapsus pour mercredi : le 15~novembre 1916 est un mercredi'
 - ligne: 2
   lemme: principt
   type: abreviation

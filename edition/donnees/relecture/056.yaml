@@ -271,3 +271,14 @@ lecture_a_l_aveugle_2026_12:
     avant: 'Remboursé à mes voisines (oeufs, beurre etc.) : 2 \inc{75}'
     apres: 'Remboursé à mes voisines (oeufs, beurre etc.) : 2^{f} 85'
     preuve: petite boucle suivie d’une barre au-dessus du 8, comme après 300 et 295
+relecture_2026_12_25:
+  methode: relecture visuelle complète des 185 clichés et contre-expertise sur agrandissements bruts (4×–8×) de scans_haute_qualite/ (25 décembre 2026)
+  changements:
+  - ligne: 15
+    avant: Garonne
+    apres: Garon—
+    preuve: 'zoom HD 6× : nom abrégé au bord droit du feuillet (« Garon— »)'
+  - ligne: 21
+    avant: 2^{f} 85
+    apres: 2 85
+    preuve: 'zoom HD 6× : aucun « f » suscrit entre 2 et 85'

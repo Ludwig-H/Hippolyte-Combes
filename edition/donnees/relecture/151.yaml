@@ -227,3 +227,14 @@ lecture_a_l_aveugle_2026_12:
   - ligne: 20
     avant: sensiblement temperature. Bientôt ce sera
     apres: sensiblement température. Bientôt ce sera
+relecture_2026_12_25:
+  methode: relecture visuelle complète des 185 clichés et vérification par zooms HD 1:1/3x (RVB + contraste) sur les scans bruts (25 décembre 2026)
+  changements:
+  - ligne: 4
+    avant: ', très aimable'
+    apres: (très aimable
+    preuve: 'zoom HD 1:1 : parenthèse ouvrante nette (sans fermante, usage fréquent d''Hippolyte)'
+  - ligne: 19
+    avant: réchauffé
+    apres: réchauffe
+    preuve: 'zoom HD 1:1 : aucun accent sur l''e final (présent de l''indicatif)'

@@ -11,7 +11,7 @@ transcription: |
   \ind Matinée, course en auto à Louvencourt,
   Bertrancourt et authie
   après-midi, liberté entière —
-  Soir, au concert Y.M.C.A. Programme
+  Soir, au concert Y.M.C.A. Programe
   des 2 fois précédentes. Chants du jour. —
   \ind Matinée, routes encombrées : déplacement
   de troupes, convois d'artillerie, de A.S.C. etc
@@ -45,6 +45,10 @@ lecture: |
   Temps plus froid, neigé un peu, puis pluie fine. Toute la nuit et durant la journée, très violente canonnade.
   $ Avis de réception pour Imbert : 15 c.
 apparat:
+- ligne: 7
+  lemme: Programe
+  type: graphie
+  note: pour « Programme »
 - ligne: 10
   lemme: A.S.C.
   type: abreviation

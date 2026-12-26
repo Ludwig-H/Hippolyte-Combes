@@ -240,3 +240,22 @@ lecture_a_l_aveugle_2026_12:
   - ligne: 20
     avant: 'Cartes ples militaires : 40c. — \hfill \addm{080}'
     apres: '\ind Cartes p^{les} militaires : 40c. — \hfill \addm{0^{f}80}'
+relecture_2026_12_25:
+  methode: relecture visuelle complète des 185 clichés et vérification par zooms HD 1:1/3x (RVB + contraste) sur les scans bruts (25 décembre 2026)
+  changements:
+  - ligne: 6
+    avant: Ternoise
+    apres: Ternoize
+    preuve: 'zoom HD 3× : z plongeant net avant l''e final'
+  - ligne: 14
+    avant: \inc{a} passé
+    apres: y passa
+    preuve: 'zoom HD 1:1 : y plongeant et finale nette en -a (« y passa »)'
+  - ligne: 19
+    avant: 0^{f}80
+    apres: 080
+    preuve: 'zoom HD 3× : aucun signe « f » entre 0 et 80'
+  - ligne: 20
+    avant: \addm{0^{f}80}
+    apres: \addm{080}
+    preuve: 'zoom HD 3× : reprise marginale « 080 » sans signe « f »'

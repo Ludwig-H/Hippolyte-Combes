@@ -6,7 +6,7 @@ lieux: Acheux-en-Amiénois, Bavelincourt, Contay et Léalvillers (Somme)
 titre: Boue et convois à Acheux ; nuit noire à Contay ; remarque de Curtis
 transcription: |
   \sl{20 Lundi –} \hfill \sl{Nov – /16}
-  \ind Aujd'hui, comme hier, ciel nuageux Fines
+  \ind Aujd'hui, come hier, ciel nuageux Fines
   ondées, matin & soir
   Rues & routes état lamentable, couvertes
   de boue glissante & épaisse.
@@ -43,6 +43,10 @@ lecture: |
   Épais brouillard, matin et soir. À la mi-journée, soleil brillé un peu. Routes en état lamentable. Couche profonde de boue liquide. Humidité pénétrante.
   Matin, liberté. Après-midi, sur un lorry, à Léalvillers. Au retour, au bureau, remarque plutôt désobligeante de Curtis : fâché contre lui.
 apparat:
+- ligne: 2
+  lemme: come
+  type: graphie
+  note: pour « comme »
 - ligne: 8
   lemme: \inc{extraor^{re}}
   type: lecture

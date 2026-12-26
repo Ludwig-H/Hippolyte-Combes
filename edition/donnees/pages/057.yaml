@@ -21,7 +21,7 @@ transcription: |
   clochers de village, à l'horizon.. — Ciel tout
   couvert de nuages noirs –
   Fait vibrer chacune des 5 cloches d'airain – –
-  sons différents & très mélodieux – & Revenu &
+  sons différents & très mélodieux – Revenu &
   \ind Continué promenade j-au Cimetière de
   Terre-Corbade. Admiré tombeau imité d'un
   temple grec
@@ -60,6 +60,10 @@ apparat:
   lemme: village
   type: autre
   note: mot noirci par l'encre, non rayé
+- ligne: 17
+  lemme: Revenu
+  type: disposition
+  note: la boucle qui précède ce mot est la tête du C majuscule de « Cimetière » à la ligne suivante
 - ligne: 19
   lemme: Terre-Corbade
   type: graphie

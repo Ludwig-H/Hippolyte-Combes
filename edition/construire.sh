@@ -32,11 +32,8 @@ fi
 (python3 src/album.py && python3 src/planche.py && python3 src/credits_illustrations.py) & pids+=($!)
 for p in "${pids[@]}"; do wait "$p"; done
 
-# 2. Source LaTeX et PDF : deux passes, la double page modèle du mode d'emploi, puis deux passes
+# 2. Source LaTeX et PDF : deux passes de XeLaTeX (table des matières, références croisées, index)
 python3 src/generer.py
-xetex livre_journal.tex
-xetex livre_journal.tex
-python3 src/modele.py
 xetex livre_journal.tex
 xetex livre_journal.tex
 

@@ -270,3 +270,10 @@ lecture_a_l_aveugle_2026_12:
     avant: \ind Terrain detrempé, énormes flaques d'eau.
     apres: \ind Terrain détrempé, énormes flaques d'eau.
     preuve: 'passe finale du 23 décembre : Crochet recourbé soudé en haut à gauche de la hampe du t, bien au-dessus de l''amorce de barre plus basse : l''accent est distinct de la barre.'
+relecture_2026_12_25:
+  methode: relecture visuelle complète des 185 clichés et contre-expertise par zooms HD bruts (4x–6x) sur scans_haute_qualite/ (25–26 décembre 2026)
+  changements:
+  - ligne: 3
+    avant: Averses intermittes.
+    apres: Averses intermitt^{tes}.
+    preuve: 'zoom HD brut : finale « tes » nettement suscrite au-dessus du point'

@@ -195,3 +195,18 @@ lecture_a_l_aveugle_2026_12:
   - ligne: 20
     avant: \ind Temps abominable jusq à fin jour –
     apres: \ind Temps abominable jusqu'à fin jour –
+relecture_2026_12_25:
+  methode: relecture visuelle complète des 185 clichés et vérification par zooms HD 1:1/3x (RVB + contraste) sur les scans bruts (25 décembre 2026)
+  changements:
+  - ligne: 7
+    avant: 5^{H} 1/2
+    apres: 5^{H} \fr{1}{2}
+    preuve: normalisation du balisage de fraction
+  - ligne: 12
+    avant: pour me renseigner
+    apres: pr me renseig
+    preuve: 'zoom HD 1:1 : abréviations « pr » et « renseig » au bord du feuillet'
+  - ligne: 15
+    avant: affreux
+    apres: affr
+    preuve: 'zoom HD 3× : abréviation « affr » suivie d''un tiret'

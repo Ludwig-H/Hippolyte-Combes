@@ -253,3 +253,10 @@ lecture_a_l_aveugle_2026_12:
   - ligne: 22
     avant: 'Varia : 75 c'
     apres: 'Varia : 15 c'
+relecture_2026_12_25:
+  methode: relecture visuelle complète des 185 clichés et vérification par zooms HD 1:1/3x (RVB + contraste) sur les scans bruts (25 décembre 2026)
+  changements:
+  - ligne: 22
+    avant: 'Varia : 15 c'
+    apres: 'Varia : 75 c'
+    preuve: 'zoom HD 1:1 : 7 franc à barre horizontale haute et barre transversale médiane, distinct du 1 droit sans traverse de la l. 21'

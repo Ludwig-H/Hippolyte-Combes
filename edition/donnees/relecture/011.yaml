@@ -113,3 +113,10 @@ lecture_a_l_aveugle_2026_12:
   - ligne: 12
     avant: monotone du père ( \inc{gémit} en \ill \inc{lug}
     apres: monocorde du père, géant aux gestes longs
+relecture_2026_12_25:
+  methode: relecture visuelle complète des 185 clichés et contre-expertise par zooms HD bruts (4x–6x) sur scans_haute_qualite/ (25–26 décembre 2026)
+  changements:
+  - ligne: 3
+    avant: Ciel nuageux.
+    apres: Ciel nuagex.
+    preuve: 'zoom HD brut : « n-u-a-g-e-x » sans « u » avant « x », graphie identique aux ff. 62 r° et 82 v°'

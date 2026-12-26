@@ -194,3 +194,14 @@ lecture_a_l_aveugle_2026_12:
     avant: \ind Soir, eglise village, entendu preche passion
     apres: \ind Soir, église village, entendu prêcher passion
     preuve: 'passe finale du 23 décembre : Un trait effilé s''élève au-dessus du e et descend se souder à la tête du g, comme dans « Hérissart » l. 15 : accent glissé.'
+relecture_2026_12_25:
+  methode: relecture visuelle complète des 185 clichés et contre-expertise sur agrandissements bruts (4×–8×) de scans_haute_qualite/ (25 décembre 2026)
+  changements:
+  - ligne: 4
+    avant: pour
+    apres: pr
+    preuve: 'zoom HD : abréviation « pr » en fin de ligne'
+  - ligne: 7
+    avant: chambre
+    apres: chamb
+    preuve: 'zoom HD : abréviation « chamb » sans -re'

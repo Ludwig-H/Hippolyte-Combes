@@ -55,10 +55,6 @@ apparat:
   type: autre
   note: les deux numéros et la seconde rue sont laissés en blanc
 - ligne: 15
-  lemme: interview
-  type: emprunt
-  note: entretien
-- ligne: 15
   lemme: \inc{Godare}
   type: lecture
   note: 'nom ajouté au crayon ; autre lecture : Godard'

@@ -19,7 +19,7 @@ transcription: |
   \crochet{4}A Toutencourt : solde : 78^{f} 75^{c}
   Fait porter d'Amiens, par B^{te} Denis :
   A. Martin : Promenade ds Amiens : 1^{f} 75
-  et gdes cartes pr \inc{écrire} vues cath^{le} : 2^{f} 75 c
+  et gdes cartes, \inc{série} vues cath^{le} : 2^{f} 75 c
   \blanc{1}
   22 \sl{Dimanche} –
   \ind[3] Enfin, très belle journée. Soleil
@@ -29,7 +29,7 @@ transcription: |
   Après-midi, liberté. Promenade agréable
   sur la route d'Esbart, anti-aircraft battery
   Très pittoresques points de vue : lointains bleuâtres,
-  masses des bois rouillés —
+  masses du bois rouillés —
   \blanc{1}
   Durant jour, et surtout tte la nuit, roulement
   ininterrompu violente canonnade vers le nord,
@@ -40,11 +40,11 @@ lecture: |
   Encore assez belle journée. Temps doux, ciel couvert. Matin, avant le petit déjeuner, venu à pied, en 40 minutes, à Toutencourt, pour toucher solde. Dû revenir à pied.
   Course en auto à Buire, Albert et Millencourt, Contay. Cherché vainement paille à acheter. Après-midi, liberté entière.
   $ À Toutencourt, solde : 78,75 F.
-  $ Fait porter d'Amiens, par Baptiste (?) Denis : A. Martin, « Promenade dans Amiens » : 1,75 F ; et grandes cartes pour écrire (?), vues de la cathédrale : 2,75 F.
+  $ Fait porter d'Amiens, par Baptiste (?) Denis : A. Martin, « Promenade dans Amiens » : 1,75 F ; et grandes cartes, série (?) vues de la cathédrale : 2,75 F.
   = Dimanche 22 avril 1917
   Enfin, très belle journée. Soleil, mais vent très froid.
   Matinée, course à Toutencourt, Molliens-au-Bois et Pierregot. Visité grand moulin à vent, route de Pierregot (très intéressant).
-  Après-midi, liberté. Promenade agréable sur la route d'Esbart ; batterie antiaérienne. Très pittoresques points de vue : lointains bleuâtres, masses des bois rouillés.
+  Après-midi, liberté. Promenade agréable sur la route d'Esbart ; batterie antiaérienne. Très pittoresques points de vue : lointains bleuâtres, masses du bois rouillés.
   Durant le jour, et surtout toute la nuit, roulement ininterrompu, violente canonnade vers le nord, du côté d'Arras.
 apparat:
 - ligne: 5
@@ -56,9 +56,9 @@ apparat:
   type: abreviation
   note: Baptiste (?)
 - ligne: 14
-  lemme: \inc{écrire}
+  lemme: \inc{série}
   type: lecture
-  note: 'mot empâté ; autres lectures : lettre, série'
+  note: 'mot empâté et abrégé ; autres lectures : p^{les}, pr écrire, 1^{ère}'
 - ligne: 14
   lemme: cath^{le}
   type: abreviation

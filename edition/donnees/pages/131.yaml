@@ -16,7 +16,7 @@ transcription: |
   Vers 4^{H} s., pris congé.
   Par métro, venu au B^{d} St-Michel, chz Imbert.
   mobilisé. Vu son remplaçant
-  Magasins de l'Hotel de Ville, plusirs achats
+  Magasins de l'Hotel de Ville, plusis achats
   Rebroussé rue de Rivoli. Diné restaurant y
   A 7^{H} s., gare d'Orsay
   Descendu quais. Installé compartt bien
@@ -36,15 +36,16 @@ apparat:
   type: abreviation
   note: l'École polytechnique
 - ligne: 12
-  lemme: plusirs
+  lemme: plusis
   type: abreviation
   note: plusieurs
 - ligne: 13
   lemme: y
   type: syntaxe
   note: dans cette rue
-critique: |
-  Les comptes de la journée sont portés en tête du f.~66~r\textsuperscript{o}.
+critique: 'Les comptes de la journée sont portés en tête du f.~66~r\textsuperscript{o}.
+
+  '
 historique: |
   M\textsuperscript{me} Faure est sans doute Marguerite Barnerot (1874--1954), cousine de la fiancée d'Hippolyte et veuve de Camille Faure, polytechnicien : André prépare donc l'École de son père (P. Combes, étude familiale, p.~106--107). Henri serait mort à la guerre le 11~juin 1918 (tradition familiale). Marcel est sans doute Marcel Faure (1906--1999), futur compagnon de la Libération (Ordre de la Libération). Imbert est l'opticien qui a réparé le pince-nez d'Hippolyte (voir f.~61~r\textsuperscript{o}). Les « Magasins de l'Hotel de Ville » sont le Bazar de l'Hôtel de Ville (Baedeker 1913, p.~51--52).
 sources:

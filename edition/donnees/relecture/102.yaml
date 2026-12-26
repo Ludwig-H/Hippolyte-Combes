@@ -278,3 +278,10 @@ lecture_a_l_aveugle_2026_12:
   - ligne: 26
     avant: '\equerre{1}Washing : 1 \inc{25}. —'
     apres: '\equerre{1} Washing : 1 25. –'
+relecture_2026_12_25:
+  methode: relecture visuelle complète des 185 clichés et vérification par zooms HD 1:1/3x (RVB + contraste) sur les scans bruts (25 décembre 2026)
+  changements:
+  - ligne: 16
+    avant: Enfin, très belle
+    apres: Enfin, 1 très belle
+    preuve: 'zoom HD 1:1 : chiffre 1 nettement tracé entre « Enfin, » et « très »'

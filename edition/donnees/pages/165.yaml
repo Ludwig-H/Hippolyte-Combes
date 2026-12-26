@@ -18,7 +18,7 @@ transcription: |
   \ind Voulu rester encore 1 jour village et ferme
   où belle chambre – Fraternisé avec English connus
   depuis lgt
-  \ind Ciel nuageux. Temps très doux —
+  \ind ciel nuagex – Temps très doux —
   \ind[2] Fin journée, très calme
   Reposé, écrit, lu, dans l'office
   Temps mauvais, bruine & boue
@@ -42,10 +42,10 @@ apparat:
   lemme: Morris. William
   type: lecture
   note: 'Morris : lecture probable ; William est mis pour Williams'
-- ligne: 12
-  lemme: English
-  type: emprunt
-  note: Anglais
+- ligne: 14
+  lemme: nuagex
+  type: graphie
+  note: pour « nuageux »
 historique: |
   Le capitaine Williams, vingt ans, était le chef d'Hippolyte depuis le 2~décembre (voir ff.~52~v\textsuperscript{o} et 53~v\textsuperscript{o}) ; un officier australien le remplace (voir f.~81~v\textsuperscript{o}). Le capitaine Morris, nommé seulement ici, n'est pas identifié. Les « 4 derniers mois » sont sans doute ceux qu'il a passés aux achats de paille et de fourrage, depuis le 2~novembre (voir f.~45~v\textsuperscript{o}). Il croit devoir aller ensuite au dépôt de Toutencourt (voir f.~82~r\textsuperscript{o}).
 sources: []

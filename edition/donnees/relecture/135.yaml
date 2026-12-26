@@ -223,3 +223,10 @@ lecture_a_l_aveugle_2026_12:
     avant: 'Trams : 10c. 60c, 10c.'
     apres: 'Trams : 10c. 60c., 10c.'
     preuve: 'passe finale du 23 décembre : Un point net suit le c de 60c, puis vient une virgule séparée, plus basse, avant 10c.'
+relecture_2026_12_25:
+  methode: relecture visuelle complète des 185 clichés et contre-expertise sur agrandissements bruts (4×–8×) de scans_haute_qualite/ (25 décembre 2026)
+  changements:
+  - ligne: 17
+    avant: 1^{f}25
+    apres: 1^{25}
+    preuve: 'zoom HD 6× : aucun « f » suscrit entre 1 et 25'

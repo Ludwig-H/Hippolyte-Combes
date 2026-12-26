@@ -27,7 +27,7 @@ transcription: |
   et les ai conduites au mess de mes off.
   \filet
   A Mme Backer, pour repas d'hier & 4 œufs : 1^{f} 50
-  Varia : 15 c
+  Varia : 75 c
 lecture: |
   = Mardi 25 juillet 1916
   Levé dès 8 heures du matin. Bien reposé. Toute la nuit, pensé très vivement à Marguerite.
@@ -36,7 +36,7 @@ lecture: |
   Après-midi, bien reposé dans ma chambre, quand terminé le déménagement sur le derrière, à cause de l'arrivée de 36 officiers des Royal Fusiliers.
   Visité longuement l'église du village : remarqué 2 rangs de statues (en plâtre, en bois) sous les orgues.
   Vers 7 heures et demie du soir, visite des dames du château, et les ai conduites au mess de mes officiers.
-  $ À Mme Backer, pour le repas d'hier et 4 œufs : 1,50 F. Divers : 15 c.
+  $ À Mme Backer, pour le repas d'hier et 4 œufs : 1,50 F. Divers : 75 c.
 apparat:
 - ligne: 5
   lemme: élancés
@@ -46,10 +46,6 @@ apparat:
   lemme: \inc{ondoyants}
   type: lecture
   note: 'mot noirci et tassé au bord, très incertain ; autres lectures : serrés, nuages'
-- ligne: 14
-  lemme: sur le derrière
-  type: autre
-  note: à l'arrière de la maison
 - ligne: 15
   lemme: R. Fus^{rs}
   type: abreviation
@@ -61,9 +57,9 @@ apparat:
 - ligne: 22
   lemme: Varia
   type: autre
-  note: 'mot latin : dépenses diverses'
+  note: dépenses diverses
 historique: |
-  Hippolyte est l'interprète d'une compagnie britannique qui porte les vivres à la troupe ; le lieutenant Curtis en est un officier. « Margte » est Marguerite Calmels, sa fiancée, qu'il épousera à Millau le 25~octobre 1917 (acte de naissance ; menu du mariage). Il loge sans doute à Lynde (voir f.~2~v\textsuperscript{o}), tout près de Sercus, dont l'église, Saint-Érasme, est du XVI\textsuperscript{e}~siècle (base Mérimée) ; les statues sont sans doute celles de l'église de Lynde (base Palissy). Jusqu'à son admission au \textit{mess}, la table des officiers (voir f.~21~v\textsuperscript{o}), il paie ses repas aux habitants, ici à M\textsuperscript{me}~Backer.
+  Hippolyte est l'interprète d'une compagnie britannique de ravitaillement ; le lieutenant Curtis en est un officier. « Margte » est Marguerite Calmels, sa fiancée, qu'il épousera à Millau le 25~octobre 1917 (acte de naissance ; menu du mariage). Il loge sans doute à Lynde (voir f.~2~v\textsuperscript{o}), tout près de Sercus, dont l'église, Saint-Érasme, est du XVI\textsuperscript{e}~siècle (base Mérimée) ; les statues sont sans doute celles de l'église de Lynde (base Palissy). Jusqu'à son admission au \textit{mess}, la table des officiers (voir f.~21~v\textsuperscript{o}), il paie ses repas aux habitants, ici à M\textsuperscript{me}~Backer.
 sources:
 - Acte de naissance de Marie Marguerite Calmels, Millau, n° 137, 16 avril 1892 (archives familiales).
 - Menu des noces de Marguerite Calmels et d'Hippolyte Combes, Millau, 25 octobre 1917 (archives familiales).

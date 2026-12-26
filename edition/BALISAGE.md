@@ -95,7 +95,7 @@ Varia : 75 c
 | Champ | Contenu |
 |---|---|
 | `date`, `mois`, `lieux`, `titre` | en-tête de la page de gauche ; le titre dit en quelques mots ce que la page raconte |
-| `lecture` | la page en français courant, reprise dans l'annexe « Le carnet en lecture suivie » |
+| `lecture` | la page en français courant, exportée dans `transcriptions/livre_journal_lecture_suivie.md` |
 | `apparat` | notes de marge : `ligne`, `lemme` (les mots de la ligne, tels quels), `type`, `note` ; une note est obligatoire pour chaque `\inc{}` |
 | `critique` | remarque, seulement quand la photographie ne suffit pas (verso blanc, journée qui continue) |
 | `historique` | commentaire, de 40 à 90 mots |

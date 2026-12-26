@@ -229,3 +229,10 @@ lecture_a_l_aveugle_2026_12:
     avant: Tout l'apres-midi, perdu temps —
     apres: Tout l'après-midi, perdu temps —
     preuve: 'passe finale du 23 décembre : Un crochet courbe croise la tête du s final et ressort à droite : accent soudé au s.'
+relecture_2026_12_25:
+  methode: relecture visuelle complète des 185 clichés et contre-expertise par zooms HD bruts (4x–6x) sur scans_haute_qualite/ (25–26 décembre 2026)
+  changements:
+  - ligne: 8
+    avant: ds sa chambre
+    apres: ds sa chamb
+    preuve: 'zoom HD brut : « ch-a-m-b » net, sans « re »'

@@ -20,7 +20,7 @@ Visité longuement l'église du village : remarqué 2 rangs de statues (en plât
 
 Vers 7 heures et demie du soir, visite des dames du château, et les ai conduites au mess de mes officiers.
 
-*Dépenses. À Mme Backer, pour le repas d'hier et 4 œufs : 1,50 F. Divers : 15 c.*
+*Dépenses. À Mme Backer, pour le repas d'hier et 4 œufs : 1,50 F. Divers : 75 c.*
 
 ### Mercredi 26 juillet 1916 <sub>(f. 1 v°)</sub>
 
@@ -52,7 +52,7 @@ Fin de journée mélancolique : arpenté longtemps, seul, les petites allées de
 
 Hier soir, avant de me coucher, terminé presque entièrement mes paquets. Nuit agitée. Énervé par tous ces départs successifs.
 
-Levé vers 5 h 20. Ciel voilé de brume qui fond en petites gouttelettes. Journée de marche.
+Levé vers 5 h 20. Ciel voilé de brume qui fond en petites gouttelettes. Journée de mouvement.
 
 Partis à 8 heures et quart. Fait route à cheval fin (?), en tête du convoi. Lente chevauchée le long de routes sablonneuses, bordées de chaque côté par champs d'avoine ou de blé, aux épis très beaux et très hauts. Contourné Hazebrouck par les faubourgs. Peu à peu, soleil ardent a percé nuages. Après-midi et fin de journée, chaleur intense.
 
@@ -268,7 +268,7 @@ Fin de journée, assez belle. Venu retrouver Monin, promené ensemble et assis, 
 
 Plu toute la nuit. Dès 8 heures du matin, pluie torrentielle. Routes détrempées. Température rafraîchie délicieusement. Toute la matinée et au commencement de l'après-midi, averses très fortes, comme grêle.
 
-Vers 2 h 20, ce crétin de Curtis venu me prendre : dû l'accompagner à cheval, mais cette fois sur mon poney. Longues chevauchées en zone exposée, derrière la ligne de feu. <sub>(f. 11 v°)</sub> Galop à travers champs, et arrivés jusqu'à la blanchisserie Barbry. Puis dirigés vers Fleurbaix. Au centre du village, tourné à droite et remonté lentement une rue dont presque toutes les maisons ont reçu des obus.
+Vers 2 h 20, ce crétin de Curtis venu me prendre : dû l'accompagner à cheval, et cette fois sur mon poney. Longues chevauchées en zone exposée, derrière la ligne de feu. <sub>(f. 11 v°)</sub> Galop à travers champs, et arrivés jusqu'à la blanchisserie Barbry. Puis dirigés vers Fleurbaix. Au centre du village, tourné à droite et remonté lentement une rue dont presque toutes les maisons ont reçu des obus.
 
 Continué ensuite vers Armentières. Arrivés par la gare, laquelle est complètement déserte. Parcouru les principaux quartiers. Ville importante, riche ; très belles maisons. Effets des bombardements : grands dommages. Vu très grand nombre de toits crevés, de façades trouées, cloisons d'appartements mises à nu.
 
@@ -350,7 +350,7 @@ Réflexions amères. L'État peut bien mobiliser nos corps, il n'aura jamais not
 
 Ciel de plus en plus bas et nuageux, orage menaçant. Une légère brise souffle, qui nous caresse le visage délicieusement. Bruit doux de feuillages froissés par la brise dans les tilleuls en bordure de la voie ferrée.
 
-Pluie ; averse m'a trempé jusqu'à la peau. Vers 7 heures enfin, arrivé à Marquay, petit hameau perdu en haut d'un plateau d'Artois. Avec beaucoup de peine, pu trouver chambrette exiguë où coucherai, lit à côté de celui du vieux grand-père.
+Pluie ; averse (?) m'a trempé jusqu'à la peau. Vers 7 heures enfin, arrivé à Marquay, petit hameau perdu en haut d'un plateau d'Artois. Avec beaucoup de peine, pu trouver chambrette exiguë où coucherai, lit à côté de celui du vieux grand-père.
 
 Invité à dîner par les officiers au mess.
 
@@ -396,7 +396,7 @@ Enfin, belle journée. Soleil ardent a transformé paysages et humeurs.
 
 Après-midi, promenade à pied jusqu'à Saint-Pol. Au départ, coupé à travers champs, sur haut plateau de Rocourt, et arrivé au village de Saint-Michel-sur-Ternoise ; puis suivi grande route Arras–Saint-Pol.
 
-Au fond du vallon s'étend cette petite sous-préfecture de 4 à 5 000 habitants. Rues en pente aboutissant à grande place. Église briques rouges, style hollandais, 1697. Remarqué à l'intérieur plaque de marbre sur un pilier, rappelant que, le [jour laissé en blanc] mars 1767, le bienheureux Benoît Labre a passé la nuit en prière dans cette même église.
+Au fond du vallon s'étend cette petite sous-préfecture de 4 à 5 000 habitants. Rues en pente aboutissant à grande place. Église briques rouges, style hollandais, 1697. Remarqué à l'intérieur plaque de marbre sur un pilier, rappelant que, le [jour laissé en blanc] mars 1767, le bienheureux Benoît Labre y passa la nuit en prière dans cette même église.
 
 Rentré par Ostreville. Course m'a fait beaucoup de bien.
 
@@ -486,7 +486,7 @@ Vers 1 heure du soir, terminé la première étape, au hameau de Monts-en-Ternoi
 
 Invité par le capitaine West à prendre mes repas au mess avec les officiers tout le jour. Dormi sur 2 bancs de jardin dans la laiterie : excellente nuit.
 
-*Dépenses. Donné 3 F à M. Dupuis, à Marquay, et 1 pourboire aux grooms.*
+*Dépenses. Donné 3 F à M. Dupuis, à Marquay, et 1 pourboire aux palefreniers (« au chevaux »).*
 
 ### Dimanche 10 septembre 1916 <sub>(f. 20 v°)</sub>
 
@@ -774,13 +774,13 @@ Descendu seul vers 4 heures du soir. Diverses courses. Dès 5 heures, chez moi. 
 
 ### Mardi 3 octobre 1916 <sub>(f. 30 v°)</sub>
 
-Temps merveilleusement beau. Matin, à Saint-Étienne, messe anniversaire pour Mlle Calmels. À côté de Marguerite. En sortant de la cathédrale, parlé avec Mme Calmels et Marguerite rue Alsace, et déjeuné à l'Automatic. Fait ensemble le marché à Victor-Hugo. Séparés devant les magasins du Capitole. Rentré pour quelques visites et arrangement de l'appartement.
+Temps merveilleusement beau. Matin, à Saint-Étienne, messe anniversaire pour Mlle Calmels. À côté de Marguerite. En sortant de la cathédrale, parlé avec Mme Calmels et Marguerite rue Alsace, et déjeuné à l'Automate. Fait ensemble le marché à Victor-Hugo. Séparés devant les magasins du Capitole. Rentré pour quelques visites et arrangement de l'appartement.
 
 Après déjeuner, venus avec Belle-Maman et Marguerite à Cabatié (?). Pris tram rue de Saint-Joseph et descendus au terminus. Continué route à pied. Mme de Labarthe, charmante. Présenté ma fiancée. Revenus à pied. Promenade très agréable.
 
 Soir, vers 8 heures, pris tram et venu voir Mme Lamolet…
 
-*Dépenses. Trams : 20 c, 30 c. Automatic : 30 c + 20 c. Marché Victor-Hugo : fruits, 80 c ; gâteaux, 30 c.*
+*Dépenses. Trams : 20 c, 30 c. Automate : 30 c + 20 c. Marché Victor-Hugo : fruits, 80 c ; gâteaux, 30 c.*
 
 *Dépenses. Payé à Guiraud, pour façon et fournitures de la tunique : 38 F.* <sub>(f. 31 r°)</sub>
 
@@ -840,9 +840,9 @@ Après le déjeuner, venu sur un lorry à Bernaville et remis mon titre de permi
 
 Bientôt trouvé un billet : grande chambre, chez Mme Veuve [nom laissé en blanc], à 900 mètres de Barlette. Ameublement très sommaire, mais chambre très belle et spacieuse.
 
-*Dépenses. À Doullens, cartes postales : 20 c. À Doullens, cantine : 20 c, 20 c, 20 c, 20 c. À Bernaville, cartes postales : 10 c.*
+*Dépenses. À Doullens, cartes postales : 50 c. À Doullens, cantine : 20 c, 20 c, 20 c, 20 c. À Bernaville, cartes postales : 10 c.*
 
-*Dépenses. À Barlette, pourboire au conducteur du lorry : 1 F. Cadeau au sergent fourrier Reid (?) : 5 F.*
+*Dépenses. À Barlette, pourboire au conducteur du lorry : 1 F. Cadeau au sergent fourrier Tait (?) : 5 F.*
 
 ### Samedi 7 octobre 1916 <sub>(f. 34 v°)</sub>
 
@@ -956,7 +956,7 @@ Quand, après dîner, les officiers partis, enfin seul dans la tente du mess.
 
 ### Jeudi 19 octobre 1916 <sub>(f. 40 v°)</sub>
 
-Levé à 6 heures. Réveillé par Myer (?).
+Levé à 6 heures. Réveillé par l'orage.
 
 Toute la nuit, pluie torrentielle. Durant toute la matinée, averses n'ont pas cessé. Sol détrempé, impraticable. Abrité sous la tente verte du mess, attendu le départ. Tout ruisselant d'eau.
 
@@ -1264,7 +1264,7 @@ Matinée, venu à Albert, aller et retour, sur un lorry.
 
 Neige tombée le matin : première neige, mais peu à peu fondue sous une pluie fine. Routes détrempées, vraies fondrières.
 
-*Dépenses. Albert : solde : 78,75 F. 3 cartes postales : 30 c.*
+*Dépenses. Albert : solde : 88,75 F [sic, pour 78,75 F ?]. 3 cartes postales : 30 c.*
 
 ### Lundi 20 novembre 1916 <sub>(f. 50 v°)</sub>
 
@@ -1366,7 +1366,7 @@ Au retour, arrêté à Toutencourt et monté au bureau de la Mission française,
 
 Nuit, gelé très fortement. Temps sec et froid. Pas de bise.
 
-Tout le jour, resté à Acheux. Vers 1 heure après midi, le capitaine Williams arrive, tout essoufflé, rouge (?). Il vient remplacer le lieutenant Curtis. Étonnement profond. Curtis, à Martinsart. À son retour, tout appris : absolument découragé. Que faire ?
+Tout le jour, resté à Acheux. Vers 1 heure après midi, le capitaine Williams arrive, tout essoufflé, rouge (?). Il vient remplacer le lieutenant Curtis. Étonnement profond. Curtis, à Martinsart. À son retour, tout appris : visiblement découragé. Que faire ?
 
 Soir, venu au bureau de la Mission et vu le capitaine de [nom laissé en blanc].
 
@@ -1508,7 +1508,7 @@ Venu à Raincheval, au Quesnoy et à Beauquesne. Rentré à la nuit tombée : au
 
 Dégel rapide. Routes très mauvaises. Pluie fine. Matinée, à Senlis. Après-midi, à Rubempré et au Quesnoy. Fait réparer mon lorgnon par l'horloger de Léalvillers.
 
-Soir, le capitaine allé dîner à Beauquesne. Rentré tôt au billet.
+Soir, le capitaine allé dîner à Beauquesne. Rentré plus tôt au billet.
 
 *Dépenses. Lorgnon : 20 c.*
 
@@ -1826,7 +1826,7 @@ Gelé extrêmement fort. Vitres couvertes d'une épaisse couche mate, pointillé
 
 Nuit et matinée, violent bombardement.
 
-Tous les préparatifs terminés et arrangements faits pour partir demain à 3 heures du soir.
+Tous les préparatifs terminés et arrangements faits pour partir demain à 3 heures et demie.
 
 *Dépenses. Dépenses du mess pour janvier : 79 F + 10 F.*
 
@@ -1910,7 +1910,7 @@ Magasins du Capitole et Labit. Remonté un peu la rue d'Alsace. Enfin, allés pr
 
 À 9 heures du soir, quitté, hélas ! Sainte-Marie.
 
-*Dépenses. Trams : 10 c, 10 c, 10 c, 60 c, 10 c. Magasins du Capitole : boîte de 3 savonnettes, 2,10 F ; brosse à dents pour Marguerite, 2,25 F. Cartes postales : 30 c. Cartes pour visiter les cryptes de Saint-Sernin : 1 F.*
+*Dépenses. Trams : 10 c, 10 c, 10 c, 60 c, 10 c. Magasins du Capitole : boîte de 3 savonnettes, 2,90 F ; brosse à dents pour Marguerite, 2,25 F. Cartes postales : 30 c. Cartes pour visiter les cryptes de Saint-Sernin : 1 F.*
 
 ### Mardi 30 janvier 1917 <sub>(f. 67 v°)</sub>
 
@@ -1938,7 +1938,7 @@ Puis montés à mon appartement et y reposé 2 longues heures. Étalé sur les t
 
 À Sainte-Marie, vers 6 heures et demie. Retour à pied, vers 9 heures. De légers flocons de neige tombaient sur le sol durci.
 
-*Dépenses. Halles Victor-Hugo : gigot d'agneau, 5 F ; petits fromages (gervais et blancs), 90 c ; un quart de livre de beurre, 60 c ; boîte de sardines, 2 F ; gâteaux, 20 c ; 1 livre de dattes, 1 F ; 1 livre de figues, 1 F ; gâteau aux noix, 1,25 F ; gâteau des Alliés, 1,50 F, chez Heinz Testex (?). Trams : 30 c, 30 c. Télégramme à Mme Spagnol, à Nice : 2 F.*
+*Dépenses. Halles Victor-Hugo : gigot d'agneau, 5 F ; petits fromages (gervais et blancs), 90 c ; un quart de livre de beurre, 60 c ; boîte de sardines, 2 F ; gâteaux, 20 c ; 1 livre de dattes, 1 F ; 1 livre de figues, 1 F ; gâteau aux noix, 1,25 F ; gâteau des Alliés, 1,90 F (?), chez Heinz Testex (?). Trams : 30 c, 30 c. Télégramme à Mme Spagnol, à Nice : 2 F.*
 
 ### Jeudi 1er février 1917 <sub>(f. 68 v°)</sub>
 
@@ -1948,19 +1948,19 @@ Matin, longue visite aux dames Delsol, mes voisines, et à Mme de Labarthe.
 
 Au Capitole, retrouvé Marguerite, vers 11 heures et demie, et sa sœur. Remontés ensemble par le tram à Sainte-Marie.
 
-Après déjeuner, descendu en ville et vu Henriette à la gare, à propos du panier de fleurs. Vers 4 h 25, à Nazareth, rendez-vous avec la famille. Choisi montre en or chez Pfister.
+Après déjeuner, descendu en ville et vu Henriette à la gare, à propos du panier de fleurs. Vers 4 heures et demie, à Nazareth, rendez-vous avec la famille. Choisi montre en or chez Pfister.
 
 Chapelle de l'archevêché : la conférence n'a pas eu lieu. Rentré par le tram à Sainte-Marie.
 
 Vers 9 heures et demie, à pied jusqu'à la rue de Languedoc. Ville silencieuse. Maisons banales. Je me sens complètement détaché de Toulouse. Partirai sans regret, et pour n'y retourner jamais plus.
 
-*Dépenses. Trams : 30 c, 10 c, 20 c, 30 c. Nourriture (boulangeon [un petit pain ?]) : 25 c. Remboursé à mes voisines : 3,25 F (12 œufs, un quart de livre de beurre, 1 boulangeon).*
+*Dépenses. Trams : 30 c, 10 c, 20 c, 30 c. Nourriture (boulangeon [un petit pain ?]) : 25 c. Remboursé à mes voisines : 3,75 F (12 œufs, un quart de livre de beurre, 1 boulangeon).*
 
 ### Vendredi 2 février 1917 <sub>(f. 69 r°)</sub>
 
 Toujours même temps, très froid. Neigé abondamment durant la matinée.
 
-Matin et soir, venu chez le dentiste, M. de Sevray (?), rue La Fayette. Très bien soigné par une jeune dame, opératrice.
+Matin et soir, venu chez le dentiste, M. de Lersay (?), rue La Fayette. Très bien soigné par une jeune dame, opératrice.
 
 Après-midi, visite à Mme de Labarthe. Puis monté chez Henriette : y retrouvé Marguerite, etc. Descendu à pied de Sainte-Marie, vers 10 heures du soir. Froid piquant. Sol durci.
 
@@ -1982,7 +1982,7 @@ Repartis de Béziers à 5 h 23, petit train. Vieux wagons, pas de 2e [classe]. D
 
 À la maison de Marguerite, ses parents m'ont fait un accueil très affectueux. On m'a donné une des plus belles chambres, au 1er étage.
 
-*Dépenses. Dentiste, M. de Sevray (?), un grand nettoyage et 3 plombages : 40 F ; net : 35 F. Broche A.S.C. : 3 F. Trams à Toulouse : 20 c + 40 c. Enregistrement des bagages de Marguerite : 10 c. Étrenne à Marie : 5 F. Supplément pour m'être déclassé en 2e : 1 F. Billet à quart de place Béziers-Millau : 1,80 F. Buffet de Bédarieux : 6,75 F + 25 c.* <sub>(f. 70 r°)</sub>
+*Dépenses. Dentiste, M. de Lersay (?), un grand nettoyage et 3 plombages : 40 F ; net : 35 F. Broche A.S.C. : 3 F. Trams à Toulouse : 20 c + 40 c. Enregistrement des bagages de Marguerite : 10 c. Étrenne à Marie : 5 F. Supplément pour m'être déclassé en 2e : 1 F. Billet à quart de place Béziers-Millau : 1,80 F. Buffet de Bédarieux : 6,75 F + 25 c.* <sub>(f. 70 r°)</sub>
 
 ### Dimanche 4 février 1917 <sub>(f. 70 v°)</sub>
 
@@ -2098,11 +2098,11 @@ Rentrés vers 3 heures et demie, par Senlis. À la Mission française du 2e corp
 
 ### Dimanche 11 février 1917
 
-Nuit toujours très froide. Gelé extrêmement fort. Dans le milieu du jour, ardent soleil a réchauffé sensiblement la température. Bientôt ce sera le dégel, et la fin de l'hiver. <sub>(f. 76 r°)</sub> Tout le jour en course. Matinée à Toutencourt. Déjeuné à Doullens, où arrêt de 3 heures. Promenade solitaire à travers la campagne, autour de la ville, le long d'un petit ruisseau. Temps très doux.
+Nuit toujours très froide. Gelé extrêmement fort. Dans le milieu du jour, ardent soleil réchauffe sensiblement la température. Bientôt ce sera le dégel, et la fin de l'hiver. <sub>(f. 76 r°)</sub> Tout le jour en course. Matinée à Toutencourt. Déjeuné à Doullens, où arrêt de 3 heures. Promenade solitaire à travers la campagne, autour de la ville, le long d'un petit ruisseau. Temps très doux.
 
 Continué, à 3 heures du soir, jusqu'à Auxi-le-Château. Vu M. Romart. Nous a offert café et excellent rhum (1850) et kirsch de la Forêt-Noire. Causé de tout un peu. Vieux célibataire, héritier de trois générations, laissera sa fortune à des étrangers.
 
-Au retour, soleil disparu, air de plus en plus glacé. Commença à geler très durement. Nuit obscure, ciel étoilé, mais sans lune. Il semble pourtant qu'il fasse un peu moins froid.
+Au retour, soleil disparu, air de plus en plus glacé. Commence à geler très durement. Nuit obscure, ciel étoilé, mais sans lune. Il semble pourtant qu'il fasse un peu moins froid.
 
 *Dépenses. Doullens. Papeterie : 2,10 F. Cartes postales : 75 c. Chocolat : 60 c. Biscuits Petit Beurre : 50 c.*
 
@@ -2154,7 +2154,7 @@ Nuit extrêmement belle, merveilleusement étoilée. Toujours gelé un peu. Trè
 
 Au réveil, trouvé encore vitres ornées d'admirables dessins de glace. Mais, dans la journée, température de plus en plus douce et dégel très rapide.
 
-Toute la matinée, en auto. Passé 2 ou 3 heures dans le village de Beaucourt, fermes et château, pour trouver paille et foin.
+Toute la matinée, en auto. Resté 2 ou 3 heures dans le village de Beaucourt, fermes et château, pour trouver paille et foin.
 
 Ciel nuageux. Pluie menace.
 
@@ -2216,7 +2216,7 @@ Matin, course à Auxi-le-Château. Au-delà de Doullens, campagne assez pittores
 
 Arrêt à Doullens, à 1 heure et demie, pour déjeuner. Retour par Puchevillers, routes abominables. Impressions de solitude et de détresse morale.
 
-*Dépenses. À Doullens, mandat de 42 F pour Mme Spagnol, à Nice. À Doullens : 2 œufs et café, 1 F ; 4 semelles de liège, 80 c.*
+*Dépenses. À Doullens, mandat de 42 F pour Mme Spagnol, à Nice. À Doullens : 2 œufs et café, 1 F ; des semelles de liège, 80 c.*
 
 Après-midi, à Hérissart. Village à peu près désert, presque funèbre.
 
@@ -2262,7 +2262,7 @@ De même, après dîner. Nuit étoilée, et pleine lune.
 
 ### Mardi 27 février 1917 <sub>(f. 80 r°)</sub>
 
-Même temps, très sombre. Tout le jour, ciel nuageux. Air assez doux.
+Même temps, très couvert. Tout le jour, ciel nuageux. Air assez doux.
 
 Le capitaine Williams, mal de dents, au lit jusqu'à 1 heure de l'après-midi. D'où journée entière de liberté.
 
@@ -2412,7 +2412,7 @@ Matinée, courses à Toutencourt, Contay, Beaucourt et Molliens-au-Bois. Auto Wo
 
 Tout l'après-midi, à Puchevillers, puis à la cantine de Raincheval.
 
-*Dépenses. Toutencourt, cantine du corps expéditionnaire : 2 boîtes de poudre dentifrice Calvert : 1,15 F.*
+*Dépenses. Toutencourt, cantine du corps expéditionnaire : 2 boîtes de poudre dentifrice Calvert : 1,75 F.*
 
 ### Mardi 13 mars 1917 <sub>(f. 84 r°)</sub>
 
@@ -2670,7 +2670,7 @@ Matinée, course à Belle-Église. Après-midi, liberté entière.
 
 Matinée, très beau temps, mais un peu froid. Après-midi, ciel de nouveau nuageux et pluie menaçante.
 
-Liberté entière tout le jour. Après-midi, longue conversation avec le sous-lieutenant Gilbert, de Jersey. Il est très instruit et poète.
+Liberté entière tout le jour. Après-midi, longue conversation avec le sous-lieutenant Gilbert, de Jersey, lequel est très instruit et poète.
 
 ### Samedi 14 avril 1917 <sub>(f. 90 r°)</sub>
 
@@ -2722,7 +2722,7 @@ Course en auto à Buire, Albert et Millencourt, Contay. Cherché vainement paill
 
 *Dépenses. À Toutencourt, solde : 78,75 F.*
 
-*Dépenses. Fait porter d'Amiens, par Baptiste (?) Denis : A. Martin, « Promenade dans Amiens » : 1,75 F ; et grandes cartes pour écrire (?), vues de la cathédrale : 2,75 F.*
+*Dépenses. Fait porter d'Amiens, par Baptiste (?) Denis : A. Martin, « Promenade dans Amiens » : 1,75 F ; et grandes cartes, série (?) vues de la cathédrale : 2,75 F.*
 
 ### Dimanche 22 avril 1917
 
@@ -2730,7 +2730,7 @@ Enfin, très belle journée. Soleil, mais vent très froid.
 
 Matinée, course à Toutencourt, Molliens-au-Bois et Pierregot. Visité grand moulin à vent, route de Pierregot (très intéressant).
 
-Après-midi, liberté. Promenade agréable sur la route d'Esbart ; batterie antiaérienne. Très pittoresques points de vue : lointains bleuâtres, masses des bois rouillés.
+Après-midi, liberté. Promenade agréable sur la route d'Esbart ; batterie antiaérienne. Très pittoresques points de vue : lointains bleuâtres, masses du bois rouillés.
 
 Durant le jour, et surtout toute la nuit, roulement ininterrompu, violente canonnade vers le nord, du côté d'Arras.
 

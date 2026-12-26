@@ -286,3 +286,10 @@ lecture_a_l_aveugle_2026_12:
     avant: \ind nuit, merv^{t} ciel etoilé, pleine lune — superbe!
     apres: \ind nuit, merv^{t} ciel étoilé, pleine lune — superbe!
     preuve: 'passe finale du 23 décembre : À gauche du sommet du t, un petit crochet courbe rejoint la haste, tandis que la barre fine du t part à droite : c''est l''accent du premier é ; celui de la finale est net.'
+relecture_2026_12_25:
+  methode: relecture visuelle complète des 185 clichés et contre-expertise par zooms HD bruts (4x–6x) sur scans_haute_qualite/ (25–26 décembre 2026)
+  changements:
+  - ligne: 25
+    avant: avec \inc{son}
+    apres: av \inc{son}
+    preuve: 'zoom HD brut : abréviation « av », sans « ec »'

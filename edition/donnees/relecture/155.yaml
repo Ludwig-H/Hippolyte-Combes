@@ -189,3 +189,10 @@ lecture_a_l_aveugle_2026_12:
     avant: Après-midi, liberté entiere
     apres: Après-midi, liberté entière
     preuve: 'passe finale du 23 décembre, cas faible revu : Un seul long trait surmonte « re » et le t n''est pas barré ; il pourrait être la barre du t déplacée, mais il est à la place de l''accent d''« entière » du cliché 156, et la page lai'
+relecture_2026_12_25:
+  methode: relecture visuelle complète des 185 clichés et vérification par zooms HD 1:1/3x (RVB + contraste) sur les scans bruts (25 décembre 2026)
+  changements:
+  - ligne: 17
+    avant: Passé 2 ou
+    apres: Resté 2 ou
+    preuve: 'zoom HD 1:1 : initiale R majuscule nette puis e-s-t-é (t barré), non « Passé »'

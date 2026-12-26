@@ -8,7 +8,7 @@ transcription: |
   2 \sl{Vendredi}.
   Tjours même temps, très froid. – \hfill \sl{Février} 1917 –
   neigé abondamment durant matinee.
-  Matin & soir, venu chz dentiste, M. de \inc{Sevray},
+  Matin & soir, venu chz dentiste, M. de \inc{Lersay},
   rue La Fayette. Très bien soigné par j. dame,
   opératrice
   Après-midi, visite à Mme de Labarthe. Puis
@@ -29,15 +29,15 @@ transcription: |
 lecture: |
   = Vendredi 2 février 1917
   Toujours même temps, très froid. Neigé abondamment durant la matinée.
-  Matin et soir, venu chez le dentiste, M. de Sevray (?), rue La Fayette. Très bien soigné par une jeune dame, opératrice.
+  Matin et soir, venu chez le dentiste, M. de Lersay (?), rue La Fayette. Très bien soigné par une jeune dame, opératrice.
   Après-midi, visite à Mme de Labarthe. Puis monté chez Henriette : y retrouvé Marguerite, etc. Descendu à pied de Sainte-Marie, vers 10 heures du soir. Froid piquant. Sol durci.
   $ Chez Pfister, remontoir or mat Louis XVI : 105 F. Petit anneau pour attacher pendentif à sautoir : gratis. 4 boîtes de pastilles de chlorate de potasse : 1,30 F. Trams : 20 c, 10 c. Bain, place Belfort : 1 F.
   Quitté à regret Toulouse, sacrifiant 3 jours entiers pour aller à Millau… Aurais préféré rester encore ici, afin de jouir plus longtemps de mon appartement, rempli de souvenirs.
 apparat:
 - ligne: 4
-  lemme: \inc{Sevray}
+  lemme: \inc{Lersay}
   type: lecture
-  note: 'nom peu lisible ; autres lectures : Levray, Lersay'
+  note: 'nom peu lisible ; autres lectures : Levray, Sevray'
 - ligne: 5
   lemme: j.
   type: abreviation
@@ -51,5 +51,5 @@ apparat:
   type: abreviation
   note: Toulouse
 historique: |
-  Le dentiste, au nom peu lisible, n'est pas identifié ; Hippolyte y retourne et le paie le lendemain (voir f.~70~r\textsuperscript{o}). Un remontoir est une montre qui se remonte sans clef : sans doute celle qu'il a choisie la veille (voir f.~68~v\textsuperscript{o}). Le petit anneau servira à suspendre un pendentif au sautoir, longue chaîne de cou achetée en septembre 1916, sans doute pour Marguerite (voir f.~28~v\textsuperscript{o}). Les pastilles se prenaient contre les maux de gorge. La veille, il se disait prêt à quitter Toulouse « sans regret ».
+  Le dentiste, au nom peu lisible, n'est pas identifié ; Hippolyte y retourne et le paie le lendemain (voir f.~70~r\textsuperscript{o}). Le remontoir (montre sans clef) est sans doute celui qu'il a choisi la veille (voir f.~68~v\textsuperscript{o}). Le petit anneau se destine vraisemblablement au sautoir acheté en septembre 1916 pour Marguerite (voir f.~28~v\textsuperscript{o}). Les pastilles de chlorate traitaient les maux de gorge. La veille, il se disait prêt à quitter Toulouse « sans regret ».
 sources: []

@@ -219,3 +219,10 @@ lecture_a_l_aveugle_2026_12:
     avant: Herissart, d'abord à pied, puis \inc{1} lift sur 1
     apres: Hérissart, d'abord à pied, puis \inc{1} lift sur 1
     preuve: trait d'accent au-dessus du r, distinct du point de l'i
+relecture_2026_12_25:
+  methode: relecture visuelle complète des 185 clichés et vérification par zooms HD 1:1/3x (RVB + contraste) sur les scans bruts (25 décembre 2026)
+  changements:
+  - ligne: 4
+    avant: 5^{H} 1/4
+    apres: 5^{H} \fr{1}{4}
+    preuve: normalisation du balisage de fraction

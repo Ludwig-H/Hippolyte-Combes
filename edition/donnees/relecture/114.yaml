@@ -192,3 +192,10 @@ lecture_a_l_aveugle_2026_12:
   - ligne: 18
     avant: Vers 9^{H} s., quitté Cap. William & regagné
     apres: Vers 9^{H} s., quitté Cap. Williams & regagné
+relecture_2026_12_25:
+  methode: relecture visuelle complète des 185 clichés et vérification par zooms HD 1:1/3x (RVB + contraste) sur les scans bruts (25 décembre 2026)
+  changements:
+  - ligne: 18
+    avant: Cap. Williams
+    apres: Cap. William
+    preuve: 'zoom HD 1:1 : aucun s final après le m de « William » (comme au f. 82 v°)'

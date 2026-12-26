@@ -1,8 +1,6 @@
 # Division éditoriale en sept chapitres.
 # cartes : fichiers de cartes/pdf/ (sans extension) ; deux cartes sont imprimées côte à côte, à la même hauteur.
 # parcours : étapes numérotées comme sur la carte (numéros : voyage ; lettres : plan de ville).
-# photographie : pleine page, imprimée si la page qui précède la première double page resterait blanche ;
-# largeur : facultative, pour une image de faible définition.
 chapitres:
 - numero: I
   premier_cliche: 1
@@ -10,12 +8,9 @@ chapitres:
   periode: 25~juillet – 12~août 1916
   cartes: [carte_I]
   parcours:
-  - {n: 1, texte: "\\textbf{Lynde}, 25--28~juillet. Trente-six officiers à loger ; une chambre chez M\\textsuperscript{me}~Boucher."}
-  - {n: 2, texte: "\\textbf{Près de Saint-Jans-Cappel}, 28~juillet -- 4~août. Un grenier de ferme, le fourrage à faucher, les promenades à Bailleul."}
-  - {n: 3, texte: "\\textbf{La Croix-du-Bac}, à partir du 5~août. Au bord de la Lys, à portée des canons ; une chambre au-dessus de la poste."}
-  photographie:
-    fichier: illustrations/hippolyte_interprete_1.jpg
-    legende: Hippolyte Combes en tenue d'interprète, vers l'époque du carnet.
+  - {n: 1, texte: "\\textbf{Lynde}, 25--28~juillet. Trente-six officiers à loger ; chambre chez M\\textsuperscript{me}~Boucher."}
+  - {n: 2, texte: "\\textbf{Près de Saint-Jans-Cappel}, 28~juillet -- 4~août. Grenier de ferme, corvées de fourrage, promenades à Bailleul."}
+  - {n: 3, texte: "\\textbf{La Croix-du-Bac}, à partir du 5~août. Au bord de la Lys, à portée de canon ; chambre au-dessus de la poste."}
 - numero: II
   premier_cliche: 19
   titre: De la Lys à la Somme
@@ -23,67 +18,54 @@ chapitres:
   cartes: [carte_II]
   parcours:
   - {n: 1, texte: "\\textbf{La Croix-du-Bac}, jusqu'au 25~août."}
-  - {n: 2, texte: "\\textbf{Saint-Pol}, 25~août. En train depuis Bailleul, avec les chevaux et les voitures."}
-  - {n: 3, texte: "\\textbf{Marquay}, 25~août -- 9~septembre. Quinze jours, souvent sous la pluie, dans un hameau d'Artois."}
+  - {n: 2, texte: "\\textbf{Saint-Pol}, 25~août. Transport ferroviaire depuis Bailleul avec chevaux et voitures."}
+  - {n: 3, texte: "\\textbf{Marquay}, 25~août -- 9~septembre. Quinze jours, souvent pluvieux, sur le plateau d'Artois."}
   - {n: 4, texte: "\\textbf{Monts-en-Ternois}, 9~septembre."}
-  - {n: 5, texte: "\\textbf{Oppy}, 10~septembre. Une nuit, un hameau de Beaudricourt."}
-  - {n: 6, texte: "\\textbf{Raincheval}, 11--23~septembre. Admis à la table des officiers."}
-  - {n: 7, texte: "\\textbf{Forceville}, 23--25~septembre. Une hutte à flanc de coteau."}
-  photographie:
-    fichier: illustrations/parents_et_hippolyte.jpg
-    largeur: 66mm  # petit tirage numérisé : à cette largeur, il reste net
-    legende: "Hippolyte enfant et ses parents. Le 14~août 1916, il a quarante ans ; le carnet n'en dit rien."
+  - {n: 5, texte: "\\textbf{Oppy}, 10~septembre. Étape d'une nuit, hameau de Beaudricourt."}
+  - {n: 6, texte: "\\textbf{Raincheval}, 11--23~septembre. Admission définitive au mess des officiers."}
+  - {n: 7, texte: "\\textbf{Forceville}, 23--25~septembre. Bivouac sous bâche à flanc de coteau."}
 - numero: III
   premier_cliche: 50
   titre: La première permission — Paris et Toulouse
   periode: 25~septembre – 6~octobre 1916
   cartes: [carte_III_voyage, carte_III_toulouse]
   parcours:
-  - {n: 1, texte: "\\textbf{Acheux}, 25~septembre. Train de permissionnaires, par Amiens."}
-  - {n: 2, texte: "\\textbf{Paris}, 26~septembre, et de nouveau le 5~octobre au retour."}
+  - {n: 1, texte: "\\textbf{Acheux}, 25~septembre. Train de permissionnaires, via Amiens."}
+  - {n: 2, texte: "\\textbf{Paris}, 26~septembre, puis le 5~octobre au retour."}
   - {n: 3, texte: "\\textbf{Toulouse}, 27~septembre -- 4~octobre."}
-  - {n: a, texte: "\\textbf{Rue de Languedoc} : son appartement."}
-  - {n: b, texte: "\\textbf{Sainte-Marie-des-Champs}, sur la Côte-Pavée : Marguerite, chez les Crouzet."}
-  - {n: c, texte: "\\textbf{Saint-Étienne} : la messe à la cathédrale."}
-  - {n: d, texte: "\\textbf{Place des Carmes} : le bijoutier Pfister, le sautoir en or."}
-  - {n: e, texte: "\\textbf{Terre-Cabade} : les serments, le 30~septembre."}
-  - {n: f, texte: "\\textbf{Gare Matabiau} : l'adieu, le 4~octobre."}
+  - {n: a, texte: "\\textbf{Rue de Languedoc} : appartement d'Hippolyte."}
+  - {n: b, texte: "\\textbf{Sainte-Marie-des-Champs}, Côte-Pavée : Marguerite chez les Crouzet."}
+  - {n: c, texte: "\\textbf{Saint-Étienne} : messe à la cathédrale."}
+  - {n: d, texte: "\\textbf{Place des Carmes} : bijoutier Pfister, achat du sautoir en or."}
+  - {n: e, texte: "\\textbf{Terre-Cabade} : serments du 30~septembre."}
+  - {n: f, texte: "\\textbf{Gare Matabiau} : départ du 4~octobre."}
   - {n: g, texte: "\\textbf{Saint-Sernin}, visitée en janvier~1917."}
-  - {n: h, texte: "\\textbf{L'hôtel d'Assézat}, de même."}
-  photographie:
-    fichier: illustrations/marguerite_1917.jpg
-    legende: Marguerite Calmels en 1917.
+  - {n: h, texte: "\\textbf{Hôtel d'Assézat}, de même."}
 - numero: IV
   premier_cliche: 67
   titre: L'automne sur l'Ancre — d'Albert à Acheux
   periode: 6~octobre – 30~novembre 1916
   cartes: [carte_IV]
   parcours:
-  - {n: 1, texte: "\\textbf{Barlette}, 6--15~octobre. Neuf jours de repos dans les bois."}
+  - {n: 1, texte: "\\textbf{Barlette}, 6--15~octobre. Neuf jours de repos en lisière des bois."}
   - {n: 2, texte: "\\textbf{Beauval}, 15~octobre."}
   - {n: 3, texte: "\\textbf{Warloy-Baillon}, 16~octobre."}
   - {n: 4, texte: "\\textbf{Bouzincourt}, 17--19~octobre. Deux nuits sous la tente."}
-  - {n: 5, texte: "\\textbf{Albert}, 19~octobre -- 2~novembre. La ville en ruine et sa Vierge penchée ; les briqueteries."}
-  - {n: 6, texte: "\\textbf{Acheux}, dès le 2~novembre. Le bureau d'achat de la paille et du foin."}
-  photographie:
-    fichier: illustrations/epoque/albert_basilique_vierge_penchee_attelage_1916.jpg
-    legende: "Albert, la basilique et la Vierge penchée qu'Hippolyte a sous les yeux en octobre 1916 (photographie officielle canadienne ; Archives of Ontario)."
+  - {n: 5, texte: "\\textbf{Albert}, 19~octobre -- 2~novembre. La ville bombardée, la Vierge penchée, les briqueteries."}
+  - {n: 6, texte: "\\textbf{Acheux}, dès le 2~novembre. Détachement au bureau d'achat de la paille et du foin."}
 - numero: V
   premier_cliche: 105
   titre: L'hiver à Acheux-en-Amiénois
   periode: 1\textsuperscript{er}~décembre 1916 – 25~janvier 1917
   cartes: [carte_V]
   parcours:
-  - {n: 1, texte: "\\textbf{Acheux} : la chambre chez les Carlumont, le bureau, le mess."}
-  - {n: 2, texte: "\\textbf{Raincheval} : le siège du Purchase Board."}
-  - {n: 3, texte: "\\textbf{Louvencourt} : la ferme Cuisinier ; le «~Bloody France~» du 24~décembre."}
-  - {n: 4, texte: "\\textbf{Beauquesne} : une batteuse à louer."}
-  - {n: 5, texte: "\\textbf{Toutencourt} : les réfugiés d'Englebelmer, le 13~décembre."}
-  - {n: 6, texte: "\\textbf{Amiens}, 3~janvier : une longue visite de la cathédrale."}
+  - {n: 1, texte: "\\textbf{Acheux} : chambre chez les Carlumont, bureau et mess."}
+  - {n: 2, texte: "\\textbf{Raincheval} : siège du Purchase Board."}
+  - {n: 3, texte: "\\textbf{Louvencourt} : ferme Cuisinier ; incident du «~Bloody France~» (24~décembre)."}
+  - {n: 4, texte: "\\textbf{Beauquesne} : location d'une batteuse."}
+  - {n: 5, texte: "\\textbf{Toutencourt} : réfugiés d'Englebelmer (13~décembre)."}
+  - {n: 6, texte: "\\textbf{Amiens}, 3~janvier : longue visite de la cathédrale."}
   - {n: 7, texte: "\\textbf{Doullens}, 15~janvier."}
-  photographie:
-    fichier: illustrations/epoque/amiens_cathedrale_muirhead_bone_1916.jpg
-    legende: "La cathédrale d'Amiens, qu'Hippolyte visite longuement le 3~janvier 1917 (Muirhead Bone, 1916 ; RAMM, Exeter)."
 - numero: VI
   premier_cliche: 128
   titre: La seconde permission — Paris, Toulouse, Millau
@@ -92,29 +74,22 @@ chapitres:
   parcours:
   - {n: 1, texte: "\\textbf{Acheux}, 26~janvier. Deux jours de voyage dans le grand froid."}
   - {n: 2, texte: "\\textbf{Paris}, 27~janvier. Déjeuner à Neuilly, chez M\\textsuperscript{me}~Faure."}
-  - {n: 3, texte: "\\textbf{Toulouse}, 28~janvier -- 3~février. Marguerite l'attend sur la porte."}
-  - {n: 4, texte: "\\textbf{Millau}, 3--5~février. Avec elle, chez ses parents."}
-  - {n: 5, texte: "\\textbf{Saint-Flour}, nuit du 5 au 6~février, dans un wagon."}
-  - {n: a, texte: "\\textbf{La gare}, 3~février, dix heures et demie du soir."}
-  - {n: b, texte: "\\textbf{10, rue Alfred-Guibert} : la maison des Calmels."}
-  - {n: c, texte: "\\textbf{Rue Saint-Martin} : la maison des Combes."}
-  - {n: d, texte: "\\textbf{Le cimetière} : le caveau des Combes, le 5~février."}
-  - {n: e, texte: "\\textbf{Le Sacré-Cœur} : le mariage, huit mois plus tard."}
-  photographie:
-    fichier: illustrations/cousins_calmels.jpg
-    largeur: 108mm  # petit tirage numérisé : à cette largeur, il reste net
-    legende: "La jeunesse des Calmels vers 1912, avec des cousins. Marguerite est assise dans l'herbe, à droite ; Mimi, debout, la première à gauche."
+  - {n: 3, texte: "\\textbf{Toulouse}, 28~janvier -- 3~février. Retrouvailles avec Marguerite."}
+  - {n: 4, texte: "\\textbf{Millau}, 3--5~février. Séjour chez les Calmels."}
+  - {n: 5, texte: "\\textbf{Saint-Flour}, nuit du 5 au 6~février, dans un wagon sur voie."}
+  - {n: a, texte: "\\textbf{La gare}, arrivée le 3~février à 22~h~30."}
+  - {n: b, texte: "\\textbf{10, rue Alfred-Guibert} : maison des Calmels."}
+  - {n: c, texte: "\\textbf{Rue Saint-Martin} : maison des Combes."}
+  - {n: d, texte: "\\textbf{Le cimetière} : caveau des Combes, le 5~février."}
+  - {n: e, texte: "\\textbf{Le Sacré-Cœur} : mariage, le 25~octobre 1917."}
 - numero: VII
   premier_cliche: 147
   titre: Hérissart et le printemps de 1917
   periode: 7~février – 30~avril 1917
   cartes: [carte_VII]
   parcours:
-  - {n: 1, texte: "\\textbf{Acheux}, 7~février : le départ, «~avec un serrement de cœur~»."}
-  - {n: 2, texte: "\\textbf{Hérissart}, 7~février -- 30~avril. Trois logements, deux bureaux, les soirées chez les Denis."}
-  - {n: 3, texte: "\\textbf{Toutencourt} : la Mission française, la solde, l'église."}
-  - {n: 4, texte: "\\textbf{Près d'Albert}, 10~février : il revoit son ancienne compagnie sous la tente."}
+  - {n: 1, texte: "\\textbf{Acheux}, 7~février : départ «~avec un serrement de cœur~»."}
+  - {n: 2, texte: "\\textbf{Hérissart}, 7~février -- 30~avril. Trois logements, deux bureaux, soirées chez les Denis."}
+  - {n: 3, texte: "\\textbf{Toutencourt} : Mission française, solde, église."}
+  - {n: 4, texte: "\\textbf{Près d'Albert}, 10~février : visite à son ancienne compagnie sous la tente."}
   - {n: 5, texte: "\\textbf{Ribemont}, 20~avril : retrouvailles avec les Colart."}
-  photographie:
-    fichier: illustrations/mariage_1917.jpg
-    legende: "Six mois après la dernière page du carnet : Hippolyte et Marguerite, Millau, 25~octobre 1917."

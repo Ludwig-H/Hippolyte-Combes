@@ -7,7 +7,7 @@ titre: Pluie torrentielle ; bivouac aux briqueteries d'Albert ; une petite chamb
 transcription: |
   \sl{Jeudi 19} \hfill \sl{Oct^{re}/16}
   \centre Levé 6^{H}
-  \ind Réveillé par \inc{Myer}
+  \ind Réveillé par orage —
   Tte nuit, pluie torrentielle. Durant tte
   matinée, averses n'ont pas cessé. Sol
   détrempé, impraticable
@@ -27,17 +27,13 @@ transcription: |
   \ind — Cartes ples d'Albert : 20 c
 lecture: |
   = Jeudi 19 octobre 1916
-  Levé à 6 heures. Réveillé par Myer (?).
+  Levé à 6 heures. Réveillé par l'orage.
   Toute la nuit, pluie torrentielle. Durant toute la matinée, averses n'ont pas cessé. Sol détrempé, impraticable. Abrité sous la tente verte du mess, attendu le départ. Tout ruisselant d'eau.
   Quitté le camp vers 11 heures. Monté sur un chariot. Vers 1 heure, arrivé au secteur des briqueteries, où nous devons bivouaquer. Tentes et abris dressés dans la boue et sous une pluie battante.
   Réussi à trouver une petite chambre, dans une maison de la rue voisine, à quelque 3 ou 400 mètres du camp. M'y suis installé.
   Toute la nuit, bruit ininterrompu, très forte canonnade.
   $ Cartes postales d'Albert : 20 c.
 apparat:
-- ligne: 3
-  lemme: \inc{Myer}
-  type: lecture
-  note: 'sans doute un nom d''homme ; autre lecture : Myers'
 - ligne: 10
   lemme: wagon.
   type: emprunt
@@ -47,7 +43,7 @@ apparat:
   type: emprunt
   note: secteur des briqueteries
 historique: |
-  Le camp qu'Hippolyte quitte ce matin est un champ entre Bouzincourt et Hédauville (voir f.~39~r\textsuperscript{o}). Un bataillon de la brigade que ravitaille sa compagnie gagne aussi Albert ce jour-là (JMO~7/Bedf, 19~oct. 1916). Le \textit{brickfield area} désigne sans doute d'anciennes briqueteries à la sortie nord de la ville, devenues en 1916 une vaste zone de bivouac (Linfoot, oct.--nov. 1916). Hippolyte garde sans doute sa petite chambre jusqu'au départ pour Acheux, le 2~novembre (voir f.~45~v\textsuperscript{o}). Myer, nommé ici seulement, n'est pas identifié.
+  Le camp qu'Hippolyte quitte ce matin est un champ entre Bouzincourt et Hédauville (voir f.~39~r\textsuperscript{o}). Un bataillon de la brigade que ravitaille sa compagnie gagne aussi Albert ce jour-là (JMO~7/Bedf, 19~oct. 1916). Le \textit{brickfield area} désigne sans doute d'anciennes briqueteries à la sortie nord de la ville, devenues en 1916 une vaste zone de bivouac (Linfoot, oct.--nov. 1916). Hippolyte garde sans doute sa petite chambre jusqu'au départ pour Acheux, le 2~novembre (voir f.~45~v\textsuperscript{o}).
 sources:
 - 'Bedfordshire Archives Service, X550/8/1/1610 : War Diary, 7th (Service) Battalion, Bedfordshire Regiment, octobre 1916.'
 - Linfoot, A., journal de guerre (58th Field Ambulance, R.A.M.C.), édition annotée en ligne, arthurlinfoot.org.uk, entrées du 23 oct. au 9 nov. 1916.

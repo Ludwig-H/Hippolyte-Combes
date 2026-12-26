@@ -270,3 +270,10 @@ lecture_a_l_aveugle_2026_12:
     avant: A 7^{H} s., gare d Orsay
     apres: A 7^{H} s., gare d'Orsay
     preuve: 'passe finale du 23 décembre : Un long trait courbe descend devant l''O et s''y soude : c''est l''apostrophe, tracée de la même façon dans « gare d''Orsay » au cliché 132, ligne 3.'
+relecture_2026_12_25:
+  methode: relecture visuelle complète des 185 clichés et contre-expertise par zooms HD bruts (4x–6x) sur scans_haute_qualite/ (25–26 décembre 2026)
+  changements:
+  - ligne: 12
+    avant: plusirs achats
+    apres: plusis achats
+    preuve: 'zoom HD brut : « p-l-u-s-i-s » avec point net sur le « i » et sans « r »'

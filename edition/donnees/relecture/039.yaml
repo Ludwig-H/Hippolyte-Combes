@@ -223,3 +223,10 @@ lecture_a_l_aveugle_2026_12:
   - ligne: 24
     avant: '& 1 tip au \inc{chevaux} —'
     apres: \ind[2] & 1 tip aux grooms —
+relecture_2026_12_25:
+  methode: relecture visuelle complète des 185 clichés et vérification par zooms HD 1:1/3x (RVB + contraste) sur les scans bruts (25 décembre 2026)
+  changements:
+  - ligne: 24
+    avant: aux grooms
+    apres: au chevaux
+    preuve: 'zoom HD 3× : aucune haste descendante de g ; haute boucle de h en deuxième position et x final net (« au chevaux »)'

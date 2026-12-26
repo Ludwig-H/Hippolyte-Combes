@@ -227,3 +227,10 @@ lecture_a_l_aveugle_2026_12:
   - ligne: 25
     avant: '\equerre{1}\equerred{1}— Albert : solde : 88 \inc{+ 4f} – — 3 Ctes ples : 30 c'
     apres: '\crochet{1}— Albert : solde : 78^{f} 75. — 3 C^{tes} p^{les} : 30c'
+relecture_2026_12_25:
+  methode: relecture visuelle complète des 185 clichés et vérification par zooms HD 1:1/3x (RVB + contraste) sur les scans bruts (25 décembre 2026)
+  changements:
+  - ligne: 25
+    avant: 78^{f} 75
+    apres: 88^{f} 75
+    preuve: 'zoom HD 1:1 : deux chiffres 8 identiques et fermés, en contraste net avec le 7 barré de « 75 » juste à droite'

@@ -19,7 +19,7 @@ transcription: |
   \blanc{2}
   \filet
   7 J Encore très b. journée –
-  Sitot Après-déjeuner, parti campagne. Marché
+  Sitot Après-déjeun, parti campagne. Marché
   lentement et faits haltes fréquentes ds le
   carré gazonné de calvaires, ds 1 bois ou au
   bord champs d'avoine
@@ -56,10 +56,6 @@ apparat:
   lemme: faits
   type: graphie
   note: pour « fait »
-- ligne: 15
-  lemme: calvaires
-  type: autre
-  note: croix dressées au bord des chemins
 - ligne: 23
   lemme: au \fr{1}{2}
   type: abreviation

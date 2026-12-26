@@ -191,3 +191,10 @@ lecture_a_l_aveugle_2026_12:
     avant: 'A Henencourt, miroir de poche : 50c'
     apres: 'A Hénencourt, miroir de poche : 50c'
     preuve: 'passe finale du 23 décembre : Un crochet épais surmonte la gauche de la tête du premier n, après le e, comme dans « Hénencourt » à la ligne 5.'
+relecture_2026_12_25:
+  methode: relecture visuelle complète des 185 clichés et contre-expertise sur agrandissements bruts (4×–8×) de scans_haute_qualite/ (25 décembre 2026)
+  changements:
+  - ligne: 12
+    avant: chambre
+    apres: chamb
+    preuve: 'zoom HD : abréviation « chamb » sans -re'

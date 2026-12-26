@@ -328,3 +328,10 @@ lecture_a_l_aveugle_2026_12:
   - ligne: 24
     avant: '\equerre{1}— Authie : 2 oeufs s/plat : 70c. — Cartes p^{les} : 30c'
     apres: '\equerre{1}— Authie : 2 œufs s/plat : 70 c. — Cartes p^{les} : 30 c'
+relecture_2026_12_25:
+  methode: relecture visuelle complète des 185 clichés et vérification par zooms HD 1:1/3x (RVB + contraste) sur les scans bruts (25 décembre 2026)
+  changements:
+  - ligne: 8
+    avant: tôt billet..
+    apres: + tôt billet..
+    preuve: 'zoom HD 3× : signe + nettement tracé devant « tôt »'

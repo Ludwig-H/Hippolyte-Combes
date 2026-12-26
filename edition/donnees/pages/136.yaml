@@ -23,7 +23,7 @@ transcription: |
   \fr{1}{4} beurre : 60c. – Boîte sardines : 2^{f} –
   gâteaux : 20c. — 1 livre de dattes : 1^{f} — id. de
   figues : 1^{f}. – gâteau aux noix : 1^{f}25c
-  gâteau des alliés : 1^{f}50. – chez Heinz Testex
+  gâteau des alliés : 1 \inc{90}. – chez Heinz Testex
   \ind Trams : 30c., 30c.
   Télégramme à Mme Spagnol, Nice : 2^{f} —
 lecture: |
@@ -33,7 +33,7 @@ lecture: |
   Après-midi, descendus en ville. Promené dans des rues bien abritées. Visité l'hôtel d'Assézat, la Daurade et la Dalbade.
   Puis montés à mon appartement et y reposé 2 longues heures. Étalé sur les tables quelques gravures précieuses.
   À Sainte-Marie, vers 6 heures et demie. Retour à pied, vers 9 heures. De légers flocons de neige tombaient sur le sol durci.
-  $ Halles Victor-Hugo : gigot d'agneau, 5 F ; petits fromages (gervais et blancs), 90 c ; un quart de livre de beurre, 60 c ; boîte de sardines, 2 F ; gâteaux, 20 c ; 1 livre de dattes, 1 F ; 1 livre de figues, 1 F ; gâteau aux noix, 1,25 F ; gâteau des Alliés, 1,50 F, chez Heinz Testex (?). Trams : 30 c, 30 c. Télégramme à Mme Spagnol, à Nice : 2 F.
+  $ Halles Victor-Hugo : gigot d'agneau, 5 F ; petits fromages (gervais et blancs), 90 c ; un quart de livre de beurre, 60 c ; boîte de sardines, 2 F ; gâteaux, 20 c ; 1 livre de dattes, 1 F ; 1 livre de figues, 1 F ; gâteau aux noix, 1,25 F ; gâteau des Alliés, 1,90 F (?), chez Heinz Testex (?). Trams : 30 c, 30 c. Télégramme à Mme Spagnol, à Nice : 2 F.
 apparat:
 - ligne: 7
   lemme: d'assézat
@@ -51,6 +51,10 @@ apparat:
   lemme: Heinz Testex
   type: lecture
   note: 'nom peu sûr ; autres lectures : Henry, Tester'
+- ligne: 19
+  lemme: 1 \inc{90}
+  type: lecture
+  note: 'sans signe « f » ; autre lecture : 1~F~50'
 historique: |
   Saint-Jérôme est une église proche du marché Victor-Hugo ; les fiancés avaient déjà fait ce marché en octobre (voir f.~30~v\textsuperscript{o}). La sœur de Marguerite est sans doute Madeleine (voir f.~66~v\textsuperscript{o}). L'hôtel d'Assézat est une demeure de 1555 ; la Daurade et la Dalbade sont deux églises (Baedeker 1912, p.~303--305). De la mi-janvier à la mi-février, Toulouse a onze jours de neige et vingt-cinq de gelée (Barbé 1917, p.~182). Le télégramme à M\textsuperscript{me} Spagnol concerne sans doute le panier de fleurs de Nice, retiré en gare le 29 (voir f.~67~r\textsuperscript{o}).
 sources:

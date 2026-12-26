@@ -15,7 +15,7 @@ transcription: |
   titre définitif
   \ind Cuisine quelconque mais grands avantages.
   convers^{on} anglaise & sorte de Club où me
-  retirer pour lire revues & journaux.
+  retirer pour lire revues & jornx.
   \ind – Temps menaçant – \hfill (Matin & après-midi
   \droite sur les hauteurs for
   \droite green forage
@@ -50,6 +50,10 @@ apparat:
   lemme: anglaise
   type: autre
   note: mot noirci par l'encre, non rayé
+- ligne: 11
+  lemme: jornx.
+  type: abreviation
+  note: journaux
 - ligne: 17
   lemme: A g.
   type: abreviation

@@ -183,3 +183,10 @@ lecture_a_l_aveugle_2026_12:
   - ligne: 20
     avant: '\ind — Cartes ples d''Albert : 20c'
     apres: '\ind — Cartes ples d''Albert : 20 c'
+relecture_2026_12_25:
+  methode: relecture visuelle complète des 185 clichés et vérification par zooms HD 1:1/3x (RVB + contraste) sur les scans bruts (25 décembre 2026)
+  changements:
+  - ligne: 3
+    avant: \inc{Myer}
+    apres: orage —
+    preuve: 'zoom HD 1:1 comparé à « orage » (cl. 028, l. 10) : tracé rigoureusement identique (o-r-a-g-e suivi d''un tiret), cohérent avec la pluie torrentielle de la l. 4'

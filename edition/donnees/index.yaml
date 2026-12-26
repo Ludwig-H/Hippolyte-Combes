@@ -1232,14 +1232,6 @@ personnes:
   attestations:
   - - 165
     - 8
-- id: myer
-  nom: Myer
-  court: Myer
-  notice: réveille Hippolyte au camp, le 19 octobre 1916 ; lecture incertaine (Myers ?)
-  formes: []
-  attestations:
-  - - 80
-    - 3
 - id: xr_oncle
   nom: Oncle
   formes: []
@@ -1328,9 +1320,9 @@ personnes:
   - - 92
     - 15
 - id: tait
-  nom: Reid (\textit{quartermaster-serjeant})
-  court: Reid
-  notice: sous-officier de la 152\textsuperscript{e}~compagnie ; lecture incertaine (Rait, Tait ?)
+  nom: Tait
+  court: Tait
+  notice: quartermaster-serjeant (sergent fourrier) ; lecture incertaine (Rait ? Reid ?)
   formes: []
   attestations:
   - - 67
@@ -1390,9 +1382,9 @@ personnes:
   - - 83
     - 10
 - id: lersay
-  nom: Sevray (M. de)
-  court: M.~de Sevray
-  notice: dentiste rue La Fayette, à Toulouse ; lecture incertaine (de Levray ? de Lersay ?)
+  nom: Lersay (M. de)
+  court: M.~de Lersay
+  notice: dentiste rue La Fayette, à Toulouse ; lecture incertaine (de Levray ? de Sevray ?)
   formes: []
   attestations:
   - - 138
@@ -2113,11 +2105,11 @@ lieux:
   - - 102
     - 22
 - id: xr_automate
-  nom: Automatic (L')
+  nom: Automate (L')
   formes: []
   attestations: []
-  renvoi: Toulouse, L'Automatic
-  court: Automatic (L')
+  renvoi: Toulouse, L'Automate
+  court: Automate (L')
 - id: auxi
   nom: Auxi-le-Château (Pas-de-Calais)
   court: Auxi-le-Château
@@ -4088,10 +4080,10 @@ lieux:
     - 18
   - - 181
     - 21
-- id: marquay_ryonval
+- id: rocourt
   nom: Rocourt (Pas-de-Calais)
   court: Rocourt
-  notice: lieu-dit entre Marquay et Saint-Michel-sur-Ternoise (plateau et chemin), non localisé
+  notice: lieu-dit non localisé près de Marquay et Saint-Michel-sur-Ternoise
   formes: []
   attestations:
   - - 32
@@ -4536,15 +4528,15 @@ lieux:
   - - 136
     - 7
 - id: tls_automate
-  nom: Toulouse, L'Automatic
-  court: L'Automatic (Toulouse)
+  nom: Toulouse, L'Automate
+  court: L'Automate (Toulouse)
   formes: []
   attestations:
   - - 60
     - 6
   - - 60
     - 19
-  notice: sans doute un bar-restaurant à distributeurs
+  notice: sans doute un buffet-restaurant à distributeurs automatiques
 - id: tls_lardenne
   nom: Toulouse, Lardenne
   court: Lardenne

@@ -14,7 +14,7 @@ transcription: |
   \ind Après déjeuner, \add{re}venus à Orville, puis
   continué route j-à Saulty-Larbret —
   Rentrés nuit noire. Temps affreux
-  \ind Très fatigué et tout mouillé. Mangé en
+  \ind Très fatigué et tout mouillé. Mangé de
   hâte et venu chambre. Petit incident av
   \ind ce gosse de Williams . – —
   \blanc{1}
@@ -65,6 +65,10 @@ apparat:
   lemme: Saulty-Larbret
   type: graphie
   note: Saulty et L'Arbret (Pas-de-Calais)
+- ligne: 10
+  lemme: de
+  type: syntaxe
+  note: '« de hâte » : à la hâte'
 - ligne: 17
   lemme: Dyssenterie
   type: graphie

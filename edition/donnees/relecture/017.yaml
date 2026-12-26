@@ -181,3 +181,10 @@ lecture_a_l_aveugle_2026_12:
     avant: vue campagne très etendue
     apres: vue campagne très étendue
     preuve: sondage du 23 décembre, confirmé par un second lecteur
+relecture_2026_12_25:
+  methode: relecture visuelle complète des 185 clichés et contre-expertise par zooms HD bruts (4x–6x) sur scans_haute_qualite/ (25–26 décembre 2026)
+  changements:
+  - ligne: 15
+    avant: gde chambre,
+    apres: gde chamb,
+    preuve: 'zoom HD brut : « ch-a-m-b » suivi d''un tiret court/virgule, sans « re »'

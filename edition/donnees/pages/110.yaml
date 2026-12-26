@@ -47,10 +47,6 @@ apparat:
   lemme: mairie
   type: autre
   note: mot noirci par l'encre, non rayé
-- ligne: 10
-  lemme: meeting
-  type: emprunt
-  note: réunion
 - ligne: 20
   lemme: ext^{t}
   type: abreviation

@@ -17,7 +17,7 @@ transcription: |
   & repassé église, à côté usine
   \ind Après-midi, retrouvé Monin.
   Avec lui, assis sur l'herbe, écouté
-  musique mil^{re} anglaise –
+  musique mil^{re} angl^{se} –
   \ind Installation provisoire où je suis
   \blanc{5}
   \filet
@@ -36,6 +36,10 @@ apparat:
   lemme: mil^{re}
   type: abreviation
   note: militaire
+- ligne: 13
+  lemme: angl^{se}
+  type: abreviation
+  note: anglaise
 - ligne: 15
   lemme: prop^{re}
   type: abreviation

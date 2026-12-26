@@ -10,7 +10,7 @@ transcription: |
   Après-midi, promenade à pied j-à St-Pol.
   Au départ, coupé à travers champs, sur
   haut plateau de Rocourt & arrivé au
-  village de St-Michel-de-Ternoise – puis
+  village de St-Michel-de-Ternoize – puis
   suivi g^{d}-route = Arras-St-Pol.
   \ind Au fond vallon s'étend cette petite
   sous-pref^{re} de 4 à 5000 hab^{ts} –
@@ -18,7 +18,7 @@ transcription: |
   Eglise briques rouges, style hollandais,
   1697 – Remarqué intérieur plaque
   marbre s/1 pilier : rappelant que —
-  \ind mars 1767 le bienh^{x} Benoît Labre \inc{a} passé
+  \ind mars 1767 le bienh^{x} Benoît Labre y passa
   la nuit en prière ds cette = église \trait
   \blanc{1}
   Rentré par Ostreville \trait
@@ -26,16 +26,20 @@ transcription: |
   \blanc{1}
   \filet
   \ind A Saint-Pol : 12 c^{tes} p^{les} : 50c — \hfill Varia : 10c
-  \ind Carte du départ^{t} : 70c. — \hfill Div. cartes p^{les} : 0^{f}80
-  \ind Cartes p^{les} militaires : 40c. — \hfill \addm{0^{f}80}
+  \ind Carte du départ^{t} : 70c. — \hfill Div. cartes p^{les} : 080
+  \ind Cartes p^{les} militaires : 40c. — \hfill \addm{080}
 lecture: |
   = Jeudi 31 août 1916
   Enfin, belle journée. Soleil ardent a transformé paysages et humeurs.
   Après-midi, promenade à pied jusqu'à Saint-Pol. Au départ, coupé à travers champs, sur haut plateau de Rocourt, et arrivé au village de Saint-Michel-sur-Ternoise ; puis suivi grande route Arras–Saint-Pol.
-  Au fond du vallon s'étend cette petite sous-préfecture de 4 à 5 000 habitants. Rues en pente aboutissant à grande place. Église briques rouges, style hollandais, 1697. Remarqué à l'intérieur plaque de marbre sur un pilier, rappelant que, le [jour laissé en blanc] mars 1767, le bienheureux Benoît Labre a passé la nuit en prière dans cette même église.
+  Au fond du vallon s'étend cette petite sous-préfecture de 4 à 5 000 habitants. Rues en pente aboutissant à grande place. Église briques rouges, style hollandais, 1697. Remarqué à l'intérieur plaque de marbre sur un pilier, rappelant que, le [jour laissé en blanc] mars 1767, le bienheureux Benoît Labre y passa la nuit en prière dans cette même église.
   Rentré par Ostreville. Course m'a fait beaucoup de bien.
   $ À Saint-Pol : 12 cartes postales : 50 c. Divers : 10 c. Carte du département : 70 c. Diverses cartes postales : 80 c. Cartes postales militaires : 40 c.
 apparat:
+- ligne: 6
+  lemme: St-Michel-de-Ternoize
+  type: graphie
+  note: pour Saint-Michel-sur-Ternoise
 - ligne: 13
   lemme: que —
   type: signe
@@ -44,10 +48,6 @@ apparat:
   lemme: bienh^{x}
   type: abreviation
   note: bienheureux
-- ligne: 14
-  lemme: \inc{a}
-  type: lecture
-  note: 'autre lecture : « y passa »'
 - ligne: 15
   lemme: cette = église
   type: abreviation
@@ -57,9 +57,9 @@ apparat:
   type: abreviation
   note: département
 - ligne: 19
-  lemme: 0^{f}80
+  lemme: 080
   type: autre
-  note: montant noirci par l'encre, récrit au-dessous ; à ne compter qu'une fois
+  note: montant noirci par l'encre (sans signe « f »), récrit au-dessous ; à ne compter qu'une fois
 historique: |
   Saint-Pol, à 6~km de Marquay (OSM), compte 4~243~habitants en 1911 (Cassini/EHESS). « Rocourt » est sans doute un lieu-dit voisin de Marquay (voir f.~19~v\textsuperscript{o}) ; il n'est pas situé. L'église est l'ancienne chapelle des Carmes, datée de 1682, non de 1697 (base Mérimée) ; bombardée en 1943--1944, elle a été remplacée (base Palissy). Benoît Labre, pèlerin mendiant né à Amettes, est béatifié en 1860 et canonisé en 1881 (Delany 1907) : la plaque, qui le dit « bienheureux », date sans doute d'entre-temps. Cette nuit de prière n'est pas attestée ailleurs.
 sources:

@@ -276,3 +276,14 @@ lecture_a_l_aveugle_2026_12:
   - ligne: 26
     avant: '\ind et pour service chambre ; en tout : 2 fr'
     apres: '\ind[2] et pour service chambre ; en tout : 2 fr'
+relecture_2026_12_25:
+  methode: relecture visuelle complète des 185 clichés et vérification par zooms HD 1:1/3x (RVB + contraste) sur les scans bruts (25 décembre 2026)
+  changements:
+  - ligne: 13
+    avant: 9^{H}1/2
+    apres: 9^{H}\fr{1}{2}
+    preuve: normalisation du balisage de fraction
+  - ligne: 25
+    avant: 1^{f}70
+    apres: 1 70
+    preuve: 'zoom HD 1:1 : aucun signe « f » entre 1 et 70'

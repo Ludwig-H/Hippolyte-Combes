@@ -204,3 +204,10 @@ lecture_a_l_aveugle_2026_12:
     avant: \ind Espoir depart prochain, lundi
     apres: \ind Espoir départ prochain, lundi
     preuve: 'passe finale du 23 décembre : Trait courbe bien visible au-dessus et à gauche de la tête du p, distinct de la barre du t.'
+relecture_2026_12_25:
+  methode: relecture visuelle complète des 185 clichés et vérification par zooms HD 1:1/3x (RVB + contraste) sur les scans bruts (25 décembre 2026)
+  changements:
+  - ligne: 16
+    avant: Bon s'arrêter
+    apres: On s'arrêter
+    preuve: 'zoom HD 3× : deux lettres seulement (O ouvert puis n), aucune initiale B'

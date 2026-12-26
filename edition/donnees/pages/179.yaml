@@ -30,7 +30,7 @@ transcription: |
   et pluie menacante
   \ind Liberté entière tout le jour.
   après-midi, long talk avec Sec^{d} Lt Gilbert,
-  de Jersey, I. est très instruit et poète
+  de Jersey, l. est très instruit et poète
 lecture: |
   = Mercredi 11 avril 1917
   Nuit très froide. Matinée, course à Doullens. Après-midi, course à Warloy.
@@ -41,7 +41,7 @@ lecture: |
   Matinée, course à Belle-Église. Après-midi, liberté entière.
   = Vendredi 13 avril 1917
   Matinée, très beau temps, mais un peu froid. Après-midi, ciel de nouveau nuageux et pluie menaçante.
-  Liberté entière tout le jour. Après-midi, longue conversation avec le sous-lieutenant Gilbert, de Jersey. Il est très instruit et poète.
+  Liberté entière tout le jour. Après-midi, longue conversation avec le sous-lieutenant Gilbert, de Jersey, lequel est très instruit et poète.
 apparat:
 - ligne: 9
   lemme: + 14^{f} = 24^{f}50
@@ -72,10 +72,10 @@ apparat:
   type: abreviation
   note: '\textit{Second Lieutenant} : sous-lieutenant'
 - ligne: 24
-  lemme: I.
+  lemme: l.
   type: abreviation
-  note: il
+  note: lequel
 historique: |
-  Hippolyte avait déjà acheté du chlorate, contre les maux de gorge, à Doullens le 6~mars (voir f.~81~v\textsuperscript{o}). Jersey est une île anglo-normande. Le sous-lieutenant Gilbert n'est pas identifié ; Hippolyte le reverra jusqu'au 30~avril, dernier jour du carnet (voir ff.~90~v\textsuperscript{o}, 92~v\textsuperscript{o} et 93~r\textsuperscript{o}). Le 11~avril, près d'Arras, les Australiens attaquent Bullecourt sur un sol enneigé (OH~\mbox{1917-I}, p.~364).
+  Hippolyte avait déjà acheté du chlorate, contre les maux de gorge, à Doullens le 6~mars (voir f.~81~v\textsuperscript{o}). Le sous-lieutenant Gilbert n'est pas identifié ; Hippolyte le reverra jusqu'au 30~avril, dernier jour du carnet (voir ff.~90~v\textsuperscript{o}, 92~v\textsuperscript{o} et 93~r\textsuperscript{o}). Le 11~avril, près d'Arras, les Australiens attaquent Bullecourt sur un sol enneigé (OH~\mbox{1917-I}, p.~364).
 sources:
 - Falls, C., Military Operations, France and Belgium, 1917, vol. I, Londres, Macmillan, 1940, p. 364.

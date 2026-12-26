@@ -12,8 +12,8 @@ transcription: |
   derrière le grand bois de Ribeaucourt
   Rentré billet, casque & cape tt ruisselants.
   Après-midi, liberté entière –
-  \ind Tt le jour, ciel nuageux et temps
-  pluvieux. – –
+  \ind Tt le jour, ciel nuagx et temps
+  pluvx. – –
   \blanc{2}
   \filet
   \blanc{10}
@@ -22,7 +22,15 @@ lecture: |
   Matinée employée d'une manière prosaïque. Sous pluie battante, dû conduire des chariots dans un champ de luzerne, derrière le grand bois de Ribeaucourt. Rentré au billet, casque et cape tout ruisselants.
   Après-midi, liberté entière.
   Tout le jour, ciel nuageux et temps pluvieux.
-apparat: []
+apparat:
+- ligne: 8
+  lemme: nuagx
+  type: abreviation
+  note: nuageux
+- ligne: 9
+  lemme: pluvx
+  type: abreviation
+  note: pluvieux
 historique: |
   C'est la même corvée que la veille (voir f.~36~r\textsuperscript{o}). Les « wagons » sont sans doute les grands chariots de la compagnie, à quatre roues, tirés par quatre chevaux (FSPB 1914, chap.~5, §~5). Les interprètes portaient le képi ou un casque kaki (Tessan, dans Fernand-Laurent 1917, p.~\textsc{xiii}), sans doute le casque Adrian de l'armée française ; en novembre, Hippolyte paiera 1~F pour un « casque peint khaki » (voir f.~49~r\textsuperscript{o}). La cape avait déjà été trempée par la pluie le 18~septembre (voir f.~23~r\textsuperscript{o}).
 sources:

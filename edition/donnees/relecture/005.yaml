@@ -274,3 +274,18 @@ lecture_a_l_aveugle_2026_12:
     avant: '\ind Food (extra) : 10c, 1f, 1f, 60c. – \hfill Cartes ples : 10c'
     apres: '\ind Food (extra) : 10c, 15, 15, 60c. – \hfill Cartes ples : 10c'
     preuve: 1 suivi d’un 5 à longue haste bouclée ; le f de franc est petit et suscrit
+relecture_2026_12_25:
+  methode: relecture visuelle complète des 185 clichés et vérification par zooms HD 1:1/3x (RVB + contraste) sur les scans bruts (25 décembre 2026)
+  changements:
+  - ligne: 6
+    avant: Journée de marche. –
+    apres: Journée de mouv^{t}. –
+    preuve: 'zoom HD 3× : finale en t suscrit surmonté d''une longue barre horizontale ; pas de ch ni d''e final'
+  - ligne: 7
+    avant: 8^{H} 1/4
+    apres: 8^{H} \fr{1}{4}
+    preuve: normalisation du balisage de fraction
+  - ligne: 15
+    avant: 4^{H} 1/2
+    apres: 4^{H} \fr{1}{2}
+    preuve: normalisation du balisage de fraction

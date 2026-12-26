@@ -244,3 +244,14 @@ lecture_a_l_aveugle_2026_12:
     avant: visages – Routes, ext^{t} detrempées . – .
     apres: visages – Routes, ext^{t} détrempées . – .
     preuve: 'passe finale du 23 décembre : Un crochet courbe est soudé à gauche du haut du t, juste après l''e, distinct du trait qui part plus bas à droite vers le r : c''est l''accent glissé, comme dans « état » sur la même page.'
+relecture_2026_12_25:
+  methode: relecture visuelle complète des 185 clichés et contre-expertise par zooms HD bruts (4x–6x) sur scans_haute_qualite/ (25–26 décembre 2026)
+  changements:
+  - ligne: 9
+    avant: \sl{30 Ven.}
+    apres: 30 \sl{Ven.}
+    preuve: 'zoom HD brut : le soulignement commence sous « Ven. » et ne couvre pas « 30 »'
+  - ligne: 18
+    avant: \sl{31 Sam.}
+    apres: 31 \sl{Sam.}
+    preuve: 'zoom HD brut : le soulignement commence sous « Sam. » et ne couvre pas « 31 »'

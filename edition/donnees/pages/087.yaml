@@ -7,7 +7,7 @@ titre: Enquête sur la paille et le foin ; les récits d'un artilleur belge ; te
 transcription: |
   \sl{29 D.} \hfill \sl{Octbre /16}
   \ind[2] Durant tt le jour, au ciel, gros
-  nuages chargés de pluie. Averses intermittes.
+  nuages chargés de pluie. Averses intermitt^{tes}.
   Et Tjours, boue liquide où l'on
   enfonce désagr^{t} –
   \ind après-midi, course en auto à Acheux
@@ -43,6 +43,10 @@ lecture: |
   Coucher de soleil : lueurs très vives, jaune vif à l'horizon. Terrain détrempé, énormes flaques d'eau.
   Toute la nuit, encore vent de tempête et très fortes averses.
 apparat:
+- ligne: 3
+  lemme: intermitt^{tes}.
+  type: abreviation
+  note: intermittentes
 - ligne: 5
   lemme: désagr^{t}
   type: abreviation

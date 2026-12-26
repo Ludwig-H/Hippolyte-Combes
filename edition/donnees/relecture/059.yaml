@@ -213,3 +213,10 @@ lecture_a_l_aveugle_2026_12:
   - ligne: 21
     avant: \droite 1 25
     apres: \droite 1^{f} 25
+relecture_2026_12_25:
+  methode: relecture visuelle complète des 185 clichés et contre-expertise sur agrandissements bruts (4×–8×) de scans_haute_qualite/ (25 décembre 2026)
+  changements:
+  - ligne: 21
+    avant: 1^{f} 25
+    apres: 1^{25}
+    preuve: 'zoom HD 6× : aucun « f » entre 1 et 25 ; « g^{d} calme » confirmé et maintenu à la l. 19'

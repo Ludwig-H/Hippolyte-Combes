@@ -18,7 +18,7 @@ transcription: |
   qui ns caresse visage délicieus^{t}. Bruit
   doux de feuillages froissés par la brise ds
   tilleuls en bordure voie ferrée \hfill –
-  \ind Pluie averse a trempé j.-à la peau
+  \ind Pluie \inc{averse} a trempé j.-à la peau
   Vers 7^{H} enfin, arrivé à Marquay
   petit hameau perdu en haut d'1 plateau
   d Artois. Avec bp de peine, pu trouver
@@ -31,7 +31,7 @@ lecture: |
   + En gare de Bailleul, vers 1 heure du soir, dans le train : musique d'harmonica jouée par des tommies, monotone et banale, sous le ciel pommelé de nuées grises et blanchâtres.
   Réflexions amères. L'État peut bien mobiliser nos corps, il n'aura jamais notre intelligence, notre cœur.
   Ciel de plus en plus bas et nuageux, orage menaçant. Une légère brise souffle, qui nous caresse le visage délicieusement. Bruit doux de feuillages froissés par la brise dans les tilleuls en bordure de la voie ferrée.
-  Pluie ; averse m'a trempé jusqu'à la peau. Vers 7 heures enfin, arrivé à Marquay, petit hameau perdu en haut d'un plateau d'Artois. Avec beaucoup de peine, pu trouver chambrette exiguë où coucherai, lit à côté de celui du vieux grand-père.
+  Pluie ; averse (?) m'a trempé jusqu'à la peau. Vers 7 heures enfin, arrivé à Marquay, petit hameau perdu en haut d'un plateau d'Artois. Avec beaucoup de peine, pu trouver chambrette exiguë où coucherai, lit à côté de celui du vieux grand-père.
   Invité à dîner par les officiers au mess.
   $ Pourboire au groom : 1 F.
   $ Nourriture : Bailleul : 75 c ; Saint-Pol : 15 c.
@@ -52,6 +52,10 @@ apparat:
   lemme: nuagx
   type: abreviation
   note: nuageux
+- ligne: 14
+  lemme: \inc{averse}
+  type: lecture
+  note: 'mot peu lisible ; autre lecture : nous'
 historique: |
   Les \textit{tommies} sont les soldats britanniques. Marquay est à 6~km à l'est de Saint-Pol ; la compagnie y reste jusqu'au 9~septembre (voir f.~20~r\textsuperscript{o}). Simple soldat, Hippolyte ne mange pas encore à la table des officiers : il souligne « Invité » et « mess », et n'en deviendra membre que le 12~septembre (voir f.~21~v\textsuperscript{o}). Ses réflexions rappellent la lettre du 16~juin 1916 à sa sœur, sans doute Françoise, carmélite : « Toutes ces abstractions gloire, honneur etc quel tas de blagues ! » (en annexe, p.~\pageref{annexe:doc3}). Le \textit{groom} est sans doute Connelly (voir f.~6~r\textsuperscript{o}).
 sources:

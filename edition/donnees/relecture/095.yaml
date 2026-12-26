@@ -269,3 +269,14 @@ lecture_a_l_aveugle_2026_12:
     avant: de munitions d'artrie. Et defilé incessant
     apres: de munitions d'artrie. Et défilé incessant
     preuve: sondage du 23 décembre, confirmé par un second lecteur
+relecture_2026_12_25:
+  methode: relecture visuelle complète des 185 clichés et contre-expertise par zooms HD bruts (4x–6x) sur scans_haute_qualite/ (25–26 décembre 2026)
+  changements:
+  - ligne: 14
+    avant: 18^{ème} div^{n}
+    apres: 18^{me} div^{n}
+    preuve: 'zoom HD brut : finale suscrite « me » (sans « è »), comme « 54^{me} » au f. 33 v°'
+  - ligne: 21
+    avant: de ma chambre,
+    apres: de ma chamb,
+    preuve: 'zoom HD brut : « ch-a-m-b » net, sans « re »'

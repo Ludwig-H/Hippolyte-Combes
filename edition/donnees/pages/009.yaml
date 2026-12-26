@@ -49,7 +49,7 @@ apparat:
 - ligne: 7
   lemme: gde
   type: ajout
-  note: « grande », ajouté après coup
+  note: « grande », ajouté après coup devant « Place »
 - ligne: 10
   lemme: \inc{délicat}
   type: lecture

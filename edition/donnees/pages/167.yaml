@@ -25,7 +25,7 @@ transcription: |
   Raincheval Canteen.
   \blanc{8}
   \crochet{2}Toutencourt : Exp. F. Canteen : 2 tins of
-  Calvert's Tooth Powder : 1^{f} 15c \hfill . . .
+  Calvert's Tooth Powder : 1^{f} 75c \hfill . . .
 lecture: |
   + Deux fenêtres. Impressions de calme et de silence, fécondes (?) à rêverie et études.
   Matin, vrai printemps. Soleil très chaud. Après-midi, averses et brume.
@@ -35,7 +35,7 @@ lecture: |
   Tout le jour, temps brumeux et, par moments, pluie fine.
   Matinée, courses à Toutencourt, Contay, Beaucourt et Molliens-au-Bois. Auto Wolseley, conduite par un Australien, moins confortable que la Vauxhall de Jessie.
   Tout l'après-midi, à Puchevillers, puis à la cantine de Raincheval.
-  $ Toutencourt, cantine du corps expéditionnaire : 2 boîtes de poudre dentifrice Calvert : 1,15 F.
+  $ Toutencourt, cantine du corps expéditionnaire : 2 boîtes de poudre dentifrice Calvert : 1,75 F.
 apparat:
 - ligne: 2
   lemme: \inc{fécondes}
@@ -58,11 +58,11 @@ apparat:
   type: emprunt
   note: poudre dentifrice Calvert
 - ligne: 18
-  lemme: 15c
+  lemme: 75c
   type: lecture
-  note: le « 1 » touche la queue du f et ressemble à un 7
+  note: 'barre transversale médiane nette du 7 ; autre lecture : 15~c'
 historique: |
-  La « nouvelle maison » est le billet~220, à Hérissart (voir f.~83~r\textsuperscript{o}). Jessie est sans doute le chauffeur habituel : son nom revient chaque fois à propos d'une auto (voir ff.~24~v\textsuperscript{o} et 56~r\textsuperscript{o}). La Vauxhall était la voiture courante des états-majors britanniques (Tattersfield 2021). Des troupes australiennes servent dans le secteur depuis février (voir f.~81~r\textsuperscript{o}). Les cantines du corps expéditionnaire vendaient presque au prix coûtant (Fernand-Laurent 1917, p.~82--83). Hippolyte avait payé la même poudre 60~c à Louvencourt (voir f.~59~r\textsuperscript{o}).
+  La « nouvelle maison » est le billet~220, à Hérissart (voir f.~83~r\textsuperscript{o}). Jessie est sans doute le chauffeur habituel : son nom revient chaque fois à propos d'une auto (voir ff.~24~v\textsuperscript{o} et 56~r\textsuperscript{o}). La Vauxhall était la voiture courante des états-majors britanniques (Tattersfield 2021). Des troupes australiennes servent dans le secteur depuis février (voir f.~81~r\textsuperscript{o}). Les cantines du corps expéditionnaire vendaient presque au prix coûtant (Fernand-Laurent 1917, p.~82--83). Hippolyte avait payé une boîte de cette poudre 60~c à Louvencourt (voir f.~59~r\textsuperscript{o}).
 sources:
 - 'Tattersfield, D., « The workhorse of the staff : the Vauxhall D-Type staff car », Western Front Association, 9 janvier 2021 (westernfrontassociation.com).'
 - Fernand-Laurent, Chez nos alliés britanniques, préface de F. de Tessan, Paris, Boivin, 1917, p. 82-83.

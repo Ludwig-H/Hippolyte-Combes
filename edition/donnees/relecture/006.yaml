@@ -225,3 +225,10 @@ lecture_a_l_aveugle_2026_12:
   - ligne: 24
     avant: \ind eglise au clocher eff^{l}
     apres: \ind église au clocher esp^{l}
+relecture_2026_12_25:
+  methode: relecture visuelle complète des 185 clichés et vérification par zooms HD 1:1/3x (RVB + contraste) sur les scans bruts (25 décembre 2026)
+  changements:
+  - ligne: 2
+    avant: 7^{H} 1/2
+    apres: 7^{H} \fr{1}{2}
+    preuve: normalisation du balisage de fraction

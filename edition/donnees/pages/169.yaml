@@ -17,7 +17,7 @@ transcription: |
   acheter fourrage. Heureux de revoir ce village
   où laissé connaissances très sympathiques
   \blanc{2}
-  \crochet{1} Blacksmith d'Hérissart : répar^{on} ferrure sac : 30c
+  \crochet{1} Blacksmith d'Hérissart : répar à ferrure sac : 30c
   \sl{Sam. 17 —}
   \ind Très belle journée. Soleil printanier.
   Matinée, venu à pied & retour id. Toutencourt
@@ -49,7 +49,7 @@ apparat:
   type: emprunt
   note: forgeron
 - ligne: 12
-  lemme: répar^{on}
+  lemme: répar
   type: abreviation
   note: réparation
 - ligne: 15

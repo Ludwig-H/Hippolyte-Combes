@@ -291,3 +291,14 @@ lecture_a_l_aveugle_2026_12:
   - ligne: 26
     avant: du côté d'Arras \trait
     apres: du côté d'Arras
+relecture_2026_12_25:
+  methode: relecture visuelle complète des 185 clichés et contre-expertise sur agrandissements bruts (4×–8×) de scans_haute_qualite/ (25 décembre 2026)
+  changements:
+  - ligne: 14
+    avant: pr \inc{écrire}
+    apres: ', \inc{série}'
+    preuve: 'zoom HD 8× : mot court empâté (autres lectures : p^{les}, pr écrire) ; « 2^{f} 75 c » confirmé et maintenu avec f suscrit net'
+  - ligne: 23
+    avant: masses des bois
+    apres: masses du bois
+    preuve: 'zoom HD 8× : article « du » net, non « des »'

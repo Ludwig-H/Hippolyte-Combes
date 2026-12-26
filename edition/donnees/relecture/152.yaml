@@ -211,3 +211,14 @@ lecture_a_l_aveugle_2026_12:
   - ligne: 20
     avant: 'Cartes p^{les} : 45'
     apres: '\ind Cartes p^{les} : 75'
+relecture_2026_12_25:
+  methode: relecture visuelle complète des 185 clichés et contre-expertise sur agrandissements bruts (4×–8×) de scans_haute_qualite/ (25 décembre 2026)
+  changements:
+  - ligne: 15
+    avant: Commença
+    apres: Commence
+    preuve: 'zoom HD : finale nette en -e, sans cédille ni -a'
+  - ligne: 16
+    avant: ', mais'
+    apres: (mais
+    preuve: 'zoom HD : parenthèse ouvrante nette'

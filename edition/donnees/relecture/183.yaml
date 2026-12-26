@@ -254,3 +254,14 @@ lecture_a_l_aveugle_2026_12:
   - ligne: 23
     avant: Après-midi, à Pierregot. Lu chz Mme \inc{Miquel} \add{(et Louise)}
     apres: Après-midi, à Pierregot. Lgs chz Mme Miquel \add{(et Denise)}
+relecture_2026_12_25:
+  methode: relecture visuelle complète des 185 clichés et contre-expertise par zooms HD bruts (4x–6x) sur scans_haute_qualite/ (25–26 décembre 2026)
+  changements:
+  - ligne: 6
+    avant: sunset magnifique \trait
+    apres: sunset magnifiq \trait
+    preuve: 'zoom HD brut : abréviation « magnifiq » sans « ue » avant le trait de remplissage'
+  - ligne: 11
+    avant: bourgeons vernisses
+    apres: bourgeon vernisses
+    preuve: 'zoom HD brut : « b-o-u-r-g-e-o-n » sans « s » final'

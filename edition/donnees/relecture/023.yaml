@@ -233,3 +233,10 @@ lecture_a_l_aveugle_2026_12:
     avant: 'A mon groom : 2 — \hfill Varia : 10c —'
     apres: 'A mon groom : 2^{f} — \hfill Varia : 10c —'
     preuve: petit f suscrit en haut à droite du 2
+relecture_2026_12_25:
+  methode: relecture visuelle complète des 185 clichés et vérification par zooms HD 1:1/3x (RVB + contraste) sur les scans bruts (25 décembre 2026)
+  changements:
+  - ligne: 11
+    avant: Prépare
+    apres: Répare
+    preuve: 'zoom HD 3× : initiale R sans P devant, lapsus manifeste pour « Prépare »'

@@ -226,3 +226,10 @@ lecture_a_l_aveugle_2026_12:
   - ligne: 26
     avant: \ind[2] vu Cap. H
     apres: \ind[2] vu Cap. de
+relecture_2026_12_25:
+  methode: relecture visuelle complète des 185 clichés et vérification par zooms HD 1:1/3x (RVB + contraste) sur les scans bruts (25 décembre 2026)
+  changements:
+  - ligne: 24
+    avant: absol^{t}
+    apres: visibl^{t}
+    preuve: 'zoom HD 1:1 : v initial, i, s, i, b-l à doubles boucles hautes et t suscrit (« visibl^{t} »)'

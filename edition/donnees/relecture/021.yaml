@@ -222,3 +222,14 @@ lecture_a_l_aveugle_2026_12:
   - ligne: 22
     avant: \ind Longue chevauchée zone \trait
     apres: \ind Longues chevauchées zone
+relecture_2026_12_25:
+  methode: relecture visuelle complète des 185 clichés et contre-expertise sur agrandissements bruts (4×–8×) de scans_haute_qualite/ (25 décembre 2026)
+  changements:
+  - ligne: 11
+    avant: 7^{H} 1/2
+    apres: 7^{H} \fr{1}{2}
+    preuve: normalisation du balisage de fraction
+  - ligne: 21
+    avant: mais cette fois
+    apres: '& cette fois'
+    preuve: 'zoom HD : esperluette nette (&), non « mais » ; « 2^{H} 20 » maintenu (2 identique à celui de 2^{H})'

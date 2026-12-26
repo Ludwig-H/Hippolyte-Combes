@@ -11,17 +11,17 @@ transcription: |
   \ind Matin, venu à Roellecourt, sur 1 wagon
   Retourné à pied.
   \ind Après-midi, fait avec lenteur ts mes
-  paquets . Ts mes préparatifs terminés à 5^{H} 1/2
+  paquets . Ts mes préparatifs terminés à 5^{H} \fr{1}{2}
   me Réjouis, à la pensée de quitter cet
   obscur & boueux hameau, où ns avons été
   si mal.
   \blanc{3}
   \filet
   5 \sl{Ma.} Matin, prairie, appris par 1 milit^{r}
-  N.C.O. que départ retardé. Sorti pour me renseigner
+  N.C.O. que départ retardé. Sorti pr me renseig
   Eu confirmation mauvaise nouvelle : encore 5
   jours à moisir ici, hélas!
-  \ind[2] Et toujours, même temps affreux –
+  \ind[2] Et toujours, même temps affr –
   ciel couvert de nuages – Pluie \sl{intermittente}
   \ind[2] Après-midi, malgré averses
   menaçantes, venu à pied à Roellecourt.
@@ -48,6 +48,14 @@ apparat:
   lemme: N.C.O.
   type: abreviation
   note: 'Non-Commissioned Officer : sous-officier'
+- ligne: 12
+  lemme: renseig
+  type: abreviation
+  note: renseigner
+- ligne: 15
+  lemme: affr
+  type: abreviation
+  note: affreux
 - ligne: 21
   lemme: Fr.^{se}
   type: abreviation

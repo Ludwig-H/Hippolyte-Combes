@@ -39,15 +39,11 @@ apparat:
 - ligne: 3
   lemme: 3^{H} s.
   type: abreviation
-  note: 3~heures du soir, c'est-à-dire de l'après-midi
+  note: soir (15~h)
 - ligne: 10
   lemme: permiss^{res}
   type: abreviation
   note: permissionnaires
-- ligne: 11
-  lemme: poilus
-  type: autre
-  note: soldats français, dans le parler populaire
 - ligne: 14
   lemme: taubes
   type: autre

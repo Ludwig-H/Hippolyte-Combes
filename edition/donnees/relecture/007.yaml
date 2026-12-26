@@ -233,3 +233,10 @@ lecture_a_l_aveugle_2026_12:
     avant: à ma ferme. – Sur crete boisée, moulins
     apres: à ma ferme. – Sur crête boisée, moulins
     preuve: 'passe finale du 23 décembre : À gauche du t, un crochet épais forme un décrochement avec la barre qui repart plus à droite ; même dessin que dans « fenêtre » sur la même page.'
+relecture_2026_12_25:
+  methode: relecture visuelle complète des 185 clichés et vérification par zooms HD 1:1/3x (RVB + contraste) sur les scans bruts (25 décembre 2026)
+  changements:
+  - ligne: 7
+    avant: Hommes à dr., femmes, à g.
+    apres: H^{oes} à dr., fem., à g.
+    preuve: 'zoom HD 3× : abréviations nettes H^{oes} et fem., indûment développées lors de la passe précédente'

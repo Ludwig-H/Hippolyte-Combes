@@ -15,7 +15,7 @@ transcription: |
   \ind Bien reposé chambre fin journée
   Moral redevenu excellent Réagi contre
   dépression des jours précédents – Me f.s de tt. –
-  \ind Prépare déjà départ semaine prochaine
+  \ind Répare déjà départ semaine prochaine
   de ma fenêtre, haute & large, découvre
   gds horizons : prairies, champs, boqueteaux
   Paysage d'1 banalité & platitude extrême
@@ -57,6 +57,10 @@ apparat:
   lemme: Me f.s de tt
   type: abreviation
   note: Me fous de tout
+- ligne: 11
+  lemme: Répare
+  type: graphie
+  note: lapsus pour « Prépare »
 - ligne: 16
   lemme: c.
   type: abreviation

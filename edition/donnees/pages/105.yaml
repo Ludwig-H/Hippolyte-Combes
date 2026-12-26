@@ -28,7 +28,7 @@ transcription: |
   Vers 1^{h} après midi, Cap. Williams, arrive, \add{tout} essoufflé \add{\inc{rouge}}
   Il vient remplacer L^{t} Curtis. Etonnement profond
   Curtis, à Martinsart. A son retour, tout
-  \ind appris : absol^{t} découragé — Que faire ?
+  \ind appris : visibl^{t} découragé — Que faire ?
   \ind Soir, venu au bureau mission &
   \ind[2] vu Cap. de
 lecture: |
@@ -39,7 +39,7 @@ lecture: |
   $ À Curtis, pour ma part de dépenses du mess à Acheux (novembre) : 70 F. Boîte de cirage noir (Nugget) : 30 c (?).
   = Samedi 2 décembre 1916
   Nuit, gelé très fortement. Temps sec et froid. Pas de bise.
-  Tout le jour, resté à Acheux. Vers 1 heure après midi, le capitaine Williams arrive, tout essoufflé, rouge (?). Il vient remplacer le lieutenant Curtis. Étonnement profond. Curtis, à Martinsart. À son retour, tout appris : absolument découragé. Que faire ?
+  Tout le jour, resté à Acheux. Vers 1 heure après midi, le capitaine Williams arrive, tout essoufflé, rouge (?). Il vient remplacer le lieutenant Curtis. Étonnement profond. Curtis, à Martinsart. À son retour, tout appris : visiblement découragé. Que faire ?
   Soir, venu au bureau de la Mission et vu le capitaine de [nom laissé en blanc].
 apparat:
 - ligne: 3
@@ -63,9 +63,9 @@ apparat:
   type: lecture
   note: 'mot serré sous la ligne ; autre lecture : large'
 - ligne: 24
-  lemme: absol^{t}
+  lemme: visibl^{t}
   type: abreviation
-  note: absolument
+  note: visiblement
 - ligne: 26
   lemme: Cap. de
   type: autre

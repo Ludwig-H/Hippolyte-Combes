@@ -246,3 +246,10 @@ lecture_a_l_aveugle_2026_12:
     avant: fine — Toute la nuit & durant journée
     apres: fine — Toute la nuit & durant journée,
     preuve: 'passe finale du 23 décembre : Un trait oblique fin et détaché descend sous la fin du mot, à la place d''une virgule, sans se rattacher à aucune lettre voisine.'
+relecture_2026_12_25:
+  methode: relecture visuelle complète des 185 clichés et vérification par zooms HD 1:1/3x (RVB + contraste) sur les scans bruts (25 décembre 2026)
+  changements:
+  - ligne: 7
+    avant: Programme
+    apres: Programe
+    preuve: 'zoom HD 3× : graphie avec un seul m'

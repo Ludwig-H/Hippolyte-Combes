@@ -19,8 +19,8 @@ transcription: |
   tout un peu. Vieux célib^{re}, héritier de 3
   générations, laissera fortune à des étrangers
   Au retour, soleil disparu, air de + en +
-  glacé. Commença à geler très durement
-  Nuit obscure, ciel étoilé, mais sans lune
+  glacé. Commence à geler très durement
+  Nuit obscure, ciel étoilé (mais sans lune
   Il semble pourtant qu'il fasse un peu
   moins froid.
   \blanc{2}
@@ -30,7 +30,7 @@ transcription: |
 lecture: |
   + Tout le jour en course. Matinée à Toutencourt. Déjeuné à Doullens, où arrêt de 3 heures. Promenade solitaire à travers la campagne, autour de la ville, le long d'un petit ruisseau. Temps très doux.
   Continué, à 3 heures du soir, jusqu'à Auxi-le-Château. Vu M. Romart. Nous a offert café et excellent rhum (1850) et kirsch de la Forêt-Noire. Causé de tout un peu. Vieux célibataire, héritier de trois générations, laissera sa fortune à des étrangers.
-  Au retour, soleil disparu, air de plus en plus glacé. Commença à geler très durement. Nuit obscure, ciel étoilé, mais sans lune. Il semble pourtant qu'il fasse un peu moins froid.
+  Au retour, soleil disparu, air de plus en plus glacé. Commence à geler très durement. Nuit obscure, ciel étoilé, mais sans lune. Il semble pourtant qu'il fasse un peu moins froid.
   $ Doullens. Papeterie : 2,10 F. Cartes postales : 75 c. Chocolat : 60 c. Biscuits Petit Beurre : 50 c.
 apparat:
 - ligne: 10
@@ -41,6 +41,10 @@ apparat:
   lemme: célib^{re}
   type: abreviation
   note: célibataire
+- ligne: 20
+  lemme: '75'
+  type: lecture
+  note: la haste descendante du p de « Papeterie » touche le 7 barré à gauche et peut le faire ressembler à un 4
 critique: La journée du dimanche 11, commencée au bas du f.~75~v\textsuperscript{o}, continue ici sous une date répétée.
 historique: |
-  Auxi-le-Château, dans le Pas-de-Calais, est à une vingtaine de kilomètres au-delà de Doullens. Hippolyte y avait déjeuné le 17~janvier chez un M.~Renard, amateur d'objets d'art (voir f.~62~r\textsuperscript{o}). M.~Romart n'est pas identifié ; les deux noms se ressemblent, et c'est peut-être le même homme. La Forêt-Noire, d'où vient son kirsch, est en Allemagne.
+  Auxi-le-Château, dans le Pas-de-Calais, est à une vingtaine de kilomètres au-delà de Doullens. Hippolyte y avait déjeuné le 17~janvier chez un M.~Renard, amateur d'objets d'art (voir f.~62~r\textsuperscript{o}). M.~Romart n'est pas identifié ; les deux noms se ressemblent, et c'est peut-être le même homme.

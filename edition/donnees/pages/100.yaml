@@ -30,7 +30,7 @@ transcription: |
   \ind Neige tombé matin — 1^{ère} neige,
   mais peu à peu, fondue sous pluie fine
   Routes détrempées, vraies fondrières
-  \crochet{1}— Albert : solde : 78^{f} 75. — 3 C^{tes} p^{les} : 30c
+  \crochet{1}— Albert : solde : 88^{f} 75. — 3 C^{tes} p^{les} : 30c
 lecture: |
   = Vendredi 17 novembre 1916
   Nuit, gelé très fortement. Sol durci. Vitres couvertes d'arabesques. À la mi-journée, soleil brillé, mais bise glaciale [a] soufflé et soulevé [sur les] routes des nuages de poussière.
@@ -41,7 +41,7 @@ lecture: |
   Durant toute la nuit, et plus fortement encore aux premières heures du jour, très violente canonnade dans le lointain. Fenêtres et portes vibrant sans arrêt. Obus éclatent à coups de plus en plus précipités : on dirait d'énormes vagues déferlant sur des roches avec un bruit de tonnerre.
   Matinée, venu à Albert, aller et retour, sur un lorry.
   Neige tombée le matin : première neige, mais peu à peu fondue sous une pluie fine. Routes détrempées, vraies fondrières.
-  $ Albert : solde : 78,75 F. 3 cartes postales : 30 c.
+  $ Albert : solde : 88,75 F [sic, pour 78,75 F ?]. 3 cartes postales : 30 c.
 apparat:
 - ligne: 3
   lemme: fort^{t}
@@ -63,8 +63,12 @@ apparat:
   lemme: '& + fort^{t}'
   type: abreviation
   note: et plus fortement
+- ligne: 25
+  lemme: 88^{f} 75
+  type: compte
+  note: deux 8 nets ; sans doute lapsus pour 78,75~F (solde de quinze jours) ou ajout de 10~F
 historique: |
-  La canonnade du 18 accompagne le dernier assaut de la bataille de l'Ancre. Il part à 6~h~10, « dans un tourbillon de grésil qui se changea ensuite en pluie » (OH~\mbox{1916-II}, p.~513--514). La 18\textsuperscript{e}~division, dont Hippolyte a été détaché le 2~novembre, y prend part (Nichols 1922, p.~133--136). La Y.M.C.A. (\textit{Young Men's Christian Association}) est une association chrétienne qui offre aux soldats foyers, concerts et conférences (Yapp 1918, chap.~\textsc{iv}). Les 78,75~F sont la solde de quinze jours, à 5,25~F par jour (voir f.~23~v\textsuperscript{o}).
+  La canonnade du 18 accompagne le dernier assaut de la bataille de l'Ancre. Il part à 6~h~10, « dans un tourbillon de grésil qui se changea ensuite en pluie » (OH~\mbox{1916-II}, p.~513--514). La 18\textsuperscript{e}~division, dont Hippolyte a été détaché le 2~novembre, y prend part (Nichols 1922, p.~133--136). La Y.M.C.A. (\textit{Young Men's Christian Association}) est une association chrétienne qui offre aux soldats foyers, concerts et conférences (Yapp 1918, chap.~\textsc{iv}). Hippolyte écrit « 88 f 75 » : sans doute un lapsus pour les 78,75~F de sa solde de quinzaine (quinze jours à 5,25~F, voir f.~23~v\textsuperscript{o}), ou une indemnité de 10~F ajoutée.
 sources:
 - Miles, W., Military Operations, France and Belgium, 1916, vol. II, Londres, Macmillan, 1938, p. 513-514.
 - Nichols, G. H. F., The 18th Division in the Great War, Édimbourg et Londres, Blackwood, 1922, p. 133-136.

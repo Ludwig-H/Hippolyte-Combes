@@ -229,3 +229,10 @@ lecture_a_l_aveugle_2026_12:
   - ligne: 24
     avant: de Jersey, il est très instruit et poète \trait
     apres: de Jersey, I. est très instruit et poète
+relecture_2026_12_25:
+  methode: relecture visuelle complète des 185 clichés et vérification par zooms HD 1:1/3x (RVB + contraste) sur les scans bruts (25 décembre 2026)
+  changements:
+  - ligne: 24
+    avant: I. est
+    apres: l. est
+    preuve: 'zoom HD 1:1 : l minuscule cursif suivi d''un point (= « lequel », identique au cl. 163, l. 10)'

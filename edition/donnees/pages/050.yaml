@@ -18,7 +18,7 @@ transcription: |
   du convoy allant au railhead, puis continué
   à travers chps j à station d'Acheux–Varennes
   Laissé mes colis à l'office de l'R.T.O. et vers
-  village déjeuner.
+  village déjeun
   Puis attendu + d'1 h. ds mon compartimt petit
   train départemental en gare —
   chaleur intense
@@ -49,6 +49,10 @@ apparat:
   lemme: et vers
   type: lecture
   note: 'autre lecture : et venu'
+- ligne: 14
+  lemme: déjeun
+  type: abreviation
+  note: déjeuner
 - ligne: 15
   lemme: + d'1 h.
   type: signe

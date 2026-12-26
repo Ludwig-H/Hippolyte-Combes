@@ -25,7 +25,7 @@ transcription: |
   Promené çà et là, le long rues centre \trait
   Repartis vers 4^{H} s. . .
   \blanc{2}
-  — \sl{Amiens} – 12 Ctes ples : 40c. \add{+ 10 c} — C^{tes} ples : 20c
+  — \sl{Amiens} – 12 Ctes ples : 40c. \add{+10} — C^{tes} ples : 20c
   3 boutons khaki – : 40c. — \hfill Déjeuner : 1^{f} 75 c —
   5 gravures ocre cathédrale : 2^{f} 50. –
   1 bonnet police drap bleu : 3^{f} 75c
@@ -61,10 +61,6 @@ apparat:
   lemme: cath^{le}
   type: abreviation
   note: cathédrale
-- ligne: 21
-  lemme: khaki
-  type: emprunt
-  note: kaki
 - ligne: 23
   lemme: bonnet police
   type: autre

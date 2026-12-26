@@ -266,3 +266,10 @@ lecture_a_l_aveugle_2026_12:
   - ligne: 23
     avant: 'Bouquet (place Esquirol : 3^{f} —'
     apres: 'Bouquet, place Esquirol : 3^{f} —'
+relecture_2026_12_25:
+  methode: relecture visuelle complète des 185 clichés et contre-expertise sur agrandissements bruts (4×–8×) de scans_haute_qualite/ (25 décembre 2026)
+  changements:
+  - ligne: 10
+    avant: déjeuner
+    apres: déjeun
+    preuve: 'zoom HD : abréviation « déjeun » suivie d''une virgule ; « 9^{H} 20 s » maintenu (20 identique à « 20 c. » au-dessous)'

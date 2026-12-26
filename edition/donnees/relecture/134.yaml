@@ -235,3 +235,14 @@ lecture_a_l_aveugle_2026_12:
   - ligne: 23
     avant: 'Brosse à dents p. Margte : 2^{f}25c – C^{tes} p^{les} : 30c'
     apres: 'Brosse à dents pr. Marg^{te} : 2^{f}25c — Ctes ples : 30c'
+relecture_2026_12_25:
+  methode: relecture visuelle complète des 185 clichés et vérification par zooms HD 1:1/3x (RVB + contraste) sur les scans bruts (25 décembre 2026)
+  changements:
+  - ligne: 7
+    avant: \del{non}
+    apres: \inc{sans}
+    preuve: 'zoom HD 3× : aucun trait de biffure ; quatre lettres tassées au bord (« sans »)'
+  - ligne: 22
+    avant: 2^{f}10
+    apres: 2^{f}90
+    preuve: 'zoom HD 1:1 : panse ronde en tête suivie d''une haste descendante (90, non 10)'

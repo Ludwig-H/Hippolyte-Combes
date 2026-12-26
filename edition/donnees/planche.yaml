@@ -1,7 +1,7 @@
-# Planche « Pour déchiffrer Hippolyte » (lue par edition/src/planche.py).
+# Planche paléographique (lue par edition/src/planche.py).
 # rect = [x0, y0, x1, y1], relatifs à la photographie entière (origine en haut à gauche) ; cliche = rang du cliché.
 # Les légendes sont insérées telles quelles dans LaTeX : \textsuperscript{…} pour les lettres suscrites, \& pour &.
-titre: "Pour déchiffrer Hippolyte : dix-huit exemples pris dans le carnet"
+titre: "Planche paléographique : dix-huit exemples tirés du carnet"
 colonnes: 3
 extraits:
   - {cliche: 2, folio: "f. 1 r°", rect: [0.710, 0.100, 0.895, 0.165], legende: "«~Margte~» : Marguerite"}
@@ -13,12 +13,12 @@ extraits:
   - {cliche: 76, folio: "f. 38 v°", rect: [0.150, 0.790, 0.225, 0.880], legende: "«~tjs~» : toujours"}
   - {cliche: 7, folio: "f. 3 v°", rect: [0.390, 0.030, 0.535, 0.076], legende: "«~s/ une~» : sur une"}
   - {cliche: 64, folio: "f. 32 r°", rect: [0.360, 0.215, 0.540, 0.275], legende: "«~1 peu~» : un peu"}
-  - {cliche: 102, folio: "f. 51 r°", rect: [0.760, 0.079, 0.940, 0.125], legende: "«~+ selles~» : le signe + dit «~plus~» ou «~plusieurs~»"}
-  - {cliche: 99, folio: "f. 49 v°", rect: [0.740, 0.152, 0.985, 0.200], legende: "«~Rentré de =~» : le signe = dit «~même~»"}
+  - {cliche: 102, folio: "f. 51 r°", rect: [0.760, 0.079, 0.940, 0.125], legende: "«~+ selles~» : signe + pour «~plus~» ou «~plusieurs~»"}
+  - {cliche: 99, folio: "f. 49 v°", rect: [0.740, 0.152, 0.985, 0.200], legende: "«~Rentré de =~» : signe = pour «~même~»"}
   - {cliche: 97, folio: "f. 48 v°", rect: [0.165, 0.805, 0.355, 0.865], legende: "«~C\\textsuperscript{tes} p\\textsuperscript{les}~» : cartes postales"}
-  - {cliche: 28, folio: "f. 14 v°", rect: [0.720, 0.930, 0.870, 0.985], legende: "«~15~c~» : son 5 ressemble souvent à un f"}
-  - {cliche: 140, folio: "f. 70 r°", rect: [0.410, 0.106, 0.560, 0.150], legende: "«~40\\textsuperscript{f}~» : le 4 est ouvert, le f des francs petit et haut"}
-  - {cliche: 60, folio: "f. 30 v°", rect: [0.490, 0.078, 0.625, 0.108], legende: "«~messe~» : les deux s montent comme des l"}
-  - {cliche: 17, folio: "f. 9 r°", rect: [0.527, 0.822, 0.735, 0.884], legende: "«~fenêtre~» : l'accent a glissé et se soude au t"}
-  - {cliche: 119, folio: "f. 59 v°", rect: [0.020, 0.345, 0.210, 0.385], legende: "un mot rayé : «~Remisé~»"}
-  - {cliche: 2, folio: "f. 1 r°", rect: [0.530, 0.212, 0.720, 0.255], legende: "un mot noirci par l'encre, mais non rayé : «~élancés~»"}
+  - {cliche: 28, folio: "f. 14 v°", rect: [0.720, 0.930, 0.870, 0.985], legende: "«~15~c~» : 5 à haste descendante, proche du f"}
+  - {cliche: 140, folio: "f. 70 r°", rect: [0.410, 0.106, 0.560, 0.150], legende: "«~40\\textsuperscript{f}~» : 4 ouvert, f monétaire suscrit"}
+  - {cliche: 60, folio: "f. 30 v°", rect: [0.490, 0.078, 0.625, 0.108], legende: "«~messe~» : double s à hastes hautes"}
+  - {cliche: 17, folio: "f. 9 r°", rect: [0.527, 0.822, 0.735, 0.884], legende: "«~fenêtre~» : circonflexe déporté et soudé au t"}
+  - {cliche: 119, folio: "f. 59 v°", rect: [0.020, 0.345, 0.210, 0.385], legende: "mot biffé : «~Remisé~»"}
+  - {cliche: 2, folio: "f. 1 r°", rect: [0.530, 0.212, 0.720, 0.255], legende: "mot noirci par l'encre, non biffé : «~élancés~»"}

@@ -327,3 +327,18 @@ lecture_a_l_aveugle_2026_12:
     avant: \ind Après-midi liberté. Resté office et
     apres: \ind Après-midi, liberté. Resté office et
     preuve: 'passe finale du 23 décembre : Un petit trait oblique isolé se voit au pied de la ligne après « midi », distinct du jambage du g de Montigny (plus haut) et du mot « paquets » (dessous).'
+relecture_2026_12_25:
+  methode: relecture visuelle complète des 185 clichés et contre-expertise sur agrandissements bruts (4×–8×) de scans_haute_qualite/ (25 décembre 2026)
+  changements:
+  - ligne: 10
+    avant: abominables
+    apres: abomibles
+    preuve: 'zoom HD : forme syncopée « abomibles »'
+  - ligne: 15
+    avant: '" 4 semelles'
+    apres: '" \inc{de} semelles'
+    preuve: 'zoom HD 6× : d à haute boucle puis e nets (« de »), aucun chiffre 4'
+  - ligne: 18
+    avant: extrême
+    apres: extre
+    preuve: 'zoom HD : abréviation « extre » avec trait final'

@@ -193,3 +193,10 @@ lecture_a_l_aveugle_2026_12:
   - ligne: 22
     avant: \ind Bombardement commence sur Albert \trait
     apres: \ind Bombardement commencé sur Albert \trait
+relecture_2026_12_25:
+  methode: relecture visuelle complète des 185 clichés et contre-expertise par zooms HD bruts (4x–6x) sur scans_haute_qualite/ (25–26 décembre 2026)
+  changements:
+  - ligne: 21
+    avant: pleine lune magnifique
+    apres: pleine lune magnifiq
+    preuve: 'zoom HD brut : abréviation « magnifiq » sans « ue » au bord droit'

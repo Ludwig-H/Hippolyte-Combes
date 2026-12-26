@@ -11,7 +11,7 @@ transcription: |
   Temps d'abord nuageux
   Partis à 11^{H} m.
   Voyage très agréable – paysages très
-  variés – d'abord plaines, puis coteaux
+  variés – d'abord plaines, puis coteux
   et peu à peu hauteurs boisées.
   \ind A 1^{H} s., arrivés à Oppy
   Campagne verdoyte ; régions fertiles.
@@ -38,6 +38,10 @@ apparat:
   lemme: rapproché
   type: graphie
   note: pour « rapprochés » (les deux bancs)
+- ligne: 7
+  lemme: coteux
+  type: graphie
+  note: pour « coteaux »
 - ligne: 10
   lemme: verdoyte
   type: abreviation

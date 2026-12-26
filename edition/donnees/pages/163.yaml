@@ -17,7 +17,7 @@ transcription: |
   \inc{Renondeau}, l. a demandé divers renseig^{ts}.
   mar^{l} logis \inc{Spanger} m'a promis de me
   faire donner bon poste —.
-  \ind Fini journée au mess, en c^{ie} nouvel interpte
+  \ind Fini journée au mess, en c^{ie} nouvel intpte
   \blanc{2}
   \crochet{3}A Doullens : papeterie : 3^{f} + 1^{f} 50
   Cartes ples : 15 c. – 2 boîtes pastilles chlorate : 1^{f}
@@ -75,6 +75,10 @@ apparat:
   lemme: \inc{Spanger}
   type: lecture
   note: lecture incertaine, comme à la l.~9
+- ligne: 13
+  lemme: intpte
+  type: abreviation
+  note: interprète
 - ligne: 16
   lemme: Wounded
   type: emprunt

@@ -45,14 +45,6 @@ lecture: |
   À Frévent, promené çà et là. Petite ville assez coquette. Entré à l'église : catéchismes de première communion.
   $ Boutons simili-cuir : 4,75 F (10 gros à 40 c, 3 petits à 25 c). Cartes postales : 40 c, 1,50 F et 10 c. Déjeuner à l'hôtel d'Amiens, ma part : 7 F.
 apparat:
-- ligne: 9
-  lemme: étiques
-  type: autre
-  note: très maigres
-- ligne: 12
-  lemme: khaki
-  type: emprunt
-  note: kaki
 - ligne: 13
   lemme: '14'
   type: surcharge
@@ -76,7 +68,7 @@ apparat:
 - ligne: 21
   lemme: passim
   type: autre
-  note: 'mot latin : çà et là'
+  note: çà et là
 - ligne: 22
   lemme: commun.
   type: abreviation

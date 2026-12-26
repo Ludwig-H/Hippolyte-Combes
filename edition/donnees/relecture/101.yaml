@@ -274,3 +274,10 @@ lecture_a_l_aveugle_2026_12:
     avant: '+tot désobligeante de Curtis : faché'
     apres: '+tôt désobligeante de Curtis : fâché'
     preuve: 'passe finale du 23 décembre : Un crochet courbe est tracé au-dessus du c, à droite de l''a, et ne fait partie d''aucune lettre : circonflexe glissé.'
+relecture_2026_12_25:
+  methode: relecture visuelle complète des 185 clichés et contre-expertise par zooms HD bruts (4x–6x) sur scans_haute_qualite/ (25–26 décembre 2026)
+  changements:
+  - ligne: 2
+    avant: comme hier,
+    apres: come hier,
+    preuve: 'zoom HD brut : « c-o-m-e » à un seul « m »'

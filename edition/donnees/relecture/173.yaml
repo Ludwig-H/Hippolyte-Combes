@@ -194,3 +194,10 @@ lecture_a_l_aveugle_2026_12:
   - ligne: 21
     avant: Temps funebre. Ciel nuageux. Horizon, noyé ds
     apres: Temps sombre. Ciel nuageux. Horizon, noyé ds
+relecture_2026_12_25:
+  methode: relecture visuelle complète des 185 clichés et contre-expertise sur agrandissements bruts (4×–8×) de scans_haute_qualite/ (25 décembre 2026)
+  changements:
+  - ligne: 16
+    avant: \add{presque}
+    apres: \add{presq}
+    preuve: 'zoom HD : ajout abrégé « presq » sans -ue (« avec » maintenu à la l. 5)'

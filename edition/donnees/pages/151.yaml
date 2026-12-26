@@ -8,7 +8,7 @@ transcription: |
   \sl{Sam. 10} (suite) \hfill \sl{Février 1917}
   Continué en auto route d'Aveluy mon ancienne
   Coy, campée champ dévasté, sous des tentes.
-  Lunché au mess, où vu L^{t} Bradfield, très aimable
+  Lunché au mess, où vu L^{t} Bradfield (très aimable
   Puis visité cantonn^{t} et causé avec qq N.C.O's & men.
   \ind Ciel très bleu. Soleil brûlant – De tt côtés,
   vastes horizons. Canons de marine, en batterie
@@ -24,7 +24,7 @@ transcription: |
   \blanc{2}
   \sl{Dim. 11} — Nuit toujours très froide. Gelé
   extr^{t} fort.
-  Ds le \fr{1}{2} du jour, ardent soleil réchauffé
+  Ds le \fr{1}{2} du jour, ardent soleil réchauffe
   sensiblement température. Bientôt ce sera
   le dégel, et fin de l'hiver
 lecture: |
@@ -33,7 +33,7 @@ lecture: |
   Au retour, arrêté au refilling point, où revu le capitaine Pant. Charmant.
   Rentrés vers 3 heures et demie, par Senlis. À la Mission française du 2e corps, vu le capitaine de Casteljau, énorme et hébété (?). Passé par Acheux. Soleil rouge disparaissait à l'horizon. Nuit étoilée et sans lune.
   = Dimanche 11 février 1917
-  Nuit toujours très froide. Gelé extrêmement fort. Dans le milieu du jour, ardent soleil a réchauffé sensiblement la température. Bientôt ce sera le dégel, et la fin de l'hiver.
+  Nuit toujours très froide. Gelé extrêmement fort. Dans le milieu du jour, ardent soleil réchauffe sensiblement la température. Bientôt ce sera le dégel, et la fin de l'hiver.
 apparat:
 - ligne: 3
   lemme: Coy
@@ -50,7 +50,7 @@ apparat:
 - ligne: 13
   lemme: \inc{hébété}
   type: lecture
-  note: 'autre lecture : bébête'
+  note: 'autres lectures : bête, bébête'
 - ligne: 18
   lemme: extr^{t}
   type: abreviation

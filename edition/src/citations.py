@@ -20,7 +20,7 @@ EDITION = ICI.parent
 sys.path.insert(0, str(ICI))
 import balisage  # noqa: E402
 
-FICHIERS = ["intro_famille", "intro_interprete", "intro_carnet", "intro_cartes", "chronologie", "qui_est_qui", "avant_lire",
+FICHIERS = ["intro_famille", "intro_interprete", "intro_carnet", "intro_cartes", "chronologie", "qui_est_qui",
             "annexe_glossaire", "annexe_abreviations", "annexe_services", "arbres", *(f"chapitres/{c}" for c in ("I", "II", "III", "IV", "V", "VI", "VII"))]
 RENVOI = re.compile(r"\bff?\.~?\s*((?:\d+~?\s*[rv]\\textsuperscript\{o\}(?:\s*(?:,|et|--|–|-)\s*)?|[rv]\\textsuperscript\{o\}(?:\s*(?:,|et|--|–|-)\s*)?)+)")
 
@@ -77,7 +77,7 @@ def carnet() -> tuple[dict[tuple[int, str], list[str]], list[str]]:
         if c["statut"] != "page":
             continue
         d = yaml.safe_load((EDITION / "donnees" / "pages" / f"{c['cliche']:03d}.yaml").read_text(encoding="utf-8"))
-        lec = "\n".join(re.sub(r"^[=$+]\s*", "", l) for l in (d.get("lecture") or "").split("\n"))
+        lec = "\n".join(re.sub(r"^[=$+]\s*", "", lig) for lig in (d.get("lecture") or "").split("\n"))
         brut = " ".join(balisage._brut(r.corps) for r in balisage.analyser(d["transcription"]) if r.type == "texte")
         P[(c["feuillet"], c["face"])] = [*variantes(lec), *variantes(brut), *variantes(developpe(brut))]
     lettres = [norme(re.sub(r"\\footnote\{(?:[^{}]|\{[^{}]*\})*\}", " ", (EDITION / "textes" / "annexe_lettres.tex").read_text(encoding="utf-8")))]

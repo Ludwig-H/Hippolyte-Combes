@@ -208,3 +208,10 @@ lecture_a_l_aveugle_2026_12:
     avant: '— Mess, pour fevrier (depuis le 8) : 33^{f} –'
     apres: '— Mess, pour février (depuis le 8) : 33^{f} –'
     preuve: 'passe finale du 23 décembre : Un petit crochet épais, surmonté d''une pointe, est soudé à gauche du sommet du v, comme dans le « Février » de l''en-tête.'
+relecture_2026_12_25:
+  methode: relecture visuelle complète des 185 clichés et vérification par zooms HD 1:1/3x (RVB + contraste) sur les scans bruts (25 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: très sombre
+    apres: très couvert
+    preuve: 'zoom HD 1:1 : t final barré net et absence de boucle b (« couvert »)'

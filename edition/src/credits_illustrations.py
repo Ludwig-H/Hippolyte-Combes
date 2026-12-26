@@ -18,6 +18,7 @@ def _tex(s: str) -> str:
     s = re.sub(r"`([^`]*)`", r"\1", s)
     s = re.sub(r"\*([^*]+)\*", r"\\textit{\1}", s)
     s = s.replace("&", r"\&").replace("%", r"\%").replace("#", r"\#").replace("_", r"\_")
+
     def lien(m):
         brut = m.group(0)
         url = brut.rstrip(".,;")
@@ -93,6 +94,14 @@ def main() -> None:
         e = epoque[nom]
         credit = e.get("credit") or "%s, %s. %s. Source : %s" % (e.get("lieu", ""), e.get("date", ""), e.get("auteur", ""), e.get("source", ""))
         lignes.append(r"\item " + _majuscule(_typo(_tex(credit))))
+    autres = ""
+    if lignes:
+        autres = (
+            "\n\\textbf{Les autres images :}\n"
+            "\\begin{itemize}[nosep,leftmargin=1.2em]\n"
+            f"{chr(10).join(lignes)}\n"
+            "\\end{itemize}\n"
+        )
     tex = r"""\section{Sources des illustrations}\label{annexe-illustrations}
 
 {\small \textbf{Le carnet et les lettres.} Les fac-similés du carnet reproduisent les photographies prises le 26~novembre 2025, redressées et recadrées au bord du feuillet ; l'éclairage et le ton du papier sont égalisés d'une page à l'autre, l'écriture n'est pas retouchée. Ceux des lettres et des \textit{Feuillets de Route} reproduisent les images communiquées par la famille, les dernières en octobre 2026.
@@ -100,12 +109,7 @@ def main() -> None:
 \textbf{La famille.} Les photographies de famille viennent des albums et des études de Pierre Combes ; les portraits militaires, conservés à Toulouse chez François Combes, ont été transmis comme le carnet par Maurice Combes. Pierre-Alain Hauseux les a rassemblées. Elles ont été redressées, recadrées et ramenées à un même ton. Les personnes ont été identifiées d'après les légendes de Pierre Combes.
 
 \textbf{Les cartes} ont été dessinées pour cette édition : relief d'après Copernicus DEM GLO-30 (© DLR e.V. 2010--2014 et © Airbus Defence and Space GmbH 2014--2018, programme Copernicus) et Natural Earth (domaine public) ; routes, villages, bois, rues, cours d'eau : IGN, BD~CARTO et BD~TOPO (Licence Ouverte~2.0). Le fond est actuel, sans les autoroutes.
-
-\textbf{Les autres images :}
-\begin{itemize}[nosep,leftmargin=1.2em]
-""" + "\n".join(lignes) + r"""
-\end{itemize}}
-"""
+""" + autres + "}\n"
     tex = re.sub(r"«[ \t]+", "«~", re.sub(r"[ \t]+»", "~»", tex))  # guillemets insécables
     (EDITION / "textes" / "annexe_illustrations.tex").write_text(tex, encoding="utf-8")
     print(f"{len(lignes)} images d'époque -> textes/annexe_illustrations.tex")

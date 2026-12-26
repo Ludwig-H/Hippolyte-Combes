@@ -6,24 +6,24 @@ lieux: Toulouse (Haute-Garonne) ; Béziers et Bédarieux (Hérault) ; Millau (Av
 titre: 'Comptes du 3~février : dentiste, étrenne, trams, billet de train, buffet de Bédarieux'
 transcription: |
   \sl{Sam. 3} – \hfill \sl{Févr. '17}
-  – Dentiste, M. de \inc{Sevray}, 1 grand nettoyage
+  – Dentiste, M. de \inc{Lersay}, 1 grand nettoyage
   et 3 plombages : 40^{f} – net : 35^{f} –
   \droite – Broche A.S.C .. 3^{f}
   – Trams à Toulouse : 20c., + 40c
   – Enregt bagages de Margte : 10c
   – Etrenne à Marie : 5^{f} —
-  – Supplément pour m'être déclassé en 2^{e} : 1^{f} –
-  – Billet \fr{1}{4} pl. Béziers-Millau : 1^{f}80
-  – Buffet de Bédarieux : 6^{f}75 + 25c
+  – Suplément pour m'être déclassé en 2^{e} : 1^{f} –
+  – Billet \fr{1}{4} pl. Béziers-Millau : 1 80
+  – Buffet de Bédarieux : 6 75 + 25c
   \filet
   \blanc{10}
 lecture: |
-  $ Dentiste, M. de Sevray (?), un grand nettoyage et 3 plombages : 40 F ; net : 35 F. Broche A.S.C. : 3 F. Trams à Toulouse : 20 c + 40 c. Enregistrement des bagages de Marguerite : 10 c. Étrenne à Marie : 5 F. Supplément pour m'être déclassé en 2e : 1 F. Billet à quart de place Béziers-Millau : 1,80 F. Buffet de Bédarieux : 6,75 F + 25 c.
+  $ Dentiste, M. de Lersay (?), un grand nettoyage et 3 plombages : 40 F ; net : 35 F. Broche A.S.C. : 3 F. Trams à Toulouse : 20 c + 40 c. Enregistrement des bagages de Marguerite : 10 c. Étrenne à Marie : 5 F. Supplément pour m'être déclassé en 2e : 1 F. Billet à quart de place Béziers-Millau : 1,80 F. Buffet de Bédarieux : 6,75 F + 25 c.
 apparat:
 - ligne: 2
-  lemme: \inc{Sevray}
+  lemme: \inc{Lersay}
   type: lecture
-  note: 'nom peu lisible ; autres lectures : Levray, Lersay'
+  note: 'nom peu lisible ; autres lectures : Levray, Sevray'
 - ligne: 4
   lemme: A.S.C
   type: abreviation
@@ -36,6 +36,10 @@ apparat:
   lemme: Enregt
   type: abreviation
   note: enregistrement
+- ligne: 8
+  lemme: Suplément
+  type: graphie
+  note: pour « Supplément »
 - ligne: 9
   lemme: \fr{1}{4} pl.
   type: abreviation

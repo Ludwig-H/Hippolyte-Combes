@@ -202,3 +202,14 @@ lecture_a_l_aveugle_2026_12:
   - ligne: 20
     avant: 'Lait : 15c + 0.05'
     apres: '\ind Lait : 25c + 0.05'
+relecture_2026_12_25:
+  methode: relecture visuelle complète des 185 clichés et contre-expertise par zooms HD bruts (4x–6x) sur scans_haute_qualite/ (25–26 décembre 2026)
+  changements:
+  - ligne: 11
+    avant: rafraîchi l'air
+    apres: rafraîchi l air
+    preuve: 'zoom HD brut : aucune apostrophe entre « l » et « air » (en accord avec la note d''apparat)'
+  - ligne: 14
+    avant: zébrer l'air
+    apres: zébrer l air
+    preuve: 'zoom HD brut : aucune apostrophe entre « l » et « air » (comme l. 11)'

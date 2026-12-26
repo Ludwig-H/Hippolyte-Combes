@@ -11,7 +11,7 @@ transcription: |
   Allumé gd feu cheminée chambre rue. Goûté
   confort chambre silencieuse –
   Venu gare. Me suis fait livrer, non
-  sans peine, panier fleurs Nice. Colis \del{non}
+  sans peine, panier fleurs Nice. Colis \inc{sans}
   étiquette, arrachée, et feuille postal, disparues.
   Vers midi, enfin, de nouveau à S^{te} Marie.
   Après déjeuner, Marg. & Mad^{ne}, descendues
@@ -27,7 +27,7 @@ transcription: |
   \ind A 9^{H} s., quitté, hélas! S^{te} Marie
   \blanc{1}
   \crochet{4}— Trams : 10, 10, 10c, 60, 10c =
-  Mag. du Capitole : boîte de 3 savonnettes : 2^{f}10
+  Mag. du Capitole : boîte de 3 savonnettes : 2^{f}90
   Brosse à dents pr. Marg^{te} : 2^{f}25c — Ctes ples : 30c
   Cartes pour visiter cryptes de St-Sernin : 1^{f} —
 lecture: |
@@ -38,16 +38,16 @@ lecture: |
   Visité longuement la basilique Saint-Sernin et surtout les cryptes. Toute ma jeunesse réveillée, dans et autour de cette admirable église romane.
   Magasins du Capitole et Labit. Remonté un peu la rue d'Alsace. Enfin, allés prendre au Capitole notre tram par la Côte-Pavée.
   À 9 heures du soir, quitté, hélas ! Sainte-Marie.
-  $ Trams : 10 c, 10 c, 10 c, 60 c, 10 c. Magasins du Capitole : boîte de 3 savonnettes, 2,10 F ; brosse à dents pour Marguerite, 2,25 F. Cartes postales : 30 c. Cartes pour visiter les cryptes de Saint-Sernin : 1 F.
+  $ Trams : 10 c, 10 c, 10 c, 60 c, 10 c. Magasins du Capitole : boîte de 3 savonnettes, 2,90 F ; brosse à dents pour Marguerite, 2,25 F. Cartes postales : 30 c. Cartes pour visiter les cryptes de Saint-Sernin : 1 F.
 apparat:
 - ligne: 4
   lemme: chambre rue
   type: syntaxe
   note: la chambre qui donne sur la rue
 - ligne: 7
-  lemme: \del{non}
-  type: rature
-  note: « non », rayé
+  lemme: \inc{sans}
+  type: lecture
+  note: mot tassé au bord du feuillet, non rayé ; sans doute « sans » (construction reprise à la ligne suivante)
 - ligne: 8
   lemme: postal
   type: graphie
@@ -57,9 +57,9 @@ apparat:
   type: abreviation
   note: Madeleine
 - ligne: 22
-  lemme: 2^{f}10
+  lemme: 2^{f}90
   type: lecture
-  note: 'chiffres serrés au bord du feuillet ; autre lecture : 2~f~90'
+  note: 'chiffres serrés au bord du feuillet ; autre lecture : 2~F~10'
 historique: |
   La « chambre rue » est dans l'appartement qu'Hippolyte a gardé rue de Languedoc (voir f.~27~v\textsuperscript{o}). Les fleurs viennent sans doute de M\textsuperscript{me} Spagnol, de Nice, non identifiée, à qui il télégraphie le 31 (voir f.~68~r\textsuperscript{o}). Saint-Sernin lui rappelle sa jeunesse : en 1896, ses parents habitaient tout près, 77, rue du Taur (registre matricule, Toulouse, classe 1896). Labit est sans doute le bazar d'Antoine Labit, la « Maison universelle », rue d'Alsace-Lorraine (base Mérimée ; PSS-Archi).
 sources:

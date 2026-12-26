@@ -229,3 +229,10 @@ lecture_a_l_aveugle_2026_12:
   - ligne: 13
     avant: 11 L – Hier & aujdhui, inoccupé, mais
     apres: 11 L – Hier & aujd'hui, inoccupé, mais
+relecture_2026_12_25:
+  methode: relecture visuelle complète des 185 clichés et vérification par zooms HD 1:1/3x (RVB + contraste) sur les scans bruts (25 décembre 2026)
+  changements:
+  - ligne: 10
+    avant: Mangé en
+    apres: Mangé de
+    preuve: 'zoom HD 3× : haute boucle de d suivie d''un e (« de hâte »)'

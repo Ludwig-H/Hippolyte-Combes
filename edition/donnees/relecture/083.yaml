@@ -147,3 +147,10 @@ lecture_a_l_aveugle_2026_12:
     avant: Canons se sont tus fin jour
     apres: Canons se sont tus fin jour.
     preuve: 'passe finale du 23 décembre : Point d''encre violette net, isolé, à droite de « jour » près de la ligne de base, distinct de la tête du t de « lost » située dessous.'
+relecture_2026_12_25:
+  methode: relecture visuelle complète des 185 clichés et contre-expertise par zooms HD bruts (4x–6x) sur scans_haute_qualite/ (25–26 décembre 2026)
+  changements:
+  - ligne: 14
+    avant: vers 9 H s.,
+    apres: vers 9^{H} s.,
+    preuve: 'zoom HD brut : « H » nettement suscrit après « 9 »'

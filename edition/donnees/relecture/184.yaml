@@ -207,3 +207,10 @@ lecture_a_l_aveugle_2026_12:
     avant: Après-midi, Pierregot & Rubempre Rentré
     apres: Après-midi, Pierregot & Rubempré Rentré
     preuve: 'passe finale du 23 décembre : Après le e complet, un croissant distinct part nettement plus haut que la lettre et se prolonge en long délié : accent soudé à la finale (le délié s''achève sur un empâtement qui pourrait être un point'
+relecture_2026_12_25:
+  methode: relecture visuelle complète des 185 clichés et vérification par zooms HD 1:1/3x (RVB + contraste) sur les scans bruts (25 décembre 2026)
+  changements:
+  - ligne: 11
+    avant: \inc{Mértreux}
+    apres: \inc{Mertreux}
+    preuve: 'zoom HD 1:1 : aucun accent aigu sur le premier e'

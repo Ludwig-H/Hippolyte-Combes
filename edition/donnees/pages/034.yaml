@@ -24,7 +24,7 @@ transcription: |
   – quand cheminé sur plateau d'où très
   belle vue circulaire ! –
   \ind A St-Pol, reposé lgs église – où vêpres \add{avant & après}
-  Parcouru plusieurs fois et lentement rues
+  Parcouru plusis fois et lentement rues
   petite ville banale, — –
   Au Retour, grosses nuées encre ciel – \add{annoncant} orage
   Rentré avant pluie —
@@ -46,6 +46,10 @@ apparat:
   lemme: \add{avant & après}
   type: ajout
   note: écrit au-dessus de « où vêpres »
+- ligne: 18
+  lemme: plusis
+  type: abreviation
+  note: plusieurs
 - ligne: 20
   lemme: encre
   type: lecture

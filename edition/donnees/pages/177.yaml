@@ -29,7 +29,7 @@ transcription: |
   \ind Après-midi, liberté
   Promené seul route Contay. g^{des} rafales
   vent froid m'ont fait rentrer + tot
-  \ind admiré paysage
+  \ind admiré paysag \trait
 lecture: |
   = Vendredi 6 avril 1917
   Levé tôt. Après le petit déjeuner, conduit en auto à Toutencourt. Un sous-officier du bureau de la Mission française, quartier général de la Ve armée, venu nous payer la solde.
@@ -71,6 +71,10 @@ apparat:
   lemme: + tot
   type: abreviation
   note: plus tôt
+- ligne: 24
+  lemme: paysag
+  type: abreviation
+  note: paysage
 historique: |
   Les 78,75~F font sans doute quinze jours de solde à 5,25~F (voir f.~74~r\textsuperscript{o}). Toutencourt est calme : l'état-major de la V\textsuperscript{e}~armée britannique est parti pour Albert le 28~mars (voir f.~86~v\textsuperscript{o}). M.~Wentworth est le lieutenant qu'Hippolyte accompagnait à pied à Puchevillers les 17 et 18~mars (voir ff.~84~v\textsuperscript{o}--85~r\textsuperscript{o}). Il est sans doute australien ; ce pourrait être Henry Coates Wentworth, du service des transports de la 2\textsuperscript{e}~division australienne (AIF Project).
 sources:

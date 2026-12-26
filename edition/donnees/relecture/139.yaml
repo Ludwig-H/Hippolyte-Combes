@@ -268,3 +268,10 @@ lecture_a_l_aveugle_2026_12:
   - ligne: 23
     avant: au 1^{er} etage – —
     apres: au 1^{er} étage – —
+relecture_2026_12_25:
+  methode: relecture visuelle complète des 185 clichés et vérification par zooms HD 1:1/3x (RVB + contraste) sur les scans bruts (25 décembre 2026)
+  changements:
+  - ligne: 7
+    avant: oncle ns a
+    apres: oncle ma
+    preuve: 'zoom HD 1:1 : trois jambages nets d''un m (identique à « midi », l. 8) suivis de a, sans s'

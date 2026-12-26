@@ -278,3 +278,14 @@ lecture_a_l_aveugle_2026_12:
     avant: \ind Après-midi, à Septenville & Rubempré
     apres: \ind Après-midi, à Septenville & Rubempré,
     preuve: 'passe finale du 23 décembre : Après l''accent lié au é final, la plume rebrousse en angle aigu et trace un trait oblique descendant sous la ligne, comme la virgule soudée de « St-Léger, ».'
+relecture_2026_12_25:
+  methode: relecture visuelle complète des 185 clichés et contre-expertise par zooms HD bruts (4x–6x) sur scans_haute_qualite/ (25–26 décembre 2026)
+  changements:
+  - ligne: 1
+    avant: 10 \sl{Mer}
+    apres: 10 \sl{Me}
+    preuve: 'zoom HD brut : « 10 Me », aucun « r » après le « e »'
+  - ligne: 15
+    avant: Rentré tôt chambre
+    apres: Rentré tôt chamb
+    preuve: 'zoom HD brut : « ch-a-m-b » sans « re »'

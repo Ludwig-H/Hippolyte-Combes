@@ -253,3 +253,14 @@ lecture_a_l_aveugle_2026_12:
   - ligne: 24
     avant: '\equerre{1}Bureau Mission F^{r} XIIIe Corps \inc{Achx} : 78^{f} 75'
     apres: '\equerre{1} Bureau Mission F^{se} XIIIe Corps Achx : 78^{f}75'
+relecture_2026_12_25:
+  methode: relecture visuelle complète des 185 clichés et vérification par zooms HD 1:1/3x (RVB + contraste) sur les scans bruts (25 décembre 2026)
+  changements:
+  - ligne: 11
+    avant: programme
+    apres: progr—
+    preuve: 'zoom HD 3× : forme abrégée « progr— » avec trait horizontal'
+  - ligne: 22
+    avant: comme
+    apres: co—e
+    preuve: 'zoom HD 1:1 : abréviation « co—e » avec trait de suspension sur le milieu du mot'

@@ -210,3 +210,10 @@ lecture_a_l_aveugle_2026_12:
   - ligne: 18
     avant: 'Calvert''s Tooth Powder : 1^{f} 75c'
     apres: 'Calvert''s Tooth Powder : 1^{f} 15c \hfill . . .'
+relecture_2026_12_25:
+  methode: relecture visuelle complète des 185 clichés et vérification par zooms HD 1:1/3x (RVB + contraste) sur les scans bruts (25 décembre 2026)
+  changements:
+  - ligne: 18
+    avant: 1^{f} 15c
+    apres: 1^{f} 75c
+    preuve: 'zoom HD 1:1 : 7 franc à barre haute et barre transversale médiane nettement détachée de la queue du f (à la différence du 1 droit de « 1^{f} »)'

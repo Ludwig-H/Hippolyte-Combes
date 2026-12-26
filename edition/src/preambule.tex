@@ -392,42 +392,20 @@
 \newcommand{\LJpleinepage}[3][\textwidth]{\clearpage\ifodd\value{page}\thispagestyle{plain}\vspace*{\fill}\begin{center}\LJphotofin[#1]{#2}{#3}\end{center}%
   \vspace*{\fill}\clearpage\fi}
 
-% ---------------------------------------------------------------------------
-% Lecture suivie (annexe) : le carnet en français courant
-% ---------------------------------------------------------------------------
-\newcommand{\LJmarquefolio}[2]{\leavevmode\marginpar[{\raggedleft\fontsize{7pt}{8pt}\selectfont\leavevmode\textcolor{LJgris}{\hyperref[#2]{#1}}}]{\raggedright\fontsize{7pt}{8pt}\selectfont\leavevmode\textcolor{LJgris}{\hyperref[#2]{#1}}}\ignorespaces}
-% justification réduite pour laisser la place des feuillets dans la marge extérieure
-\makeatletter
-\newcommand{\LJreperesadroite}{\@mparswitchfalse}% repères de marge toujours à droite, page paire ou impaire
-\makeatother
-\newcommand{\LJdebutlecture}{\begingroup\LJreperesadroite\setlength{\marginparwidth}{11mm}\setlength{\marginparsep}{-10.7mm}% à la place libérée par adjustwidth
-  \begin{adjustwidth}{0mm}{12.5mm}\fontsize{9.6pt}{11.85pt}\selectfont}
-\newcommand{\LJfinlecture}{\par\end{adjustwidth}\endgroup\clearpage}
-\newcommand{\LJlecturechapitre}[3]{\par\needspace{8\baselineskip}\vspace{4mm}{\centering{\small\scshape chapitre~#1}\par{\large\scshape #2}\par{\small\itshape #3}\par}\vspace{2mm}\nopagebreak}
-\newcommand{\LJlecturejour}[2]{\par\needspace{3\baselineskip}\vspace{1.45mm}\noindent\textbf{\color{LJbleu}#1.}#2\enspace\ignorespaces\LJapresjourtrue}
-\newif\ifLJapresjour
-\newcommand{\LJlecturepar}[1]{\ifLJapresjour\global\LJapresjourfalse\else\par\fi #1}
-\newcommand{\LJlecturesuite}[1]{\unskip\ #1}
-\newcommand{\LJlecturecomptes}[1]{\par\nobreak{\footnotesize\itshape\raggedright\setlength{\leftskip}{4mm}\noindent #1\par}\global\LJapresjourfalse}
-
-% Pièces en annexe : ce que raconte le document, avant la notice
-\newcommand{\LJresume}[1]{\par\vspace{0.5mm}{\noindent{\color{LJbleu}\scshape En bref.}\enspace #1\par}\vspace{1.5mm}}
 % Transcription d'une lettre en annexe (paragraphes de l'original ; police de la transcription)
 \newenvironment{LJlettre}{\par\vspace{1mm}\begingroup\LJpolice\small
   \setlength{\leftskip}{4mm}\setlength{\rightskip}{2mm plus 1fil}\setlength{\parindent}{1.2em}%
   \setlength{\parskip}{0.4mm}\emergencystretch=2em}{\par\endgroup\vspace{1mm}}
 
 % ---------------------------------------------------------------------------
-% Pages de présentation : chapeau, album de famille, jalons, encadrés
+% Pages de présentation : album de famille, jalons, encadrés
 % ---------------------------------------------------------------------------
 \definecolor{LJbleu}{HTML}{2F4B6E}   % encre du carnet : filets et repères des pages de présentation
 \definecolor{LJrouge}{HTML}{A2321F}  % rouge des cartes et de la reliure
 \definecolor{LJfond}{HTML}{F4F1EA}   % fond des encadrés (ton du papier)
-% Corps des jalons, encadrés et clés : petit dans l'introduction, plus grand dans les ouvertures de chapitre
+% Corps des jalons et encadrés : petit dans l'introduction, plus grand dans les ouvertures de chapitre
 \newcommand{\LJpetit}{\small}
 \newenvironment{LJgrandcorps}{\renewcommand{\LJpetit}{\normalsize}\fontsize{10.6pt}{13.4pt}\selectfont}{\par}
-% Chapeau d'une section : l'essentiel en une ou deux phrases
-\newcommand{\LJchapeau}[1]{{\par\vspace{0.5mm}\noindent\large\itshape #1\par}\vspace{2.5mm}}
 % Rangée de photographies justifiée (textes/album.tex) : \LJalbum{id}
 \newcommand{\LJlegendepolice}{\fontsize{7.6pt}{9.1pt}\selectfont\raggedright\hyphenpenalty=2000 }
 \newcommand{\LJvignette}[4]{\begin{minipage}[t]{#1}\vspace{0pt}\includegraphics[width=#1,height=#2]{#3}\par\vspace{0.9mm}%
@@ -455,19 +433,9 @@
   \begin{minipage}[t]{17.5mm}\vspace{0pt}\tikz{\clip (0,0) circle (8mm);\node[inner sep=0pt] at (0,0) {\includegraphics[width=16.2mm]{illustrations/medaillons/#1.jpg}};}\end{minipage}%
   \hspace{1.5mm}\begin{minipage}[t]{49mm}\vspace{0.5mm}\fontsize{8.6pt}{10.4pt}\selectfont\raggedright
   \textbf{#2}\\{\itshape\color{LJbleu}#3}\\#4\ {\color{LJgris}(#5)}\end{minipage}\vspace{3.2mm}\end{minipage}\hspace{1mm}}
-% Clés du chapitre, sur deux colonnes : \LJcles{gens}{mots}, chaque entrée par \LJcle{nom}{explication}
-\newcommand{\LJcle}[2]{\par\hangindent=3mm\hangafter=1\noindent\textbf{#1}\enspace #2\par\vspace{0.9mm}}
-\newcommand{\LJcles}[2]{\par\vspace{1mm}{\LJpetit\setlength{\parindent}{0pt}\raggedright
-  \noindent\begin{minipage}[t]{\dimexpr0.53\textwidth-3mm\relax}\raggedright{\color{LJbleu}\scshape\normalsize Qui croise-t-on~?}\par\vspace{1mm}#1\end{minipage}\hfill
-  \begin{minipage}[t]{\dimexpr0.47\textwidth-3mm\relax}\raggedright{\color{LJbleu}\scshape\normalsize Les mots du chapitre}\par\vspace{1mm}#2\end{minipage}\par}}
-% Lire sa main : #1 cliché ; #2 part coupée en haut ; #3 part coupée en bas (0 à 1) ; #4 ce qu'on lit ; #5 ce que cela veut dire
-\newcommand{\LJmain}[5]{\par\vspace{3.5mm}{\LJpetit\setlength{\parindent}{0pt}\raggedright
-  {\color{LJbleu}\scshape\normalsize Lire sa main}\par\vspace{1.2mm}%
-  \adjincludegraphics[trim={0 {#3\height} 0 {#2\height}},clip,width=\textwidth]{fac-similes/#1.jpg}\par\vspace{1.4mm}%
-  {\LJpolice #4\par}\vspace{0.8mm}#5\par}}
 % Encadré : \begin{LJencadre}{titre} … \end{LJencadre}
 \newsavebox{\LJboxE}
-\newenvironment{LJencadre}[1]{\par\vspace{2mm}\begin{lrbox}{\LJboxE}\begin{minipage}{\dimexpr\textwidth-4.75mm\relax}%
+\newenvironment{LJencadre}[1]{\par\vspace{2mm}\begin{lrbox}{\LJboxE}\begin{minipage}{\dimexpr\textwidth-2\fboxsep-2\fboxrule-2.4mm\relax}%
     \LJpetit\setlength{\parindent}{0pt}\setlength{\parskip}{1mm}{\textcolor{LJbleu}{\scshape\normalsize #1}\par}}%
   {\end{minipage}\end{lrbox}\noindent\fcolorbox{LJbleu!45}{LJfond}{\hspace{1.2mm}\usebox{\LJboxE}\hspace{1.2mm}}\par\vspace{2.5mm}}
 

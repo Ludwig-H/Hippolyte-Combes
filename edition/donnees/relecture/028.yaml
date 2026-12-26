@@ -271,3 +271,10 @@ lecture_a_l_aveugle_2026_12:
     avant: 'Food : Bailleul : 75c. – St-Pol : 1 fc'
     apres: 'Food : Bailleul : 75c. – St-Pol : 15c'
     preuve: même 5 à longue haste que dans 75c
+relecture_2026_12_25:
+  methode: relecture visuelle complète des 185 clichés et contre-expertise sur agrandissements bruts (4×–8×) de scans_haute_qualite/ (25 décembre 2026)
+  changements:
+  - ligne: 14
+    avant: averse
+    apres: \inc{averse}
+    preuve: 'zoom HD 6× : graphie ambiguë entre « averse » et « nous » ; balisé incertain avec variante en apparat'

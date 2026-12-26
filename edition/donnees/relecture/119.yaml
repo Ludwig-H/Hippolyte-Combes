@@ -245,3 +245,10 @@ lecture_a_l_aveugle_2026_12:
     avant: '5 gravures ocre cathedrale : 2^{f} 50. –'
     apres: '5 gravures ocre cathédrale : 2^{f} 50. –'
     preuve: 'passe finale du 23 décembre : Après le e, un crochet distinct de la barre du t se soude à gauche de la tête du d : accent glissé à droite.'
+relecture_2026_12_25:
+  methode: relecture visuelle complète des 185 clichés et contre-expertise sur agrandissements bruts (4×–8×) de scans_haute_qualite/ (25 décembre 2026)
+  changements:
+  - ligne: 20
+    avant: \add{+ 10 c}
+    apres: \add{+10}
+    preuve: 'zoom HD 6× : ajout interlinéaire « +10 » sans signe « c »'

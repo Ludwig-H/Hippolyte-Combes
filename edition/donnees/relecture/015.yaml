@@ -128,3 +128,18 @@ lecture_a_l_aveugle_2026_12:
     avant: tenir ma fenetre ouverte \trait
     apres: tenir ma fenêtre ouverte \trait
     preuve: 'passe finale du 23 décembre : Deux traits séparés : l''un coiffe l''e et vient buter sur la tête du t sans la traverser, l''autre, à droite du t, vaut pour la barre.'
+relecture_2026_12_25:
+  methode: relecture visuelle complète des 185 clichés et contre-expertise par zooms HD bruts (4x–6x) sur scans_haute_qualite/ (25–26 décembre 2026)
+  changements:
+  - ligne: 3
+    avant: nouvelle chambre \trait
+    apres: nouvelle chamb \trait
+    preuve: 'zoom HD brut : « ch-a-m-b » suivi directement du trait de fin de ligne, sans « re »'
+  - ligne: 10
+    avant: ds ma chambre
+    apres: ds ma chamb
+    preuve: 'zoom HD brut : « ch-a-m-b » sans « re » au bord droit'
+  - ligne: 11
+    avant: que impossible
+    apres: que impossibl
+    preuve: 'zoom HD brut : deux boucles hautes nettes (« b » puis « l »), le mot s''arrête au bord droit sans « e »'

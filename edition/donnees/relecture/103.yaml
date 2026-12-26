@@ -295,7 +295,8 @@ collation_2026_12:
 - ligne: 24
   avant: \droite (magnif^{t} étoilée
   apres: \droite (magnif^{t} etoilée
-  justification: 'Zooms HD natif et contrasté (zoom HD, zoom HD) et comparaison recto-verso : (1) le premier « e » est indubitablement sans accent (espace vierge au-dessus de « e-t-o », seul le point du « i » apparaît au-dessus de « i ») → suppression du premier accent confirmée ; (2) en revanche, le petit trait d''encre noire « ( » au bord droit (x ≈ 0,94, bien au verso et non en transparence) est court (demi-hauteur de ligne), haut perché au-dessus de la ligne de base d''« etoilée », et présente une courbure CONVEXE À GAUCHE / CONCAVE À DROITE (« ( »), exactement inverse de toutes les parenthèses fermantes « ) » hautes et convexes à droite de Combes (cf. « derrière) » 102 l. 12, « (vent) » 104 l. 19 zoom HD, « (Boches) » 107 l. 5 zoom HD ; en outre Combes laisse des parenthèses non refermées sur 33 pages). Situé à ~1,5 lettre en haut à droite du « é » final, ce petit arc « ( » correspond de très près aux accents aigus finaux courbes déportés à droite de Combes (cf. « Gelé » 106 l. 2, « brillé » 106 l. 21, « Dévalé » 150 l. 17). La suppression du second accent et l''ajout de « ) » ne sont donc pas prouvés ; seule la forme « etoilée » est certaine.'
+  justification: 'Zooms HD natif et contrasté (zoom HD, zoom HD) et comparaison recto-verso : (1) le premier « e » est indubitablement sans accent (espace vierge au-dessus de « e-t-o », seul le point du « i » apparaît au-dessus de « i ») → suppression du premier accent confirmée ; (2) en revanche, le petit trait d''encre noire « ( » au bord droit (x ≈ 0,94, bien au verso et non en transparence) est court (demi-hauteur de ligne), haut perché au-dessus de la ligne de base d''« etoilée », et présente une courbure CONVEXE À GAUCHE / CONCAVE À DROITE (« ( »), exactement inverse de toutes les parenthèses fermantes « ) » hautes et convexes à droite de Combes (cf. « derrière) » 102 l. 12, « (vent) » 104 l. 19 zoom HD, « (Boches) » 107 l. 5 zoom HD ; en outre Combes laisse des parenthèses non refermées sur 33 pages). Situé à ~1,5 lettre en haut à droite du « é » final, ce petit arc « ( » correspond de très près aux accents aigus finaux courbes déportés à droite de Combes (cf. « Gelé » 106 l. 2, «
+    brillé » 106 l. 21, « Dévalé » 150 l. 17). La suppression du second accent et l''ajout de « ) » ne sont donc pas prouvés ; seule la forme « etoilée » est certaine.'
 lecture_a_l_aveugle_2026_12:
   methode: deux lectures à l'aveugle, arbitrage anonyme sur l'image, contradiction, départage, contrôle des noms et des sommes (23 décembre 2026)
   changements:
@@ -358,3 +359,10 @@ lecture_a_l_aveugle_2026_12:
   - ligne: 23
     avant: longt en fr\inc{ç} \trait \hfill Nuit très belle
     apres: longt av \inc{M} \inc{D} – \hfill Nuit très belle,
+relecture_2026_12_25:
+  methode: relecture visuelle complète des 185 clichés et contre-expertise par zooms HD bruts (4x–6x) sur scans_haute_qualite/ (25–26 décembre 2026)
+  changements:
+  - ligne: 10
+    avant: Plusrs tués
+    apres: plusis tués
+    preuve: 'zoom HD brut : « p-l-u-s-i-s » à initiale minuscule et point net sur le « i »'

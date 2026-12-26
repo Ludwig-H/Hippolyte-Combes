@@ -20,7 +20,7 @@ transcription: |
   Neige pas encore fondue Toits, arbres et
   champs tout blancs
   \ind Après-midi, course à Puchevillers, par
-  Raincheval. Neige comme cristallisée, durcie
+  Raincheval. Neige come cristallisée, durcie
   – ds les champs. Buée grise s'élève à l'horizon
   Froid pénétrant. Il gèle dejà très fort
   \ind[2] — Matin, au bureau Mission
@@ -40,6 +40,10 @@ apparat:
   lemme: Tempé^{re}
   type: abreviation
   note: température
+- ligne: 14
+  lemme: come
+  type: graphie
+  note: pour « comme »
 - ligne: 15
   lemme: s'élève à l'horizon
   type: autre

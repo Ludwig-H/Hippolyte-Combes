@@ -170,3 +170,22 @@ lecture_a_l_aveugle_2026_12:
   - ligne: 10
     avant: '– Buffet de Bedarieux : 6 75 + 25c'
     apres: '– Buffet de Bédarieux : 6^{f}75 + 25c'
+relecture_2026_12_25:
+  methode: relecture visuelle complète des 185 clichés et vérification par zooms HD 1:1/3x (RVB + contraste) sur les scans bruts (25 décembre 2026)
+  changements:
+  - ligne: 2
+    avant: \inc{Sevray}
+    apres: \inc{Lersay}
+    preuve: 'zoom HD 1:1 : initiale L bouclée à la base, nette, identique à « Labarthe » (cl. 138)'
+  - ligne: 8
+    avant: Supplément
+    apres: Suplément
+    preuve: 'zoom HD 1:1 : un seul p tracé'
+  - ligne: 9
+    avant: 1^{f}80
+    apres: 1 80
+    preuve: 'zoom HD 1:1 : aucun signe « f » entre 1 et 80'
+  - ligne: 10
+    avant: 6^{f}75
+    apres: 6 75
+    preuve: 'zoom HD 1:1 : aucun signe « f » entre 6 et 75'

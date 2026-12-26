@@ -39,7 +39,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
  20  et les ai conduites au mess de mes off.
      ————————————
  21  A Mme Backer, pour repas d'hier &amp; 4 œufs : 1<sup>f</sup> 50
- 22  Varia : 15 c
+ 22  Varia : 75 c
 </pre>
 
 ## f. 1 v° — Mercredi 26 juillet 1916
@@ -112,7 +112,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
   3  coucher, terminé presque entièrement mes paquets
   4  Nuit agitée. Enervé par ts ces départs successifs
   5  Levé vers 5<sup>H</sup> 20 Ciel voilé de brume qui
-  6  fond en petites gouttelettes. – Journée de marche. –
+  6  fond en petites gouttelettes. – Journée de mouv<sup>t</sup>. –
   7      Partis à 8<sup>H</sup> 1/4 – Fait route à cheval \fin/, en tête
   8  du convoi. —
   9      Lente chevauchée le long de routes sablonneuses
@@ -179,7 +179,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
   4  tête et m'ont tenu éveillé partie nuit
   5      Après breakfast, venu à pied à travers les
   6  houblonnières au village de St-Jans Cappel.
-  7  église archi-comble. Hommes à dr., femmes, à g.
+  7  église archi-comble. H<sup>oes</sup> à dr., fem., à g.
   8  Prêtre en chaire. Assis s/ un petit pont ruisseau
   9  presque en face et là, ruminé à mon aise.
  10      Resté grenier, presque tt l'après.midi, dormi,
@@ -295,7 +295,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
 <pre>
   1  <ins>Ve 4</ins> – Avant &amp; après diner, assis &amp;
   2  promené sur pâtures ferme où je loge  ——
-  3  Ciel nuageux. Vent bruissement à travers
+  3  Ciel nuagex. Vent bruissement à travers
   4      feuillages g<sup>ds</sup> arbr<sup>es</sup> – me plaisais à l'écouter
   5  Impression solitude &amp; d'abandon. Ns trouvons
   6  loin, de tte ville – N'était le vert intense
@@ -335,7 +335,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
 
      ————————————
  20      A fermière de St Jans-Cappel, pour oeufs,
- 21  lait &amp; bière : 1<sup>f</sup> 60. et for cooking : 3<sup>f</sup> –
+ 21  lait &amp; bière : 1<sup>f</sup> 60. et for cooking : 3 –
  22          Consommations : 60c (bière)
  23  A Connelly, mon groom : 1<sup>f</sup> —
 </pre>
@@ -357,7 +357,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
  10  &amp; repassé église, à côté usine
  11      Après-midi, retrouvé Monin.
  12  Avec lui, assis sur l'herbe, écouté
- 13  musique mil<sup>re</sup> anglaise –
+ 13  musique mil<sup>re</sup> angl<sup>se</sup> –
  14      Installation provisoire où je suis
 
      ————————————
@@ -383,7 +383,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
  10  \changé [?]/ (en marge) à l'autre extrêmité village –
  11      Dû aussi changer de quartier. Me
  12  suis installé maison au dessus Postoffice
- 13  route de Bac St Maur, assz g<sup>de</sup> chambre
+ 13  route de Bac St Maur, assz g<sup>de</sup> chamb
  14  au 1<sup>er</sup> étage. Y couché dès ce soir.
  15      Terminé journée avec Monin
 
@@ -400,7 +400,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
 <pre>
   1  <ins>Mardi 8.</ins>      <ins>Août 1916</ins> –
   2          Tjours tempér – ext<sup>t</sup> chaude –
-  3  Bien reposé nouvelle chambre  ——
+  3  Bien reposé nouvelle chamb  ——
   4  Acheve de m'installer et le mieux possible
   5  Journée entière de liberté.
   6  Resté chambre à me reposer  ——
@@ -411,8 +411,8 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
      ————————————
   8  <ins>Mercredi 9.</ins>
   9          Encore chal<sup>r</sup> accablante  ——
- 10  Resté le + possible ds ma chambre
- 11      Route si poussiéreuse que impossible
+ 10  Resté le + possible ds ma chamb
+ 11      Route si poussiéreuse que impossibl
  12  tenir ma fenêtre ouverte  ——
  13      Nuit, dévoré par les moustiques
 </pre>
@@ -468,7 +468,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
 
      ————————————
  14      Question nouveau départ dimanche
- 15  gde chambre, haute fenêtre, belle
+ 15  gde chamb, haute fenêtre, belle
  16  vue campagne très étendue
  17  ouest d Armentières  ——
 </pre>
@@ -517,10 +517,10 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
      ————————————
   9  14 L – Ciel couvert nuages –
  10  – enfin, vers 1<sup>H</sup>, pluie très forte
- 11  rafraîchi l'air – et mouillé, collé
+ 11  rafraîchi l air – et mouillé, collé
  12  poussière routes.
  13      Pris plaisir à regarder averse
- 14  zébrer l'air de raies obliques, à
+ 14  zébrer l air de raies obliques, à
  15  écouter la pluie crépiter s/ vitres
  16  de ma fenêtre  ——
  17          Avec Lt Curtis, course à cheval
@@ -577,7 +577,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
  18  averses très fortes – comme grêle.
  19      Vers 2<sup>H</sup> 20, ce crétin de Curtis venu
  20  me prendre : dû l'accompagner
- 21  à cheval, mais cette fois sur mon pony –
+ 21  à cheval, &amp; cette fois sur mon pony –
  22      Longues chevauchées zone
  23  exposée, derrière ligne de feu
 </pre>
@@ -628,7 +628,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
   8      Bien reposé chambre fin journée
   9  Moral redevenu excellent Réagi contre
  10  dépression des jours précédents – Me f.s de tt. –
- 11      Prépare déjà départ semaine prochaine
+ 11      Répare déjà départ semaine prochaine
  12  de ma fenêtre, haute &amp; large, découvre
  13  gds horizons : prairies, champs, boqueteaux
  14  Paysage d'1 banalité &amp; platitude extrême
@@ -653,7 +653,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
   1  <ins>22 Ma</ins>      <ins>Août /16</ins>
   2      Ciel nuageux – s'est tt à fait éclairci –
   3  après-midi et très beau soleil.
-  4      Venu à pied à Steenwerck : 55 m.
+  4      Venu à pied à Steenwerk : 55 m.
   5  Promenade lente, très agréable
   6      Vers 5<sup>H</sup> 1/2, retrouvé Monin, et allés
   7  ensemble à Bac St-Maur. En savourant
@@ -668,7 +668,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
  15  compris (40c). – Factage au départ : 50c —
  16      Cartes ples à Steenwerck : 30c
  17  Varia : 10c
- 18          Bain : 1<sup>f</sup>25
+ 18          Bain : 1<sup>25</sup>
 </pre>
 
 ## f. 13 r° — Mercredi 23 août 1916
@@ -710,7 +710,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
   2  Matinée, temps nuageux –
   3  après-midi vent éclairci ciel &amp; brillé très
   4  chaud soleil.
-  5      Venu à pied à Steenwck. Entré \église/ pour me
+  5      Venu à pied à Steenwk. Entré \église/ pour me
   6  reposer 1 peu &amp; y découvert relique de S<sup>t</sup> Hippte,
   7  mon patron !
   8      Revu Monin &amp; causé avec lui longuement
@@ -721,7 +721,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
  13  de m'eloigner de ce village pour toujours.
 
      ————————————
- 14      Steenwck : ctes ples : 15c. –      Varia : 15c
+ 14      Steenwk : ctes ples : 15c. –      Varia : 15c
  15  Matin, réparation à 1 soulier : 40c
  16  Tip à Fisher : 50 c
  17      Donné à Mme Cliquennois, pour cooking
@@ -773,7 +773,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
  11  qui ns caresse visage délicieus<sup>t</sup>. Bruit
  12  doux de feuillages froissés par la brise ds
  13  tilleuls en bordure voie ferrée      –
- 14      Pluie averse a trempé j.-à la peau
+ 14      Pluie averse [?] a trempé j.-à la peau
  15  Vers 7<sup>H</sup> enfin, arrivé à Marquay
  16  petit hameau perdu en haut d'1 plateau
  17  d Artois. Avec bp de peine, pu trouver
@@ -830,7 +830,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
  11  Aucun confort. Jamais + mal logé
  12  Vie végétative déprimante &amp; abrutissante
  13          Diné tôt. puis promené ds la campagne
- 14  Regardé paysans travailler champs – machines
+ 14  Regardé paysans travailler champs – machine
  15  moissonneuses-lieuses – j-aux dernières lueurs jour
      ————————————
  16  29 <ins>Ma</ins> Matin &amp; soir, dû accompagner
@@ -871,7 +871,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
   3  Après-midi, promenade à pied j-à St-Pol.
   4  Au départ, coupé à travers champs, sur
   5  haut plateau de Rocourt &amp; arrivé au
-  6  village de St-Michel-de-Ternoise – puis
+  6  village de St-Michel-de-Ternoize – puis
   7  suivi g<sup>d</sup>-route = Arras-St-Pol.
   8      Au fond vallon s'étend cette petite
   9  sous-pref<sup>re</sup> de 4 à 5000 hab<sup>ts</sup> –
@@ -879,7 +879,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
  11  Eglise briques rouges, style hollandais,
  12  1697 – Remarqué intérieur plaque
  13  marbre s/1 pilier : rappelant que —
- 14      mars 1767 le bienh<sup>x</sup> Benoît Labre a [?] passé
+ 14      mars 1767 le bienh<sup>x</sup> Benoît Labre y passa
  15  la nuit en prière ds cette = église  ——
 
  16  Rentré par Ostreville  ——
@@ -887,8 +887,8 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
 
      ————————————
  18      A Saint-Pol : 12 c<sup>tes</sup> p<sup>les</sup> : 50c —      Varia : 10c
- 19      Carte du départ<sup>t</sup> : 70c. —      Div. cartes p<sup>les</sup> : 0<sup>f</sup>80
- 20      Cartes p<sup>les</sup> militaires : 40c. —      \0<sup>f</sup>80/ (en marge)
+ 19      Carte du départ<sup>t</sup> : 70c. —      Div. cartes p<sup>les</sup> : 080
+ 20      Cartes p<sup>les</sup> militaires : 40c. —      \080/ (en marge)
 </pre>
 
 ## f. 17 r° — Vendredi 1er septembre 1916
@@ -911,7 +911,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
  13  tombes      . Y éprouvé impression
  14  Mélancolie pénétrante Ciel nuageux et
  15  bas. Légère brise agitant ramures. Air doux.
- 16  Bon s'arrêter &amp; réfléchir
+ 16  On s'arrêter &amp; réfléchir
 
  17      Tip au headcook : 5<sup>f</sup> —
 
@@ -945,7 +945,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
  15  – quand cheminé sur plateau d'où très
  16  belle vue circulaire ! –
  17      A St-Pol, reposé lgs église – où vêpres \avant &amp; après/
- 18  Parcouru plusieurs fois et lentement rues
+ 18  Parcouru plusis fois et lentement rues
  19  petite ville banale, — –
  20  Au Retour, grosses nuées encre ciel – \annoncant/ orage
  21  Rentré avant pluie —
@@ -988,10 +988,10 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
 
      ————————————
  11  5 <ins>Ma.</ins> Matin, prairie, appris par 1 milit<sup>r</sup>
- 12  N.C.O. que départ retardé. Sorti pour me renseigner
+ 12  N.C.O. que départ retardé. Sorti pr me renseig
  13  Eu confirmation mauvaise nouvelle : encore 5
  14  jours à moisir ici, hélas!
- 15          Et toujours, même temps affreux –
+ 15          Et toujours, même temps affr –
  16  ciel couvert de nuages – Pluie <ins>intermittente</ins>
  17          Après-midi, malgré averses
  18  menaçantes, venu à pied à Roellecourt.
@@ -1020,7 +1020,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
 
      ————————————
  12  7 J Encore très b. journée –
- 13  Sitot Après-déjeuner, parti campagne. Marché
+ 13  Sitot Après-déjeun, parti campagne. Marché
  14  lentement et faits haltes fréquentes ds le
  15  carré gazonné de calvaires, ds 1 bois ou au
  16  bord champs d'avoine
@@ -1085,7 +1085,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
  21  Dormi sur 2 bancs de jardins ds la laiterie
  22  excellente nuit.
  23  — donné 3<sup>f</sup> à M. Dupuis à Marquay —
- 24          &amp; 1 tip aux grooms —
+ 24          &amp; 1 tip au chevaux —
 </pre>
 
 ## f. 20 v° — Dimanche 10 septembre 1916
@@ -1099,7 +1099,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
   4  Temps d'abord nuageux
   5  Partis à 11<sup>H</sup> m.
   6  Voyage très agréable – paysages très
-  7  variés – d'abord plaines, puis coteaux
+  7  variés – d'abord plaines, puis coteux
   8  et peu à peu hauteurs boisées.
   9      A 1<sup>H</sup> s., arrivés à Oppy
  10  Campagne verdoyte ; régions fertiles.
@@ -1161,7 +1161,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
   8  titre définitif
   9      Cuisine quelconque mais grands avantages.
  10  convers<sup>on</sup> anglaise &amp; sorte de Club où me
- 11  retirer pour lire revues &amp; journaux.
+ 11  retirer pour lire revues &amp; jornx.
  12      – Temps menaçant –      (Matin &amp; après-midi
  13  sur les hauteurs for
  14  green forage
@@ -1206,7 +1206,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
  18  en face gare  ——
 
  19      — Canteen, station de Raincheval :
- 20          Canada In Flanders . – . 1<sup>f</sup>25 –
+ 20          Cananda In Flanders . – . 1<sup>f</sup>25 –
 </pre>
 
 ## f. 22 v° — Dimanche 17 septembre 1916
@@ -1308,7 +1308,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
  10  Pant m'a appris que ns are moving demain.
  11  g<sup>de</sup> déception — &amp; mélancolie —
  12  Dernière nuit chambre, préoccupé
- 13  paquets à faire et voyage à Toulse
+ 13  paquets à faire et voyage à Toul—
  14  départ le 25
 
  15  Nuit très sombre qq stars au ciel noir.
@@ -1395,7 +1395,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
  11  du convoy allant au railhead, puis continué
  12  à travers chps j à station d'Acheux–Varennes
  13  Laissé mes colis à l'office de l'R.T.O. et vers
- 14  village déjeuner.
+ 14  village déjeun
  15  Puis attendu + d'1 h. ds mon compartimt petit
  16  train départemental en gare —
  17  chaleur intense
@@ -1464,7 +1464,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
 
 <pre>
   1  mardi <ins>26</ins>      <ins>Sept /16</ins>
-  2  Déjeuné B<sup>d</sup> St-Germain
+  2  Déjeun B<sup>d</sup> St-Germain
   3  Reposé jardin Notre-Dame
   4  Magasins de l'Hotel-de-Ville
   5  Lgs assis banc ds le square de la
@@ -1481,7 +1481,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
  14  Christus : 12<sup>f</sup> 50, remise, cme univ<sup>re</sup> : 10<sup>f</sup> 50
  15  Zyromski : Lorgueil humain : 4<sup>f</sup>. net : 3<sup>f</sup> 20
  16  Maeterlink : Les Débris : 3<sup>f</sup> 50. – Cirage : 25 c
- 17  Déjeuné : 1<sup>f</sup> 60. – Diner : 1<sup>f</sup> 60. – C<sup>tes</sup> p<sup>les</sup> : 15 c
+ 17  Déjeun : 1<sup>f</sup> 60. – Diner : 1<sup>f</sup> 60. – C<sup>tes</sup> p<sup>les</sup> : 15 c
  18  Fleurs artif<sup>lles</sup>, Hotel de Ville : 8<sup>f</sup> 50 &amp; mousse
  19  Képi, au Bon Marché : 8<sup>f</sup> 75. – Consigne : 15 c
  20  Carte de Verdun : 50 c – Fait cirer souliers : 30 c
@@ -1527,7 +1527,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
   7  un très joli bouquet fleurs délicates
   8  Mêmes impressions au sujet de ma fiancée :
   9  tjs simple, affectueuse, charmante  ——
- 10      Après déjeuner, promenade en cie Mes C<sup>ls</sup> et
+ 10      Après déjeun, promenade en cie Mes C<sup>ls</sup> et
  11  M. Cr<sup>t</sup>. Descendu à pied côte vers S<sup>t</sup> Joseph et
  12  arrivé j-à la barrière St-Agne Là pris tram
  13  j-à St-Agne Remonté par route ombragée
@@ -1563,14 +1563,14 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
  12  av ma Fiancée –
  13  Continué à pied j-à Blagnac. Reposé ds
  14  la chapelle du monastere.
- 15  allé ensuite prairie au bord de la Garonne
+ 15  allé ensuite prairie au bord de la Garon—
  16  Assis sur l'herbe haute, en face petite grève
  17  Venus à pied j-aux Ponts Jumeaux, d'où pris
  18  tram j-à rue Alsace. —
 
  19  — Trams : 20c, 40c, 60c, 40, 40c –
  20  Chz Pfister, sautoir en or — : 300<sup>f</sup> net 295<sup>f</sup>
- 21  Remboursé à mes voisines (oeufs, beurre etc.) : 2<sup>f</sup> 85
+ 21  Remboursé à mes voisines (oeufs, beurre etc.) : 2 85
  22  Fruits : 25c + 55c. – Fleurs : 25c
 </pre>
 
@@ -1595,7 +1595,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
  14  clochers de village, à l'horizon.. — Ciel tout
  15  couvert de nuages noirs –
  16  Fait vibrer chacune des 5 cloches d'airain – –
- 17  sons différents &amp; très mélodieux – &amp; Revenu &amp;
+ 17  sons différents &amp; très mélodieux – Revenu &amp;
  18      Continué promenade j-au Cimetière de
  19  Terre-Corbade. Admiré tombeau imité d'un
  20  temple grec
@@ -1662,7 +1662,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
  19  Très belle nuit étoilée – Air doux – g<sup>d</sup> calme
      ————————————
  20      Trams : 10, 10, 30      – — Chapelet pr. Berning [?].
- 21  1<sup>f</sup> 25
+ 21  1<sup>25</sup>
 </pre>
 
 ## f. 30 v° — Mardi 3 octobre 1916
@@ -1675,7 +1675,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
   3  Matin, à St-Etienne, messe anniv<sup>re</sup> pour
   4  Mlle Calmels. A côté de Marg<sup>te</sup>
   5  En sortant cath<sup>le</sup>, parlé av M<sup>me</sup> C<sup>ls</sup> &amp; Marg<sup>te</sup>
-  6  rue Alsace et déjeuné à l'Automatic
+  6  rue Alsace et déjeuné à l'Automate
   7  Fait ensemble marché à Victor. Hugo
   8  Séparés devant magasins Capitole
   9  Rentré pr qq visites &amp; arrang<sup>t</sup> appart<sup>t</sup>
@@ -1690,7 +1690,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
 
      ————————————
  18      Trams : 20, 30      Marché V<sup>r</sup> Hugo :
- 19      Automatic : 30 + 20 c      fruits : 80 c Gat<sup>x</sup> : 30
+ 19      Automate : 30 + 20 c      fruits : 80 c Gat<sup>x</sup> : 30
 </pre>
 
 ## f. 31 r° — Mardi 3 octobre 1916 (suite)
@@ -1701,7 +1701,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
   1  3 <ins>Ma</ins>      <ins>Oct<sup>re</sup> 1916</ins>
   2      – Payé à Guiraud, pour façon
   3  &amp; fournitures tunique — 38<sup>f</sup>
-  4  – Semestre à Mlle Guilhem : 90<sup>f</sup> –
+  4  – Semestre à Mlle Guilh : 90<sup>f</sup> –
   5          (juillet \1916/ – janvier 1917)
   6  – Cie Française : 20 cm doublure satin : 60 c
   7  – Fleurs : 1<sup>f</sup> 10
@@ -1721,7 +1721,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
   2          Sur pied dès 6<sup>H</sup> –
   3  Lentement préparé départ. Enlevé &amp; rentré
   4  rideaux – mis tt en ordre ds l'appart<sup>t</sup>
-  5  Venu gare, puis aux thermes du Languedoc
+  5  Venu gare, puis aux thermes du Langdc
   6  A 11<sup>H</sup> m. , quitté maison. Monté à
   7  S<sup>te</sup> Marie –
   8  Passé tte l'après-midi en c<sup>ie</sup> de M<sup>te</sup>
@@ -1855,11 +1855,11 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
  13  chambre très belle &amp; spacieuse  ——
 
      ————————————
- 14      A Doullens, Cartes ples : 20 c
+ 14      A Doullens, Cartes ples : 50 c
  15      A ", canteen. 20, 20, 20, 20c
  16  A Bernaville, cartes ples: 10c
  17  A Barlette : Tip au driver du lorry — 1<sup>fr</sup> –
- 18      gift au q. m. S<sup>t</sup> Reid [?] : 5 fr. —
+ 18      gift au q. m. S<sup>t</sup> Tait [?] : 5 fr. —
 </pre>
 
 ## f. 34 v° — Samedi 7 octobre 1916
@@ -1951,7 +1951,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
  11  très belles teintes que le soleil rendait
  12  + éclatantes et qui se détachaient
  13  sur le ciel bleu –
- 14          Comme ts les soirs, nuit
+ 14          Come ts les soirs, nuit
  15  merveilleuse. Lune pleine,
  16  brillant d'1 vive lueur ds l'immensité
  17  firmament. qq rares étoiles
@@ -1970,8 +1970,8 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
   5  derrière le grand bois de Ribeaucourt
   6  Rentré billet, casque &amp; cape tt ruisselants.
   7  Après-midi, liberté entière –
-  8      Tt le jour, ciel nuageux et temps
-  9  pluvieux. – –
+  8      Tt le jour, ciel nuagx et temps
+  9  pluvx. – –
 
      ————————————
 
@@ -2136,7 +2136,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
 <pre>
   1  <ins>Jeudi 19</ins>      <ins>Oct<sup>re</sup>/16</ins>
   2  Levé 6<sup>H</sup>
-  3      Réveillé par Myer [?]
+  3      Réveillé par orage —
   4  Tte nuit, pluie torrentielle. Durant tte
   5  matinée, averses n'ont pas cessé. Sol
   6  détrempé, impraticable
@@ -2227,7 +2227,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
  12  seront renvoyés régiments frs. . .
 
  13  Canons se sont tus fin jour.
- 14  Au retour du mess, vers 9 H s., lost my way
+ 14  Au retour du mess, vers 9<sup>H</sup> s., lost my way
  15  sur le plateau, à cause nuit très noire
  16  Dû errer passim avant revenir Albert
  17  et retrouver mon billet
@@ -2321,7 +2321,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
 <pre>
   1  <ins>29 D.</ins>      <ins>Octbre /16</ins>
   2          Durant tt le jour, au ciel, gros
-  3  nuages chargés de pluie. Averses intermittes.
+  3  nuages chargés de pluie. Averses intermitt<sup>tes</sup>.
   4  Et Tjours, boue liquide où l'on
   5  enfonce désagr<sup>t</sup> –
   6      après-midi, course en auto à Acheux
@@ -2367,7 +2367,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
 *Albert (Somme)*
 
 <pre>
-  1  <ins>1<sup>er</sup> Me.</ins> Toussaint.      – <ins>Novembre 1916</ins> –
+  1  1<sup>er</sup> Me. Toussaint.      – <ins>Novembre 1916</ins> –
   2      ciel bas et couleur de cendre.
   3  Bise froide. Pluie menaçante –
   4      Matin, visite au cimetière d'Albert gros
@@ -2406,7 +2406,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
   5  Cap Pant, approuvé.
   6  au bureau, Pigné et surtout Sapin, m'ont
   7  conseillé demander ordre écrit, après avoir vu L<sup>t</sup> Pozzi
-  8      allé trouver ds sa chambre L<sup>t</sup> Pozzi. –
+  8      allé trouver ds sa chamb L<sup>t</sup> Pozzi. –
   9  me suis rendu au Train Office. Major Hughes
  10  tempêté. Col<sup>l</sup> Grose, signé ordre d'accompagner
  11  Lt Curtis, à Acheux  ——
@@ -2516,7 +2516,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
  11  de rouille, orange et cuivre et allées,
  12  jaunies par jonchées de feuilles mortes  ——
  13      Regrette d'avoir quitté 152 Coy.      Cherche
- 14  moyens de ne pas quitter 18<sup>ème</sup> div<sup>n</sup> &amp; ma Coy
+ 14  moyens de ne pas quitter 18<sup>me</sup> div<sup>n</sup> &amp; ma Coy
 
  15  <ins>mardi 7</ins>
  16          Pluie durant partie journée.
@@ -2524,7 +2524,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
  18  ni matin, ni soir, rien à faire.
  19  Après-midi, essayé d'aller Albert : fatigué
  20  d'attendre lorry, renoncé partir et rentré billet.
- 21      De la fenêtre de ma chambre, mouvements
+ 21      De la fenêtre de ma chamb, mouvements
  22  rue (route de Lealvillers). Flot presque ininterrompu
  23  de véhicules de ttes sortes : lorries, wagons, caissons
  24  de munitions d'artrie. Et défilé incessant
@@ -2557,7 +2557,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
  18      Resté pour le thé au mess-hut
  19  de la 152 Coy, s/ plateau au sol
  20  transformé en marécage — Alors, ciel
- 21  éclairci, qq étoiles, pleine lune magnifique
+ 21  éclairci, qq étoiles, pleine lune magnifiq
  22      Bombardement commencé sur Albert  ——
 </pre>
 
@@ -2630,7 +2630,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
 *Acheux-en-Amiénois, Albert, Raincheval, Louvencourt, Toutencourt et Hérissart (Somme)*
 
 <pre>
-  1  <ins>15 Mer</ins> Toute la nuit, encore      Nov<sup>bre</sup> <ins>1916</ins>
+  1  <ins>15 Ma</ins> Toute la nuit, encore      Nov<sup>bre</sup> <ins>1916</ins>
   2  et durant journée, principt à l'aube, très
   3  violente canonnade vers Beaucourt s/-Ancre —
   4      Très belle journée ensoleillée.
@@ -2686,7 +2686,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
  22      Neige tombé matin — 1<sup>ère</sup> neige,
  23  mais peu à peu, fondue sous pluie fine
  24  Routes détrempées, vraies fondrières
- 25  — Albert : solde : 78<sup>f</sup> 75. — 3 C<sup>tes</sup> p<sup>les</sup> : 30c
+ 25  — Albert : solde : 88<sup>f</sup> 75. — 3 C<sup>tes</sup> p<sup>les</sup> : 30c
 </pre>
 
 ## f. 50 v° — Lundi 20 – mardi 21 novembre 1916
@@ -2695,7 +2695,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
 
 <pre>
   1  <ins>20 Lundi –</ins>      <ins>Nov – /16</ins>
-  2      Aujd'hui, comme hier, ciel nuageux Fines
+  2      Aujd'hui, come hier, ciel nuageux Fines
   3  ondées, matin &amp; soir
   4  Rues &amp; routes état lamentable, couvertes
   5  de boue glissante &amp; épaisse.
@@ -2743,7 +2743,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
  14  Nuit très noire – dès 5<sup>H</sup> 1/2 s. — Rue
  15  boueuse &amp; impraticable
      ————————————
- 16  23 <ins>Jeudi</ins>. Enfin, très belle journée.
+ 16  23 <ins>Jeudi</ins>. Enfin, 1 très belle journée.
  17          mais temps 1 peu froid –
  18  Sol Tjours spongieux &amp; mou. sèche
  19  très lentement
@@ -2770,7 +2770,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
   7  assis caisse bidons de pétrole ou au pied du
   8  lit du clerk. Lis ou rumine. Triste vie –
   9      Matinée, + de 28 obus, tombés s/ Acheux,
- 10  du côté sucrerie et Forceville Road. Plusrs tués et blessés.
+ 10  du côté sucrerie et Forceville Road. plusis tués et blessés.
  11      Séjour ds ma chambre, impossible, à
  12  cause froid et surtout bruits énervants de la rue
 
@@ -2851,7 +2851,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
  21  Vers 1<sup>h</sup> après midi, Cap. Williams, arrive, \tout/ essoufflé \rouge [?]/
  22  Il vient remplacer L<sup>t</sup> Curtis. Etonnement profond
  23  Curtis, à Martinsart. A son retour, tout
- 24      appris : absol<sup>t</sup> découragé — Que faire ?
+ 24      appris : visibl<sup>t</sup> découragé — Que faire ?
  25      Soir, venu au bureau mission &amp;
  26          vu Cap. de
 </pre>
@@ -2879,7 +2879,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
  16  Au bureau mission XIII<sup>e</sup> corps, Acheux.
  17  touché solde : 78<sup>f</sup> 75 c      (prochaine, le 17)
      ————————————
- 18  4 <ins>L</ins> Matinée,, dégelé rapid<sup>t</sup> et
+ 18  4 <ins>L</ins> Matinée, dégelé rapid<sup>t</sup> et
  19      routes, redevenues boueuses —
  20  Tout le matin, ds les champs de Mme Guerley [?]
  21  soleil brillé 1 peu –
@@ -2966,7 +2966,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
   7      Après déjeuner, \re/venus à Orville, puis
   8  continué route j-à Saulty-Larbret —
   9  Rentrés nuit noire. Temps affreux
- 10      Très fatigué et tout mouillé. Mangé en
+ 10      Très fatigué et tout mouillé. Mangé de
  11  hâte et venu chambre. Petit incident av
  12      ce gosse de Williams . – —
 
@@ -3019,7 +3019,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
 *Acheux-en-Amiénois, Belle-Église (Arquèves), Raincheval, Toutencourt et Puchevillers (Somme)*
 
 <pre>
-  1  <ins>15 Vendredi</ins>      Déc.<sup>r</sup> <ins>1916</ins>
+  1  <ins>15 Vendr</ins> –      Déc.<sup>r</sup> <ins>1916</ins>
   2      neigé 1 peu durant nuit. Mais pluie fine
   3  tt fondu matinée et chaussées, recouvertes neige et
   4  couche de boue liquide
@@ -3089,7 +3089,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
   5  Fait réparer lorgnon par horloger de
   6  Léalvillers.
   7  Soir, Cap. allé diner à Beauquesne Rentré
-  8          tôt billet..
+  8          + tôt billet..
   9  — Lorgnon : 20 c.
  10  Lettre de M<sup>te</sup>, m'a bp déplu. Très affecté
  11  Regrets pour le passé &amp; appréhensions pour l'avenir
@@ -3131,7 +3131,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
  15  — Washing : 80c.
  16  Fin journée, retrouvé comp<sup>t</sup> calme d'esprit
  17  &amp; parfait équilibre. —
- 18  Vers 9<sup>H</sup> s., quitté Cap. Williams &amp; regagné
+ 18  Vers 9<sup>H</sup> s., quitté Cap. William &amp; regagné
  19  chambre. Entré qq minutes Y.M.C.A hut
  20  où concert recommencé –
  21  Ciel merveillt étoilé.
@@ -3287,7 +3287,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
  18  Promené çà et là, le long rues centre  ——
  19  Repartis vers 4<sup>H</sup> s. . .
 
- 20  — <ins>Amiens</ins> – 12 Ctes ples : 40c. \+ 10 c/ — C<sup>tes</sup> ples : 20c
+ 20  — <ins>Amiens</ins> – 12 Ctes ples : 40c. \+10/ — C<sup>tes</sup> ples : 20c
  21  3 boutons khaki – : 40c. —      Déjeuner : 1<sup>f</sup> 75 c —
  22  5 gravures ocre cathédrale : 2<sup>f</sup> 50. –
  23  1 bonnet police drap bleu : 3<sup>f</sup> 75c
@@ -3308,7 +3308,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
   8  midi, à ranger affaires, ou regarder \spectacle/ mouvement
   9  rue, très animé –
  10      Soir, concert des XIII corps Archie, à la
- 11  Y.M.C.A. Hut. 2<sup>e</sup> partie programme, n<sup>os</sup> excellents
+ 11  Y.M.C.A. Hut. 2<sup>e</sup> partie progr—, n<sup>os</sup> excellents
  12  chants – duos très f. [?]
  13  — Hair cut : 15c
  14  — Concert Y.M.C.A : 30c
@@ -3320,7 +3320,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
  19  Puis passé contrat location batteuse a
  20  Mme Copin.
  21      Rentré, nuit tombante. Merv<sup>x</sup> clair
- 22  de lune. Routes boueuses comme ruisselantes
+ 22  de lune. Routes boueuses co—e ruisselantes
  23  de lumière –
 
  24  Bureau Mission F<sup>se</sup> XIIIe Corps Achx : 78<sup>f</sup>75
@@ -3337,7 +3337,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
   4      Matinée, course en auto à Louvencourt,
   5  Bertrancourt et authie
   6  après-midi, liberté entière —
-  7  Soir, au concert Y.M.C.A. Programme
+  7  Soir, au concert Y.M.C.A. Programe
   8  des 2 fois précédentes. Chants du jour. —
   9      Matinée, routes encombrées : déplacement
  10  de troupes, convois d'artillerie, de A.S.C. etc
@@ -3364,7 +3364,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
 *Acheux-en-Amiénois, Saint-Léger-lès-Authie, Belle-Église (Arquèves), Authie, Louvencourt, Raincheval, Beauquesne, Septenville et Rubempré (Somme)*
 
 <pre>
-  1  10 <ins>Mer</ins>      — <ins>Janvier 1917</ins> —
+  1  10 <ins>Me</ins>      — <ins>Janvier 1917</ins> —
   2      Toute la nuit &amp; matinée,
   3  très violente canonnade s/ ligne de Miraumt
   4      Course en auto à St-Léger &amp; Belle-Eglise,
@@ -3379,7 +3379,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
  12  <ins>11 J</ins> – Neige &amp; pluie fine, presque tt le jour
  13      a whole day, off —
  14  Mis à jour, corresp<sup>ce</sup> nouvel an arriérées.
- 15  Soir, diné seul. Rentré tôt chambre
+ 15  Soir, diné seul. Rentré tôt chamb
 
  16  <ins>12 Ve</ins>. Durant nuit, neigé encore
  17      – Toute matinée, averses et giboulées,
@@ -3430,7 +3430,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
 *Acheux-en-Amiénois, Bouzincourt, Senlis-le-Sec, Rubempré, Hérissart, Toutencourt et Doullens (Somme) ; Auxi-le-Château (Pas-de-Calais)*
 
 <pre>
-  1  16 <ins>Mardi</ins>      — <ins>Janvier 1917</ins>
+  1  16 Mardi      — <ins>Janvier 1917</ins>
   2      Nuit, gelé très fort.
   3  Durant journée, ciel nuagex. Temps froid, mais sec –
   4  Après-midi, courses en auto (Sunbeam) à
@@ -3479,7 +3479,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
  11  Neige pas encore fondue Toits, arbres et
  12  champs tout blancs
  13      Après-midi, course à Puchevillers, par
- 14  Raincheval. Neige comme cristallisée, durcie
+ 14  Raincheval. Neige come cristallisée, durcie
  15  – ds les champs. Buée grise s'élève à l'horizon
  16  Froid pénétrant. Il gèle dejà très fort
  17          — Matin, au bureau Mission
@@ -3544,7 +3544,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
  16  fait étinceler neige durcie champs &amp; cours
  17      Nuit &amp; matinée, violent bombardt.
  18  Ts préparatifs terminés et arrangements
- 19  faits pour partir demain 3<sup>H</sup> s
+ 19  faits pour partir demain 3<sup>H</sup> 1/2
  20  — Dépenses mess pour janvier = 79<sup>f</sup> + 10<sup>f</sup>
 </pre>
 
@@ -3560,7 +3560,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
   5  Matinée, achevé ranger mes affaires.
   6  A midi, fait prendre à gare 2 sacs par voiturier [?]
   7  qui a [sur f]ssure service postal
-  8      après déjeuner, venu à pied station, vers 2<sup>H</sup>.
+  8      après déjeun, venu à pied station, vers 2<sup>H</sup>.
   9  Attendu patiemment départ train – installé 2<sup>e</sup> cl. \compartiment/
  10  Soleil brûlant s/ les vitres, du côté de Varennes
  11      Champs tt couverts couche neige durcie
@@ -3590,7 +3590,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
   4  au ciel sombre, qq étoiles très brillantes
 
      ————————————
-  5  — Voiturier, à Acheux :      1<sup>f</sup>
+  5  Voiturier, à Acheux :      1<sup>f</sup>
   6          (2 sacs à la gare
   7  A Gézaincourt : enregt bag. :      10c
   8  27 kos – 2 sacs
@@ -3645,7 +3645,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
   9  Vers 4<sup>H</sup> s., pris congé.
  10  Par métro, venu au B<sup>d</sup> St-Michel, chz Imbert.
  11  mobilisé. Vu son remplaçant
- 12  Magasins de l'Hotel de Ville, plusirs achats
+ 12  Magasins de l'Hotel de Ville, plusis achats
  13  Rebroussé rue de Rivoli. Diné restaurant y
  14  A 7<sup>H</sup> s., gare d'Orsay
  15  Descendu quais. Installé compartt bien
@@ -3721,7 +3721,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
   4  Allumé gd feu cheminée chambre rue. Goûté
   5  confort chambre silencieuse –
   6  Venu gare. Me suis fait livrer, non
-  7  sans peine, panier fleurs Nice. Colis <del>non</del>
+  7  sans peine, panier fleurs Nice. Colis sans [?]
   8  étiquette, arrachée, et feuille postal, disparues.
   9  Vers midi, enfin, de nouveau à S<sup>te</sup> Marie.
  10  Après déjeuner, Marg. &amp; Mad<sup>ne</sup>, descendues
@@ -3737,7 +3737,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
  20      A 9<sup>H</sup> s., quitté, hélas! S<sup>te</sup> Marie
 
  21  — Trams : 10, 10, 10c, 60, 10c =
- 22  Mag. du Capitole : boîte de 3 savonnettes : 2<sup>f</sup>10
+ 22  Mag. du Capitole : boîte de 3 savonnettes : 2<sup>f</sup>90
  23  Brosse à dents pr. Marg<sup>te</sup> : 2<sup>f</sup>25c — Ctes ples : 30c
  24  Cartes pour visiter cryptes de St-Sernin : 1<sup>f</sup> —
 </pre>
@@ -3764,7 +3764,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
  15      Fini journée en cie de Margte —
 
  16  Cartes ples : 10c.
- 17  — 1 ramette papier vélin : 1<sup>f</sup>25
+ 17  — 1 ramette papier vélin : 1<sup>25</sup>
  18  (moyen format)
  19          2 paquets d'enveloppes : 80c.
  20  Trams : 10c. 60c., 10c.
@@ -3794,7 +3794,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
  16  1/4 beurre : 60c. – Boîte sardines : 2<sup>f</sup> –
  17  gâteaux : 20c. — 1 livre de dattes : 1<sup>f</sup> — id. de
  18  figues : 1<sup>f</sup>. – gâteau aux noix : 1<sup>f</sup>25c
- 19  gâteau des alliés : 1<sup>f</sup>50. – chez Heinz Testex
+ 19  gâteau des alliés : 1 90 [?]. – chez Heinz Testex
  20      Trams : 30c., 30c.
  21  Télégramme à Mme Spagnol, Nice : 2<sup>f</sup> —
 </pre>
@@ -3813,7 +3813,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
   7  sœur. Remontés ensemble tram S<sup>te</sup>-marie.
   8  après déjeuner, descendu ville et. vu Henriette
   9          gare, à propos panier fleurs
- 10  Vers 4<sup>H</sup>25, à Nazareth, rendz-vs avec famille
+ 10  Vers 4<sup>H</sup> 1/2, à Nazareth, rendz-vs avec famille
  11  Choisi montre or chz Pfister.
  12  Chapelle archevêché : conférence, pas eu lieu –
  13  Rentré tram à S<sup>te</sup> Marie –
@@ -3824,7 +3824,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
 
  18  Trams : 30c., 10c., 20c, 30c.
  19  Food (boulangeon) : 25c
- 20  Remboursé à mes voisines : 3<sup>f</sup>25
+ 20  Remboursé à mes voisines : 3<sup>f</sup>75
  21      (12 œufs, 1/4 beurre, 1 boulangeon)
 </pre>
 
@@ -3836,7 +3836,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
   1  2 <ins>Vendredi</ins>.
   2  Tjours même temps, très froid. –      <ins>Février</ins> 1917 –
   3  neigé abondamment durant matinee.
-  4  Matin &amp; soir, venu chz dentiste, M. de Sevray [?],
+  4  Matin &amp; soir, venu chz dentiste, M. de Lersay [?],
   5  rue La Fayette. Très bien soigné par j. dame,
   6  opératrice
   7  Après-midi, visite à Mme de Labarthe. Puis
@@ -3867,7 +3867,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
   4  A 8<sup>H</sup> 1/2, chz Escribe, joaillier, puis chz dentiste
   5  A 10<sup>H</sup>, quitté maison et rejoint Margte
   6  Partis de S<sup>te</sup> Marie, vers 11<sup>H</sup> 40
-  7  oncle ns a accompagnés gare
+  7  oncle ma accompagnés gare
   8  Pris express midi 39. 15 m. de retard.
   9  A Carcassonne, pu embrasser Jean
  10  A Béziers, à 4<sup>H</sup> 1/2. Montés à pied ville
@@ -3893,15 +3893,15 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
 
 <pre>
   1  <ins>Sam. 3</ins> –      <ins>Févr. '17</ins>
-  2  – Dentiste, M. de Sevray [?], 1 grand nettoyage
+  2  – Dentiste, M. de Lersay [?], 1 grand nettoyage
   3  et 3 plombages : 40<sup>f</sup> – net : 35<sup>f</sup> –
   4  – Broche A.S.C .. 3<sup>f</sup>
   5  – Trams à Toulouse : 20c., + 40c
   6  – Enregt bagages de Margte : 10c
   7  – Etrenne à Marie : 5<sup>f</sup> —
-  8  – Supplément pour m'être déclassé en 2<sup>e</sup> : 1<sup>f</sup> –
-  9  – Billet 1/4 pl. Béziers-Millau : 1<sup>f</sup>80
- 10  – Buffet de Bédarieux : 6<sup>f</sup>75 + 25c
+  8  – Suplément pour m'être déclassé en 2<sup>e</sup> : 1<sup>f</sup> –
+  9  – Billet 1/4 pl. Béziers-Millau : 1 80
+ 10  – Buffet de Bédarieux : 6 75 + 25c
      ————————————
 
 </pre>
@@ -4091,7 +4091,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
  14      En auto à Hérissart, par Raincheval
  15  &amp; Puchevillers
  16      Bise glaciale Froid intense.
- 17  Town Major m'a donné petite chambre, n<sup>o</sup> 74,
+ 17  Town Major m'a donné petite chamb, n<sup>o</sup> 74,
  18  1<sup>er</sup> étage café Chatellain, angle rue. De ma
  19  fenêtre, assz belle vue sur la place et eglise
  20      Pleine lune brillait entre gds arbres..
@@ -4112,7 +4112,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
 
   7      Hier à Paris, métro : 15 c.
   8  Amiens, Y.M.C.A : 1<sup>f</sup> 15 c
-  9  Touché solde Mission fr, \à/ Acheux : 78<sup>f</sup> 75
+  9  Touché solde Mission fr<sup>se</sup>, \à/ Acheux : 78<sup>f</sup> 75
  10  Gift aux Carlumont [?], pour
  11          mon lunch : 5 fr.
  12                  et varia
@@ -4171,7 +4171,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
 
  10  <ins>Sam. 10.</ins>
  11          Sur pied dès 7<sup>H</sup>.
- 12  Dû sortir aussitôt pr aller aux L<sup>ns</sup> [?] des M.T.,
+ 12  Dû sortir aussitôt pr aller aux L<sup>ns</sup> [?] de M.T.,
  13  at the end of the road.
  14  nuit &amp; matinée, froid vif, très pénétrant
  15  Gelé toujrs très fort
@@ -4191,7 +4191,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
   1  <ins>Sam. 10</ins> (suite)      <ins>Février 1917</ins>
   2  Continué en auto route d'Aveluy mon ancienne
   3  Coy, campée champ dévasté, sous des tentes.
-  4  Lunché au mess, où vu L<sup>t</sup> Bradfield, très aimable
+  4  Lunché au mess, où vu L<sup>t</sup> Bradfield (très aimable
   5  Puis visité cantonn<sup>t</sup> et causé avec qq N.C.O's &amp; men.
   6      Ciel très bleu. Soleil brûlant – De tt côtés,
   7  vastes horizons. Canons de marine, en batterie
@@ -4207,7 +4207,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
 
  17  <ins>Dim. 11</ins> — Nuit toujours très froide. Gelé
  18  extr<sup>t</sup> fort.
- 19  Ds le 1/2 du jour, ardent soleil réchauffé
+ 19  Ds le 1/2 du jour, ardent soleil réchauffe
  20  sensiblement température. Bientôt ce sera
  21  le dégel, et fin de l'hiver
 </pre>
@@ -4231,8 +4231,8 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
  12  tout un peu. Vieux célib<sup>re</sup>, héritier de 3
  13  générations, laissera fortune à des étrangers
  14  Au retour, soleil disparu, air de + en +
- 15  glacé. Commença à geler très durement
- 16  Nuit obscure, ciel étoilé, mais sans lune
+ 15  glacé. Commence à geler très durement
+ 16  Nuit obscure, ciel étoilé (mais sans lune
  17  Il semble pourtant qu'il fasse un peu
  18  moins froid.
 
@@ -4280,7 +4280,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
   2          Nuit un peu moins
   3  froide. Très peu gelé.
   4      Tout le jour, ciel bas, nuageux  ——
-  5  Matinée, dégel commencé, assez rapide
+  5  Matinée, dégel commencé, assz rapide
   6  Course à Authie, par Puchevillers. Sur les
   7  hauteurs de P.<sup>rs</sup>, bise glaciale, paupières,
   8  ruisselantes.
@@ -4324,7 +4324,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
  14  vitres ornées d'admirables dessins de glace.
  15  Mais, ds la journée, température, de
  16  + en + douce et dégel très rapide
- 17      Toute matinée, en auto. Passé 2 ou
+ 17      Toute matinée, en auto. Resté 2 ou
  18  3 h. ds le village de Beaucourt, fermes
  19  et chateau, pour trouver paille &amp; foin.
  20      Ciel nuageux. Pluie menace
@@ -4394,7 +4394,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
  22  pour trouver paille &amp; foin. Routes abst
  23  boueuses &amp; impraticables
  24      Après-midi, liberte
- 25  A Albertine, à Hérissart : 1<sup>f</sup>70, blanchissage
+ 25  A Albertine, à Hérissart : 1 70, blanchissage
  26          et pour service chambre ; en tout : 2 fr
 </pre>
 
@@ -4412,17 +4412,17 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
   7  de Doullens, campagne assz pittoresque mais
   8  brouillard et pluie, rendu paysages banals
   9      Arrêt à Doullens, à 1<sup>H</sup> 1/2 pour lunch
- 10  Retour par Puchevillers, routes abominables
+ 10  Retour par Puchevillers, routes abomibles
  11  Impressions de solitude &amp; détresse morale
 
  12  A Doullens, mandat de 42<sup>f</sup> pour Mme
  13  Spagnol, Nice – –
  14  A Doullens : 2 oeufs &amp; café : 1<sup>f</sup>. –
- 15          " 4 semelles liège : 0<sup>f</sup>80
+ 15          " de [?] semelles liège : 0<sup>f</sup>80
  16  Après-midi, à Hérissart Village à peu
  17  près désert, presque funèbre
      ————————————
- 18  22 <ins>Jeudi</ins> – Journée d'1 monotonie extrême
+ 18  22 <ins>Jeudi</ins> – Journée d'1 monotonie extre
  19      Temps couvert – Matin &amp; soir, épais
  20  brouillard
  21      Liberté entière tt le jour. Resté office, ou
@@ -4475,7 +4475,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
 *Hérissart et Toutencourt (Somme)*
 
 <pre>
-  1  27 <ins>Ma</ins>. Même temps, très sombre —      <ins>Février 1917</ins>
+  1  27 <ins>Ma</ins>. Même temps, très couvert —      <ins>Février 1917</ins>
   2  Tout le jour, ciel nuageux – Air asz doux
   3  Cap<sup>tn</sup> W<sup>m</sup>., tooth-ache, au lit j-à 1<sup>H</sup> après-midi.
   4  D'où journée entière de liberté
@@ -4556,7 +4556,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
  22      matin, course à Montigny &amp; à Fréchencourt
  23  après-midi, à Rubempré &amp; Puchevillers. au
  24  retour, fait 1500 m. à pied sur plateau —
- 25      Appris arrivée très prochaine off<sup>r</sup> australien, avec son [?]
+ 25      Appris arrivée très prochaine off<sup>r</sup> australien, av son [?]
  26  interprète, pour ns remplacer. Très content de quitter le P. B. [?]
  27      nuit, merv<sup>t</sup> ciel étoilé, pleine lune — superbe!
 </pre>
@@ -4578,7 +4578,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
  10  Renondeau [?], l. a demandé divers renseig<sup>ts</sup>.
  11  mar<sup>l</sup> logis Spanger [?] m'a promis de me
  12  faire donner bon poste —.
- 13      Fini journée au mess, en c<sup>ie</sup> nouvel interpte
+ 13      Fini journée au mess, en c<sup>ie</sup> nouvel intpte
 
  14  A Doullens : papeterie : 3<sup>f</sup> + 1<sup>f</sup> 50
  15  Cartes ples : 15 c. – 2 boîtes pastilles chlorate : 1<sup>f</sup>
@@ -4647,7 +4647,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
  11      Voulu rester encore 1 jour village et ferme
  12  où belle chambre – Fraternisé avec English connus
  13  depuis lgt
- 14      Ciel nuageux. Temps très doux —
+ 14      ciel nuagex – Temps très doux —
  15          Fin journée, très calme
  16  Reposé, écrit, lu, dans l'office
  17  Temps mauvais, bruine &amp; boue
@@ -4714,7 +4714,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
  16  Raincheval Canteen.
 
  17  Toutencourt : Exp. F. Canteen : 2 tins of
- 18  Calvert's Tooth Powder : 1<sup>f</sup> 15c      . . .
+ 18  Calvert's Tooth Powder : 1<sup>f</sup> 75c      . . .
 </pre>
 
 ## f. 84 r° — Mardi 13 – jeudi 15 mars 1917
@@ -4766,7 +4766,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
  10  acheter fourrage. Heureux de revoir ce village
  11  où laissé connaissances très sympathiques
 
- 12  Blacksmith d'Hérissart : répar<sup>on</sup> ferrure sac : 30c
+ 12  Blacksmith d'Hérissart : répar à ferrure sac : 30c
  13  <ins>Sam. 17 —</ins>
  14      Très belle journée. Soleil printanier.
  15  Matinée, venu à pied &amp; retour id. Toutencourt
@@ -4820,7 +4820,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
 
 <pre>
   1  <ins>20 Mardi</ins>      <ins>Mars 1917</ins> —
-  2      Lieut 63<sup>rd</sup> divn, couché 2e lit
+  2      Lieut<sup>t</sup> 63<sup>rd</sup> divn, couché 2e lit
   3  ma chambre. Parti avec son unité 8<sup>h</sup> matin.
   4      Toute la nuit, vent soufflé en rafales extt violentes.
   5  Durant matinée, neige. tombé à gros flocons
@@ -4857,7 +4857,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
   5  très beau ciel bleu, tout ensoleillé. Chants d'oiseaux
   6  notre auto, aux workshops. Matin &amp; soir,
   7  liberté complète
-  8  Lu et écrit, office &amp; chambre
+  8  Lu et écrit, office &amp; chamb
   9  Fait démarches pour qu'on me laisse au billet (220.
  10  Ds la journée, et afternoon, promené
  11  un peu campagne
@@ -4898,7 +4898,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
  13  après-midi, venus à Puchevillers. Routes détrempées,
  14  affrt boueuses  ——
  15      Troupes quitté village à l'aube. Tout le jour,
- 16  restés \presque/ sans troupes. Village, redevenu très calme. —
+ 16  restés \presq/ sans troupes. Village, redevenu très calme. —
 
  17  28 <ins>Merc.</ins>
  18      Liberté, tout le jour.
@@ -4922,7 +4922,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
   7  Village paraît abandonné. Plus de troupes.
   8  Rues désertes. Calme délicieux —
 
-  9  <ins>30 Ven.</ins>
+  9  30 <ins>Ven.</ins>
  10  Encore aujd'hui, giboulées saison. Averses très fortes,
  11  un peu de neige, rafales violentes.
  12  Routes, état lamentable, creusées de sillons
@@ -4932,7 +4932,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
  16  merv<sup>x</sup> ciel étoilé, croissant lune brillant,
  17  nuages très rapides. Etat lyrique. —
 
- 18  <ins>31 Sam.</ins> – En course, matin &amp; soir. Rubempré,
+ 18  31 <ins>Sam.</ins> – En course, matin &amp; soir. Rubempré,
  19  par Toutencourt &amp; Puchevillers, Pierregot et
  20  Raineville – – acheté paille
  21  Temps très mauvais. Surpris en route par
@@ -4984,10 +4984,10 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
   1  — <ins>Avril 1917</ins> —
   2  4 <ins>Merc.</ins> — Temps affreux – Matinée, tourmente
   3  de neige. Courses à Toutencourt. Sous les flocons
-  4  drus et serrés, aller de ferme en ferme, pour
+  4  drus et serrés, aller de ferme en ferme, pr
   5  acheter fourrage
   6      Après-midi, liberté entière. Ecrit ds ma
-  7  chambre et lu lgs au bureau
+  7  chamb et lu lgs au bureau
 
   8  [Hair cut : 30 c . . . — Carnets de timbres : 4<sup>f</sup> —
      ————————————
@@ -5033,7 +5033,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
  21      Après-midi, liberté
  22  Promené seul route Contay. g<sup>des</sup> rafales
  23  vent froid m'ont fait rentrer + tot
- 24      admiré paysage
+ 24      admiré paysag  ——
 </pre>
 
 ## f. 89 r° — Dimanche 8 – mardi 10 avril 1917 (Pâques)
@@ -5097,7 +5097,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
  21  et pluie menacante
  22      Liberté entière tout le jour.
  23  après-midi, long talk avec Sec<sup>d</sup> Lt Gilbert,
- 24  de Jersey, I. est très instruit et poète
+ 24  de Jersey, l. est très instruit et poète
 </pre>
 
 ## f. 90 r° — Samedi 14 – mardi 17 avril 1917
@@ -5183,7 +5183,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
  11  A Toutencourt : solde : 78<sup>f</sup> 75<sup>c</sup>
  12  Fait porter d'Amiens, par B<sup>te</sup> Denis :
  13  A. Martin : Promenade ds Amiens : 1<sup>f</sup> 75
- 14  et gdes cartes pr écrire [?] vues cath<sup>le</sup> : 2<sup>f</sup> 75 c
+ 14  et gdes cartes, série [?] vues cath<sup>le</sup> : 2<sup>f</sup> 75 c
 
  15  22 <ins>Dimanche</ins> –
  16              Enfin, très belle journée. Soleil
@@ -5193,7 +5193,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
  20  Après-midi, liberté. Promenade agréable
  21  sur la route d'Esbart, anti-aircraft battery
  22  Très pittoresques points de vue : lointains bleuâtres,
- 23  masses des bois rouillés —
+ 23  masses du bois rouillés —
 
  24  Durant jour, et surtout tte la nuit, roulement
  25  ininterrompu violente canonnade vers le nord,
@@ -5210,13 +5210,13 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
   3  matin, course à Toutencourt et Pierregot. Métiers <ins>à tisser</ins>
   4  Après-midi, course à Acheux et Puchevillers.
   5  Dinner terminé, courte promenade s/ la route du
-  6  cimetière. Admiré sunset magnifique  ——
+  6  cimetière. Admiré sunset magnifiq  ——
   7  Très belle nuit étoilée —
 
   8  <ins>24 mardi</ins>      Vraie journée d'été Tout le jour,
   9  ciel d'1 azur très foncé. Ds l'air lumineux,
  10  branches des arbres se détachent nettement
- 11  et bourgeons vernisses luisent au soleil.
+ 11  et bourgeon vernisses luisent au soleil.
  12  Temper<sup>e</sup> chaude  ——
  13  Après-midi, course à Toutencourt &amp; Pierregot
  14  Retour à 5<sup>H</sup> –
@@ -5249,7 +5249,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
 
   9  27 <ins>Ven.</ins>
  10      Matin, course à Contay, Harponville &amp; Varennes,
- 11  où revu av plaisir famille Mértreux [?] –
+ 11  où revu av plaisir famille Mertreux [?] –
  12  Après-midi, Pierregot &amp; Rubempré Rentré
  13  seul à pied de Rubempré, l'auto, continuant
  14  sur Varennes —
@@ -5305,7 +5305,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
   9  Route, auto chassé lapin sauvage  ——
  10  Ciel d'un bleu pur &amp; intense. Aux arbres,
  11  bourgeons grossissent à vue d'oeil.
- 12  Après tea-dinner, rentré chambre où me
+ 12  Après tea-dinner, rentré chamb où me
  13  suis mis à l'aise.
  14  Fatigué, couché de bonne heure
  15  Nuit très belle, merv<sup>t</sup> éclairée. Lune superbe

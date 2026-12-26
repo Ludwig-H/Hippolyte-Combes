@@ -8,7 +8,7 @@ transcription: |
   3 \sl{Ma} \hfill \sl{Oct^{re} 1916}
   \ind – Payé à Guiraud, pour façon
   & fournitures tunique — 38^{f}
-  – Semestre à Mlle Guilhem : 90^{f} –
+  – Semestre à Mlle Guilh : 90^{f} –
   \ind[2] (juillet \add{1916} – janvier 1917)
   – Cie Française : 20 cm doublure satin : 60 c
   – Fleurs : 1^{f} 10
@@ -21,7 +21,11 @@ lecture: |
   $ Payé à Guiraud, pour façon et fournitures de la tunique : 38 F.
   $ Semestre à Mlle Guilhem : 90 F (juillet 1916 – janvier 1917). Compagnie Française : 20 cm de doublure satin : 60 c. Fleurs : 1,10 F.
   + Délicieux, dans la propriété de Mme de Labarthe. Elle nous a fait visiter la maison. Simplicité et abandon charmants.
-apparat: []
+apparat:
+- ligne: 4
+  lemme: Guilh
+  type: abreviation
+  note: Guilhem (la propriétaire de l'appartement)
 critique: Les lignes sous le filet reviennent sur la visite chez M\textsuperscript{me} de Labarthe racontée f.~30~v\textsuperscript{o}.
 historique: |
   Guiraud est un tailleur ; la tunique est sans doute celle de sa tenue d'interprète, kaki, à tête de sphinx au collet (Tessan, dans Fernand-Laurent 1917, p.~\textsc{xii}--\textsc{xiii}). Le « semestre » payé à M\textsuperscript{lle} Guilhem est le loyer de l'appartement du 24, rue de Languedoc, gardé pendant la guerre (voir f.~27~v\textsuperscript{o}) : 15~F par mois, quand un ouvrier célibataire payait une centaine de francs de pension complète en Haute-Garonne (March 1925, p.~237--238). La Compagnie Française doit être un magasin de tissus ; les fleurs sont sans doute pour Marguerite (voir f.~32~r\textsuperscript{o}).

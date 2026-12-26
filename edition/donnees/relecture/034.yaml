@@ -210,3 +210,10 @@ lecture_a_l_aveugle_2026_12:
     avant: Au Retour grosses nuées encre ciel – \add{annoncant} orage
     apres: Au Retour, grosses nuées encre ciel – \add{annoncant} orage
     preuve: 'passe finale du 23 décembre : Un petit trait courbe isolé, au niveau de la ligne entre « Retour » et « grosses », descend toucher la barre du t de « avant » sans appartenir à sa hampe : c''est une virgule.'
+relecture_2026_12_25:
+  methode: relecture visuelle complète des 185 clichés et vérification par zooms HD 1:1/3x (RVB + contraste) sur les scans bruts (25 décembre 2026)
+  changements:
+  - ligne: 18
+    avant: plusieurs
+    apres: plusis
+    preuve: 'zoom HD 3× : abréviation « plusis » (6 lettres), indûment développée'

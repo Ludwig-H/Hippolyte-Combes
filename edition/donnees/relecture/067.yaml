@@ -178,3 +178,14 @@ lecture_a_l_aveugle_2026_12:
   - ligne: 18
     avant: '\ind Gift au Q.M.S Tait : 5 fr. —'
     apres: '\ind gift au q. m. S^{t} \inc{Reid} : 5 fr. —'
+relecture_2026_12_25:
+  methode: relecture visuelle complète des 185 clichés et vérification par zooms HD 1:1/3x (RVB + contraste) sur les scans bruts (25 décembre 2026)
+  changements:
+  - ligne: 14
+    avant: 20 c
+    apres: 50 c
+    preuve: 'zoom HD 1:1 : chiffre 5 à traverse haute et panse arrondie, distinct du 2 de la l. 15'
+  - ligne: 18
+    avant: \inc{Reid}
+    apres: \inc{Tait}
+    preuve: 'zoom HD 3× : barre haute de T à l''initiale et t final barré'

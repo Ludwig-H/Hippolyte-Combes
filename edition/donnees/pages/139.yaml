@@ -11,7 +11,7 @@ transcription: |
   A 8^{H} \fr{1}{2}, chz Escribe, joaillier, puis chz dentiste
   A 10^{H}, quitté maison et rejoint Margte
   Partis de S^{te} Marie, vers 11^{H} 40
-  oncle ns a accompagnés gare
+  oncle ma accompagnés gare
   Pris express midi 39. 15 m. de retard.
   A Carcassonne, pu embrasser Jean
   A Béziers, à 4^{H} \fr{1}{2}. Montés à pied ville
@@ -46,6 +46,10 @@ apparat:
   lemme: 11^{H} 40
   type: lecture
   note: 'chiffre empâté ; autre lecture : 11~h~20'
+- ligne: 7
+  lemme: ma
+  type: graphie
+  note: pour « m'a » (ou lapsus pour « nous a », le participe étant au pluriel)
 - ligne: 8
   lemme: 15 m.
   type: abreviation

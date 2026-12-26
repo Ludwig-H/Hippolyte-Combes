@@ -154,3 +154,10 @@ lecture_a_l_aveugle_2026_12:
   - ligne: 8
     avant: \droite 27 kos. – 2 sacs
     apres: \droite 27 kos – 2 sacs
+relecture_2026_12_25:
+  methode: relecture visuelle complète des 185 clichés et contre-expertise par zooms HD bruts (4x–6x) sur scans_haute_qualite/ (25–26 décembre 2026)
+  changements:
+  - ligne: 5
+    avant: \crochet{5}\crochet{3}— Voiturier,
+    apres: \crochet{5}\crochet{3}Voiturier,
+    preuve: 'zoom HD brut : le trait horizontal est la barre supérieure du crochet interne couvrant les l. 5–7, non un tiret distinct'

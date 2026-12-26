@@ -217,3 +217,10 @@ lecture_a_l_aveugle_2026_12:
   - ligne: 20
     avant: \ind [ — Dépenses mess pour janvier = 79^{f} 10
     apres: \crochet{1}— Dépenses mess pour janvier = 79^{f} + 10^{f}
+relecture_2026_12_25:
+  methode: relecture visuelle complète des 185 clichés et vérification par zooms HD 1:1/3x (RVB + contraste) sur les scans bruts (25 décembre 2026)
+  changements:
+  - ligne: 19
+    avant: 3^{H} s
+    apres: 3^{H} \fr{1}{2}
+    preuve: 'zoom HD 1:1 : fraction 1/2 oblique nette (correspondant au train de Doullens du lendemain, f. 64 r°)'

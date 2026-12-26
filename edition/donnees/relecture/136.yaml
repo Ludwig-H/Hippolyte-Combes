@@ -283,3 +283,10 @@ lecture_a_l_aveugle_2026_12:
   - ligne: 19
     avant: 'gâteau des allées : 1 \inc{90}. — chez \inc{Henry} \inc{Testex}'
     apres: 'gâteau des alliés : 1^{f}50. – chez Heinz Testex'
+relecture_2026_12_25:
+  methode: relecture visuelle complète des 185 clichés et contre-expertise par zooms HD bruts (4x–6x) sur scans_haute_qualite/ (25–26 décembre 2026)
+  changements:
+  - ligne: 19
+    avant: 'gâteau des alliés : 1^{f}50.'
+    apres: 'gâteau des alliés : 1 \inc{90}.'
+    preuve: 'zoom HD brut : trois signes seulement (« 1 », « 9 » à boucle supérieure fermée et haste verticale, « 0 »), sans « f » ni « 5 »'
