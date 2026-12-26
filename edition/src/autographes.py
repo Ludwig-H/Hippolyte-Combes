@@ -1,10 +1,9 @@
 #!/usr/bin/env python3
 """Écriture d'Hippolyte Combes en tracés vectoriels, pour la couverture.
 
-Écrit dans illustrations/ :
-  autographe_titre.svg            « Livre-Journal », de la couverture du carnet
-  autographe_titre_dates.svg      le titre et les dates, tels qu'ils sont disposés sur le carnet
-  autographe_28_aout_1916.svg     f. 15 v°, l. 11-12 : « Aucun confort. Jamais + mal logé / Vie végétative déprimante & abrutissante »
+Écrit dans illustrations/, d'après la couverture du carnet :
+  autographe_titre.svg    « Livre-Journal »
+  autographe_dates.svg    un trait, « Du 25 juillet 1916 / au 30 avril 1917 », un trait
 
 Méthode : on rapporte chaque point à la teinte du papier alentour, ce qui ne laisse que l'encre ; on lisse le long des traits,
 jamais en travers, ce qui efface le grain du papier sans changer le dessin des lettres ; on suit le bord de l'encre et on
@@ -177,7 +176,8 @@ def ecrire(nom: str, titre: str, traces: list[np.ndarray], ecart: float) -> None
     print(f"{nom}.svg : {len(traces)} contours, {d.count('C')} courbes")
 
 
-def couverture_du_carnet() -> None:
+def couverture_du_carnet() -> np.ndarray:
+    """L'encre de l'étiquette : la photographie rapportée au papier bleu, sans la reliure rouge du haut."""
     im = np.asarray(Image.open(CLICHES / "20251126_092853.jpg").convert("RGB").crop((60, 600, 1870, 2250))).astype("float32")
     v = im @ np.array((0, 0.35, 0.65), "float32")  # dans le bleu, le papier est clair et l'encre sombre
     reliure = ndi.binary_dilation(im[..., 0] > im[..., 2] * 0.9, iterations=5)
@@ -185,19 +185,27 @@ def couverture_du_carnet() -> None:
     v[reliure] = np.median(v[60:140])
     r = rapport_au_papier(v, 1.0)
     r[reliure] = 1.05
+    return r
+
+
+def titre(r: np.ndarray) -> None:
     p = contours(lisser_le_long(r, 10, 6, 1.4, 5, 16), 0.73, 2400, 500, 7)
-    ecrire("autographe_titre_dates", "Livre-Journal, du 25 juillet 1916 au 30 avril 1917 (couverture du carnet)", p, 1.0)
-    ecrire("autographe_titre", "Livre-Journal (couverture du carnet)", [q for q in p if q[:, 1].max() < 0.4 * AGRANDI * len(r)], 1.0)
+    ecrire("autographe_titre", "Livre-Journal (couverture du carnet)", p, 1.0)
 
 
-def lignes_du_28_aout() -> None:
-    im = np.asarray(Image.open(CLICHES / "20251126_094215.jpg").convert("RGB").crop((60, 1250, 2324, 1760))).astype("float32")
-    r = lisser_le_long(rapport_au_papier(im.mean(2), 0.6), 3, 2, 1.0, 2, 10)
-    p = [q for q in contours(r, 0.66, 900, 250, 2.5)  # sans les bouts des lignes 10 et 13
-         if q[:, 1].min() >= 60 and q[:, 1].max() > 230 and q[:, 1].min() + q[:, 1].max() <= 2112]
-    ecrire("autographe_28_aout_1916", "Aucun confort. Jamais + mal logé / Vie végétative déprimante &amp; abrutissante (28 août 1916, f. 15 v°)", p, 0.7)
+def dates(r: np.ndarray) -> None:
+    """Écriture plus petite et plus chargée d'encre : lissage plus léger, et l'on rouvre les boucles visibles sur la photographie."""
+    p = contours(lisser_le_long(r, 9, 5, 1.2, 3.4, 14), 0.66, 1500, 130, 4)
+    sens = np.sign(aire(max(p, key=lambda q: abs(aire(q)))))
+    creux = [q.mean(0) for q in p if aire(q) * sens < 0]
+    boucles = [q for q in contours(lisser_le_long(r, 4, 2, 1.0, 2.0, 14), 0.62, 1500, 900, 3)
+               if aire(q) * sens < 0 and abs(aire(q)) < 5000 and all(np.hypot(*(q.mean(0) - c)) > 40 for c in creux)]
+    plat = lambda q: np.ptp(q[:, 1]) < 0.3 * np.ptp(q[:, 0]) and np.ptp(q[:, 0]) > 400
+    traits = [adoucir(q, 45) for q in contours(lisser_le_long(r, 14, 6, 1.8, 7, 16), 0.78, 6000, 1e9, 10) if plat(q)]  # la plume y sèche
+    ecrire("autographe_dates", "Du 25 juillet 1916 au 30 avril 1917 (couverture du carnet)", [q for q in p if not plat(q)] + boucles + traits, 0.9)
 
 
 if __name__ == "__main__":
-    couverture_du_carnet()
-    lignes_du_28_aout()
+    encre = couverture_du_carnet()
+    titre(encre[:660])
+    dates(encre[620:])
