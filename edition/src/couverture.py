@@ -19,7 +19,7 @@ from PIL import Image
 
 EDITION = Path(__file__).resolve().parents[1]
 L, H, FOND_PERDU = 170, 240, 3  # format rogné et débord (mm)
-HAUT, TITRE, ECART, DATES = 187, 74, 5.5, 50  # première : haut du titre, largeur du titre, blanc, largeur des dates (mm)
+HAUT, TITRE, ECART, DATES = 177, 74, 5.5, 50  # première : haut du titre, largeur du titre, blanc, largeur des dates (mm)
 OMBRE, LUMIERE = (30, 27, 28), (231, 222, 201)  # noirs et blancs du portrait ; un peu plus sombre que le fond, pour que le bord se voie
 
 
