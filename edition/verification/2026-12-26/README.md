@@ -85,7 +85,7 @@ Il en reste cinq, toutes certaines : ff. 4 v°, 59 v°, 62 r°, 67 r° et 73 v°
 
 ### Dernière relecture intégrale
 
-Trente-cinq lecteurs ont repris le livre construit : transcription, lecture suivie, notes, commentaires, introduction, chapitres, annexes, index, images, arbres et cartes. Chaque remarque a été contredite par un second lecteur ; 107 sur 115 ont été retenues et appliquées.
+Trente-cinq lecteurs ont repris le livre construit : transcription, lecture suivie, notes, commentaires, introduction, chapitres, annexes, index, images, arbres et cartes. Chaque remarque a été contredite par un second lecteur ; 107 sur 115 ont été retenues. Toutes sont appliquées, sauf une, facultative (un « ? » dans un renvoi du f. 44 r°), et la moitié d'une autre : dire lequel des canonniers de Toulon est Hippolyte ne reposait que sur la ressemblance des visages.
 
 - **Cartes** : neuf cartes sur onze redessinées. Des noms étaient posés sur le front, sur une flèche ou à côté de leur rivière (Armentières, Ypres, Beaumont-Hamel, Acheux, Hazebrouck, le Tarn, le canal du Midi) ; deux étiquettes du front étaient inexactes ; Hippolyte vit à Nogent « jusqu'en 1915 », et non 1914. Le générateur redonne les anciennes cartes au point près : seules ces corrections ont changé.
 - **Images** : la photographie des professeurs du Caousou vient maintenant de la brochure de l'école, complète et sans reflet ; les enfants au jardin et le portrait mortuaire de François Combes sont recadrés ; deux légendes sont corrigées (Montauban, 1924 ; Toulon, 1915).
