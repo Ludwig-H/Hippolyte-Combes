@@ -1,47 +1,46 @@
 % Arbres généalogiques (actes d'état civil, faire-part, fichier INSEE des décès, études familiales de Pierre Combes).
-% Personnes vivantes : nom et lien seulement. En bleu : les personnes nommées dans le carnet.
+% Personnes vivantes : nom et lien seulement. Médaillons : src/medaillons.py.
 \tikzset{
-  LJn/.style={align=center,inner sep=0.6mm,font=\fontsize{7.4pt}{8.9pt}\selectfont,text width=#1,anchor=north,
-              execute at begin node={\hyphenpenalty=10000\relax\exhyphenpenalty=10000\relax}},
+  LJn/.style={align=center,inner sep=0.6mm,font=\fontsize{8.1pt}{9.6pt}\selectfont,text width=#1,anchor=north,
+              execute at begin node={\hyphenpenalty=10000\relax\exhyphenpenalty=10000\relax\strut}},
   LJn/.default=24mm,
-  LJl/.style={draw=black!60,line width=0.5pt}, LJx/.style={font=\fontsize{8pt}{8pt}\selectfont,fill=white,inner sep=0.8mm}}
+  LJl/.style={draw=black!60,line width=0.5pt}, LJx/.style={font=\fontsize{8.4pt}{8.4pt}\selectfont,fill=white,inner sep=0.8mm}}
 % portrait rond : \LJrond{x}{y}{rayon (mm)}{image}{cadre}
 \newcommand{\LJrond}[5]{\begin{scope}[shift={(#1,#2)}]\clip (0,0) circle (#3);\node[inner sep=0pt] at (0,0) {\pgfmathsetmacro{\LJd}{2.04*#3}\includegraphics[width=\LJd mm]{illustrations/medaillons/#4.jpg}};\end{scope}%
   \draw[#5] (#1,#2) circle (#3);}
-\newcommand{\LJcarnet}[1]{\textcolor{LJbleu}{\textbf{#1}}}
 
 \begin{figure}[p]
 \centering
 \begin{tikzpicture}[x=1mm,y=1mm]
-  \path (0,12) rectangle (141,-181);
+  \path (0,11) rectangle (141,-181);
   % --- grands-parents
   \LJrond{20}{0}{9}{francois}{LJl}
   \node[LJn=38mm] at (20,-9.5) {\textbf{François Combes}\\1789--1855, menuisier-ébéniste};
-  \node[LJn=34mm] at (62,-2) {\textbf{Madeleine Fabre-Hugon}\\1792--1863};
-  \node[LJn=30mm] at (92,-2) {\textbf{Pierre Alric}\\limonadier à Millau};
-  \node[LJn=26mm] at (126,-2) {\textbf{Marie Bouquié}};
+  \node[LJn=34mm] at (62,-1.5) {\textbf{Madeleine Fabre-Hugon}\\1792--1863};
+  \node[LJn=30mm] at (92,-1.5) {\textbf{Pierre Alric}\\limonadier à Millau};
+  \node[LJn=26mm] at (126,-1.5) {\textbf{Marie Bouquié}};
   \draw[LJl] (29,0) -- (76,0); \draw[LJl] (80,0) -- (136,0);
-  \draw[LJl] (42,0) -- (42,-31); \draw[LJl] (108,0) -- (108,-31);
+  \draw[LJl] (42,0) -- (42,-27.5); \draw[LJl] (108,0) -- (108,-27.5);
   % --- parents
-  \LJrond{42}{-40}{9.5}{pere_avocat}{LJl} \LJrond{108}{-40}{9.5}{mere}{LJl}
-  \draw[LJl] (51.5,-40) -- node[LJx] {mariés à Millau le 22~juillet 1864} (98.5,-40);
-  \node[LJn=48mm] at (42,-50) {\LJcarnet{Hippolyte Combes}, le père\\1825--1899, avocat à Toulouse, puis à Millau};
-  \node[LJn=40mm] at (108,-50) {\LJcarnet{Anaïs Alric}\\1838--1907};
-  \draw[LJl] (75,-42) -- (75,-66);
+  \LJrond{42}{-37}{9.5}{pere_avocat}{LJl} \LJrond{108}{-37}{9.5}{mere}{LJl}
+  \draw[LJl] (51.5,-37) -- node[LJx] {mariés à Millau le 22~juillet 1864} (98.5,-37);
+  \node[LJn=48mm] at (42,-47) {\textbf{Hippolyte Combes}, le père\\1825--1899\\avocat à Toulouse, puis à Millau};
+  \node[LJn=40mm] at (108,-47) {\textbf{Anaïs Alric}\\1838--1907};
+  \draw[LJl] (75,-39) -- (75,-62);
   % --- fratrie
-  \draw[LJl] (13,-66) -- (90,-66); \foreach \x in {13,37.5,62,90} \draw[LJl] (\x,-66) -- (\x,-70);
-  \LJrond{13}{-79}{8.8}{francoise}{LJl} \LJrond{37.5}{-79}{8.8}{josephine}{LJl} \LJrond{62}{-79}{8.8}{maria}{LJl}
-  \LJrond{90}{-82}{12}{hippolyte}{draw=LJbleu,line width=1.4pt} \LJrond{124.5}{-82}{12}{marguerite}{draw=LJbleu,line width=1.4pt}
-  \draw[LJl] (102.2,-82) -- (112.3,-82);
-  \node[LJn=24.5mm] at (13,-88.5) {\textbf{Françoise}\\1871--1942\\carmélite à Périgueux};
-  \node[LJn=24.5mm] at (37.5,-88.5) {\LJcarnet{Joséphine}\\1873--1914};
-  \node[LJn=24.5mm] at (62,-88.5) {\LJcarnet{Maria}\\1875--1903\\missionnaire,\\morte à Carthage};
-  \node[LJn=31.5mm] at (90,-94.7) {{\fontsize{8.6pt}{10pt}\selectfont\LJcarnet{Hippolyte Combes}}\\1876--1970\\professeur d'anglais};
-  \node[LJn=31.5mm] at (124.5,-94.7) {{\fontsize{8.6pt}{10pt}\selectfont\LJcarnet{Marguerite Calmels}}\\1892--1974};
-  \node[LJn=70mm,font=\fontsize{7pt}{8.4pt}\selectfont\itshape] at (36,-104) {et cinq enfants morts en bas âge, entre 1869 et 1878 ou peu après};
-  \draw[LJl] (107.25,-82) -- (107.25,-118); \node[LJx] at (107.25,-111) {mariés à Millau le 25~octobre 1917};
+  \draw[LJl] (13,-62) -- (90,-62); \foreach \x in {13,37.5,62,90} \draw[LJl] (\x,-62) -- (\x,-66);
+  \LJrond{13}{-75}{8.8}{francoise}{LJl} \LJrond{37.5}{-75}{8.8}{josephine}{LJl} \LJrond{62}{-75}{8.8}{maria}{LJl}
+  \LJrond{90}{-78}{12}{hippolyte}{draw=LJbleu,line width=1.4pt} \LJrond{124.5}{-78}{12}{marguerite}{draw=LJbleu,line width=1.4pt}
+  \draw[LJl] (102.2,-78) -- (112.3,-78);
+  \node[LJn=24.5mm] at (13,-84.5) {\textbf{Françoise}\\1871--1942\\carmélite\\à Périgueux};
+  \node[LJn=24.5mm] at (37.5,-84.5) {\textbf{Joséphine}\\1873--1914};
+  \node[LJn=24.5mm] at (62,-84.5) {\textbf{Maria}\\1875--1903\\missionnaire,\\morte à Carthage};
+  \node[LJn=31.5mm] at (90,-90.7) {{\fontsize{9pt}{10.6pt}\selectfont\textbf{Hippolyte Combes}}\\1876--1970\\professeur d'anglais};
+  \node[LJn=31.5mm] at (124.5,-90.7) {{\fontsize{9pt}{10.6pt}\selectfont\textbf{Marguerite Calmels}}\\1892--1974};
+  \node[LJn=70mm,font=\fontsize{7.8pt}{9.4pt}\selectfont\itshape] at (36,-101) {et cinq enfants morts en bas âge, entre 1869 et 1878 ou peu après};
+  \draw[LJl] (107.25,-78) -- (107.25,-113.5); \node[LJx] at (107.25,-107) {mariés à Millau le 25~octobre 1917};
   % --- enfants
-  \draw[LJl] (10.5,-118) -- (130.5,-118);
+  \draw[LJl] (10.5,-113.5) -- (130.5,-113.5);
   \foreach \x/\i/\n/\t in {10.5/valentine_fille/Valentine/{1918--2018\\ép.~André Combès},
                           30.5/francois_fils/François/{1920--2006\\physicien},
                           50.5/joseph/Joseph/{1921--2021\\magistrat},
@@ -49,11 +48,14 @@
                           90.5/marie_therese/Marie-Thérèse/{1925--2014\\ép.~Paul Vincens},
                           110.5/pierre/Pierre/{1928--2004\\polytechnicien},
                           130.5/michel/Michel/{1930--2013}}
-    {\draw[LJl] (\x,-118) -- (\x,-121.5); \LJrond{\x}{-130}{8.4}{\i}{LJl} \node[LJn=19.5mm] at (\x,-139) {\textbf{\n}\\\t};}
-  % --- petits-fils liés au carnet
-  \draw[LJl] (30.5,-150.5) -- (30.5,-157); \draw[LJl] (50.5,-150.5) -- (50.5,-157);
-  \node[LJn=20mm] at (30.5,-157) {\textbf{Maurice}\\a transmis\\le carnet}; \node[LJn=21mm] at (50.5,-157) {\textbf{Pierre}\\historien de\\la famille};
-  \node[LJn=74mm,align=left,font=\fontsize{7.2pt}{9pt}\selectfont] at (101,-159) {\textcolor{LJbleu}{\textbf{En bleu}}, les personnes nommées dans le carnet. Les portraits des sept enfants sont tirés de la photographie de la page~\pageref{intro:fratrie}.};
+    {\draw[LJl] (\x,-113.5) -- (\x,-117); \LJrond{\x}{-125.5}{8.4}{\i}{LJl} \node[LJn=19.5mm] at (\x,-134.5) {\textbf{\n}\\\t};}
+  % --- petits-enfants et arrière-petits-enfants liés au carnet
+  \foreach \x in {30.5,50.5,70.5} \draw[LJl] (\x,-146) -- (\x,-151);
+  \node[LJn=20mm] at (30.5,-151) {\textbf{Maurice}\\a transmis\\le carnet}; \node[LJn=20mm] at (50.5,-151) {\textbf{Pierre}\\historien de\\la famille};
+  \node[LJn=20mm] at (70.5,-151) {\textbf{Anne}\\ép.~Philippe\\Hauseux};
+  \draw[LJl] (70.5,-162.5) -- (70.5,-166) (58.5,-169.5) -- (58.5,-166) -- (82.5,-166) -- (82.5,-169.5);
+  \node[LJn=22mm] at (58.5,-169.5) {\textbf{Pierre-Alain}\\a rassemblé\\les archives}; \node[LJn=22mm] at (82.5,-169.5) {\textbf{Louis}\\a établi\\l'édition};
+  \node[LJn=50mm,font=\fontsize{7.8pt}{9.4pt}\selectfont\itshape] at (112,-151) {et d'autres petits-enfants\\et arrière-petits-enfants};
 \end{tikzpicture}
 \caption{La famille Combes.}\label{arbre-combes}
 \end{figure}
@@ -70,20 +72,20 @@
   % --- parents
   \draw[LJl] (14,-16) -- (58,-16); \foreach \x in {14,37,58} \draw[LJl] (\x,-16) -- (\x,-21);
   \draw[LJl] (88,-16) -- (122,-16); \foreach \x in {88,122} \draw[LJl] (\x,-16) -- (\x,-21);
-  \node[LJn=26mm] at (14,-21) {\LJcarnet{Élisabeth}, «~la tante~»,\\et \LJcarnet{Émile Crouzet},\\«~l'oncle~»\\à Toulouse}; \node[LJn=16mm] at (37,-21) {\textbf{Anna}};
+  \node[LJn=29mm] at (14.2,-21) {\textbf{Élisabeth}, «~la tante~»,\\et \textbf{Émile Crouzet},\\«~l'oncle~»\\à Toulouse}; \node[LJn=16mm] at (37,-21) {\textbf{Anna}};
   \LJrond{58}{-30}{9.2}{gabriel}{LJl} \LJrond{88}{-30}{9.2}{valentine}{LJl} \draw[LJl] (67.2,-30) -- (78.8,-30);
-  \node[LJn=30mm] at (58,-40) {\LJcarnet{Gabriel Calmels}\\1852--1921, médecin}; \node[LJn=30mm] at (88,-40) {\LJcarnet{Valentine Cartairade}\\1858--1943};
-  \node[LJn=30mm] at (122,-21) {\LJcarnet{Thérèse}, «~tante Thérèse~»,\\et \LJcarnet{Charles Layral},\\notaire à Millau};
+  \node[LJn=30mm] at (58,-40) {\textbf{Gabriel Calmels}\\1852--1921, médecin}; \node[LJn=30mm] at (88,-40) {\textbf{Valentine Cartairade}\\1858--1943};
+  \node[LJn=36mm] at (122,-21) {\textbf{Thérèse}, «~tante Thérèse~»,\\et \textbf{Charles Layral},\\notaire à Millau};
   \draw[LJl] (73,-30) -- (73,-58);
   % --- génération de Marguerite
   \draw[LJl] (14,-38) -- (14,-62.8); \LJrond{14}{-72}{9.2}{jean_crouzet}{LJl}
-  \node[LJn=26mm] at (14,-82) {\LJcarnet{Jean Crouzet}\\†~1932\\prêtre à Toulouse};
+  \node[LJn=26mm] at (14,-82) {\textbf{Jean Crouzet}\\†~1932\\prêtre à Toulouse};
   \draw[LJl] (43,-58) -- (118,-58); \foreach \x in {43,69,93,118} \draw[LJl] (\x,-58) -- (\x,-62.8);
   \LJrond{43}{-72}{9.2}{madeleine}{LJl} \LJrond{93}{-72}{9.2}{mimi}{LJl} \LJrond{118}{-75}{12}{marguerite}{draw=LJbleu,line width=1.4pt}
-  \node[LJn=27mm] at (43,-82) {\LJcarnet{Madeleine}\\ép.~le D\textsuperscript{r}~Fernand Vincens,\\Saint-Chély-d'Apcher}; \node[LJn=20mm] at (69,-63.5) {\LJcarnet{Pierre}\\1884--1924\\médecin};
-  \node[LJn=24mm] at (93,-82) {\LJcarnet{Anne-Marie},\\«~Mimi~»\\1888--1975}; \node[LJn=36mm] at (118,-88) {{\fontsize{8.6pt}{10pt}\selectfont\LJcarnet{Marguerite}}\\1892--1974\\ép.~Hippolyte Combes};
-  \draw[LJl] (43,-96.4) -- (43,-101); \node[LJn=60mm] at (43,-101) {\textbf{Germaine}, \textbf{Robert}, \textbf{Gabriel}, «~Gaby~» :\\\LJcarnet{les enfants Vincens}};
-  \node[LJn=130mm,align=left,font=\fontsize{7.8pt}{10pt}\selectfont] at (70,-118) {\textbf{Les cousins de Neuilly.} Eugénie-Joséphine Calmels, sans doute sœur de Joseph Hippolyte, avait épousé un notaire de Millau, Charles Fabry. Sa petite-fille, Marguerite Barnerot, est la \LJcarnet{M\textsuperscript{me}~Faure} du carnet, chez qui Hippolyte déjeune en traversant Paris. Ses enfants : \LJcarnet{Henri} (†~1918), \LJcarnet{André}, \LJcarnet{Germaine}, \LJcarnet{Marcel}.\\[1.5mm]
+  \node[LJn=32mm] at (43,-82) {\textbf{Madeleine}\\ép.~le D\textsuperscript{r}~Fernand Vincens,\\Saint-Chély-d'Apcher}; \node[LJn=20mm] at (69,-63.5) {\textbf{Pierre}\\1884--1924\\médecin};
+  \node[LJn=24mm] at (93,-82) {\textbf{Anne-Marie},\\«~Mimi~»\\1888--1975}; \node[LJn=36mm] at (118,-88) {{\fontsize{9pt}{10.6pt}\selectfont\textbf{Marguerite}}\\1892--1974\\ép.~Hippolyte Combes};
+  \draw[LJl] (43,-94.5) -- (43,-101); \node[LJn=60mm] at (43,-101) {\textbf{Germaine}, \textbf{Robert}, \textbf{Gabriel}, «~Gaby~» :\\\textbf{les enfants Vincens}};
+  \node[LJn=130mm,align=left,font=\fontsize{8.6pt}{10.8pt}\selectfont] at (70,-118) {\textbf{Les cousins de Neuilly.} Eugénie-Joséphine Calmels, sans doute sœur de Joseph Hippolyte, avait épousé un notaire de Millau, Charles Fabry. Sa petite-fille, Marguerite Barnerot, est la \textbf{M\textsuperscript{me}~Faure} du carnet, chez qui Hippolyte déjeune en traversant Paris. Ses enfants : \textbf{Henri} (†~1918), \textbf{André}, \textbf{Germaine}, \textbf{Marcel}.\\[1.5mm]
   \textbf{Sources.} Actes d'état civil, faire-part, fichier des décès de l'INSEE ; recherches de Pierre Combes.};
 \end{tikzpicture}
 \caption{La famille Calmels.}\label{arbre-calmels}
