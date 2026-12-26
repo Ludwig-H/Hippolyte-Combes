@@ -37,10 +37,6 @@ apparat:
   lemme: billeting
   type: emprunt
   note: 'billeting officer (l.~3--4) : officier chargé du logement des troupes'
-- ligne: 6
-  lemme: etc etc
-  type: autre
-  note: mots noircis par l'encre, non rayés
 - ligne: 16
   lemme: ct
   type: abreviation

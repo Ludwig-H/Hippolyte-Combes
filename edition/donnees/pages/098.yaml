@@ -48,7 +48,7 @@ apparat:
 - ligne: 13
   lemme: '14'
   type: surcharge
-  note: chiffre repassé et noirci ; la suite des jours donne bien le 14
+  note: chiffre repassé ; la suite des jours donne bien le 14
 - ligne: 13
   lemme: principt
   type: abreviation
@@ -64,7 +64,7 @@ apparat:
 - ligne: 16
   lemme: carts & cars
   type: emprunt
-  note: charrettes et autos ; « carts » est noirci par l'encre, non rayé
+  note: charrettes et autos
 - ligne: 21
   lemme: passim
   type: autre

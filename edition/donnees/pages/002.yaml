@@ -38,14 +38,10 @@ lecture: |
   Vers 7 heures et demie du soir, visite des dames du château, et les ai conduites au mess de mes officiers.
   $ À Mme Backer, pour le repas d'hier et 4 œufs : 1,50 F. Divers : 15 c.
 apparat:
-- ligne: 5
-  lemme: élancés
-  type: autre
-  note: mot noirci par l'encre, non rayé
 - ligne: 7
   lemme: \inc{ondoyants}
   type: lecture
-  note: 'mot noirci et tassé au bord, très incertain ; autres lectures : serrés, nuages'
+  note: 'mot tassé au bord, très incertain ; autres lectures : serrés, nuages'
 - ligne: 15
   lemme: R. Fus^{rs}
   type: abreviation

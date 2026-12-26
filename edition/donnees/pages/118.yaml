@@ -50,10 +50,6 @@ apparat:
   type: abreviation
   note: Pas-en-Artois (Pas-de-Calais)
 - ligne: 9
-  lemme: nouveau
-  type: autre
-  note: mot noirci par l'encre, non rayé
-- ligne: 9
   lemme: propr^{ie}
   type: abreviation
   note: propriétaire

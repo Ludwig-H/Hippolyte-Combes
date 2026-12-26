@@ -35,26 +35,18 @@ lecture: |
   Les Australiens.
   $ Cartes postales : 15 c. Lait : 50 c.
 apparat:
-- ligne: 2
-  lemme: et partie
-  type: autre
-  note: 'mots non rayés : le trait qui les touche souligne « Août /16 »'
 - ligne: 5
   lemme: légt
   type: abreviation
-  note: légèrement ; mot noirci par l'encre, non rayé
+  note: légèrement
 - ligne: 7
   lemme: Sailly
   type: surcharge
-  note: écrit au crayon sur « Maur », à l'encre et non biffé
+  note: écrit au crayon sur « Maur », à l'encre
 - ligne: 9
   lemme: Boch
   type: abreviation
   note: Boches
-- ligne: 10
-  lemme: haut
-  type: autre
-  note: mot noirci par l'encre, non rayé
 - ligne: 15
   lemme: Maxie
   type: graphie

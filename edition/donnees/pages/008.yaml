@@ -33,10 +33,6 @@ lecture: |
   $ Payé à la fermière, lait et bière : hier, 20 c ; et aujourd'hui, 20 c + 10 c + 10 c.
   $ À Bailleul : cartes postales, 50 c et 60 c ; divers, 10 c ; 4 pattes de cuivre pour guêtres, 1,20 F.
 apparat:
-- ligne: 2
-  lemme: Tjours
-  type: autre
-  note: mot noirci par l'encre, non rayé
 - ligne: 6
   lemme: garret
   type: emprunt

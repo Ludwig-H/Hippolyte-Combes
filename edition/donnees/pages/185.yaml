@@ -56,9 +56,9 @@ apparat:
   type: emprunt
   note: voiture-citerne à eau
 - ligne: 19
-  lemme: en cie L^{t}
-  type: autre
-  note: 'mots noircis par l''encre, non rayés ; cie : compagnie'
+  lemme: cie
+  type: abreviation
+  note: compagnie
 - ligne: 22
   lemme: sunset
   type: emprunt

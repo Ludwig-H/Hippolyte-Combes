@@ -56,10 +56,6 @@ apparat:
   lemme: Lauraguais
   type: graphie
   note: pour « Lauragais »
-- ligne: 14
-  lemme: village
-  type: autre
-  note: mot noirci par l'encre, non rayé
 - ligne: 17
   lemme: Revenu
   type: disposition
@@ -76,10 +72,6 @@ apparat:
   lemme: P.
   type: abreviation
   note: Père
-- ligne: 22
-  lemme: échangé
-  type: autre
-  note: mot noirci par l'encre, non rayé
 - ligne: 27
   lemme: Sweets & cakes
   type: emprunt

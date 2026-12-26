@@ -43,10 +43,6 @@ lecture: |
   Nuit extrêmement noire. Routes lamentablement sales.
   $ Coupe de cheveux : 20 c.
 apparat:
-- ligne: 10
-  lemme: mairie
-  type: autre
-  note: mot noirci par l'encre, non rayé
 - ligne: 20
   lemme: extrêm^{t}
   type: abreviation

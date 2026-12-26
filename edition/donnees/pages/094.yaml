@@ -56,10 +56,6 @@ apparat:
   lemme: Army troops
   type: emprunt
   note: troupes rattachées directement à l'armée
-- ligne: 14
-  lemme: venu
-  type: autre
-  note: mot noirci par l'encre, non rayé
 - ligne: 15
   lemme: ^{ème} corps
   type: disposition

@@ -9,6 +9,7 @@ extraits:
   - {cliche: 49, folio: "f. 25 r°", rect: [0.295, 0.000, 0.495, 0.058], legende: "«~Levé 7\\textsuperscript{H}\\,\\LJfrac{1}{2}~» : levé à 7~heures et demie"}
   - {cliche: 40, folio: "f. 20 v°", rect: [0.640, 0.742, 0.990, 0.795], legende: "«~avec mes offs~» : avec mes officiers"}
   - {cliche: 60, folio: "f. 30 v°", rect: [0.150, 0.305, 0.315, 0.360], legende: "«~pr~», pour ; «~qq~», quelques"}
+  - {cliche: 68, folio: "f. 34 v°", rect: [0.185, 0.400, 0.385, 0.456], legende: "«~plais bp~» : plais beaucoup"}
   - {cliche: 76, folio: "f. 38 v°", rect: [0.365, 0.590, 0.475, 0.668], legende: "«~ds~», dans ; «~tt~», tout"}
   - {cliche: 76, folio: "f. 38 v°", rect: [0.150, 0.790, 0.225, 0.880], legende: "«~tjs~» : toujours"}
   - {cliche: 7, folio: "f. 3 v°", rect: [0.390, 0.030, 0.535, 0.076], legende: "«~s/ une~» : sur une"}
@@ -21,4 +22,3 @@ extraits:
   - {cliche: 60, folio: "f. 30 v°", rect: [0.490, 0.078, 0.625, 0.108], legende: "«~messe~» : double s à hastes hautes"}
   - {cliche: 17, folio: "f. 9 r°", rect: [0.527, 0.822, 0.735, 0.884], legende: "«~fenêtre~» : circonflexe déporté et soudé au t"}
   - {cliche: 119, folio: "f. 59 v°", rect: [0.020, 0.345, 0.210, 0.385], legende: "mot biffé : «~Remisé~»"}
-  - {cliche: 2, folio: "f. 1 r°", rect: [0.530, 0.212, 0.720, 0.255], legende: "mot noirci par l'encre, non biffé : «~élancés~»"}

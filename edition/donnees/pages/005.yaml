@@ -41,19 +41,11 @@ apparat:
 - ligne: 5
   lemme: 5^{H} 20
   type: lecture
-  note: 'chiffre des heures taché ; autre lecture : 6'
-- ligne: 6
-  lemme: gouttelettes
-  type: autre
-  note: mot noirci par l'encre, non rayé
+  note: 'chiffre des heures ; autre lecture : 6'
 - ligne: 7
   lemme: fin
   type: ajout
   note: écrit au-dessus de la ligne ; sans doute « cheval fin », cheval de selle
-- ligne: 16
-  lemme: trouver
-  type: autre
-  note: mot taché, non rayé
 - ligne: 20
   lemme: Lind
   type: graphie

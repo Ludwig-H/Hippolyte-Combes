@@ -44,11 +44,11 @@ apparat:
 - ligne: 5
   lemme: \inc{Suis}
   type: lecture
-  note: 'ajouté en marge, empâté ; autre lecture : Enfin'
+  note: 'ajouté en marge ; autre lecture : Enfin'
 - ligne: 8
   lemme: \inc{Berning}
   type: lecture
-  note: 'nom empâté ; autre lecture : Boning'
+  note: 'autre lecture : Boning'
 - ligne: 9
   lemme: shifté
   type: emprunt
@@ -72,7 +72,7 @@ apparat:
 - ligne: 17
   lemme: (2 days)
   type: emprunt
-  note: pour deux jours ; mot noirci par l'encre, non rayé
+  note: pour deux jours
 historique: |
   Les \textit{billets} sont les logements chez l'habitant ; l'interprète les cherche avec un officier (voir f.~1~v\textsuperscript{o}). Hippolyte n'est admis au mess qu'en septembre (voir f.~21~v\textsuperscript{o}) : le \textit{cooking} payé à sa logeuse est sans doute la cuisson de ses rations. Berning (lecture incertaine) est peut-être celui pour qui il achète un chapelet à Toulouse, le 2~octobre (voir f.~30~r\textsuperscript{o}).
 sources: []

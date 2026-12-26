@@ -32,14 +32,6 @@ lecture: |
   Pluie cesse. Soleil commence à briller un peu.
   Trop long arrêt au Louvre. Pas assez de temps pour déjeuner au restaurant. Dû revenir par métro à la gare du Nord.
 apparat:
-- ligne: 9
-  lemme: église S^{t}
-  type: autre
-  note: mots noircis par l'encre, non rayés
-- ligne: 12
-  lemme: marron.
-  type: autre
-  note: mot noirci par l'encre, non rayé
 - ligne: 13
   lemme: Mag.
   type: abreviation

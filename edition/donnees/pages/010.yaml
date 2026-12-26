@@ -36,10 +36,6 @@ apparat:
   lemme: \inc{mangé}
   type: lecture
   note: 'mot serré au bord ; autre lecture : bureaux'
-- ligne: 3
-  lemme: mis
-  type: autre
-  note: mot noirci par l'encre, non rayé
 - ligne: 5
   lemme: Steenberke
   type: graphie

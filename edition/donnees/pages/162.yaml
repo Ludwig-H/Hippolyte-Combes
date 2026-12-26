@@ -54,10 +54,6 @@ apparat:
   lemme: Town Major's office
   type: emprunt
   note: bureau du \textit{Town Major}, l'officier chargé du cantonnement
-- ligne: 15
-  lemme: est
-  type: autre
-  note: mot noirci par l'encre, non rayé
 - ligne: 16
   lemme: Cap
   type: abreviation

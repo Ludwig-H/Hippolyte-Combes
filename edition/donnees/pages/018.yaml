@@ -31,15 +31,7 @@ lecture: |
   Fin d'après-midi, sorti pour me distraire. Venu me promener le long de la rivière, la Lys. Causé longtemps avec l'éclusier, puis continué route sur la berge gazonnée. Trouvé oasis d'ombre, de fraîcheur : champ de luzerne, devant champs d'épis de blé tout jaunis par le soleil. Allongé sur le dos, goûté repos délicieux, admirant nuages floconneux collés sur ciel bleu clair.
   $ Un demi-litre de lait : 15 c.
   Après le déjeuner, resté dans ma chambre à lire. Impossible de s'éloigner : air brûlant, soleil torride.
-apparat:
-- ligne: 9
-  lemme: devant
-  type: autre
-  note: mot noirci par l'encre, non rayé
-- ligne: 12
-  lemme: délicieux
-  type: autre
-  note: mot noirci par l'encre, non rayé
+apparat: []
 critique: Les trois dernières lignes, ajoutées en fin de journée, reviennent sur le début de l'après-midi.
 historique: |
   La Lys sépare ici le Nord du Pas-de-Calais. L'éclusier est sans doute celui de Bac-Saint-Maur, avec qui Hippolyte a déjà causé le 10~août (voir f.~8~v\textsuperscript{o}). La luzerne compte parmi les fourrages verts prévus pour les chevaux britanniques (FSPB 1914, chap.~6, §~20) ; le 29~juillet, Hippolyte a fait faucher et peser du fourrage dans un champ (voir f.~3~r\textsuperscript{o}).
