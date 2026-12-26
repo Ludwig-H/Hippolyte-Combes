@@ -289,3 +289,19 @@ relecture_2026_12_25:
     avant: Rentré tôt chambre
     apres: Rentré tôt chamb
     preuve: 'zoom HD brut : « ch-a-m-b » sans « re »'
+jugement_2026_12_26:
+  methode: lignes changées le 25 décembre rejugées à l'aveugle par trois lecteurs, sur l'image agrandie
+  changements:
+  - ligne: 1
+    avant: 10 \sl{Me} \hfill — \sl{Janvier 1917} —
+    apres: 10 \sl{Mer} \hfill — \sl{Janvier 1917} —
+  - ligne: 15
+    avant: Soir, diné seul. Rentré tôt chamb
+    apres: Soir, diné seul. Rentré tôt chambre
+relecture_aveugle_2026_12_26:
+  methode: lecture complète faite sans voir le texte établi ; désaccords jugés à l'aveugle sur l'image agrandie, tout changement confirmé par un second juge et revu
+  changements:
+  - ligne: 24
+    avant: \ind Après-midi, à Septenville & Rubempré,
+    apres: \ind Après-midi, à Septonville & Rubempré,
+    preuve: trois lecteurs séparés, toutes les occurrences du nom comparées

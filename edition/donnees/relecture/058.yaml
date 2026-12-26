@@ -208,3 +208,10 @@ lecture_a_l_aveugle_2026_12:
   - ligne: 10
     avant: '& Longue causerie intime av M^{te}. – Tjs'
     apres: et longue causerie intime avec M^{te}. – Tjs
+relecture_aveugle_2026_12_26:
+  methode: lecture complète faite sans voir le texte établi ; désaccords jugés à l'aveugle sur l'image agrandie, tout changement confirmé par un second juge et revu
+  changements:
+  - ligne: 13
+    avant: Redescendu à 9^{H} 30 av Jean en tram. —
+    apres: Redescendu à 9^{H} 30 avec Jean en tram. —
+    preuve: lecture à l'aveugle et deux juges sur trois

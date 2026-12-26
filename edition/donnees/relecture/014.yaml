@@ -226,3 +226,20 @@ relecture_2026_12_25:
     avant: assz g^{de} chambre
     apres: assz g^{de} chamb
     preuve: 'zoom HD brut : le mot s''arrête net sur le « b » final, sans « re »'
+jugement_2026_12_26:
+  methode: lignes changées le 25 décembre rejugées à l'aveugle par trois lecteurs, sur l'image agrandie
+  changements:
+  - ligne: 13
+    avant: route de Bac St Maur, assz g^{de} chamb
+    apres: route de Bac St Maur, assz g^{de} chambre
+relecture_aveugle_2026_12_26:
+  methode: lecture complète faite sans voir le texte établi ; désaccords jugés à l'aveugle sur l'image agrandie, tout changement confirmé par un second juge et revu
+  changements:
+  - ligne: 5
+    avant: \addm{\inc{Enfin}} Libre avant midi – mais alors harassé
+    apres: \addm{\inc{Suis}} Libre avant midi – mais alors harassé
+    preuve: lecture à l'aveugle et trois juges
+  - ligne: 16
+    avant: '\ind[2] Payé à ma proprié : cooking : 1 \fr{1}{2}'
+    apres: '\ind[2] Payé à ma proprio : cooking : 1 \fr{1}{2}'
+    preuve: lecture à l'aveugle et trois juges

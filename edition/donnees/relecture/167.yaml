@@ -217,3 +217,20 @@ relecture_2026_12_25:
     avant: 1^{f} 15c
     apres: 1^{f} 75c
     preuve: 'zoom HD 1:1 : 7 franc à barre haute et barre transversale médiane nettement détachée de la queue du f (à la différence du 1 droit de « 1^{f} »)'
+jugement_2026_12_26:
+  methode: lignes changées le 25 décembre rejugées à l'aveugle par trois lecteurs, sur l'image agrandie
+  changements:
+  - ligne: 18
+    avant: 'Calvert''s Tooth Powder : 1^{f} 75c \hfill . . .'
+    apres: 'Calvert''s Tooth Powder : 1^{f} 15c \hfill . . .'
+relecture_aveugle_2026_12_26:
+  methode: lecture complète faite sans voir le texte établi ; désaccords jugés à l'aveugle sur l'image agrandie, tout changement confirmé par un second juge et revu
+  changements:
+  - ligne: 3
+    avant: à rêverie & études
+    apres: à rêverie & étude
+    preuve: lecture à l'aveugle et trois juges
+  - ligne: 12
+    avant: Molliens-au-Bois. Auto Wolsey, conduite par
+    apres: Mollien-au-Bois. Auto Wolsey, conduite par
+    preuve: lecture à l'aveugle et trois juges

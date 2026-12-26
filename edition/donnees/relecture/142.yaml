@@ -234,3 +234,14 @@ lecture_a_l_aveugle_2026_12:
   - ligne: 12
     avant: – Ce Matin, en m'eveillant, charmé
     apres: – \add{Ce} Matin, en m'éveillant, charmé
+relecture_aveugle_2026_12_26:
+  methode: lecture complète faite sans voir le texte établi ; désaccords jugés à l'aveugle sur l'image agrandie, tout changement confirmé par un second juge et revu
+  changements:
+  - ligne: 3
+    avant: – Tout l'après-midi, av M^{te}. Elle m'a
+    apres: – Tout l'après-midi, avec M^{te}. Elle m'a
+    preuve: lecture à l'aveugle et trois juges
+  - ligne: 9
+    avant: 11^{H}30 – av Mimi, arrivé train 6^{H} –
+    apres: 11^{H}30 – avec Mimi, arrivé train 6^{H} –
+    preuve: lecture à l'aveugle et trois juges

@@ -231,3 +231,10 @@ lecture_a_l_aveugle_2026_12:
     avant: pataugé boue epaisse.
     apres: pataugé boue épaisse.
     preuve: 'passe finale du 23 décembre : Crochet courbe soudé à gauche du sommet du p, absent du p de « après » sur la même page : accent glissé du e.'
+relecture_aveugle_2026_12_26:
+  methode: lecture complète faite sans voir le texte établi ; désaccords jugés à l'aveugle sur l'image agrandie, tout changement confirmé par un second juge et revu
+  changements:
+  - ligne: 8
+    avant: \ind Après tea, visite à M. & Mme Flutre, instituteurs,
+    apres: \ind Après tea, visite à M. & Mme Flutre, instituteur,
+    preuve: lecture à l'aveugle et trois juges

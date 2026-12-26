@@ -265,3 +265,10 @@ lecture_a_l_aveugle_2026_12:
   - ligne: 23
     avant: '\ind[4] Calvert Tooth Powder : 60 \inc{c}'
     apres: '\ind[4] Calvert Tooth Powder : 60 c'
+relecture_aveugle_2026_12_26:
+  methode: lecture complète faite sans voir le texte établi ; désaccords jugés à l'aveugle sur l'image agrandie, tout changement confirmé par un second juge et revu
+  changements:
+  - ligne: 8
+    avant: M. Carlumont, m'a annoncé qu'il devra quitter
+    apres: M. Coulmont, m'a annoncé qu'il devra quitter
+    preuve: trois lecteurs séparés, toutes les occurrences du nom comparées

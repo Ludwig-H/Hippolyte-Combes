@@ -73,11 +73,11 @@ def main():
         rangee = cases[k:k + colonnes]
         imgs = [r"\includegraphics[width=0.96\linewidth,height=12.6mm,keepaspectratio]{illustrations/planche/%s}" % n
                 for n, *_ in rangee]
-        legs = [r"{\scriptsize %s \textcolor{LJgris}{(%s)}}" % (leg, fol) for _, leg, fol, _ in rangee]
+        legs = [r"{\scriptsize %s \textcolor{LJgris}{(%s)}\par}" % (leg, fol) for _, leg, fol, _ in rangee]
         imgs += [""] * (colonnes - len(rangee))
         legs += [""] * (colonnes - len(rangee))
         lignes.append(" & ".join(imgs) + r" \\")
-        lignes.append(" & ".join(legs) + r" \\[1.2mm]")
+        lignes.append(" & ".join(legs) + r" \\" + (r"\noalign{\vskip 2.4mm}" if k + colonnes < len(cases) else ""))
     tex = "\n".join([
         r"\begin{figure}[p]",
         r"\centering",

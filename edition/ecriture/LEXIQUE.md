@@ -5,8 +5,8 @@ relire lettre à lettre ; nombres = clichés principaux. Abréviations : `ABREVI
 
 > **Noms corrigés en décembre 2026** (l'ancienne lecture, encore citée plus bas, est abandonnée) : Maurin, et Morris aux clichés
 > 121–122 → **Monin** · Lupin, Lépin, Serpin → **Sapin** (et **Pigné** au cliché 90) · Pizzi → **Pozzi**, et **Jessie** au cliché 48 ·
-> Panton, Lovet → **Pant** · Newton → **Hewson** (?) · Barning, Bonny → **Berning** (?) · Bresson, Trefton → **Fresson** · Tait → **Reid** (?) ·
-> Morris au cliché 120 → **Molloy** (?) · Deloney → **Delovecque** (?) · Guibet, Grubet → **Guihet** (?) · Brammas → **Brammar** (?) ·
+> Panton, Pant, Lovet → **Pavit** (le capitaine Charles Frederick Pavitt, du train de la 18e division, CWGC 385448) · Newton → **Hewson** (?) · Barning, Bonny → **Berning** (?) · Bresson, Trefton → **Fresson** · Tait → **Reid** (?) ·
+> Morris au cliché 120 → **Molloy** (?) · Deloney → **Delovecque** (?) · Guihet, Grubet → **Guibet** (?) · Carluvant, Carlumont → **Coulmont** (tailleur, logeur d'Acheux) · Croughton, Crougton → **Crompton** · Morris au cliché 165 → **Monier** (peut-être « Monier-Williams ») · Septenville, écrit **Septonville** · Brammas → **Brammar** (?) ·
 > Sorgues → **Lorgues** (?) · Boilly → **Bailly** · Evar → **Evan** (?) · Renouleau → **Renondeau** (?) · Leonard, caporal (?) et non capitaine ·
 > Donse → **Boucher** · Terrier → **Tersier** (?) · Vauchel → **Vandal** · Dupuich → **Dupuis** · Guerle → **Guerley** (?) · Laudet → **Lamolet** ·
 > Auriol → **Escribe** (?) · Lersay → **Sevray** (?) · Henry Testex → **Heinz Testex** · Delille → **Delitte** (?) · Romert → **Romart** ·

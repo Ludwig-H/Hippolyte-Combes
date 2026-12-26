@@ -10,7 +10,7 @@ personnes:
 - id: adhemar
   nom: Adhémar de Cransac, Alfred d' (le Père)
   court: P. d'Adhémar
-  notice: jésuite toulousain (1854--1914), «~notre grand ami~» au cimetière de Terre-Cabade (?)
+  notice: jésuite toulousain (v.~1838--1914), «~notre grand ami~» au cimetière de Terre-Cabade (?)
   formes: []
   attestations:
   - - 57
@@ -242,7 +242,7 @@ personnes:
 - id: calmels_mlle
   nom: Calmels (M\textsuperscript{lle})
   court: M\textsuperscript{lle}~Calmels
-  notice: défunte de la famille Calmels (messe anniversaire) ; peut-être Anne Calmels, sœur du D\textsuperscript{r} Gabriel Calmels
+  notice: défunte de la famille Calmels (messe anniversaire) ; peut-être Anna Calmels, sœur du D\textsuperscript{r} Gabriel Calmels
   formes: []
   attestations:
   - - 60
@@ -276,9 +276,9 @@ personnes:
   - - 139
     - 20
 - id: carlumont
-  nom: Carlumont (M. et M\textsuperscript{me})
-  court: Carlumont
-  notice: tailleur, logeur d'Hippolyte à Acheux
+  nom: Coulmont (M. et M\textsuperscript{me})
+  court: Coulmont
+  notice: tailleur, logeur d'Hippolyte à Acheux ; lecture probable (Carlmont ?)
   formes: []
   attestations:
   - - 102
@@ -410,9 +410,9 @@ personnes:
   - - 92
     - 11
 - id: croughton
-  nom: Croughton (lieutenant)
-  court: Croughton
-  notice: officier du train britannique ; son nom est écrit « Crougton »
+  nom: Crompton (lieutenant)
+  court: Crompton
+  notice: officier du train britannique ; non identifié
   formes: []
   attestations:
   - - 109
@@ -600,7 +600,7 @@ personnes:
 - id: dubois_paul
   nom: Dubois, Paul (docteur)
   court: D\textsuperscript{r} Dubois
-  notice: docteur, maire de Montigny-sur-l'Hallue (sans doute)
+  notice: maire de Montigny, sans doute Montigny-sur-l'Hallue
   formes: []
   attestations:
   - - 119
@@ -667,7 +667,7 @@ personnes:
 - id: faure_germaine
   nom: Faure, Germaine
   court: Germaine Faure
-  notice: fille de M\textsuperscript{me}~Faure (?)
+  notice: fille de M\textsuperscript{me}~Faure
   formes: []
   attestations:
   - - 131
@@ -722,7 +722,7 @@ personnes:
 - id: flutre
   nom: Flutre (M. et M\textsuperscript{me})
   court: Flutre
-  notice: instituteurs au Mesnil, parents d'un élève de l'École normale supérieure (Louis-Fernand Flutre ?)
+  notice: lui instituteur au Mesnil ; parents d'un élève de l'École normale supérieure (Louis-Fernand Flutre ?)
   formes: []
   attestations:
   - - 168
@@ -758,7 +758,7 @@ personnes:
 - id: gilbert
   nom: Gilbert (sous-lieutenant)
   court: Gilbert
-  notice: officier britannique «~de Jersey~», poète, peut-être collègue d'Hippolyte au Purchase Board
+  notice: officier britannique «~de Jersey~», poète, peut-être collègue d'Hippolyte au \emph{Purchase Board}
   formes: []
   attestations:
   - - 179
@@ -812,9 +812,9 @@ personnes:
   - - 106
     - 20
 - id: guibet
-  nom: Guihet (M.)
-  court: M.~Guihet
-  notice: vu à Raincheval et à Arquèves ; lecture incertaine (Guibet ?)
+  nom: Guibet (M.)
+  court: M.~Guibet
+  notice: vu à Raincheval et à Arquèves ; lecture incertaine (Guihet ?)
   formes: []
   attestations:
   - - 115
@@ -906,7 +906,7 @@ personnes:
 - id: huguet
   nom: Huguet (capitaine)
   court: Huguet
-  notice: officier de la Mission française auprès du V~Corps britannique
+  notice: officier de la Mission française auprès du V\textsuperscript{e}~corps britannique
   formes: []
   attestations:
   - - 94
@@ -1046,7 +1046,7 @@ personnes:
 - id: levy
   nom: Levy (major)
   court: Levy
-  notice: officier britannique du D.O.S.T., sans doute chef du Purchase Board ; peut-être Walter Henry Levy, A.S.C.
+  notice: officier britannique du D.O.S.T., sans doute chef du \emph{Purchase Board} ; peut-être Walter Henry Levy, A.S.C.
   formes: []
   attestations:
   - - 91
@@ -1225,22 +1225,30 @@ personnes:
   - - 173
     - 5
 - id: morris
-  nom: Morris (capitaine)
-  court: Morris
-  notice: officier, sans doute britannique, parti d'Hérissart le 10~mars 1917, en même temps que le capitaine Williams ; lecture probable
+  nom: Monier (capitaine)
+  court: Monier
+  notice: parti d'Hérissart le 10~mars 1917 avec le capitaine Williams, à moins qu'il ne s'agisse d'un seul homme, Monier-Williams
   formes: []
   attestations:
   - - 165
     - 8
+- id: myer
+  nom: Myer
+  court: Myer
+  notice: réveille Hippolyte au camp, le 19~octobre 1916 ; lecture incertaine
+  formes: []
+  attestations:
+  - - 80
+    - 3
 - id: xr_oncle
   nom: Oncle
   formes: []
   attestations: []
   renvoi: Crouzet, Émile (oncle) ; Layral, Charles (oncle)
 - id: panton
-  nom: Pant (capitaine)
-  court: Pant
-  notice: officier de la 152\textsuperscript{e}~compagnie, sans doute chef du mess ; non identifié
+  nom: Pavitt, Charles Frederick (capitaine)
+  court: capitaine Pavitt
+  notice: officier du train de la 18\textsuperscript{e}~division (v.~1883--1918), sans doute chef du mess de la compagnie
   formes: []
   attestations:
   - - 47
@@ -1320,9 +1328,9 @@ personnes:
   - - 92
     - 15
 - id: tait
-  nom: Tait
-  court: Tait
-  notice: quartermaster-serjeant (sergent fourrier) ; lecture incertaine (Rait ? Reid ?)
+  nom: Reid
+  court: Reid
+  notice: \emph{quartermaster-serjeant} (sergent fourrier) de la 152\textsuperscript{e}~compagnie ; lecture incertaine (Rait ? Tait ?)
   formes: []
   attestations:
   - - 67
@@ -1382,9 +1390,9 @@ personnes:
   - - 83
     - 10
 - id: lersay
-  nom: Lersay (M. de)
-  court: M.~de Lersay
-  notice: dentiste rue La Fayette, à Toulouse ; lecture incertaine (de Levray ? de Sevray ?)
+  nom: Sevray (M. de)
+  court: M.~de Sevray
+  notice: dentiste rue La Fayette, à Toulouse ; lecture incertaine (de Levray ? de Lersay ?)
   formes: []
   attestations:
   - - 138
@@ -1437,7 +1445,7 @@ personnes:
 - id: therese_sainte
   nom: Thérèse (sœur)
   court: Thérèse
-  notice: très probablement Thérèse de l'Enfant-Jésus, carmélite de Lisieux, béatifiée en 1923 ; images pieuses
+  notice: sans doute une religieuse, non identifiée ; Hippolyte lui offre deux images en octobre 1916
   formes: []
   attestations:
   - - 64
@@ -2105,11 +2113,11 @@ lieux:
   - - 102
     - 22
 - id: xr_automate
-  nom: Automate (L')
+  nom: Automatic (L')
   formes: []
   attestations: []
-  renvoi: Toulouse, L'Automate
-  court: Automate (L')
+  renvoi: Toulouse, L'Automatic
+  court: Automatic (L')
 - id: auxi
   nom: Auxi-le-Château (Pas-de-Calais)
   court: Auxi-le-Château
@@ -3348,7 +3356,7 @@ lieux:
 - id: mesnil
   nom: Mesnil-Martinsart (Somme)
   court: Mesnil
-  notice: '«~au Mesnil~» : village natal de Louis-Fernand Flutre, très probablement le fils des instituteurs Flutre'
+  notice: '«~au Mesnil~» : village natal de Louis-Fernand Flutre, très probablement le fils de l''instituteur Flutre'
   formes: []
   attestations:
   - - 168
@@ -3710,7 +3718,7 @@ lieux:
 - id: paris_porte_maillot
   nom: Paris, Porte Maillot (station de métro)
   court: Porte Maillot
-  notice: terminus de la ligne 1
+  notice: terminus de la ligne~1
   formes: []
   attestations:
   - - 130
@@ -3756,7 +3764,7 @@ lieux:
 - id: paris_tuileries
   nom: Paris, Tuileries (station de métro)
   court: Tuileries
-  notice: ligne 1 du métro
+  notice: ligne~1 du métro
   formes: []
   attestations:
   - - 52
@@ -4528,15 +4536,15 @@ lieux:
   - - 136
     - 7
 - id: tls_automate
-  nom: Toulouse, L'Automate
-  court: L'Automate (Toulouse)
+  nom: Toulouse, L'Automatic
+  court: L'Automatic (Toulouse)
   formes: []
   attestations:
   - - 60
     - 6
   - - 60
     - 19
-  notice: sans doute un buffet-restaurant à distributeurs automatiques
+  notice: sans doute un restaurant à distributeurs automatiques
 - id: tls_lardenne
   nom: Toulouse, Lardenne
   court: Lardenne

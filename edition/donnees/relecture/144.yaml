@@ -184,3 +184,10 @@ lecture_a_l_aveugle_2026_12:
   - ligne: 19
     avant: A Gien, 3^{H} 45. \hfill Montargis, 4^{H}20
     apres: A Gien, 3^{H}45. Montargis, 4^{H}20.
+relecture_aveugle_2026_12_26:
+  methode: lecture complète faite sans voir le texte établi ; désaccords jugés à l'aveugle sur l'image agrandie, tout changement confirmé par un second juge et revu
+  changements:
+  - ligne: 6
+    avant: voyagé av qq permiss^{res} et dames.
+    apres: voyagé avec qq permiss^{res} et dames.
+    preuve: lecture à l'aveugle et trois juges

@@ -14,11 +14,11 @@ transcription: |
   Brume estompait horizons. Plateau, d'où belle
   vue panoramique. Moulins à vent. Aux
   carrefours, grands crucifix, cuivre et fer,
-  et elancés.
+  et \inc{lances}.
   Soir, dîner pris, ressorti encore. Cheminé le
   long route de Toutencourt. Merv^{x} clair de
   lune — illuminait paysage, ombres des arbres
-  projetées sur le sol. Halo lunaire. Impression
+  projetées sur le sol. Halo lunaire. Impressns
   de calme reposant & silence absolu —
   \blanc{1}
   \sl{2 Vendredi}. matinée, brouillard. Vers milieu
@@ -31,13 +31,17 @@ lecture: |
   = Jeudi 1er mars 1917
   Très belle journée.
   Après-midi, course en auto : Rubempré, au château, puis Montigny et Fréchencourt. Causé longtemps avec le fils du maire, dans ses champs ensoleillés, vers Pont-Noyelles.
-  Après le thé, promenade sur la route de Contay. Brume estompait les horizons. Plateau, d'où belle vue panoramique. Moulins à vent. Aux carrefours, grands crucifix, en cuivre et en fer, élancés.
-  Soir, dîner pris, ressorti encore. Cheminé le long de la route de Toutencourt. Merveilleux clair de lune illuminait le paysage, ombres des arbres projetées sur le sol. Halo lunaire. Impression de calme reposant et de silence absolu.
+  Après le thé, promenade sur la route de Contay. Brume estompait les horizons. Plateau, d'où belle vue panoramique. Moulins à vent. Aux carrefours, grands crucifix, en cuivre et en fer, et lances (?).
+  Soir, dîner pris, ressorti encore. Cheminé le long de la route de Toutencourt. Merveilleux clair de lune illuminait le paysage, ombres des arbres projetées sur le sol. Halo lunaire. Impressions de calme reposant et de silence absolu.
   = Vendredi 2 mars 1917
   Matinée, brouillard. Vers le milieu du jour, soleil, mais pâle. Temps redevenu froid.
   Matin, venus à Montigny. Très longue et intéressante conversation avec le docteur Dubois.
   Après-midi, liberté entière.
 apparat:
+- ligne: 10
+  lemme: \inc{lances}
+  type: lecture
+  note: 'instruments de la Passion ? autre lecture : « elancés »'
 - ligne: 12
   lemme: Merv^{x}
   type: abreviation
@@ -46,6 +50,10 @@ apparat:
   lemme: sur
   type: autre
   note: mot noirci par l'encre, non rayé
+- ligne: 14
+  lemme: Impressns
+  type: abreviation
+  note: Impressions
 historique: |
-  Rubempré est à l'ouest d'Hérissart ; Montigny et Fréchencourt sont dans la vallée de l'Hallue. Le 3~janvier, sur la route d'Amiens, Hippolyte s'était arrêté à Montigny chez le docteur Paul Dubois, le maire du village, pour une conversation déjà « fort intéressante » (voir f.~59~v\textsuperscript{o}). Le « fils du maire » rencontré la veille est peut-être le sien ; le carnet ne le dit pas.
+  Rubempré est à l'ouest d'Hérissart ; Montigny et Fréchencourt sont dans la vallée de l'Hallue. Le 3~janvier, sur la route d'Amiens, Hippolyte s'était arrêté à Montigny chez le docteur Paul Dubois, le maire du village, pour une conversation déjà « fort intéressante » (voir f.~59~v\textsuperscript{o}). Le « fils du maire » rencontré le 1\textsuperscript{er}~mars est peut-être le sien ; le carnet ne le dit pas.
 sources: []

@@ -224,3 +224,9 @@ relecture_2026_12_25:
     avant: 3^{H} s
     apres: 3^{H} \fr{1}{2}
     preuve: 'zoom HD 1:1 : fraction 1/2 oblique nette (correspondant au train de Doullens du lendemain, f. 64 r°)'
+jugement_2026_12_26:
+  methode: lignes changées le 25 décembre rejugées à l'aveugle par trois lecteurs, sur l'image agrandie
+  changements:
+  - ligne: 19
+    avant: faits pour partir demain 3^{H} \fr{1}{2}
+    apres: faits pour partir demain 3^{H} s

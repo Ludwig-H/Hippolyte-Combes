@@ -16,7 +16,7 @@ transcription: |
   Enfin parti train de Doullens 6^{H} 7m.
   Train, lenteur désespérante. Arrêts
   prolongés à toutes les stations.
-  Peu à peu soleil se lève, très brillant
+  Peu à peu soleil se lève, très frilleux
   ciel d'1 bleu foncé, porté à l'espoir.
   En gare de Louvencourt, 2 taubes,
   plané, évolué ciel bleu, juste au-
@@ -24,16 +24,16 @@ transcription: |
   de ces avions et tâches blanches
   Arrivé à Acheux, vers 1^{H} \fr{1}{2} s.
   me suis rendu à pied ancien billet.
-  M. & Mme Carlumont m'ont offert déjeuner
+  M. & Mme Coulemont m'ont offert déjeuner
   sommaire.
   Après m'être rasé, lavé, brossé, sorti,
 lecture: |
   = Mercredi 7 février 1917
   Voyagé dans un compartiment surchauffé. Très serré. Impossible de fermer les yeux. Froid de plus en plus vif. Gelé très dur.
   À minuit 30, à Amiens. Venu au foyer de la Y.M.C.A., où me suis reposé 1 heure et mangé un peu. Resté 2 heures dans les salles d'attente de la gare, absolument combles.
-  Enfin parti, train de Doullens, 6 h 7. Train, lenteur désespérante. Arrêts prolongés à toutes les stations. Peu à peu soleil se lève, très brillant ; ciel d'un bleu foncé. Porté à l'espoir.
+  Enfin parti, train de Doullens, 6 h 7. Train, lenteur désespérante. Arrêts prolongés à toutes les stations. Peu à peu soleil se lève, très frileux ; ciel d'un bleu foncé. Porté à l'espoir.
   En gare de Louvencourt, 2 taubes [ont] plané, évolué dans le ciel bleu, juste au-dessus de la voie. Obus éclataient tout autour de ces avions, et taches blanches.
-  Arrivé à Acheux vers 1 heure et demie du soir. Me suis rendu à pied à mon ancien billet. M. et Mme Carlumont m'ont offert déjeuner sommaire. Après m'être rasé, lavé, brossé, sorti,
+  Arrivé à Acheux vers 1 heure et demie du soir. Me suis rendu à pied à mon ancien billet. M. et Mme Coulmont m'ont offert déjeuner sommaire. Après m'être rasé, lavé, brossé, sorti,
 apparat:
 - ligne: 6
   lemme: hut
@@ -43,6 +43,10 @@ apparat:
   lemme: absol^{t}
   type: abreviation
   note: absolument
+- ligne: 12
+  lemme: frilleux
+  type: graphie
+  note: pour « frileux »
 - ligne: 13
   lemme: porté à l'espoir
   type: lecture
@@ -55,8 +59,12 @@ apparat:
   lemme: tâches
   type: graphie
   note: pour « taches »
+- ligne: 20
+  lemme: Coulemont
+  type: graphie
+  note: ailleurs « Coulmont »
 historique: |
-  La Y.M.C.A., association chrétienne (voir f.~50~r\textsuperscript{o}), tient un foyer à côté de la gare d'Amiens ; Hippolyte s'y était déjà arrêté à l'aller (voir f.~65~r\textsuperscript{o}). Il refait le même chemin en sens inverse : le train de Doullens, sans doute jusqu'à Gézaincourt, puis la petite ligne à voie étroite qui dessert Louvencourt et Acheux (OH~\mbox{1916-I}, p.~273 ; voir f.~64~r\textsuperscript{o}). Les taches blanches sont les éclatements des obus britanniques tirés contre les avions (Fraser et Gibbons 1925, s.v. « Archie »). M.~Carlumont, tailleur, est son logeur d'Acheux (voir f.~51~r\textsuperscript{o}).
+  La Y.M.C.A., association chrétienne (voir f.~50~r\textsuperscript{o}), tient un foyer à côté de la gare d'Amiens ; Hippolyte s'y était déjà arrêté à l'aller (voir f.~65~r\textsuperscript{o}). Il refait le même chemin en sens inverse : le train de Doullens, sans doute jusqu'à Gézaincourt, puis la petite ligne à voie étroite qui dessert Louvencourt et Acheux (OH~\mbox{1916-I}, p.~273 ; voir f.~64~r\textsuperscript{o}). Les taches blanches sont les éclatements des obus britanniques tirés contre les avions (Fraser et Gibbons 1925, s.v. « Archie »). M.~Coulmont, tailleur, est son logeur d'Acheux (voir f.~51~r\textsuperscript{o}).
 sources:
 - Edmonds, J. E., Military Operations, France and Belgium, 1916, vol. I, Londres, Macmillan, 1932, p. 273.
 - Fraser, E., et Gibbons, J., Soldier and Sailor Words and Phrases, Londres, Routledge, 1925, s.v. « Archie », « Taube ».

@@ -9,7 +9,7 @@ transcription: |
   radieux.
   \ind Après le lunch, course à cheval. Venu
   à Acheux ; bureau mission fr^{se}, dans
-  le parc du château – maisonnette toile
+  la parc du château – maisonnette toile
   & planches
   \ind Fait route avec Leroux
   Pays très coquet
@@ -28,7 +28,7 @@ transcription: |
   en face gare \trait
   \blanc{2}
   \ind — Canteen, station de Raincheval :
-  \ind[2] Cananda In Flanders . – . 1^{f}25 –
+  \ind[2] Canada In Flanders . – . 1^{f}25 –
 lecture: |
   = Jeudi 14 septembre 1916
   Matinée : ciel bleu et soleil radieux.
@@ -40,6 +40,10 @@ lecture: |
   Après-midi, venu à travers champs à la cantine, station de Raincheval. Exercices de grenades et mines dans les champs en face de la gare.
   $ Cantine, station de Raincheval : « Canada in Flanders », 1,25 F.
 apparat:
+- ligne: 5
+  lemme: la parc
+  type: graphie
+  note: pour « le parc »
 - ligne: 11
   lemme: to a batman for saddling up my pony
   type: emprunt
@@ -53,12 +57,12 @@ apparat:
   type: abreviation
   note: exercices
 - ligne: 20
-  lemme: Cananda In Flanders
+  lemme: Canada In Flanders
   type: emprunt
-  note: pour « Canada in Flanders » (« Le Canada en Flandre »), livre de Max Aitken (1916)
+  note: « Le Canada en Flandre », livre de Max Aitken (1916)
 critique: Aucune entrée pour le samedi 16~septembre ; la page suivante passe au dimanche 17.
 historique: |
-  Acheux abrite l'état-major de la division jusqu'au 25~septembre (Nichols 1922, p.~79). Le bureau de la Mission française y réunit les interprètes (\textit{Blackwood's Magazine}, juin 1917, p.~940). Leroux en est sans doute un ; Hippolyte l'avait déjà rencontré en Flandre le 29~juillet (voir f.~3~r\textsuperscript{o}). La « station » est sans doute la gare de Raincheval-Arquèves, sur la ligne d'Albert à Doullens (CFD Somme). \textit{Canada in Flanders} raconte la guerre des troupes canadiennes ; il se vend un shilling, environ 1,26~F, soit à peu près le prix noté ici (Aitken 1916 ; March 1925, p.~141).
+  Acheux abrite l'état-major de la division jusqu'au 25~septembre (Nichols 1922, p.~79). Le bureau de la Mission française y réunit les interprètes (\textit{Blackwood's Magazine}, juin 1917, p.~940). Leroux en est sans doute un ; Hippolyte l'avait déjà rencontré en Flandre le 29~juillet (voir f.~3~r\textsuperscript{o}). La « station » est sans doute la gare de Raincheval-Arquèves, sur la ligne d'Albert à Doullens (CFD Somme). \textit{Canada in Flanders} raconte la guerre des troupes canadiennes ; il se vend un shilling, environ 1,26~F au cours d'avant-guerre, soit à peu près le prix noté ici (Aitken 1916 ; March 1925, p.~141).
 sources:
 - Nichols, G. H. F., The 18th Division in the Great War, Édimbourg et Londres, Blackwood, 1922, p. 79.
 - « Claims », par « A Divisional Claims Officer », Blackwood's Magazine, vol. 201, n° 1220, juin 1917, p. 933-941.

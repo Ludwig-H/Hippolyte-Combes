@@ -192,3 +192,14 @@ lecture_a_l_aveugle_2026_12:
   - ligne: 15
     avant: passé journée ds ma chambre. — au bureau
     apres: passé – journée ds ma chambre. – au bureau
+relecture_aveugle_2026_12_26:
+  methode: lecture complète faite sans voir le texte établi ; désaccords jugés à l'aveugle sur l'image agrandie, tout changement confirmé par un second juge et revu
+  changements:
+  - ligne: 1
+    avant: après le diner, \add{couru} en auto à Raincheval.
+    apres: après le diner, \add{course} en auto à Raincheval.
+    preuve: lecture à l'aveugle et trois juges
+  - ligne: 3
+    avant: nuit très noire. – Couché assz tard
+    apres: nuit très noire. – Couché assez tard
+    preuve: lecture à l'aveugle et deux juges sur trois

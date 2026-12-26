@@ -240,3 +240,20 @@ relecture_2026_12_25:
     avant: Prépare
     apres: Répare
     preuve: 'zoom HD 3× : initiale R sans P devant, lapsus manifeste pour « Prépare »'
+jugement_2026_12_26:
+  methode: lignes changées le 25 décembre rejugées à l'aveugle par trois lecteurs, sur l'image agrandie
+  changements:
+  - ligne: 11
+    avant: \ind Répare déjà départ semaine prochaine
+    apres: \ind Prépare déjà départ semaine prochaine
+relecture_aveugle_2026_12_26:
+  methode: lecture complète faite sans voir le texte établi ; désaccords jugés à l'aveugle sur l'image agrandie, tout changement confirmé par un second juge et revu
+  changements:
+  - ligne: 3
+    avant: Partie de l'après-midi, assz beau –
+    apres: Partie de l'après-midi, assez beau –
+    preuve: lecture à l'aveugle et trois juges
+  - ligne: 15
+    avant: 21 \sl{L.} Journée assz belle. Soleil, brillé
+    apres: 21 \sl{L.} Journée assez belle. Soleil, brillt
+    preuve: lecture à l'aveugle et trois juges

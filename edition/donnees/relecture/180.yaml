@@ -185,3 +185,10 @@ lecture_a_l_aveugle_2026_12:
     avant: \ind Frechencourt & Rubempré
     apres: \ind Fréchencourt & Rubempré
     preuve: 'passe finale du 23 décembre : Un crochet épais descend du dessus de l''e et se soude à la tête du c ; il est distinct du jambage venu de la ligne du dessus.'
+relecture_aveugle_2026_12_26:
+  methode: lecture complète faite sans voir le texte établi ; désaccords jugés à l'aveugle sur l'image agrandie, tout changement confirmé par un second juge et revu
+  changements:
+  - ligne: 16
+    avant: et ds nuit très noire.
+    apres: et de nuit très noire.
+    preuve: lecture à l'aveugle et trois juges

@@ -172,3 +172,10 @@ lecture_a_l_aveugle_2026_12:
   - ligne: 12
     avant: \ind Etrenne à Maria, bonne des
     apres: \ind Etrenne à Marie, bonne des
+relecture_aveugle_2026_12_26:
+  methode: lecture complète faite sans voir le texte établi ; désaccords jugés à l'aveugle sur l'image agrandie, tout changement confirmé par un second juge et revu
+  changements:
+  - ligne: 7
+    avant: 'Hier, 2 images de S^{r} Thérèse. — : 40 c'
+    apres: 'Hier, 2 images pr S^{r} Thérèse. — : 40 c'
+    preuve: lecture à l'aveugle et trois juges

@@ -231,3 +231,10 @@ lecture_a_l_aveugle_2026_12:
   - ligne: 21
     avant: 'Essui\inc{e-mains} : 90c —'
     apres: '\equerre{1}Hair cut : 20 c –'
+relecture_aveugle_2026_12_26:
+  methode: lecture complète faite sans voir le texte établi ; désaccords jugés à l'aveugle sur l'image agrandie, tout changement confirmé par un second juge et revu
+  changements:
+  - ligne: 20
+    avant: \ind Nuit, ext^{t} noire. Routes, lamentabl^{t} sales
+    apres: \ind Nuit, extrêm^{t} noire. Routes, lamentabl^{t} sales
+    preuve: lecture à l'aveugle et trois juges

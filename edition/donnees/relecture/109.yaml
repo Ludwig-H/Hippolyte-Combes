@@ -236,3 +236,24 @@ relecture_2026_12_25:
     avant: Mangé en
     apres: Mangé de
     preuve: 'zoom HD 3× : haute boucle de d suivie d''un e (« de hâte »)'
+jugement_2026_12_26:
+  methode: lignes changées le 25 décembre rejugées à l'aveugle par trois lecteurs, sur l'image agrandie
+  changements:
+  - ligne: 10
+    avant: \ind Très fatigué et tout mouillé. Mangé de
+    apres: \ind Très fatigué et tout mouillé. Mangé en
+relecture_aveugle_2026_12_26:
+  methode: lecture complète faite sans voir le texte établi ; désaccords jugés à l'aveugle sur l'image agrandie, tout changement confirmé par un second juge et revu
+  changements:
+  - ligne: 1
+    avant: 9 \sl{Samedi} \hfill Déc^{b} \sl{1916}
+    apres: 9 \sl{Samedi} \hfill Déc^{bre} \sl{1916}
+    preuve: lecture à l'aveugle et trois juges
+  - ligne: 9
+    avant: Rentrés nuit noire. Temps affreux
+    apres: Rentré nuit noire. Temps affreux
+    preuve: lecture à l'aveugle et deux juges sur trois
+  - ligne: 6
+    avant: av s-L^{t} Crougton.
+    apres: avec s-L^{t} Crompton.
+    preuve: trois lecteurs séparés, toutes les occurrences du nom comparées

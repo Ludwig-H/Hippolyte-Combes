@@ -190,3 +190,9 @@ relecture_2026_12_25:
     avant: \inc{Myer}
     apres: orage —
     preuve: 'zoom HD 1:1 comparé à « orage » (cl. 028, l. 10) : tracé rigoureusement identique (o-r-a-g-e suivi d''un tiret), cohérent avec la pluie torrentielle de la l. 4'
+jugement_2026_12_26:
+  methode: lignes changées le 25 décembre rejugées à l'aveugle par trois lecteurs, sur l'image agrandie
+  changements:
+  - ligne: 3
+    avant: \ind Réveillé par orage —
+    apres: \ind Réveillé par \inc{Myer}

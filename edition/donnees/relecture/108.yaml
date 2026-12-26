@@ -294,3 +294,10 @@ lecture_a_l_aveugle_2026_12:
   - ligne: 24
     avant: \ind Matinée, course à St-Léger-le-Authie,
     apres: \ind Matinée, course à St-Léger-les-Authie,
+relecture_aveugle_2026_12_26:
+  methode: lecture complète faite sans voir le texte établi ; désaccords jugés à l'aveugle sur l'image agrandie, tout changement confirmé par un second juge et revu
+  changements:
+  - ligne: 15
+    avant: répercutées à travers l'espace. – cme 1 gémiss^{t}
+    apres: répercutées à travers l'espace. – comme 1 gémiss^{t}
+    preuve: lecture à l'aveugle et trois juges

@@ -233,3 +233,16 @@ relecture_2026_12_25:
     avant: mais cette fois
     apres: '& cette fois'
     preuve: 'zoom HD : esperluette nette (&), non « mais » ; « 2^{H} 20 » maintenu (2 identique à celui de 2^{H})'
+jugement_2026_12_26:
+  methode: lignes changées le 25 décembre rejugées à l'aveugle par trois lecteurs, sur l'image agrandie
+  changements:
+  - ligne: 21
+    avant: à cheval, & cette fois sur mon pony –
+    apres: à cheval, mais cette fois sur mon pony –
+relecture_aveugle_2026_12_26:
+  methode: lecture complète faite sans voir le texte établi ; désaccords jugés à l'aveugle sur l'image agrandie, tout changement confirmé par un second juge et revu
+  changements:
+  - ligne: 3
+    avant: cme en mars – Averses prolongées, puis éclaircies
+    apres: comme en mars – Averses prolongées, puis éclaircies
+    preuve: lecture à l'aveugle et trois juges

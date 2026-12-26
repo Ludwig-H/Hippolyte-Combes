@@ -12,15 +12,15 @@ transcription: |
   affaires à traiter
   \ind Plaisir à revoir région de Ribemont-Heilly
   Au retour, arrêté à Toutencourt & monté
-  bureau mission F^{se}, 5^{ème} armée, cap. Fresson
+  bureau mission Fr^{se}, 5^{ème} armée, cap. Fresson
   Trouvé message à Acheux — présenté au
-  bureau M. F^{se} XIII^{e} corps et pris en charge
+  bureau M. F^{e} XIII^{e} corps et pris en charge
   Perspective réintégration prochaine ds
   régiment d'origine ! —
   \crochet{2}\ind[2] — A Curtis, pour ma part de
   dépenses du mess, à Acheux : 70^{f}
   \ind[2] (novembre) Tin of black
-  \droite (Nugget) boot polish : \inc{30}c
+  \droite (Nugget) boot polish : \inc{80}c
   \sl{2 Samedi}
   \ind Nuit, gelé très fort^{t}. Temps sec & froid
   Pas de bise.
@@ -28,7 +28,7 @@ transcription: |
   Vers 1^{h} après midi, Cap. Williams, arrive, \add{tout} essoufflé \add{\inc{rouge}}
   Il vient remplacer L^{t} Curtis. Etonnement profond
   Curtis, à Martinsart. A son retour, tout
-  \ind appris : visibl^{t} découragé — Que faire ?
+  \ind appris : absol^{t} découragé — Que faire ?
   \ind Soir, venu au bureau mission &
   \ind[2] vu Cap. de
 lecture: |
@@ -36,10 +36,10 @@ lecture: |
   Matinée perdue à ne rien faire. Bureau et billet. Après un déjeuner pris de bonne heure, partis en auto. Venus à Franvillers, puis à Buire-sur-l'Ancre, pour affaires à traiter.
   Plaisir à revoir la région de Ribemont-Heilly.
   Au retour, arrêté à Toutencourt et monté au bureau de la Mission française, Ve armée, capitaine Fresson. Trouvé message à Acheux. Présenté au bureau de la Mission française du XIIIe corps et pris en charge. Perspective de réintégration prochaine dans le régiment d'origine !
-  $ À Curtis, pour ma part de dépenses du mess à Acheux (novembre) : 70 F. Boîte de cirage noir (Nugget) : 30 c (?).
+  $ À Curtis, pour ma part de dépenses du mess à Acheux (novembre) : 70 F. Boîte de cirage noir (Nugget) : 80 c (?).
   = Samedi 2 décembre 1916
   Nuit, gelé très fortement. Temps sec et froid. Pas de bise.
-  Tout le jour, resté à Acheux. Vers 1 heure après midi, le capitaine Williams arrive, tout essoufflé, rouge (?). Il vient remplacer le lieutenant Curtis. Étonnement profond. Curtis, à Martinsart. À son retour, tout appris : visiblement découragé. Que faire ?
+  Tout le jour, resté à Acheux. Vers 1 heure après midi, le capitaine Williams arrive, tout essoufflé, rouge (?). Il vient remplacer le lieutenant Curtis. Étonnement profond. Curtis, à Martinsart. À son retour, tout appris : absolument découragé. Que faire ?
   Soir, venu au bureau de la Mission et vu le capitaine de [nom laissé en blanc].
 apparat:
 - ligne: 3
@@ -47,7 +47,7 @@ apparat:
   type: emprunt
   note: déjeuner pris tôt
 - ligne: 10
-  lemme: M. F^{se}
+  lemme: M. F^{e}
   type: abreviation
   note: Mission française
 - ligne: 15
@@ -55,17 +55,17 @@ apparat:
   type: emprunt
   note: 'avec la ligne suivante : boîte de cirage noir, de marque Nugget'
 - ligne: 16
-  lemme: \inc{30}c
+  lemme: \inc{80}c
   type: lecture
-  note: 'autre lecture : 20 c'
+  note: 'autre lecture : 30 c'
 - ligne: 21
-  lemme: \add{\inc{rouge}}
+  lemme: \inc{rouge}
   type: lecture
   note: 'mot serré sous la ligne ; autre lecture : large'
 - ligne: 24
-  lemme: visibl^{t}
+  lemme: absol^{t}
   type: abreviation
-  note: visiblement
+  note: absolument
 - ligne: 26
   lemme: Cap. de
   type: autre

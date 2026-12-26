@@ -53,18 +53,42 @@ def glossaire(P) -> int:
     return fautes
 
 
+def groupe(t: str, i: int) -> tuple[str, int]:
+    """Contenu du groupe {…} qui s'ouvre en t[i], accolades imbriquées comprises, et position qui le suit."""
+    n, k = 0, i
+    while True:
+        n += {"{": 1, "}": -1}.get(t[k], 0)
+        k += 1
+        if n == 0:
+            return t[i + 1:k - 1], k
+
+
+def ligne(t: str) -> str:
+    """Texte sur une ligne, lettres suscrites remises à la suite, espaces simples ; accents, casse et ponctuation gardés."""
+    t = re.sub(r"\\(?:LJsup|textsuperscript)\{([^{}]*)\}", r"\1", t).replace("~", " ").replace(r"\&", "&")
+    t = t.replace("½", "1/2").replace("¼", "1/4").replace("’", "'")
+    return re.sub(r"\s+", " ", t).strip()
+
+
 def abreviations(P) -> int:
+    """Chaque forme de la table \\LJabr{formes}{sens} se lit telle quelle, en mot entier, au moins une fois dans le carnet."""
     t = (EDITION / "textes" / "annexe_abreviations.tex").read_text(encoding="utf-8")
-    tout = simple("\n".join(P.values())); mots = "\n".join(P.values()); fautes = 0
-    for l in t.split("\n"):
-        m = re.match(r"^(.*?)\s&\s", l)
-        if not m or l.startswith(("\\multicolumn", "\\toprule")):
-            continue
-        for f in re.split(r"~?;|,", re.sub(r"\\textnormal\{[^{}]*(?:\{[^{}]*\}[^{}]*)*\}", "", m.group(1))):
-            f = f.strip().strip("~").strip()
-            s = simple(f)
-            if len(s) >= 2 and s not in tout:
-                print(f"abréviations : « {f} » ne se lit plus dans le carnet"); fautes += 1
+    t = t[t.index(r"\LJabrtitre{Jours"):]
+    tout, fautes, vues = ligne("\n".join(P.values())), 0, 0
+    for m in re.finditer(r"\\LJabr(?=\{)", t):
+        formes, _ = groupe(t, m.end())
+        formes = re.sub(r"\\textnormal\{(?:[^{}]|\{[^{}]*\})*\}", "", formes)
+        for f in re.split(r"~?;|,(?!\d)", formes):
+            f = ligne(f)
+            if not f:
+                continue
+            vues += 1
+            avant = r"(?<![A-Za-zÀ-ÿ])" if f[0].isalpha() else ""
+            apres = r"(?![A-Za-zÀ-ÿ])" if f[-1].isalpha() else ""
+            if not re.search(avant + re.escape(f) + apres, tout, re.IGNORECASE):
+                print(f"abréviations : « {f} » ne se lit pas dans le carnet"); fautes += 1
+    if not vues:
+        print("abréviations : aucune forme reconnue dans la table"); fautes += 1
     return fautes
 
 

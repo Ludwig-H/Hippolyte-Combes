@@ -1,0 +1,39 @@
+% Couverture à plat (engendrée par src/couverture.py d'après textes/couverture_modele.tex) : quatrième, dos, première.
+% Le titre et les deux lignes de la quatrième sont l'écriture d'Hippolyte, en tracés vectoriels (src/autographes.py).
+\documentclass{article}
+\usepackage[paperwidth=@LARGEUR@mm,paperheight=@HAUTEUR@mm,margin=0mm]{geometry}
+\usepackage{fontspec,xcolor,tikz}
+\usetikzlibrary{svg.path}
+\setmainfont{LibertinusSerif}[Extension=.otf,UprightFont=*-Regular,ItalicFont=*-Italic,BoldFont=*-Bold,Numbers=OldStyle,Ligatures={Common,TeX}]
+\usepackage[french]{babel}
+\usepackage{microtype}
+\frenchspacing
+\definecolor{encre}{HTML}{2E2263}
+\definecolor{papier}{HTML}{F8F5EE}
+\pagestyle{empty}\setlength{\parindent}{0pt}
+\newcommand{\LJdos}{@DOS@}
+\newcommand{\LJmain}[3][0]{\begin{scope}[shift={#2},rotate=#1]\fill[even odd rule] svg {#3};\end{scope}}
+\begin{document}%
+\special{pdf: put @thispage << /TrimBox [@ROGNE@] >>}%
+\begin{tikzpicture}[remember picture,overlay,x=1mm,y=1mm,shift={([shift={(3mm,3mm)}]current page.south west)},every node/.style={inner sep=0},color=encre]
+  \fill[papier] (-3,-3) rectangle (343+\LJdos,243);
+  % --- quatrième
+  \LJmain{(85,183)}{@LIGNES@}
+  \node[anchor=north,align=center,text width=130mm] at (85,163) {\fontsize{13.5}{19.5}\selectfont\itshape
+    «~Aucun confort. Jamais plus mal logé.\\Vie végétative, déprimante et abrutissante.~»\\[2.4mm]
+    \normalfont\fontsize{10.5}{12}\selectfont 28~août 1916};
+  \node[anchor=north,align=justify,text width=112mm] at (85,128) {\fontsize{11.6}{16.4}\selectfont\hyphenpenalty=10000\emergencystretch=8mm
+    À l'été 1916, Hippolyte Combes a quarante ans. Professeur d'anglais, il est interprète auprès de l'armée britannique, à l'arrière du front. Pendant neuf mois, de la Flandre à la Somme, il note presque chaque jour, en quelques lignes, le temps, la route, les logements, les dépenses, le canon, la boue et l'ennui.\par};
+  \node[anchor=base,align=justify,text width=112mm] at (85,34) {\fontsize{11.6}{16.4}\selectfont\hyphenpenalty=10000\emergencystretch=8mm
+    Chaque page du carnet est reproduite en regard de sa transcription, avec un commentaire, des cartes et des photographies.\par};
+  % --- dos (se lit de bas en haut) : nom au pied, titre au milieu, années en tête
+  \node[rotate=90,anchor=base west] at (171.7+\LJdos/2,22) {\fontsize{14}{14}\selectfont\addfontfeatures{LetterSpace=7}\scshape Hippolyte Combes};
+  \LJmain[90]{(170.9+\LJdos/2,128)}{@TITREDOS@}
+  \node[rotate=90,anchor=base east] at (171.7+\LJdos/2,218) {\fontsize{12.5}{12.5}\selectfont 1916--1917};
+  % --- première
+  \node at (255+\LJdos,205) {\fontsize{19}{19}\selectfont\addfontfeatures{LetterSpace=9}\scshape Hippolyte Combes};
+  \LJmain{(255+\LJdos,133)}{@TITRE@}
+  \node[anchor=base] at (255+\LJdos,34) {\fontsize{13}{13}\selectfont\itshape Carnet d'un interprète auprès de l'armée britannique};
+  \node[anchor=base] at (255+\LJdos,28.2) {\fontsize{12}{12}\selectfont 25~juillet 1916 -- 30~avril 1917};
+\end{tikzpicture}
+\end{document}

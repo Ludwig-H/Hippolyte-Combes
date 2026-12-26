@@ -52,15 +52,15 @@ chapitres:
   - {n: 3, texte: "\\textbf{Warloy-Baillon}, 16~octobre."}
   - {n: 4, texte: "\\textbf{Bouzincourt}, 17--19~octobre. Deux nuits sous la tente."}
   - {n: 5, texte: "\\textbf{Albert}, 19~octobre -- 2~novembre. La ville bombardée, la Vierge penchée, les briqueteries."}
-  - {n: 6, texte: "\\textbf{Acheux}, dès le 2~novembre. Détachement au bureau d'achat de la paille et du foin."}
+  - {n: 6, texte: "\\textbf{Acheux}, dès le 2~novembre. Détachement au bureau d'achats de la paille et du foin."}
 - numero: V
   premier_cliche: 105
   titre: L'hiver à Acheux-en-Amiénois
   periode: 1\textsuperscript{er}~décembre 1916 – 25~janvier 1917
   cartes: [carte_V]
   parcours:
-  - {n: 1, texte: "\\textbf{Acheux} : chambre chez les Carlumont, bureau et mess."}
-  - {n: 2, texte: "\\textbf{Raincheval} : siège du Purchase Board."}
+  - {n: 1, texte: "\\textbf{Acheux} : chambre chez les Coulmont, bureau et mess."}
+  - {n: 2, texte: "\\textbf{Raincheval} : siège du \\textit{Purchase Board}."}
   - {n: 3, texte: "\\textbf{Louvencourt} : ferme Cuisinier ; incident du «~Bloody France~» (24~décembre)."}
   - {n: 4, texte: "\\textbf{Beauquesne} : location d'une batteuse."}
   - {n: 5, texte: "\\textbf{Toutencourt} : réfugiés d'Englebelmer (13~décembre)."}
@@ -76,7 +76,7 @@ chapitres:
   - {n: 2, texte: "\\textbf{Paris}, 27~janvier. Déjeuner à Neuilly, chez M\\textsuperscript{me}~Faure."}
   - {n: 3, texte: "\\textbf{Toulouse}, 28~janvier -- 3~février. Retrouvailles avec Marguerite."}
   - {n: 4, texte: "\\textbf{Millau}, 3--5~février. Séjour chez les Calmels."}
-  - {n: 5, texte: "\\textbf{Saint-Flour}, nuit du 5 au 6~février, dans un wagon sur voie."}
+  - {n: 5, texte: "\\textbf{Saint-Flour}, nuit du 5 au 6~février, dans un wagon à l'arrêt."}
   - {n: a, texte: "\\textbf{La gare}, arrivée le 3~février à 22~h~30."}
   - {n: b, texte: "\\textbf{10, rue Alfred-Guibert} : maison des Calmels."}
   - {n: c, texte: "\\textbf{Rue Saint-Martin} : maison des Combes."}

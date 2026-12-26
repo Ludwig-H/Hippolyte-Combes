@@ -272,3 +272,9 @@ relecture_2026_12_25:
     avant: \ind admiré paysage
     apres: \ind admiré paysag \trait
     preuve: 'zoom HD brut : « p-a-y-s-a-g » sans « e » final, prolongé par un trait de remplissage'
+jugement_2026_12_26:
+  methode: lignes changées le 25 décembre rejugées à l'aveugle par trois lecteurs, sur l'image agrandie
+  changements:
+  - ligne: 24
+    avant: \ind admiré paysag \trait
+    apres: \ind admiré paysage

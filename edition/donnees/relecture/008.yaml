@@ -172,3 +172,10 @@ lecture_a_l_aveugle_2026_12:
   - ligne: 16
     avant: '\ind " : 4 \inc{pattes} cuivre M. \inc{guetin} : 1^{f} 20c'
     apres: '\ind[2] " : 4 pattes cuivre pr. guêtres : 1^{f} 20c'
+relecture_aveugle_2026_12_26:
+  methode: lecture complète faite sans voir le texte établi ; désaccords jugés à l'aveugle sur l'image agrandie, tout changement confirmé par un second juge et revu
+  changements:
+  - ligne: 10
+    avant: '& de Béthune Parcouru rues principales et'
+    apres: et de Béthune Parcouru rues principales et
+    preuve: lecture à l'aveugle et trois juges

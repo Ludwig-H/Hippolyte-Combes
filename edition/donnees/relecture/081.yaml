@@ -124,3 +124,10 @@ lecture_a_l_aveugle_2026_12:
     avant: les eclairs d'innombrables bouches à feu.
     apres: les éclairs d'innombrables bouches à feu.
     preuve: 'passe finale du 23 décembre : La tête du c est fourchue : un petit trait oblique distinct s''y soude à gauche du sommet, accent du é glissé à droite.'
+relecture_aveugle_2026_12_26:
+  methode: lecture complète faite sans voir le texte établi ; désaccords jugés à l'aveugle sur l'image agrandie, tout changement confirmé par un second juge et revu
+  changements:
+  - ligne: 6
+    avant: Vitres et portes tremblant continuellement
+    apres: Vitres et portes tremblent continuellement
+    preuve: lecture à l'aveugle et trois juges

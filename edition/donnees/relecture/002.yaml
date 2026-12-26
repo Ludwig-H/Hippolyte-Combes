@@ -260,3 +260,9 @@ relecture_2026_12_25:
     avant: 'Varia : 15 c'
     apres: 'Varia : 75 c'
     preuve: 'zoom HD 1:1 : 7 franc à barre horizontale haute et barre transversale médiane, distinct du 1 droit sans traverse de la l. 21'
+jugement_2026_12_26:
+  methode: lignes changées le 25 décembre rejugées à l'aveugle par trois lecteurs, sur l'image agrandie
+  changements:
+  - ligne: 22
+    avant: 'Varia : 75 c'
+    apres: 'Varia : 15 c'

@@ -12,7 +12,7 @@ transcription: |
   magnifique minoterie
   Retour par Ville, Treux & Méricourt – Ribemont
   Repassé avec plaisir ds région qui m'est si familière
-  Et ces villages m'ont paru bien vides & tristes.
+  Ts ces villages m'ont paru bien vides & tristes.
   ciel mort. Des champs \add{encore} couverts de neige, s'elevait
   buée grise.
   \ind En approchant de Hérissart, d. nombreux
@@ -31,12 +31,16 @@ transcription: |
 lecture: |
   = Lundi 12 février 1917
   Gelé la nuit, mais beaucoup moins fort que les jours précédents.
-  Course en auto. Venus à Méaulte. Visité entièrement une magnifique minoterie. Retour par Ville, Treux et Méricourt, Ribemont. Repassé avec plaisir dans cette région qui m'est si familière. Et ces villages m'ont paru bien vides et tristes. Ciel mort. Des champs encore couverts de neige s'élevait une buée grise.
+  Course en auto. Venus à Méaulte. Visité entièrement une magnifique minoterie. Retour par Ville, Treux et Méricourt, Ribemont. Repassé avec plaisir dans cette région qui m'est si familière. Tous ces villages m'ont paru bien vides et tristes. Ciel mort. Des champs encore couverts de neige s'élevait une buée grise.
   En approchant de Hérissart, de nombreux moulins à vent, détachant leurs ailes squelettiques sur le ciel gris.
   Après-midi, liberté. 2 heures dans ma chambrette. Achevé de m'installer et rangé affaires dans mes sacs. Dégel très rapide. Croûtes de glace tombant des vitres.
   Parcouru un peu le village d'Hérissart. Semble inhabité. Rues en pente. Silence funèbre.
   $ 5 vues d'Amiens, cathédrale, achetées pour moi : 2,50 F.
 apparat:
+- ligne: 8
+  lemme: Ts
+  type: abreviation
+  note: Tous
 - ligne: 11
   lemme: d.
   type: abreviation

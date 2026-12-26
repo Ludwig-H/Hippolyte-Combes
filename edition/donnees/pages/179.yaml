@@ -14,7 +14,7 @@ transcription: |
   blanc
   nuit, rafales très violentes
   \crochet{3} A Doullens : ceinture cuir : 10^{f}50 \add{+ 14^{f} = 24^{f}50} – Boîte de Kiwi \add{(crême)} : 1^{f}
-  2 Cahiers géog. (Somme) : 60.. — Cartes ples : 60 c. + 10^{c}
+  2 Cahiers géogr. (Somme) : 60.. — Cartes ples : 60 c. + 10^{c}
   Varia : 15. — 2 semelles liège : 40 c. – T^{re} d'iode : 30 c
   2 Boîtes de chlorate potasse : 1^{f}. – 1 boîte pastilles menthe : 75 c
   \filet
@@ -46,7 +46,8 @@ apparat:
 - ligne: 9
   lemme: + 14^{f} = 24^{f}50
   type: ajout
-  note: ajouté en biais au-dessus de la ligne ; le carnet ne dit pas ce que paient les 14~F
+  note: ajouté en biais au-dessus de la ligne ; l'addition est entourée d'un trait ; le carnet ne dit pas ce que paient les
+    14~F
 - ligne: 9
   lemme: Kiwi
   type: autre

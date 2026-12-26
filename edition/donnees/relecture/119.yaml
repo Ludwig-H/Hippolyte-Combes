@@ -252,3 +252,9 @@ relecture_2026_12_25:
     avant: \add{+ 10 c}
     apres: \add{+10}
     preuve: 'zoom HD 6× : ajout interlinéaire « +10 » sans signe « c »'
+jugement_2026_12_26:
+  methode: lignes changées le 25 décembre rejugées à l'aveugle par trois lecteurs, sur l'image agrandie
+  changements:
+  - ligne: 20
+    avant: '— \sl{Amiens} – 12 Ctes ples : 40c. \add{+10} — C^{tes} ples : 20c'
+    apres: '— \sl{Amiens} – 12 Ctes ples : 40c. \add{+ 10 c} — C^{tes} ples : 20c'

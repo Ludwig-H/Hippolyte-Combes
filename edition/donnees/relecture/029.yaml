@@ -139,3 +139,14 @@ lecture_a_l_aveugle_2026_12:
   - ligne: 19
     avant: \ind[2] Mauvaise install° où je suis,
     apres: \ind[2] Mauvaise install^{on} où je suis,
+relecture_aveugle_2026_12_26:
+  methode: lecture complète faite sans voir le texte établi ; désaccords jugés à l'aveugle sur l'image agrandie, tout changement confirmé par un second juge et revu
+  changements:
+  - ligne: 21
+    avant: tenue, sale, moisie – quelle torture!
+    apres: tenue, sale, moisie – quelle torture !
+    preuve: espace avant le point d'exclamation, comme partout dans la transcription
+  - ligne: 3
+    avant: ax murs moisis . . . Levé dès 7^{H}\fr{1}{2}
+    apres: aux murs moisis . . . Levé dès 7^{H}\fr{1}{2}
+    preuve: lecture à l'aveugle et deux juges

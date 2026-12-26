@@ -330,3 +330,18 @@ lecture_a_l_aveugle_2026_12:
   - ligne: 24
     avant: '\crochet{2}Cartes ple : 40c. 1^{f} 50 et 10c'
     apres: '\equerre{2}Cartes p^{les} : 40c. 1^{f} 50 et 10c'
+relecture_aveugle_2026_12_26:
+  methode: lecture complète faite sans voir le texte établi ; désaccords jugés à l'aveugle sur l'image agrandie, tout changement confirmé par un second juge et revu
+  changements:
+  - ligne: 24
+    avant: '\equerre{2}Cartes p^{les} : 40c. 1^{f} 50 et 10c'
+    apres: '\equerreg{2}Cartes p^{les} : 40c. 1^{f} 50 et 10c'
+    preuve: 'revue visuelle des doubles pages, vérifiée sur la photographie : trait vertical puis pied sous « Déjeuner »'
+  - ligne: 2
+    avant: \ind[2] assz belle journée. Matin & soir, brouillards
+    apres: \ind[2] assez belle journée. Matin & soir, brouillards
+    preuve: lecture à l'aveugle et trois juges
+  - ligne: 22
+    avant: ville assz coquette – Entré église, catéchismes 1^{ère} commun. –
+    apres: ville assez coquette – Entré église, catéchismes 1^{ère} commun. –
+    preuve: lecture à l'aveugle et trois juges

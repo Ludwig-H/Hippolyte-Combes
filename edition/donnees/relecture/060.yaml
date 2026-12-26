@@ -300,3 +300,23 @@ relecture_2026_12_25:
     avant: Automatic
     apres: Automate
     preuve: 'zoom HD 3× : finale nette en -te, identique à la l. 6'
+jugement_2026_12_26:
+  methode: lignes changées le 25 décembre rejugées à l'aveugle par trois lecteurs, sur l'image agrandie
+  changements:
+  - ligne: 6
+    avant: rue Alsace et déjeuné à l'Automate
+    apres: rue Alsace et déjeuné à l'Automatic
+  - ligne: 19
+    avant: '\ind Automate : 30 + 20 c \hfill fruits : 80 c Gat^{x} : 30'
+    apres: '\ind Automatic : 30 + 20 c \hfill fruits : 80 c Gat^{x} : 30'
+relecture_aveugle_2026_12_26:
+  methode: lecture complète faite sans voir le texte établi ; désaccords jugés à l'aveugle sur l'image agrandie, tout changement confirmé par un second juge et revu
+  changements:
+  - ligne: 5
+    avant: En sortant cath^{le}, parlé av M^{me} C^{ls} & Marg^{te}
+    apres: En sortant cath^{le}, parlé avec M^{me} C^{ls} & Marg^{te}
+    preuve: lecture à l'aveugle et deux juges sur trois
+  - ligne: 10
+    avant: après déjeun, venus av B.^{elle} M^{man} & M^{te} à
+    apres: après déjeuner, venus avec B.^{elle} M^{man} & M^{te} à
+    preuve: lecture à l'aveugle et deux juges sur trois

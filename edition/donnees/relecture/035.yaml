@@ -210,3 +210,26 @@ relecture_2026_12_25:
     avant: affreux
     apres: affr
     preuve: 'zoom HD 3× : abréviation « affr » suivie d''un tiret'
+jugement_2026_12_26:
+  methode: lignes changées le 25 décembre rejugées à l'aveugle par trois lecteurs, sur l'image agrandie
+  changements:
+  - ligne: 7
+    avant: paquets . Ts mes préparatifs terminés à 5^{H} \fr{1}{2}
+    apres: paquets . Ts mes préparatifs terminés à 5^{H} 1/2
+  - ligne: 12
+    avant: N.C.O. que départ retardé. Sorti pr me renseig
+    apres: N.C.O. que départ retardé. Sorti pour me renseign
+  - ligne: 15
+    avant: \ind[2] Et toujours, même temps affr –
+    apres: \ind[2] Et toujours, même temps affreux –
+relecture_aveugle_2026_12_26:
+  methode: lecture complète faite sans voir le texte établi ; désaccords jugés à l'aveugle sur l'image agrandie, tout changement confirmé par un second juge et revu
+  changements:
+  - ligne: 14
+    avant: jours à moisir ici, hélas!
+    apres: jours à moisir ici, hélas !
+    preuve: espace avant le point d'exclamation, comme partout dans la transcription
+  - ligne: 11
+    avant: 5 \sl{Ma.} Matin, prairie, appris par 1 milit^{r}
+    apres: 5 \sl{Ma.} Matin, prairie, appris par 1 middx
+    preuve: lecture à l'aveugle et trois juges ; le 12e bataillon du Middlesex appartient à la 54e brigade

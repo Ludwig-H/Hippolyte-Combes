@@ -239,3 +239,10 @@ lecture_a_l_aveugle_2026_12:
   - ligne: 14
     avant: '\equerre{3}A Doullens : 1 ramette papier à l – : 1^{f} 25 c'
     apres: '\equerre{3} A Doullens : ramette papier à l – : 1^{f} 25 c'
+relecture_aveugle_2026_12_26:
+  methode: lecture complète faite sans voir le texte établi ; désaccords jugés à l'aveugle sur l'image agrandie, tout changement confirmé par un second juge et revu
+  changements:
+  - ligne: 4
+    avant: M. \inc{Guihet} – . .
+    apres: M. \inc{Guibet} – . .
+    preuve: trois lecteurs séparés, toutes les occurrences du nom comparées

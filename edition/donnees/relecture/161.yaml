@@ -227,3 +227,14 @@ lecture_a_l_aveugle_2026_12:
   - ligne: 16
     avant: \sl{2 Vendredi}. Matinée, brouillard. Vers milieu
     apres: \sl{2 Vendredi}. matinée, brouillard. Vers milieu
+relecture_aveugle_2026_12_26:
+  methode: lecture complète faite sans voir le texte établi ; désaccords jugés à l'aveugle sur l'image agrandie, tout changement confirmé par un second juge et revu
+  changements:
+  - ligne: 10
+    avant: et elancés.
+    apres: et \inc{lances}.
+    preuve: lecture à l'aveugle et trois juges
+  - ligne: 14
+    avant: projetées sur le sol. Halo lunaire. Impression
+    apres: projetées sur le sol. Halo lunaire. Impressns
+    preuve: lecture à l'aveugle et trois juges

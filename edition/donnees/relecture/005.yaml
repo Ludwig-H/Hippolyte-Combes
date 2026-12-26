@@ -289,3 +289,9 @@ relecture_2026_12_25:
     avant: 4^{H} 1/2
     apres: 4^{H} \fr{1}{2}
     preuve: normalisation du balisage de fraction
+jugement_2026_12_26:
+  methode: lignes changées le 25 décembre rejugées à l'aveugle par trois lecteurs, sur l'image agrandie
+  changements:
+  - ligne: 6
+    avant: fond en petites gouttelettes. – Journée de mouv^{t}. –
+    apres: fond en petites gouttelettes. – Journée de marche. –

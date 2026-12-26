@@ -156,3 +156,14 @@ lecture_a_l_aveugle_2026_12:
   - ligne: 11
     avant: Margte. Charmante de simplicité & de tendresse
     apres: Marg^{te}. Charmante de simplicité & de tendresse
+relecture_aveugle_2026_12_26:
+  methode: lecture complète faite sans voir le texte établi ; désaccords jugés à l'aveugle sur l'image agrandie, tout changement confirmé par un second juge et revu
+  changements:
+  - ligne: 7
+    avant: \ind Déjeuné avec les Crouzet, ds la + gd intimité
+    apres: \ind Déjeuné avec les Crouzet, ds la + gde intimité
+    preuve: lecture à l'aveugle et deux juges sur trois
+  - ligne: 1
+    avant: \sl{27 mer.} \hfill Sept^{r} \sl{1916}
+    apres: \sl{27 mer.} \hfill Sept^{bre} \sl{1916}
+    preuve: lecture à l'aveugle et trois juges

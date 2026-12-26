@@ -248,3 +248,10 @@ lecture_a_l_aveugle_2026_12:
   - ligne: 25
     avant: tranchées, Miraumont, Achiet-le-P^{t}. Fait parler clerk
     apres: tranchées, Miraumont, Achiet le P^{t}. Fait parler Clerk
+relecture_aveugle_2026_12_26:
+  methode: lecture complète faite sans voir le texte établi ; désaccords jugés à l'aveugle sur l'image agrandie, tout changement confirmé par un second juge et revu
+  changements:
+  - ligne: 26
+    avant: '& off.^{r}, qui m''ont donné renseigts très intéressants'
+    apres: '& off.^{r}, qui m''ont donné renseignts très intéressants'
+    preuve: lecture à l'aveugle et deux juges

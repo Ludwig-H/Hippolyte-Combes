@@ -5,7 +5,7 @@ mois: Janvier 1917
 lieux: Acheux-en-Amiénois, Bouzincourt, Senlis-le-Sec, Rubempré, Hérissart, Toutencourt et Doullens (Somme) ; Auxi-le-Château (Pas-de-Calais)
 titre: Paille cherchée à Rubempré ; chez M. Renard à Auxi-le-Château ; neige puis dégel
 transcription: |
-  16 Mardi \hfill — \sl{Janvier 1917}
+  16 \sl{Mardi} \hfill — \sl{Janvier 1917}
   \ind Nuit, gelé très fort.
   Durant journée, ciel nuagex. Temps froid, mais sec –
   Après-midi, courses en auto (Sunbeam) à
@@ -21,12 +21,12 @@ transcription: |
   17 \sl{Merc} Nuit neigé abond^{t}. Au réveil
   trouvé toits, jardins rues, tout blancs
   \ind Tout le jour, en course Venu jà
-  Auxi-le-Château, chz Mr. Renard. Jsqà Doullens,
+  Auxi-le-Château, chz Mr. Renard. Jsq'à Doullens,
   plaines mornes. Au delà, région pittoresque,
   vergers, petits coteaux boisés
   Mr Renard ns a invités à déjeuner.
   Ns a montré ses objets d'art précieux :
-  notament 1 chef d'œuvre de coffret en paille
+  notamet 1 chef d'œuvre de coffret en paille
   acheté en 1858 au bagne de Toulon
   Matinée entière, \sl{neige fine} \add{2} \sl{tourmente} \add{1} de
   oblique, sous les rafales \trait
@@ -62,7 +62,7 @@ apparat:
   type: abreviation
   note: abondamment
 - ligne: 20
-  lemme: notament
+  lemme: notamet
   type: graphie
   note: pour « notamment »
 - ligne: 22
@@ -74,6 +74,6 @@ apparat:
   type: abreviation
   note: considérablement
 historique: |
-  La Sunbeam doit être la voiture du major Levy (voir f.~58~r\textsuperscript{o}). M.~Renard n'est pas identifié ; c'est peut-être M.~Romart, vieux célibataire fortuné, vu à Auxi le 11~février (voir f.~76~r\textsuperscript{o}). Au bagne de Toulon, fermé en 1873, les forçats vendaient aux visiteurs des objets de paille, d'os ou de bois (Wikipédia). Hippolyte avait fait dans cette ville ses classes d'artilleur au printemps 1915 : « Six Semaines (de bagne) à Toulon », dit le plan de ses \textit{Feuillets de Route} (en annexe, p.~\pageref{annexe:doc6-ii}).
+  La Sunbeam doit être la voiture du major Levy (voir f.~58~r\textsuperscript{o}). M.~Renard n'est pas identifié ; c'est peut-être M.~Romart, vieux célibataire fortuné, vu à Auxi le 11~février (voir f.~76~r\textsuperscript{o}). Au bagne de Toulon, fermé en 1873, les forçats vendaient dans un bazar des objets de leur fabrication (Wikipédia). Hippolyte avait fait dans cette ville ses classes d'artilleur au printemps 1915 : « Six Semaines (de bagne) à Toulon », dit le plan de ses \textit{Feuillets de Route} (en annexe, p.~\pageref{annexe:doc6-ii}).
 sources:
 - Wikipédia (en anglais), « Bagne of Toulon ».

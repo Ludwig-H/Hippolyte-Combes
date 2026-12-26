@@ -259,3 +259,25 @@ relecture_2026_12_25:
     avant: \addm{0^{f}80}
     apres: \addm{080}
     preuve: 'zoom HD 3× : reprise marginale « 080 » sans signe « f »'
+jugement_2026_12_26:
+  methode: lignes changées le 25 décembre rejugées à l'aveugle par trois lecteurs, sur l'image agrandie
+  changements:
+  - ligne: 6
+    avant: village de St-Michel-de-Ternoize – puis
+    apres: village de St-Michel-de-Ternoise – puis
+  - ligne: 14
+    avant: \ind mars 1767 le bienh^{x} Benoît Labre y passa
+    apres: \ind mars 1767 le bienh^{x} Benoît Labre \inc{a} passé
+  - ligne: 19
+    avant: '\ind Carte du départ^{t} : 70c. — \hfill Div. cartes p^{les} : 080'
+    apres: '\ind Carte du départ^{t} : 70c. — \hfill Div. cartes p^{les} : 0^{f}80'
+  - ligne: 20
+    avant: '\ind Cartes p^{les} militaires : 40c. — \hfill \addm{080}'
+    apres: '\ind Cartes p^{les} militaires : 40c. — \hfill \addm{0^{f}80}'
+relecture_aveugle_2026_12_26:
+  methode: lecture complète faite sans voir le texte établi ; désaccords jugés à l'aveugle sur l'image agrandie, tout changement confirmé par un second juge et revu
+  changements:
+  - ligne: 7
+    avant: suivi g^{d}-route = Arras-St-Pol.
+    apres: suivi g^{d}-route – Arras-St-Pol.
+    preuve: 'lecture à l''aveugle et deux juges sur trois : le trait inférieur est le pied de l''A'

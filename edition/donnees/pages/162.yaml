@@ -30,9 +30,9 @@ transcription: |
   \ind matin, course à Montigny & à Fréchencourt
   après-midi, à Rubempré & Puchevillers. au
   retour, fait 1500 m. à pied sur plateau —
-  \ind Appris arrivée très prochaine off^{r} australien, av \inc{son}
+  \ind Appris arrivée très prochaine off^{r} australien, avec \inc{son}
   interprète, pour ns remplacer. Très content de quitter le \inc{P. B.}
-  \ind nuit, merv^{t} ciel étoilé, pleine lune — superbe!
+  \ind nuit, merv^{t} ciel étoilé, pleine lune — superbe !
 lecture: |
   = Samedi 3 mars 1917
   Matin et soir, brouillard glacial. Ciel resté voilé de brume tout le jour.
@@ -69,12 +69,12 @@ apparat:
 - ligne: 26
   lemme: \inc{P. B.}
   type: lecture
-  note: 'sans doute Purchase Board, le bureau des achats ; autre lecture : Pays'
+  note: 'sans doute \textit{Purchase Board}, le bureau des achats ; autre lecture : Pays'
 - ligne: 27
   lemme: merv^{t}
   type: abreviation
   note: merveilleusement
 historique: |
-  Depuis février, Hippolyte est payé les 3 et 18 de chaque mois à Toutencourt, par la Mission française (voir f.~75~r\textsuperscript{o}). Les 43,75~F reçus et les 35~F retenus font les 78,75~F habituels, pour quinze jours : on lui ôte 5~F par jour de permission. Le «~P. B.~» est sans doute le Purchase Board, le bureau d'achats où il travaille (voir f.~77~v\textsuperscript{o}). Il croit le quitter ; le 11~mars, il apprendra qu'il y reste (voir f.~83~r\textsuperscript{o}). Des troupes australiennes ont rejoint, le 15~février, l'armée britannique de ce secteur (OH~\mbox{1917-I}, p.~74).
+  Depuis février, Hippolyte est payé les 3 et 18 de chaque mois à Toutencourt, par la Mission française (voir f.~75~r\textsuperscript{o}). Les 43,75~F reçus et les 35~F retenus font les 78,75~F habituels, pour quinze jours : on lui ôte 5~F par jour de permission. Le «~P. B.~» est sans doute le \textit{Purchase Board}, le bureau d'achats où il travaille (voir f.~77~v\textsuperscript{o}). Il croit le quitter ; le 11~mars, il apprendra qu'il y reste (voir f.~83~r\textsuperscript{o}). Des troupes australiennes ont rejoint, le 15~février, l'armée britannique de ce secteur (OH~\mbox{1917-I}, p.~74).
 sources:
 - Falls, C., Military Operations, France and Belgium, 1917, vol. I, Londres, Macmillan, 1940, p. 74.

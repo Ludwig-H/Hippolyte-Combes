@@ -277,3 +277,9 @@ relecture_2026_12_25:
     avant: plusirs achats
     apres: plusis achats
     preuve: 'zoom HD brut : « p-l-u-s-i-s » avec point net sur le « i » et sans « r »'
+jugement_2026_12_26:
+  methode: lignes changées le 25 décembre rejugées à l'aveugle par trois lecteurs, sur l'image agrandie
+  changements:
+  - ligne: 12
+    avant: Magasins de l'Hotel de Ville, plusis achats
+    apres: Magasins de l'Hotel de Ville, plusirs achats

@@ -75,7 +75,10 @@ def _signes_latex(rangees: list[Rangee], i: int) -> str:
                 if vus == sg.n:
                     break
             j += 1
-        if sg.nom == "accolade":
+        emboites = [x.n for x in r.signes if x.nom == "crochet"]
+        if sg.nom == "crochet" and len(emboites) > 1 and sg.n == max(emboites):
+            out.append(r"\LJcrochet[1.6mm]{%.3f}" % h)  # deux crochets emboîtés : le grand à l'extérieur
+        elif sg.nom == "accolade":
             out.append(r"\LJaccolade{%.3f}{%s}" % (h, rendre(sg.etiquette)))
         else:
             out.append(r"\LJ%s{%.3f}" % (sg.nom, h))
@@ -89,6 +92,8 @@ def colonne_transcription(rangees: list[Rangee]) -> tuple[str, dict[int, float]]
         if r.type == "texte":
             positions[r.numero] = y + LIGNE_DE_BASE
             num = str(r.numero) if r.numero % 5 == 0 else ""
+            if num and sum(sg.nom == "crochet" for sg in r.signes) > 1:
+                num += r"\hspace{1.6mm}"  # le grand crochet de deux crochets emboîtés est décalé d'autant
             # trait de l'auteur : au milieu de la ligne, longueur fixe ; en fin de ligne, jusqu'au bout de la colonne
             latex = re.sub(r"\\LJtrait\{\}(?=\s*[^\s}])", r"\\LJtraitc{}", r.latex)
             pleine = r"\hfill" in latex or (r"\LJtrait{}" in latex and r.alignement == "g")
@@ -137,7 +142,9 @@ def _note(e: dict) -> str:
         # le développement en italique ; un commentaire (après « ; », « : » ou parenthèse finale/avant ;/:) en romain
         m = re.search(r" ; | : | \((?=[^)]*\)(?:\s*$| ; | : ))", note)
         dev, sep, reste = (note[:m.start()], m.group(0), note[m.end():]) if m else (note, "", "")
-        corps = r"\textit{%s}" % editorial(dev) + (sep + _angl(editorial(reste)) if sep else "")
+        doute = re.match(r"(?:sans doute|peut-être) ", dev)  # la réserve de l'éditeur reste en romain
+        tete = doute.group(0) if doute else ""
+        corps = tete + r"\textit{%s}" % editorial(dev[len(tete):]) + (sep + _angl(editorial(reste)) if sep else "")
     else:
         corps = _angl(editorial(note))
     # « [illis.] » des notes automatiques : « illis. » en italique, comme dans la transcription (\LJill)

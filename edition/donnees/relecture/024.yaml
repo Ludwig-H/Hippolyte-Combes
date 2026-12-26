@@ -192,3 +192,16 @@ relecture_2026_12_25:
     avant: 1^{f}25
     apres: 1^{25}
     preuve: 'zoom HD 1:1 : aucun « f » tracé entre 1 et 25 ; la longue haste est celle du 5'
+jugement_2026_12_26:
+  methode: lignes changées le 25 décembre rejugées à l'aveugle par trois lecteurs, sur l'image agrandie
+  changements:
+  - ligne: 18
+    avant: '\ind[2] Bain : 1^{25}'
+    apres: '\ind[2] Bain : 1^{f}25'
+relecture_aveugle_2026_12_26:
+  methode: lecture complète faite sans voir le texte établi ; désaccords jugés à l'aveugle sur l'image agrandie, tout changement confirmé par un second juge et revu
+  changements:
+  - ligne: 16
+    avant: '\ind Cartes ples à Steenwerck : 30c'
+    apres: '\ind Cartes ples à Steenwerck : 80c'
+    preuve: lecture à l'aveugle et deux juges sur trois

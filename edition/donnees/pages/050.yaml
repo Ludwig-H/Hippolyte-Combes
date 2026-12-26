@@ -23,8 +23,8 @@ transcription: |
   train départemental en gare —
   chaleur intense
   \blanc{4}
-  \equerre{2}Tip à mon groom : 2^{f} — \hfill Biscuits.
-  Lunch à Acheux : 1^{f}50 \hfill 0.50^{c}
+  \equerre{2}Tip à mon groom : 2^{f} — \hfill Biscuits. 0.50^{c}
+  Lunch à Acheux : 1^{f}50
 lecture: |
   = Lundi 25 septembre 1916
   Vers 7 heures, sur pied. Au firmament bleuissant, léger croissant lunaire et deux étoiles très brillantes. Temps superbe.
@@ -57,10 +57,10 @@ apparat:
   lemme: + d'1 h.
   type: signe
   note: plus d'une heure
-- ligne: 19
+- ligne: 18
   lemme: 0.50^{c}
-  type: compte
-  note: prix des biscuits (l.~18)
+  type: disposition
+  note: écrit sous « Biscuits », faute de place
 historique: |
   Le lieutenant Ford est sans doute Edward Maurice Ford, né en 1882, officier du service de ravitaillement de la division, capitaine et décoré en 1917--1918 (Nichols 1922, p.~432 ; Spink, lot 188). Le « petit train départemental » est celui d'Albert à Doullens, à voie étroite ; il mène à Gézaincourt, où l'on change pour Amiens (CFD Somme ; voir f.~26~r\textsuperscript{o}). Le \textit{groom} est sans doute Connelly : il avait déjà reçu 2~F le 18 (voir f.~23~r\textsuperscript{o}).
 sources:

@@ -222,3 +222,16 @@ relecture_2026_12_25:
     avant: des M.T.
     apres: de M.T.
     preuve: 'zoom HD 1:1 : préposition « de » sans s final'
+jugement_2026_12_26:
+  methode: lignes changées le 25 décembre rejugées à l'aveugle par trois lecteurs, sur l'image agrandie
+  changements:
+  - ligne: 12
+    avant: Dû sortir aussitôt pr aller aux \inc{L^{ns}} de M.T.,
+    apres: Dû sortir aussitôt pr aller aux \inc{L^{ns}} des M.T.,
+relecture_aveugle_2026_12_26:
+  methode: lecture complète faite sans voir le texte établi ; désaccords jugés à l'aveugle sur l'image agrandie, tout changement confirmé par un second juge et revu
+  changements:
+  - ligne: 2
+    avant: \ind Après-midi, ds l'auto du Lieut^{t} Crougton,
+    apres: \ind Après-midi, ds l'auto du Lieut^{t} Crompton,
+    preuve: trois lecteurs séparés, toutes les occurrences du nom comparées

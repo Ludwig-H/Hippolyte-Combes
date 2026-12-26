@@ -255,3 +255,12 @@ relecture_2026_12_25:
     avant: \sl{31 Sam.}
     apres: 31 \sl{Sam.}
     preuve: 'zoom HD brut : le soulignement commence sous « Sam. » et ne couvre pas « 31 »'
+jugement_2026_12_26:
+  methode: lignes changées le 25 décembre rejugées à l'aveugle par trois lecteurs, sur l'image agrandie
+  changements:
+  - ligne: 9
+    avant: 30 \sl{Ven.}
+    apres: \sl{30 Ven.}
+  - ligne: 18
+    avant: 31 \sl{Sam.} – En course, matin & soir. Rubempré,
+    apres: \sl{31 Sam.} – En course, matin & soir. Rubempré,

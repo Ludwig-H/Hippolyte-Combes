@@ -233,3 +233,24 @@ relecture_2026_12_25:
     avant: absol^{t}
     apres: visibl^{t}
     preuve: 'zoom HD 1:1 : v initial, i, s, i, b-l à doubles boucles hautes et t suscrit (« visibl^{t} »)'
+jugement_2026_12_26:
+  methode: lignes changées le 25 décembre rejugées à l'aveugle par trois lecteurs, sur l'image agrandie
+  changements:
+  - ligne: 24
+    avant: '\ind appris : visibl^{t} découragé — Que faire ?'
+    apres: '\ind appris : absol^{t} découragé — Que faire ?'
+relecture_aveugle_2026_12_26:
+  methode: lecture complète faite sans voir le texte établi ; désaccords jugés à l'aveugle sur l'image agrandie, tout changement confirmé par un second juge et revu
+  changements:
+  - ligne: 8
+    avant: bureau mission F^{se}, 5^{ème} armée, cap. Fresson
+    apres: bureau mission Fr^{se}, 5^{ème} armée, cap. Fresson
+    preuve: lecture à l'aveugle et trois juges
+  - ligne: 10
+    avant: bureau M. F^{se} XIII^{e} corps et pris en charge
+    apres: bureau M. F^{e} XIII^{e} corps et pris en charge
+    preuve: lecture à l'aveugle et trois juges
+  - ligne: 16
+    avant: '\droite (Nugget) boot polish : \inc{30}c'
+    apres: '\droite (Nugget) boot polish : \inc{80}c'
+    preuve: lecture à l'aveugle et trois juges

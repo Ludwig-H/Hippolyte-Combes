@@ -11,7 +11,7 @@ transcription: |
   intermittente. Dégel, transformé
   routes en fondrières véritables Très profondes ornières
   \ind Matin, course à Auxi-le-Château. Au-delà
-  de Doullens, campagne assz pittoresque mais
+  de Doullens, campagne assez pittoresque mais
   brouillard et pluie, rendu paysages banals
   \ind Arrêt à Doullens, à 1^{H} \fr{1}{2} pour lunch
   Retour par Puchevillers, routes abomibles
@@ -20,11 +20,11 @@ transcription: |
   \crochet{4}A Doullens, mandat de 42^{f} pour Mme
   Spagnol, Nice – –
   A Doullens : 2 oeufs & café : 1^{f}. –
-  \ind[2] " \inc{de} semelles liège : 0^{f}80
+  \ind[2] " 4 semelles liège : 0^{f}80
   Après-midi, à Hérissart Village à peu
   près désert, presque funèbre
   \filet
-  22 \sl{Jeudi} – Journée d'1 monotonie extre
+  22 \sl{Jeudi} – Journée d'1 monotonie extrême
   \ind Temps couvert – Matin & soir, épais
   brouillard
   \ind Liberté entière tt le jour. Resté office, ou
@@ -42,7 +42,7 @@ lecture: |
   Temps nuageux. Brume pénétrante. Bruine intermittente. Le dégel [a] transformé les routes en fondrières véritables. Très profondes ornières.
   Matin, course à Auxi-le-Château. Au-delà de Doullens, campagne assez pittoresque, mais brouillard et pluie [ont] rendu les paysages banals.
   Arrêt à Doullens, à 1 heure et demie, pour déjeuner. Retour par Puchevillers, routes abominables. Impressions de solitude et de détresse morale.
-  $ À Doullens, mandat de 42 F pour Mme Spagnol, à Nice. À Doullens : 2 œufs et café, 1 F ; des semelles de liège, 80 c.
+  $ À Doullens, mandat de 42 F pour Mme Spagnol, à Nice. À Doullens : 2 œufs et café, 1 F ; 4 semelles de liège, 80 c.
   Après-midi, à Hérissart. Village à peu près désert, presque funèbre.
   = Jeudi 22 février 1917
   Journée d'une monotonie extrême. Temps couvert. Matin et soir, épais brouillard.
@@ -60,14 +60,6 @@ apparat:
   lemme: '"'
   type: signe
   note: répète « A Doullens »
-- ligne: 15
-  lemme: \inc{de}
-  type: lecture
-  note: on lit « de » ; peut-être lapsus pour « 2 p. » ou « 4 » (deux semelles coûtent 40~c le 11~avril, f.~89~v\textsuperscript{o})
-- ligne: 18
-  lemme: extre
-  type: abreviation
-  note: extrême
 - ligne: 22
   lemme: proprios
   type: abreviation

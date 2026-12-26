@@ -11,17 +11,17 @@ transcription: |
   \ind Matin, venu à Roellecourt, sur 1 wagon
   Retourné à pied.
   \ind Après-midi, fait avec lenteur ts mes
-  paquets . Ts mes préparatifs terminés à 5^{H} \fr{1}{2}
+  paquets . Ts mes préparatifs terminés à 5^{H} 1/2
   me Réjouis, à la pensée de quitter cet
   obscur & boueux hameau, où ns avons été
   si mal.
   \blanc{3}
   \filet
-  5 \sl{Ma.} Matin, prairie, appris par 1 milit^{r}
-  N.C.O. que départ retardé. Sorti pr me renseig
+  5 \sl{Ma.} Matin, prairie, appris par 1 middx
+  N.C.O. que départ retardé. Sorti pour me renseign
   Eu confirmation mauvaise nouvelle : encore 5
-  jours à moisir ici, hélas!
-  \ind[2] Et toujours, même temps affr –
+  jours à moisir ici, hélas !
+  \ind[2] Et toujours, même temps affreux –
   ciel couvert de nuages – Pluie \sl{intermittente}
   \ind[2] Après-midi, malgré averses
   menaçantes, venu à pied à Roellecourt.
@@ -35,7 +35,7 @@ lecture: |
   Matin, venu à Roëllecourt sur un chariot. Retourné à pied.
   Après-midi, fait avec lenteur tous mes paquets. Tous mes préparatifs terminés à 5 heures et demie. Me réjouis à la pensée de quitter cet obscur et boueux hameau, où nous avons été si mal.
   = Mardi 5 septembre 1916
-  Matin, prairie : appris par un militaire, sous-officier anglais, que départ retardé. Sorti pour me renseigner. Eu confirmation de la mauvaise nouvelle : encore 5 jours à moisir ici, hélas !
+  Matin, prairie : appris par un sous-officier du Middlesex que départ retardé. Sorti pour me renseigner. Eu confirmation de la mauvaise nouvelle : encore 5 jours à moisir ici, hélas !
   Et toujours même temps affreux. Ciel couvert de nuages. Pluie intermittente.
   Après-midi, malgré averses menaçantes, venu à pied à Roëllecourt. Au retour, sous pluie battante. Temps abominable jusqu'à fin du jour.
   $ Mission française, solde et indemnité : 78,75 F.
@@ -44,24 +44,24 @@ apparat:
   lemme: wagon
   type: emprunt
   note: chariot de la compagnie, non wagon de chemin de fer
+- ligne: 11
+  lemme: middx
+  type: abreviation
+  note: Middlesex Regiment, régiment d'infanterie
 - ligne: 12
   lemme: N.C.O.
   type: abreviation
   note: 'Non-Commissioned Officer : sous-officier'
 - ligne: 12
-  lemme: renseig
+  lemme: renseign
   type: abreviation
   note: renseigner
-- ligne: 15
-  lemme: affr
-  type: abreviation
-  note: affreux
 - ligne: 21
   lemme: Fr.^{se}
   type: abreviation
   note: française (Mission française auprès de l'armée britannique)
 historique: |
-  Le « boueux hameau » est Marquay, où Hippolyte loge depuis le 25~août dans une maison « sale, moisie » (voir f.~15~r\textsuperscript{o}). Roëllecourt est à 3~km (OSM) ; la Mission française, qui paie les interprètes, y a sans doute son bureau. Les 78,75~F font quinze jours à 5,25~F. L'ordre de départ, donné le 4~septembre, est annulé le 5 à 5~heures du matin (JMO~7/Bedf, 4--5~sept. 1916). L'attente durera quatre jours : la compagnie quitte Marquay le 9 (voir f.~20~r\textsuperscript{o}).
+  Le « boueux hameau » est Marquay, où Hippolyte loge depuis le 25~août dans une maison « sale, moisie » (voir f.~15~r\textsuperscript{o}). Roëllecourt est à 3~km ; la Mission française, qui paie les interprètes, y a sans doute son bureau. Les 78,75~F font quinze jours à 5,25~F. Le 12\textsuperscript{e}~bataillon du Middlesex, de la brigade que ravitaille la compagnie, cantonne lui aussi à Marquay (Wyrall, p.~309). L'ordre de départ, donné le 4~septembre, est annulé le 5 à 5~heures du matin (JMO~7/Bedf, 4--5~sept. 1916). L'attente durera quatre jours : la compagnie quitte Marquay le 9 (voir f.~20~r\textsuperscript{o}).
 sources:
 - 'Bedfordshire Archives Service, X550/8/1/1609 : War Diary, 7th (Service) Battalion, Bedfordshire Regiment, septembre 1916, ordre d''opérations n° 28 du 4 septembre.'
-- OpenStreetMap, service Nominatim (distances à vol d'oiseau).
+- Wyrall, E., The Die-Hards in the Great War, vol. I, Londres, Harrison & Sons, [1926], p. 309.

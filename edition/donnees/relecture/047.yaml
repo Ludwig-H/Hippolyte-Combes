@@ -213,3 +213,20 @@ relecture_2026_12_25:
     avant: Toulse
     apres: Toul—
     preuve: 'zoom HD 1:1 : abréviation « Toul » suivie d''un trait horizontal, sans finale « se »'
+jugement_2026_12_26:
+  methode: lignes changées le 25 décembre rejugées à l'aveugle par trois lecteurs, sur l'image agrandie
+  changements:
+  - ligne: 13
+    avant: paquets à faire et voyage à Toul—
+    apres: paquets à faire et voyage à Toulse
+relecture_aveugle_2026_12_26:
+  methode: lecture complète faite sans voir le texte établi ; désaccords jugés à l'aveugle sur l'image agrandie, tout changement confirmé par un second juge et revu
+  changements:
+  - ligne: 6
+    avant: s/ prairie à côté horse-lines des Bedfs
+    apres: s/ prairie à côté horse-lines des Bedfr
+    preuve: lecture à l'aveugle et trois juges
+  - ligne: 10
+    avant: Pant m'a appris que ns are moving demain.
+    apres: Pavit m'a appris que ns are moving demain.
+    preuve: trois lecteurs séparés ; le capitaine C. F. Pavitt, du train de la 18e division, est attesté (CWGC)

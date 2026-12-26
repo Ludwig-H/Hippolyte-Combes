@@ -2,7 +2,8 @@
 % Préambule de l'édition du Livre-Journal d'Hippolyte Combes (généré par edition/src/generer.py)
 \RequirePackage{fix-cm}
 \documentclass[10pt,twoside,openany]{book}
-\usepackage[paperwidth=160mm,paperheight=226mm,inner=10.5mm,outer=8.5mm,top=7.5mm,bottom=8.5mm,
+% Format 170 x 240 mm : 17 mm au pli. Le rectangle d'empagement (141 x 204 mm) est celui de l'ancien format 160 x 226 mm.
+\usepackage[paperwidth=170mm,paperheight=240mm,inner=17mm,outer=12mm,top=13.5mm,bottom=16.5mm,
             includehead,headheight=10pt,headsep=2.6mm,includefoot=false,footskip=4pt]{geometry}
 \usepackage{fontspec}
 \setmainfont{LibertinusSerif}[
@@ -32,6 +33,7 @@
   Numbers = Lining
 ]
 \newfontfamily\LJchiffres{LibertinusSerif}[
+  Ligatures = {Common, TeX},
   Extension = .otf, UprightFont = *-Regular, ItalicFont = *-Italic, BoldFont = *-Bold, Numbers = Lining]
 \usepackage[french]{babel}
 \frenchsetup{StandardItemLabels=true}
@@ -246,8 +248,8 @@
 \newcommand{\LJb}[1]{\hbox to \LJcol{\vrule height #1\LJpitch depth 0pt width 0pt\hfil}}
 
 % Signes couvrant plusieurs lignes (dessinés en surimpression) ; #1 = hauteur totale en interlignes
-\newcommand{\LJcrochet}[1]{\rlap{\begin{tikzpicture}[overlay,line width=0.5pt,color=LJencre]
-  \draw (-0.3mm,0.74\LJpitch) -- ++(-0.8mm,0) -- ($(-1.1mm,-#1\LJpitch+0.74\LJpitch+0.06\LJpitch)$) -- ++(0.8mm,0);
+\newcommand{\LJcrochet}[2][0mm]{\rlap{\hskip-#1\begin{tikzpicture}[overlay,line width=0.5pt,color=LJencre]
+  \draw (-0.3mm,0.74\LJpitch) -- ++(-0.8mm,0) -- ($(-1.1mm,-#2\LJpitch+0.74\LJpitch+0.06\LJpitch)$) -- ++(0.8mm,0);
   \end{tikzpicture}}}
 \newcommand{\LJcrochetd}[1]{\rlap{\hskip\LJcol\begin{tikzpicture}[overlay,line width=0.5pt,color=LJencre]
   \draw (0.6mm,0.74\LJpitch) -- ++(0.9mm,0) -- ($(1.5mm,-#1\LJpitch+0.74\LJpitch+0.06\LJpitch)$) -- ++(-0.9mm,0);
@@ -260,6 +262,9 @@
   \end{tikzpicture}}}
 \newcommand{\LJequerreb}[1]{\rlap{\begin{tikzpicture}[overlay,line width=0.5pt,color=LJencre]
   \draw (-1.4mm,1.45\LJpitch) -- (-1.4mm,0.82\LJpitch) -- (3.4mm,0.86\LJpitch);
+  \end{tikzpicture}}}
+\newcommand{\LJequerreg}[1]{\rlap{\begin{tikzpicture}[overlay,line width=0.5pt,color=LJencre]
+  \draw (-1.4mm,0.74\LJpitch) -- ($(-1.4mm,-#1\LJpitch+0.74\LJpitch+0.06\LJpitch)$) -- ++(1.6mm,0);
   \end{tikzpicture}}}
 \newcommand{\LJequerred}[1]{\rlap{\hskip\LJcol\begin{tikzpicture}[overlay,line width=0.5pt,color=LJencre]
   \draw (-0.2mm,0.74\LJpitch) -- (1.4mm,0.74\LJpitch) -- ($(1.4mm,-#1\LJpitch+0.74\LJpitch+0.06\LJpitch)$);

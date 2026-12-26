@@ -12,13 +12,13 @@ transcription: |
   quitter ce village et de changer d'affectation.
   Malgré moi, souvenirs affluent de ces 4 derniers
   mois. Incertitude lendemain. q. situation recevrai-je ?
-  \ind Cap. Morris. William, partis définit^{t} vers
+  \ind Cap. Monier. William, \inc{partis} définit^{t} vers
   10^{H} matin. Dès lors, suis sans fonctions, entièr^{t}
   libre
   \ind Voulu rester encore 1 jour village et ferme
   où belle chambre – Fraternisé avec English connus
   depuis lgt
-  \ind ciel nuagex – Temps très doux —
+  \ind Ciel nuagex – Temps très doux —
   \ind[2] Fin journée, très calme
   Reposé, écrit, lu, dans l'office
   Temps mauvais, bruine & boue
@@ -29,7 +29,7 @@ transcription: |
 lecture: |
   = Samedi 10 mars 1917
   Avant le petit déjeuner, terminé tous mes paquets, excepté la valise. Étrange sensation de mélancolie, au moment de quitter ce village et de changer d'affectation. Malgré moi, souvenirs affluent de ces quatre derniers mois. Incertitude du lendemain. Quelle situation recevrai-je ?
-  Le capitaine Morris (?) [et] Williams, partis définitivement vers 10 heures du matin. Dès lors, suis sans fonctions, entièrement libre.
+  Le capitaine Monier (?) [et] Williams, partis définitivement vers 10 heures du matin. Dès lors, suis sans fonctions, entièrement libre.
   Voulu rester encore un jour au village et à la ferme où belle chambre. Fraternisé avec des Anglais connus depuis longtemps.
   Ciel nuageux. Temps très doux. Fin de journée très calme. Reposé, écrit, lu, dans le bureau. Temps mauvais, bruine et boue.
   Matinée, tout pénétré de mélancolie ; mais ce soir, pris mon parti et résigné à mon nouveau sort.
@@ -39,13 +39,17 @@ apparat:
   type: abreviation
   note: quelle
 - ligne: 8
-  lemme: Morris. William
+  lemme: Monier. William
   type: lecture
-  note: 'Morris : lecture probable ; William est mis pour Williams'
+  note: 'peut-être un seul nom, Monier-Williams ; autre lecture : Morris'
+- ligne: 8
+  lemme: \inc{partis}
+  type: lecture
+  note: 'autre lecture : parti'
 - ligne: 14
   lemme: nuagex
   type: graphie
   note: pour « nuageux »
 historique: |
-  Le capitaine Williams, vingt ans, était le chef d'Hippolyte depuis le 2~décembre (voir ff.~52~v\textsuperscript{o} et 53~v\textsuperscript{o}) ; un officier australien le remplace (voir f.~81~v\textsuperscript{o}). Le capitaine Morris, nommé seulement ici, n'est pas identifié. Les « 4 derniers mois » sont sans doute ceux qu'il a passés aux achats de paille et de fourrage, depuis le 2~novembre (voir f.~45~v\textsuperscript{o}). Il croit devoir aller ensuite au dépôt de Toutencourt (voir f.~82~r\textsuperscript{o}).
+  Le capitaine Williams, vingt ans, était le chef d'Hippolyte depuis le 2~décembre (voir ff.~52~v\textsuperscript{o} et 53~v\textsuperscript{o}) ; un officier australien le remplace (voir f.~81~v\textsuperscript{o}). Le capitaine Monier n'est nommé qu'ici ; Hippolyte donne peut-être le nom complet de son chef, Monier-Williams, patronyme anglais attesté. Les « 4 derniers mois » sont sans doute ceux qu'il a passés aux achats de paille et de fourrage, depuis le 2~novembre (voir f.~45~v\textsuperscript{o}). Il croit devoir aller ensuite au dépôt de Toutencourt (voir f.~82~r\textsuperscript{o}).
 sources: []

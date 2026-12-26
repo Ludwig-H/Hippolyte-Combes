@@ -66,6 +66,7 @@ Placer la balise **au début de la première ligne concernée** ; `n` = nombre d
 | `\equerre{n}` | équerre ouvrante ⌜ (trait horizontal en tête puis trait vertical à gauche) sur n lignes, devant les comptes |
 | `\equerreb{n}` | équerre basse ⌞ (trait vertical puis trait horizontal au-dessus de la ligne), devant un nouvel alinéa |
 | `\equerred{n}` | équerre fermante ⌝ à droite sur n lignes |
+| `\equerreg{n}` | équerre ⌞ à gauche sur n lignes (trait vertical, puis pied sous la dernière) |
 
 Si un crochet ouvrant `[` ne couvre qu'une ligne, l'écrire simplement dans le texte.
 

@@ -200,3 +200,16 @@ relecture_2026_12_25:
     avant: pleine lune magnifique
     apres: pleine lune magnifiq
     preuve: 'zoom HD brut : abréviation « magnifiq » sans « ue » au bord droit'
+jugement_2026_12_26:
+  methode: lignes changées le 25 décembre rejugées à l'aveugle par trois lecteurs, sur l'image agrandie
+  changements:
+  - ligne: 21
+    avant: éclairci, qq étoiles, pleine lune magnifiq
+    apres: éclairci, qq étoiles, pleine lune magnifique
+relecture_aveugle_2026_12_26:
+  methode: lecture complète faite sans voir le texte établi ; désaccords jugés à l'aveugle sur l'image agrandie, tout changement confirmé par un second juge et revu
+  changements:
+  - ligne: 6
+    avant: Soleil, brillé 1 peu. Délicieuse promenade
+    apres: Soleil, brillé 1 peu. Délicieux promenade
+    preuve: lecture à l'aveugle et trois juges

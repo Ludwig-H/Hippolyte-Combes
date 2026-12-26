@@ -15,19 +15,19 @@ transcription: |
   midi, à ranger affaires, ou regarder \add{spectacle} mouvement
   rue, très animé –
   \ind Soir, concert des XIII corps Archie, à la
-  Y.M.C.A. Hut. 2^{e} partie progr—, n^{os} excellents
+  Y.M.C.A. Hut. 2^{e} partie programme, n^{os} excellents
   chants – duos très \inc{f.}
   \crochet{2}— Hair cut : 15c
   — Concert Y.M.C.A : 30c
   \filet
   5 \sl{Ven} – Tout le jour., en course
-  Septenville, ferme Moulard. —
+  Septonville, ferme Moulard. —
   Beauquesne : déjeuné avec L^{t} Walsh, L^{t} \inc{Molloy}
   & son interprète au Café Continental.
   Puis passé contrat location batteuse a
   Mme Copin.
   \ind Rentré, nuit tombante. Merv^{x} clair
-  de lune. Routes boueuses co—e ruisselantes
+  de lune. Routes boueuses comme ruisselantes
   de lumière –
   \blanc{3}
   \equerre{1} Bureau Mission F^{se} XIIIe Corps Achx : 78^{f}75
@@ -60,10 +60,6 @@ apparat:
   lemme: n^{os}
   type: abreviation
   note: numéros
-- ligne: 11
-  lemme: progr—
-  type: abreviation
-  note: programme
 - ligne: 12
   lemme: très \inc{f.}
   type: lecture
@@ -72,14 +68,14 @@ apparat:
   lemme: Hair cut
   type: emprunt
   note: coupe de cheveux
+- ligne: 16
+  lemme: Septonville
+  type: graphie
+  note: pour Septenville
 - ligne: 17
   lemme: \inc{Molloy}
   type: lecture
   note: 'autres lectures : Mossoy, Motley'
-- ligne: 22
-  lemme: co—e
-  type: abreviation
-  note: comme
 - ligne: 24
   lemme: F^{se}
   type: abreviation

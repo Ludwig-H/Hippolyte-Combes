@@ -234,3 +234,9 @@ relecture_2026_12_25:
     avant: 78^{f} 75
     apres: 88^{f} 75
     preuve: 'zoom HD 1:1 : deux chiffres 8 identiques et fermés, en contraste net avec le 7 barré de « 75 » juste à droite'
+jugement_2026_12_26:
+  methode: lignes changées le 25 décembre rejugées à l'aveugle par trois lecteurs, sur l'image agrandie
+  changements:
+  - ligne: 25
+    avant: '\crochet{1}— Albert : solde : 88^{f} 75. — 3 C^{tes} p^{les} : 30c'
+    apres: '\crochet{1}— Albert : solde : 78^{f} 75. — 3 C^{tes} p^{les} : 30c'

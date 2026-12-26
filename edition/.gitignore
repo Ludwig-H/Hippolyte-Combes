@@ -8,3 +8,6 @@ livre_journal.tex
 livret_A4.tex
 *.synctex.gz
 __pycache__/
+livre_journal_impression.*
+couverture.tex
+impression/

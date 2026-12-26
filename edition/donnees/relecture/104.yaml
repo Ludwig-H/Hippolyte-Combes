@@ -271,3 +271,14 @@ lecture_a_l_aveugle_2026_12:
   - ligne: 26
     avant: 49 C, chambre de L^{t} Curtis.
     apres: \inc{HQ} C, chambre du L^{t} Curtis.
+relecture_aveugle_2026_12_26:
+  methode: lecture complète faite sans voir le texte établi ; désaccords jugés à l'aveugle sur l'image agrandie, tout changement confirmé par un second juge et revu
+  changements:
+  - ligne: 5
+    avant: Chateau, reçu aimablt par M. & Mme Vasse ;
+    apres: Chateau, reçu aimabt par M. & Mme Vasse ;
+    preuve: lecture à l'aveugle et trois juges
+  - ligne: 6
+    avant: et pris thé av eux – \hfill Gros canon, tt
+    apres: et pris thé avec eux – \hfill Gros canon, tt
+    preuve: lecture à l'aveugle et deux juges sur trois

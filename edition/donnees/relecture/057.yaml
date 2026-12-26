@@ -326,3 +326,14 @@ relecture_2026_12_25:
     avant: '& Revenu &'
     apres: Revenu &
     preuve: 'zoom HD 6× : la boucle précédant « Revenu » est la tête du C majuscule de « Cimetière » à la ligne suivante ; aucun « & » ni « p. » avant « Revenu »'
+relecture_aveugle_2026_12_26:
+  methode: lecture complète faite sans voir le texte établi ; désaccords jugés à l'aveugle sur l'image agrandie, tout changement confirmé par un second juge et revu
+  changements:
+  - ligne: 2
+    avant: \ind Tout le jour, temps pluvx. Fine ondée qui dure peu
+    apres: \ind Tout le jour, temps pluvieux. Fine ondées qui dure peu
+    preuve: 'lecture à l''aveugle et trois juges ; pluvieux : deux juges'
+  - ligne: 7
+    avant: av Marg^{te}...
+    apres: avec Marg^{te}...
+    preuve: lecture à l'aveugle et trois juges

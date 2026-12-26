@@ -16,12 +16,12 @@ transcription: |
   peu –
   \ind[2] Fin jour, amélioration très sensible
   – presque guéri –
-  \crochet{2} A propr^{e} M. Carlumont, tailleur : 75 c
+  \crochet{2} A proprié M. Coulmont, tailleur : 75 c
   (élargi culottes neuves par derrière)
   Nuit très noire – dès 5^{H} \fr{1}{2} s. — Rue
   boueuse & impraticable
   \filet
-  23 \sl{Jeudi}. Enfin, 1 très belle journée.
+  23 \sl{Jeudi}. Enfin, très belle journée.
   \ind[2] mais temps 1 peu froid –
   Sol Tjours spongieux & mou. sèche
   très lentement
@@ -37,7 +37,7 @@ lecture: |
   Hier soir, indigestion et dérangement d'entrailles. Ni thé, ni souper. Plusieurs selles liquides. Dans la nuit, dû me lever. Couché tôt.
   Aujourd'hui, léger mieux. Mais dysenterie. Nombreuses selles jaune clair. Un peu de fièvre. Me suis ménagé. Mangé très peu.
   Fin du jour, amélioration très sensible : presque guéri.
-  $ Au propriétaire, M. Carlumont, tailleur : 75 c (élargi culottes neuves par derrière).
+  $ Au propriétaire, M. Coulmont, tailleur : 75 c (élargi culottes neuves par derrière).
   Nuit très noire dès 5 heures et demie du soir. Rue boueuse et impraticable.
   = Jeudi 23 novembre 1916
   Enfin, très belle journée, mais temps un peu froid. Sol toujours spongieux et mou. Sèche très lentement.
@@ -62,9 +62,13 @@ apparat:
   type: surcharge
   note: récrit sur un premier mot, illisible
 - ligne: 12
-  lemme: propr^{e}
+  lemme: proprié
   type: abreviation
   note: propriétaire
+- ligne: 12
+  lemme: Coulmont
+  type: lecture
+  note: 'lecture probable ; autre lecture : Carlmont'
 - ligne: 20
   lemme: clerk
   type: emprunt
@@ -74,5 +78,5 @@ apparat:
   type: lecture
   note: lecture incertaine ; peut-être un mot commencé, puis abandonné
 historique: |
-  Le « propriétaire » est ici le logeur : le tailleur Carlumont loge Hippolyte à Acheux, sans doute depuis le 5~novembre, au n\textsuperscript{o}~1 de la route de Léalvillers (voir f.~47~r\textsuperscript{o}). La course du 23 mène au nord-ouest, vers la vallée de l'Authie : Amplier est à une douzaine de kilomètres d'Acheux, Authieule aux portes de Doullens. Il s'agit sans doute de chercher la paille et le fourrage des fermes, sa mission depuis le 2~novembre. La dysenterie reviendra en décembre (voir f.~54~v\textsuperscript{o}).
+  Le « propriétaire » est ici le logeur : le tailleur Coulmont loge Hippolyte à Acheux, sans doute depuis le 5~novembre, au n\textsuperscript{o}~1 de la route de Léalvillers (voir f.~47~r\textsuperscript{o}). La course du 23 mène au nord-ouest, vers la vallée de l'Authie : Amplier est à une douzaine de kilomètres d'Acheux, Authieule aux portes de Doullens. Il s'agit sans doute de chercher la paille et le fourrage des fermes, sa mission depuis le 2~novembre. La dysenterie reviendra en décembre (voir f.~54~v\textsuperscript{o}).
 sources: []

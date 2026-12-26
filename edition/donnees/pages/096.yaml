@@ -10,7 +10,7 @@ transcription: |
   auto à Forceville – avec major Hughes & Curtis
   \ind Après lunch, venu en auto à Albert – en
   passant par Varennes – Warloy – Senlis.
-  Soleil, brillé 1 peu. Délicieuse promenade
+  Soleil, brillé 1 peu. Délicieux promenade
   \ind Venu bureau mission fr^{se} et demandé
   renseignements
   Retour s/ 1 lorry
@@ -26,7 +26,7 @@ transcription: |
   \ind Resté pour le thé au mess-hut
   de la 152 Coy, s/ plateau au sol
   transformé en marécage — Alors, ciel
-  éclairci, qq étoiles, pleine lune magnifiq
+  éclairci, qq étoiles, pleine lune magnifique
   \ind Bombardement commencé sur Albert \trait
 lecture: |
   = Mercredi 8 novembre 1916
@@ -46,6 +46,10 @@ apparat:
   lemme: major
   type: emprunt
   note: 'grade britannique : commandant'
+- ligne: 6
+  lemme: Délicieux
+  type: graphie
+  note: pour « Délicieuse »
 - ligne: 11
   lemme: \fr{1}{2} jour
   type: abreviation
@@ -58,10 +62,6 @@ apparat:
   lemme: mess-hut
   type: emprunt
   note: baraque du mess
-- ligne: 21
-  lemme: magnifiq
-  type: abreviation
-  note: magnifique
 historique: |
-  Le major Hughes, du bureau du train de la division, avait « tempêté » le 2~novembre, au départ d'Hippolyte (voir f.~45~v\textsuperscript{o}). Forceville est à 2~km à l'est d'Acheux. La « 152 Coy » est l'ancienne compagnie d'Hippolyte, restée sur le plateau d'Albert ; il y est déjà retourné le 3 et le 4 (voir ff.~46~r\textsuperscript{o} et 46~v\textsuperscript{o}). Albert avait déjà reçu des obus les 24 et 31~octobre (voir ff.~43~r\textsuperscript{o} et 44~v\textsuperscript{o}).
+  Le major Hughes, du bureau du train de la division, avait « tempêté » le 2~novembre, au départ d'Hippolyte (voir f.~45~v\textsuperscript{o}). Forceville est à 2~km au sud-est d'Acheux. La « 152 Coy » est l'ancienne compagnie d'Hippolyte, restée sur le plateau d'Albert ; il y est déjà retourné le 3 et le 4 (voir ff.~46~r\textsuperscript{o} et 46~v\textsuperscript{o}). Albert avait déjà reçu des obus les 24 et 31~octobre (voir ff.~43~r\textsuperscript{o} et 44~v\textsuperscript{o}).
 sources: []

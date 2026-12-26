@@ -220,3 +220,9 @@ relecture_2026_12_25:
     avant: 1^{f} 25
     apres: 1^{25}
     preuve: 'zoom HD 6× : aucun « f » entre 1 et 25 ; « g^{d} calme » confirmé et maintenu à la l. 19'
+jugement_2026_12_26:
+  methode: lignes changées le 25 décembre rejugées à l'aveugle par trois lecteurs, sur l'image agrandie
+  changements:
+  - ligne: 21
+    avant: \droite 1^{25}
+    apres: \droite 1^{f} 25

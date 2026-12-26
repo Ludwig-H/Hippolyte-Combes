@@ -298,3 +298,10 @@ lecture_a_l_aveugle_2026_12:
     avant: Vers 8^{H}15, arrivée
     apres: Vers 8^{H}15, arrivé
     preuve: 'passe finale du 23 décembre : Après le v en deux traits il n''y a qu''un seul e, à délié final, puis l''accent rejeté à droite ; le tracé est le même que celui d''« arrivé » aux clichés 54 et 131.'
+relecture_aveugle_2026_12_26:
+  methode: lecture complète faite sans voir le texte établi ; désaccords jugés à l'aveugle sur l'image agrandie, tout changement confirmé par un second juge et revu
+  changements:
+  - ligne: 12
+    avant: \ind Voyage, terminé sans incidents \trait
+    apres: \ind Voyage, terminé sans incidents
+    preuve: 'revue visuelle des doubles pages, vérifiée sur la photographie : simple queue du s final, pas de trait'

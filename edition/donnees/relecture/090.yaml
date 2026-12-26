@@ -236,3 +236,10 @@ relecture_2026_12_25:
     avant: ds sa chambre
     apres: ds sa chamb
     preuve: 'zoom HD brut : « ch-a-m-b » net, sans « re »'
+relecture_aveugle_2026_12_26:
+  methode: lecture complète faite sans voir le texte établi ; désaccords jugés à l'aveugle sur l'image agrandie, tout changement confirmé par un second juge et revu
+  changements:
+  - ligne: 5
+    avant: Cap Pant, approuvé.
+    apres: Cap Pavit, approuvé.
+    preuve: trois lecteurs séparés ; le capitaine C. F. Pavitt, du train de la 18e division, est attesté (CWGC)

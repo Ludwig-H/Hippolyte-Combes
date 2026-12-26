@@ -12,7 +12,7 @@ transcription: |
   Maison du coin, à 50 mètres, 1
   soldat, décapité. Vu cadavre
   \ind ds la gde blanchisserie
-  Barbry bp de dégâts. Obus
+  Barbier bp de dégâts. Obus
   non éclatés, encore s/ l'herbe –
   \ind Descendus cave pendant le
   bombard^{t} – Enervement et pénible
@@ -23,7 +23,7 @@ transcription: |
   \blanc{1}
   \filet
   \ind Question nouveau départ dimanche
-  gde chamb, haute fenêtre, belle
+  gde chambre, haute fenêtre, belle
   vue campagne très étendue
   ouest d Armentières \trait
 lecture: |
@@ -40,6 +40,10 @@ apparat:
   lemme: décapité. Vu cadavre
   type: autre
   note: mots noircis par l'encre, non rayés
+- ligne: 8
+  lemme: Barbier
+  type: graphie
+  note: la blanchisserie Barbry (voir f.~11~v\textsuperscript{o})
 - ligne: 11
   lemme: bombard^{t}
   type: abreviation

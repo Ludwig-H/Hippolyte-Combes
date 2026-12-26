@@ -15,26 +15,26 @@ transcription: |
   school , et d'où vue panoramique
   contrée environnante
   Temps tt à fait beau – Soleil supportable
-  Pas de poussière route
+  Pas de poussière routes
   \ind Vers 1^{H} s., terminé 1^{ère} étape , au
   hameau de Monts-en-Ternois.
   Cantonnés ds g^{de} ferme , à l'ext^{té} du
   village – maison d'habitation , ancien
   monastère –
-  \ind Impression de calme reposant jardin
+  \ind Impressions de calme reposant jardin
   fleuri – allongé s/ pelouse
   \ind Invité par Cap. West à messer avec offs
   tt le jour.
   Dormi sur 2 bancs de jardins ds la laiterie
   excellente nuit.
   — donné 3^{f} à M. Dupuis à Marquay —
-  \ind[2] & 1 tip au chevaux —
+  \ind[2] & 1 tip aux grooms —
 lecture: |
   = Samedi 9 septembre 1916
-  Quitté Marquay vers 9 heures et demie du matin. 3 brigades de la division ont défilé avant nous. Très lente chevauchée, arrêts fréquents et prolongés. Passé par Ligny-Saint-Flochel, puis atteint un plateau où [se trouve une] école de mortiers de tranchée, et d'où vue panoramique sur la contrée environnante. Temps tout à fait beau. Soleil supportable. Pas de poussière sur la route.
-  Vers 1 heure du soir, terminé la première étape, au hameau de Monts-en-Ternois. Cantonnés dans grande ferme, à l'extrémité du village ; maison d'habitation : ancien monastère. Impression de calme reposant, jardin fleuri ; allongé sur pelouse.
+  Quitté Marquay vers 9 heures et demie du matin. 3 brigades de la division ont défilé avant nous. Très lente chevauchée, arrêts fréquents et prolongés. Passé par Ligny-Saint-Flochel, puis atteint un plateau où [se trouve une] école de mortiers de tranchée, et d'où vue panoramique sur la contrée environnante. Temps tout à fait beau. Soleil supportable. Pas de poussière sur les routes.
+  Vers 1 heure du soir, terminé la première étape, au hameau de Monts-en-Ternois. Cantonnés dans grande ferme, à l'extrémité du village ; maison d'habitation : ancien monastère. Impressions de calme reposant, jardin fleuri ; allongé sur pelouse.
   Invité par le capitaine West à prendre mes repas au mess avec les officiers tout le jour. Dormi sur 2 bancs de jardin dans la laiterie : excellente nuit.
-  $ Donné 3 F à M. Dupuis, à Marquay, et 1 pourboire aux palefreniers (« au chevaux »).
+  $ Donné 3 F à M. Dupuis, à Marquay, et 1 pourboire aux grooms.
 apparat:
 - ligne: 6
   lemme: St-\inc{Locher}
@@ -48,12 +48,8 @@ apparat:
   lemme: messer
   type: emprunt
   note: prendre ses repas au mess (verbe tiré de l'anglais mess)
-- ligne: 24
-  lemme: au chevaux
-  type: syntaxe
-  note: au(x) préposé(s) aux chevaux ; le mot « chevaux » (h haut, x final) est net
 historique: |
-  La compagnie part pour la Somme, en trois étapes (voir ff.~20~v\textsuperscript{o} et 21~r\textsuperscript{o}). Les trois brigades d'infanterie passent d'abord ; les voitures de ravitaillement, comme celles de la compagnie, suivent (JMO~7/Bedf, 9~sept. 1916). Un mois plus tôt, le 9~août, le roi George~V visitait l'école de mortiers de tranchée de Ligny-Saint-Flochel (IWM Q~961). Le capitaine West commande la 152\textsuperscript{e}~compagnie, celle d'Hippolyte (Nichols 1922, p.~110). Trois jours plus tard, il l'admettra au mess « à titre definitif » (voir f.~21~v\textsuperscript{o}). M.~Dupuis est sans doute son logeur de Marquay (voir f.~15~r\textsuperscript{o}).
+  La compagnie part pour la Somme, en trois étapes (voir ff.~20~v\textsuperscript{o} et 21~r\textsuperscript{o}). Les trois brigades d'infanterie passent d'abord ; les voitures de ravitaillement, comme celles de la compagnie, suivent (JMO~7/Bedf, 9~sept. 1916). Un mois plus tôt, le 9~août, le roi George~V visitait l'école de mortiers de tranchée de Ligny-Saint-Flochel (IWM Q~961). Le capitaine West commande la 152\textsuperscript{e}~compagnie, celle d'Hippolyte (Nichols 1922, p.~110). Trois jours plus tard, il l'admettra au mess « à titre définitif » (voir f.~21~v\textsuperscript{o}). M.~Dupuis est sans doute son logeur de Marquay (voir f.~15~r\textsuperscript{o}).
 sources:
 - 'Bedfordshire Archives Service, X550/8/1/1609 : War Diary, 7th (Service) Battalion, Bedfordshire Regiment, septembre 1916, avec les ordres d''opérations n° 29 et 30.'
 - Nichols, G. H. F., The 18th Division in the Great War, Édimbourg et Londres, Blackwood, 1922, p. 110.

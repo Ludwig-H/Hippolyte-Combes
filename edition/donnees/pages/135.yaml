@@ -17,12 +17,12 @@ transcription: |
   \ind Après-midi, assisté confer^{ce} de M. Zyromski
   sur Maurice de Guerin (Influence de la Bretagne
   & de Lamennais). Admir^{t} écrite. Passages
-  remarquables \add{pr} fond et forme. Vrai
+  remarquables \add{qt} fond et forme. Vrai
   régal littéraire.
   \ind Fini journée en cie de Margte —
   \blanc{5}
   \crochet{6}Cartes ples : 10c.
-  — 1 ramette papier vélin : 1^{25}
+  — 1 ramette papier vélin : 1^{f}25
   \droite (moyen format)
   \ind[2] 2 paquets d'enveloppes : 80c.
   Trams : 10c. 60c., 10c.
@@ -32,7 +32,7 @@ lecture: |
   Levé 7 heures du matin. Allumé grand feu dans la chambre. Me suis prélassé sur un fauteuil. Joui de mon bien-être et du repos de l'heure présente. Évoqué le passé sans mélancolie.
   Matin, visite à Mme de Labarthe. L'ai revue avec un plaisir extrême.
   Monté, comme d'habitude, à Sainte-Marie pour déjeuner.
-  Après-midi, assisté à la conférence de M. Zyromski sur Maurice de Guérin (influence de la Bretagne et de Lamennais). Admirablement écrite. Passages remarquables pour le fond et la forme. Vrai régal littéraire.
+  Après-midi, assisté à la conférence de M. Zyromski sur Maurice de Guérin (influence de la Bretagne et de Lamennais). Admirablement écrite. Passages remarquables quant au fond et à la forme. Vrai régal littéraire.
   Fini la journée en compagnie de Marguerite.
   $ Cartes postales : 10 c. 1 ramette de papier vélin (moyen format) : 1,25 F. 2 paquets d'enveloppes : 80 c. Trams : 10 c, 60 c, 10 c. Le Miroir des Modes (numéro de janvier) : 1 F.
 apparat:
@@ -45,15 +45,15 @@ apparat:
   type: abreviation
   note: admirablement
 - ligne: 13
-  lemme: pr
+  lemme: qt
   type: ajout
-  note: « pour », ajouté après coup sous la ligne
+  note: « quant [au] », ajouté après coup sous la ligne
 - ligne: 15
   lemme: cie
   type: abreviation
   note: compagnie
 historique: |
-  M\textsuperscript{me} de Labarthe est une amie toulousaine d'Hippolyte (voir f.~28~v\textsuperscript{o}). Ernest Zyromski (1862--1933) enseigne à la faculté des lettres de Toulouse ; Hippolyte avait acheté un de ses livres à Paris (voir f.~27~r\textsuperscript{o}). Il parle ce jour-là, à 5~heures, du poète Maurice de Guérin (1810--1839) : « Le séjour en Bretagne et l'influence de Lamennais » (\textit{Le Télégramme}, 30~janv. 1917, p.~3). \textit{Le Miroir des modes}, mensuel de mode parisien (BnF), est sans doute acheté pour Marguerite.
+  M\textsuperscript{me} de Labarthe est une amie toulousaine d'Hippolyte (voir f.~28~v\textsuperscript{o}). Ernest Zyromski (1862--1933) enseigne à la faculté des lettres de Toulouse ; Hippolyte avait acheté un de ses livres à Paris (voir f.~27~r\textsuperscript{o}). Zyromski parle ce jour-là, à 5~heures, du poète Maurice de Guérin (1810--1839) : « Le séjour en Bretagne et l'influence de Lamennais » (\textit{Le Télégramme}, 30~janv. 1917, p.~3). \textit{Le Miroir des modes}, mensuel de mode parisien (BnF), est sans doute acheté pour Marguerite.
 sources:
 - Le Télégramme (Toulouse), 30 janvier 1917, p. 3, « Cours et conférences ».
 - BnF, catalogue général, « [Miroir des modes] », Paris, Butterick, 1902-1934, ark:/12148/cb34387442t.

@@ -143,3 +143,15 @@ relecture_2026_12_25:
     avant: que impossible
     apres: que impossibl
     preuve: 'zoom HD brut : deux boucles hautes nettes (« b » puis « l »), le mot s''arrête au bord droit sans « e »'
+jugement_2026_12_26:
+  methode: lignes changées le 25 décembre rejugées à l'aveugle par trois lecteurs, sur l'image agrandie
+  changements:
+  - ligne: 3
+    avant: Bien reposé nouvelle chamb \trait
+    apres: Bien reposé nouvelle chambre \trait
+  - ligne: 10
+    avant: Resté le + possible ds ma chamb
+    apres: Resté le + possible ds ma chambre
+  - ligne: 11
+    avant: \ind Route si poussiéreuse que impossibl
+    apres: \ind Route si poussiéreuse que impossible

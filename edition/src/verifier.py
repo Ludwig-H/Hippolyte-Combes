@@ -205,7 +205,7 @@ def verifier_pdf(pages: list[dict], erreurs: list[str], avertissements: list[str
         for f in page.get_fonts():
             polices.add(f[3].split("+")[-1])
         w, h = page.rect.width / 72 * 25.4, page.rect.height / 72 * 25.4
-        if abs(w - 160) > 0.6 or abs(h - 226) > 0.6:
+        if abs(w - 170) > 0.6 or abs(h - 240) > 0.6:
             erreurs.append(f"p. {i + 1} : format inattendu : {w:.1f} × {h:.1f} mm")
         for bloc in page.get_text("dict")["blocks"]:
             for ligne in bloc.get("lines", []):

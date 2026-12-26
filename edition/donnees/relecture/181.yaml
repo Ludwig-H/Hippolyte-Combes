@@ -220,3 +220,14 @@ lecture_a_l_aveugle_2026_12:
     avant: australiens a dégager l'auto. Quels types!
     apres: australiens à dégager l'auto. Quels types!
     preuve: 'passe finale du 23 décembre : Un accent détaché est visible au-dessus du a, distinct du jambage de la ligne supérieure et de l''accent de dégager.'
+relecture_aveugle_2026_12_26:
+  methode: lecture complète faite sans voir le texte établi ; désaccords jugés à l'aveugle sur l'image agrandie, tout changement confirmé par un second juge et revu
+  changements:
+  - ligne: 20
+    avant: australiens à dégager l'auto. Quels types!
+    apres: australiens à dégager l'auto. Quels types !
+    preuve: espace avant le point d'exclamation, comme partout dans la transcription
+  - ligne: 14
+    avant: 20 \sl{Vendredi}. Enfin, assz belle journée. Ciel
+    apres: 20 \sl{Vendredi}. Enfin, assez belle journée. Ciel
+    preuve: lecture à l'aveugle et trois juges

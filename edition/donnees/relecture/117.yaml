@@ -303,3 +303,10 @@ lecture_a_l_aveugle_2026_12:
     avant: '\crochet{2}— Depenses mess : 45^{f} + 10^{f} + 1^{f} + 22 fr. —'
     apres: '\crochet{2}— Dépenses mess : 45^{f} + 10^{f} + 1^{f} + 22 fr. —'
     preuve: 'passe finale du 23 décembre : Un crochet courbe bien visible est soudé à gauche du sommet du p, après le e.'
+relecture_aveugle_2026_12_26:
+  methode: lecture complète faite sans voir le texte établi ; désaccords jugés à l'aveugle sur l'image agrandie, tout changement confirmé par un second juge et revu
+  changements:
+  - ligne: 1
+    avant: 30 \sl{Sam.} \hfill \sl{Déc^{re} /16}
+    apres: 30 \sl{Sam.} \hfill \sl{Déc^{bre} /16}
+    preuve: lecture à l'aveugle et trois juges

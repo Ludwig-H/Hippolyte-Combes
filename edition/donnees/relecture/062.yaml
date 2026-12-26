@@ -237,3 +237,16 @@ relecture_2026_12_25:
     avant: Languedoc
     apres: Langdc
     preuve: 'zoom HD 1:1 : contraction « Langdc » en six lettres'
+jugement_2026_12_26:
+  methode: lignes changées le 25 décembre rejugées à l'aveugle par trois lecteurs, sur l'image agrandie
+  changements:
+  - ligne: 5
+    avant: Venu gare, puis aux thermes du Langdc
+    apres: Venu gare, puis aux thermes du Languedoc
+relecture_aveugle_2026_12_26:
+  methode: lecture complète faite sans voir le texte établi ; désaccords jugés à l'aveugle sur l'image agrandie, tout changement confirmé par un second juge et revu
+  changements:
+  - ligne: 8
+    avant: Passé tte l'après-midi en c^{ie} de M^{te}
+    apres: Passé tt l'après-midi en c^{ie} de M^{te}
+    preuve: lecture à l'aveugle et deux juges sur trois

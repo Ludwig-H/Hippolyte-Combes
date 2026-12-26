@@ -228,3 +228,12 @@ relecture_2026_12_25:
     avant: 'Steenwck :'
     apres: 'Steenwk :'
     preuve: 'zoom HD brut : « S-t-e-e-n-w-k » sans « c », comme à la l. 5'
+jugement_2026_12_26:
+  methode: lignes changées le 25 décembre rejugées à l'aveugle par trois lecteurs, sur l'image agrandie
+  changements:
+  - ligne: 5
+    avant: \ind Venu à pied à Steenwk. Entré \add{église} pour me
+    apres: \ind Venu à pied à Steenwck. Entré \add{église} pour me
+  - ligne: 14
+    avant: '\ind Steenwk : ctes ples : 15c. – \hfill Varia : 15c'
+    apres: '\ind Steenwck : ctes ples : 15c. – \hfill Varia : 15c'

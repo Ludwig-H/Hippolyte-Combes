@@ -21,7 +21,7 @@ transcription: |
   à St-Léger –
   \blanc{1}
   \sl{15 L} Pluie fine, par intermittences
-  \ind Course à Doullens. Paysages, asz pittor^{que}
+  \ind Course à Doullens. Paysages, assez pittoresque
   au delà de Beauquesne – Champs couverts de
   neige – Masses sombres des arbres. Clochers &
   maisons de village se détachent davantage
@@ -56,10 +56,6 @@ apparat:
   lemme: ext^{t}
   type: abreviation
   note: extrêmement
-- ligne: 15
-  lemme: asz pittor^{que}
-  type: abreviation
-  note: assez pittoresques
 - ligne: 19
   lemme: au \fr{1}{2}
   type: abreviation

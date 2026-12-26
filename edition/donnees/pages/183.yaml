@@ -10,13 +10,13 @@ transcription: |
   matin, course à Toutencourt et Pierregot. Métiers \sl{à tisser}
   Après-midi, course à Acheux et Puchevillers.
   Dinner terminé, courte promenade s/ la route du
-  cimetière. Admiré sunset magnifiq \trait
+  cimetière. Admiré sunset magnifique \trait
   Très belle nuit étoilée —
   \blanc{1}
   \sl{24 mardi} \hfill Vraie journée d'été Tout le jour,
   ciel d'1 azur très foncé. Ds l'air lumineux,
   branches des arbres se détachent nettement
-  et bourgeon vernisses luisent au soleil.
+  et bourgeons vernisses luisent au soleil.
   Temper^{e} chaude \trait
   Après-midi, course à Toutencourt & Pierregot
   Retour à 5^{H} –
@@ -52,14 +52,6 @@ apparat:
   lemme: sunset
   type: emprunt
   note: coucher de soleil
-- ligne: 6
-  lemme: magnifiq
-  type: abreviation
-  note: magnifique
-- ligne: 11
-  lemme: bourgeon vernisses
-  type: graphie
-  note: pour « bourgeons vernissés »
 - ligne: 12
   lemme: Temper^{e}
   type: abreviation

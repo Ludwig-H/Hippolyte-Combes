@@ -257,3 +257,10 @@ lecture_a_l_aveugle_2026_12:
   - ligne: 17
     avant: '\crochet{2}Remboursé à Mte cadeaux enfants \inc{Vincens} : 6^{f}'
     apres: '\crochet{2}Remboursé à Mte cadeaux enfants Vincens : 6^{f}'
+relecture_aveugle_2026_12_26:
+  methode: lecture complète faite sans voir le texte établi ; désaccords jugés à l'aveugle sur l'image agrandie, tout changement confirmé par un second juge et revu
+  changements:
+  - ligne: 4
+    avant: Après déjeuner, sorti av M^{te}. et ts 2
+    apres: Après déjeuner, sorti avec M^{te}. et ts 2
+    preuve: lecture à l'aveugle et trois juges

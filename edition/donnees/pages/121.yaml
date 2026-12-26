@@ -11,7 +11,7 @@ transcription: |
   \ind Matinée, course en auto à Louvencourt,
   Bertrancourt et authie
   après-midi, liberté entière —
-  Soir, au concert Y.M.C.A. Programe
+  Soir, au concert Y.M.C.A. Programme
   des 2 fois précédentes. Chants du jour. —
   \ind Matinée, routes encombrées : déplacement
   de troupes, convois d'artillerie, de A.S.C. etc
@@ -22,7 +22,7 @@ transcription: |
   \ind[2] Hier & avant-hier, courses en auto
   matin & soir, Arquèves, Raincheval, St. Léger \inc{&c}
   \ind aujourdhui, pareillement. Matinée
-  avec M. \inc{Guihet}, à Raincheval...
+  avec M. \inc{Guibet}, à Raincheval...
   \ind Après-midi, à Hédauville, route de
   Varennes, où retrouvé 150 Coy, 18^{th} div^{on}
   ds 1 terrain fangeux, à 50 m. de la route
@@ -40,15 +40,11 @@ lecture: |
   $ Blanchissage : 70 c. Concert Y.M.C.A. : 30 c.
   = Mardi 9 janvier 1917
   Hier et avant-hier, courses en auto, matin et soir : Arquèves, Raincheval, Saint-Léger, etc.
-  Aujourd'hui, pareillement. Matinée avec M. Guihet (?), à Raincheval…
+  Aujourd'hui, pareillement. Matinée avec M. Guibet (?), à Raincheval…
   Après-midi, à Hédauville, route de Varennes, où retrouvé la 150e compagnie, 18e division, dans un terrain fangeux, à 50 mètres de la route. Monin était sorti à cheval.
   Temps plus froid, neigé un peu, puis pluie fine. Toute la nuit et durant la journée, très violente canonnade.
   $ Avis de réception pour Imbert : 15 c.
 apparat:
-- ligne: 7
-  lemme: Programe
-  type: graphie
-  note: pour « Programme »
 - ligne: 10
   lemme: A.S.C.
   type: abreviation
@@ -62,9 +58,9 @@ apparat:
   type: lecture
   note: « etc. » ; signe incertain, serré au bord de la page
 - ligne: 16
-  lemme: \inc{Guihet}
+  lemme: \inc{Guibet}
   type: lecture
-  note: 'lecture incertaine ; autre lecture : Guibet'
+  note: 'autre lecture : Guihet'
 - ligne: 20
   lemme: out riding
   type: emprunt
@@ -74,6 +70,6 @@ apparat:
   type: autre
   note: mots noircis par l'encre, non rayés
 historique: |
-  La 150\textsuperscript{e}~compagnie est, comme la 152\textsuperscript{e} où Hippolyte servait jusqu'en novembre, une des compagnies qui ravitaillent la 18\textsuperscript{e}~division. Son ami Monin en est sans doute l'interprète ; Hippolyte le retrouvera le lendemain (voir f.~61~r\textsuperscript{o}). Les routes encombrées annoncent sans doute une relève : du 7 au 21~janvier, de nouvelles divisions remplacent les anciennes (OH~\mbox{1917-I}, p.~66, 69--70). M.~Guihet est sans doute celui du 26~décembre (voir f.~57~v\textsuperscript{o}). L'avis de réception est celui de la boîte envoyée le 28~décembre à Imbert, opticien à Paris (voir f.~58~r\textsuperscript{o}).
+  La 150\textsuperscript{e}~compagnie est, comme la 152\textsuperscript{e} où Hippolyte servait jusqu'en novembre, une des compagnies qui ravitaillent la 18\textsuperscript{e}~division. Son ami Monin en est sans doute l'interprète ; Hippolyte le retrouvera le lendemain (voir f.~61~r\textsuperscript{o}). Les routes encombrées annoncent sans doute une relève : du 7 au 21~janvier, de nouvelles divisions remplacent les anciennes (OH~\mbox{1917-I}, p.~66, 69--70). M.~Guibet est sans doute celui du 26~décembre (voir f.~57~v\textsuperscript{o}). L'avis de réception est celui de la boîte envoyée le 28~décembre à Imbert, opticien à Paris (voir f.~58~r\textsuperscript{o}).
 sources:
 - Falls, C., Military Operations, France and Belgium, 1917, vol. I, Londres, Macmillan, 1940, p. 66, 69-70.

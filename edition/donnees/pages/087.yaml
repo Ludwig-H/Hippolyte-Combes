@@ -7,7 +7,7 @@ titre: Enquête sur la paille et le foin ; les récits d'un artilleur belge ; te
 transcription: |
   \sl{29 D.} \hfill \sl{Octbre /16}
   \ind[2] Durant tt le jour, au ciel, gros
-  nuages chargés de pluie. Averses intermitt^{tes}.
+  nuages chargés de pluie. Averses intermittes.
   Et Tjours, boue liquide où l'on
   enfonce désagr^{t} –
   \ind après-midi, course en auto à Acheux
@@ -15,7 +15,7 @@ transcription: |
   disponibles – —
   \ind Fils ainé de M. Duchâteau, mar^{l} logis
   artrie armée belge, en permission. G^{d} &
-  beau j. home, blond, énergique & simple,
+  beau j. homme, blond, énergique & simple,
   ext^{t} sympathique. \sur{Parlé}{Ecouté} avec intérêt récits
   des divers combats auxquels il a pris part
   \blanc{1}
@@ -44,7 +44,7 @@ lecture: |
   Toute la nuit, encore vent de tempête et très fortes averses.
 apparat:
 - ligne: 3
-  lemme: intermitt^{tes}.
+  lemme: intermittes
   type: abreviation
   note: intermittentes
 - ligne: 5
@@ -64,7 +64,7 @@ apparat:
   type: abreviation
   note: artillerie
 - ligne: 11
-  lemme: j. home
+  lemme: j. homme
   type: abreviation
   note: jeune homme
 - ligne: 12
@@ -80,6 +80,6 @@ apparat:
   type: emprunt
   note: salle du mess
 historique: |
-  Acheux est à 12~km environ au nord-ouest d'Albert, Senlis à 6~km. L'armée achète sur place une partie de son foin et de sa paille, par des bureaux d'achat, les \textit{Purchase Boards} (Puckle 1917, p.~8). Ce sera le travail d'Hippolyte à Acheux, dès le 2~novembre (voir f.~45~v\textsuperscript{o}). Les Duchâteau sont sans doute la famille qui le loge à Albert. L'artilleur serait donc le frère aîné d'Abel (voir f.~41~v\textsuperscript{o}), et peut-être le Victor Duchâteau à qui Hippolyte donne 5~F (voir f.~46~r\textsuperscript{o}).
+  Acheux est à 12~km environ au nord-ouest d'Albert, Senlis à 6~km. L'armée achète sur place une partie de son foin et de sa paille, par des bureaux d'achats, les \textit{Purchase Boards} (Puckle 1917, p.~8). Ce sera le travail d'Hippolyte à Acheux, dès le 2~novembre (voir f.~45~v\textsuperscript{o}). Les Duchâteau sont sans doute la famille qui le loge à Albert. L'artilleur serait donc le frère aîné d'Abel (voir f.~41~v\textsuperscript{o}), et peut-être le Victor Duchâteau à qui Hippolyte donne 5~F (voir f.~46~r\textsuperscript{o}).
 sources:
 - Puckle, F. K., The Army Service Corps of the British Army, Washington, Government Printing Office, 1917, p. 8.

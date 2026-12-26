@@ -229,3 +229,16 @@ relecture_2026_12_25:
     avant: Ciel nuageux.
     apres: ciel nuagex –
     preuve: 'zoom HD 3× : graphie « nuagex » sans le second u, suivie d''un tiret'
+jugement_2026_12_26:
+  methode: lignes changées le 25 décembre rejugées à l'aveugle par trois lecteurs, sur l'image agrandie
+  changements:
+  - ligne: 14
+    avant: \ind ciel nuagex – Temps très doux —
+    apres: \ind Ciel nuagex – Temps très doux —
+relecture_aveugle_2026_12_26:
+  methode: lecture complète faite sans voir le texte établi ; désaccords jugés à l'aveugle sur l'image agrandie, tout changement confirmé par un second juge et revu
+  changements:
+  - ligne: 8
+    avant: \ind Cap. Morris. William, partis définit^{t} vers
+    apres: \ind Cap. Monier. William, \inc{partis} définit^{t} vers
+    preuve: trois lecteurs séparés, toutes les occurrences du nom comparées

@@ -196,3 +196,9 @@ relecture_2026_12_25:
     avant: Passé 2 ou
     apres: Resté 2 ou
     preuve: 'zoom HD 1:1 : initiale R majuscule nette puis e-s-t-é (t barré), non « Passé »'
+jugement_2026_12_26:
+  methode: lignes changées le 25 décembre rejugées à l'aveugle par trois lecteurs, sur l'image agrandie
+  changements:
+  - ligne: 17
+    avant: \ind Toute matinée, en auto. Resté 2 ou
+    apres: \ind Toute matinée, en auto. Passé 2 ou

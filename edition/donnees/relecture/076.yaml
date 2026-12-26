@@ -154,3 +154,10 @@ lecture_a_l_aveugle_2026_12:
   - ligne: 12
     avant: Routes tjs encombrées et sillonnées convoi de tte
     apres: Routes tjs encombrées et sillonnées convois de ttes
+relecture_aveugle_2026_12_26:
+  methode: lecture complète faite sans voir le texte établi ; désaccords jugés à l'aveugle sur l'image agrandie, tout changement confirmé par un second juge et revu
+  changements:
+  - ligne: 5
+    avant: \ind Couché sous tente, à côté 2 offs
+    apres: \ind Couché sous tente, à côté 2 offrs
+    preuve: lecture à l'aveugle et trois juges

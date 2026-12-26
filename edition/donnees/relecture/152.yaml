@@ -222,3 +222,12 @@ relecture_2026_12_25:
     avant: ', mais'
     apres: (mais
     preuve: 'zoom HD : parenthèse ouvrante nette'
+jugement_2026_12_26:
+  methode: lignes changées le 25 décembre rejugées à l'aveugle par trois lecteurs, sur l'image agrandie
+  changements:
+  - ligne: 15
+    avant: glacé. Commence à geler très durement
+    apres: glacé. Commença à geler très durement
+  - ligne: 16
+    avant: Nuit obscure, ciel étoilé (mais sans lune
+    apres: Nuit obscure, ciel étoilé, mais sans lune

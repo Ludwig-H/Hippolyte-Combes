@@ -275,3 +275,20 @@ relecture_2026_12_25:
     avant: oncle ns a
     apres: oncle ma
     preuve: 'zoom HD 1:1 : trois jambages nets d''un m (identique à « midi », l. 8) suivis de a, sans s'
+jugement_2026_12_26:
+  methode: lignes changées le 25 décembre rejugées à l'aveugle par trois lecteurs, sur l'image agrandie
+  changements:
+  - ligne: 7
+    avant: oncle ma accompagnés gare
+    apres: oncle ns a accompagnés gare
+relecture_aveugle_2026_12_26:
+  methode: lecture complète faite sans voir le texte établi ; désaccords jugés à l'aveugle sur l'image agrandie, tout changement confirmé par un second juge et revu
+  changements:
+  - ligne: 21
+    avant: \ind fait accuiel très affectueux
+    apres: \ind fait accuiel très affectux
+    preuve: lecture à l'aveugle et deux juges
+  - ligne: 22
+    avant: On m'a donné 1 des + belles chambres,
+    apres: On m'a donné 1 des + belles chambre,
+    preuve: lecture à l'aveugle et trois juges

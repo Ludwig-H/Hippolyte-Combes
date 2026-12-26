@@ -302,3 +302,20 @@ relecture_2026_12_25:
     avant: masses des bois
     apres: masses du bois
     preuve: 'zoom HD 8× : article « du » net, non « des »'
+jugement_2026_12_26:
+  methode: lignes changées le 25 décembre rejugées à l'aveugle par trois lecteurs, sur l'image agrandie
+  changements:
+  - ligne: 14
+    avant: 'et gdes cartes, \inc{série} vues cath^{le} : 2^{f} 75 c'
+    apres: 'et gdes cartes pr \inc{écrire} vues cath^{le} : 2^{f} 75 c'
+relecture_aveugle_2026_12_26:
+  methode: lecture complète faite sans voir le texte établi ; désaccords jugés à l'aveugle sur l'image agrandie, tout changement confirmé par un second juge et revu
+  changements:
+  - ligne: 4
+    avant: \ind Encore assz belle journée. Temps doux. Ciel couvert
+    apres: \ind Encore assez belle journée. Temps doux. Ciel couvert
+    preuve: lecture à l'aveugle et trois juges
+  - ligne: 22
+    avant: 'Très pittoresques points de vue : lointains bleuâtres,'
+    apres: 'Très pittoresque points de vue : lointains bleuâtres,'
+    preuve: lecture à l'aveugle et trois juges

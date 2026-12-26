@@ -206,3 +206,16 @@ relecture_2026_12_25:
     avant: \sl{1^{er} Me.}
     apres: 1^{er} Me.
     preuve: 'zoom HD brut : aucun trait de soulignement sous « 1er Me. »'
+jugement_2026_12_26:
+  methode: lignes changées le 25 décembre rejugées à l'aveugle par trois lecteurs, sur l'image agrandie
+  changements:
+  - ligne: 1
+    avant: 1^{er} Me. Toussaint. \hfill – \sl{Novembre 1916} –
+    apres: \sl{1^{er} Me.} Toussaint. \hfill – \sl{Novembre 1916} –
+relecture_aveugle_2026_12_26:
+  methode: lecture complète faite sans voir le texte établi ; désaccords jugés à l'aveugle sur l'image agrandie, tout changement confirmé par un second juge et revu
+  changements:
+  - ligne: 2
+    avant: \ind ciel bas et couleur de cendre.
+    apres: \ind ciel terne et couleur de cendre.
+    preuve: lecture à l'aveugle et trois juges

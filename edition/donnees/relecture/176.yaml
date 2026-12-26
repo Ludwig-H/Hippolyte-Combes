@@ -205,3 +205,9 @@ relecture_2026_12_25:
     avant: chambre
     apres: chamb
     preuve: 'zoom HD : abréviation « chamb » sans -re'
+jugement_2026_12_26:
+  methode: lignes changées le 25 décembre rejugées à l'aveugle par trois lecteurs, sur l'image agrandie
+  changements:
+  - ligne: 4
+    avant: drus et serrés, aller de ferme en ferme, pr
+    apres: drus et serrés, aller de ferme en ferme, pour

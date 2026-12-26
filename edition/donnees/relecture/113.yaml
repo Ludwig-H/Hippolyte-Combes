@@ -266,3 +266,14 @@ lecture_a_l_aveugle_2026_12:
     avant: Gelé à pierre fendre
     apres: Gelé à pierre fendre –
     preuve: 'passe finale du 23 décembre : Petit trait d''encre détaché après le mot, à mi-hauteur et plus large que haut, semblable au tiret court qui suit « l''arrière ».'
+relecture_aveugle_2026_12_26:
+  methode: lecture complète faite sans voir le texte établi ; désaccords jugés à l'aveugle sur l'image agrandie, tout changement confirmé par un second juge et revu
+  changements:
+  - ligne: 1
+    avant: 19 \sl{Ma.} \hfill = \sl{Déc^{bre} 1916} –
+    apres: 19 \sl{Mar.} \hfill = \sl{Déc^{bre} 1916} –
+    preuve: lecture à l'aveugle et deux juges
+  - ligne: 16
+    avant: moins secoué qu à l'arriere —
+    apres: moins secoué que à l'arriere —
+    preuve: lecture à l'aveugle et trois juges

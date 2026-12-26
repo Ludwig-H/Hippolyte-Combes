@@ -9,7 +9,7 @@ transcription: |
   \ind Chaleur accablante
   Toute matinée, avec cet idiot de C^{tis}, cherché
   nouvx billets et messroom pour mes offs
-  \addm{\inc{Enfin}} Libre avant midi – mais alors harassé
+  \addm{\inc{Suis}} Libre avant midi – mais alors harassé
   de fatigue –
   \ind Quand venu prendre mes rations, trouvé
   Coy partie. \inc{Berning} m'a appris que tte la Coy
@@ -17,17 +17,17 @@ transcription: |
   \addm{\inc{changé}} à l'autre extrêmité village –
   \ind Dû aussi changer de quartier. Me
   suis installé maison au dessus Postoffice
-  route de Bac St Maur, assz g^{de} chamb
+  route de Bac St Maur, assz g^{de} chambre
   au 1^{er} étage. Y couché dès ce soir.
   \ind Terminé journée avec Monin
   \blanc{3}
   \filet
-  \ind[2] Payé à ma proprié : cooking : 1 \fr{1}{2}
+  \ind[2] Payé à ma proprio : cooking : 1 \fr{1}{2}
   \ind[2] Œufs & lait : 75 c \hfill (2 days)
   \ind 1 litre bière : 30c
 lecture: |
   = Lundi 7 août 1916
-  Chaleur accablante. Toute la matinée, avec cet idiot de Curtis, cherché nouveaux billets et salle de mess pour mes officiers. Enfin (?) libre avant midi, mais alors harassé de fatigue.
+  Chaleur accablante. Toute la matinée, avec cet idiot de Curtis, cherché nouveaux billets et salle de mess pour mes officiers. Suis (?) libre avant midi, mais alors harassé de fatigue.
   Quand venu prendre mes rations, trouvé la compagnie partie. Berning (?) m'a appris que toute la compagnie avait déménagé ce matin, à 9 heures (?). Bon sang ! Changé (?) à l'autre extrémité du village.
   Dû aussi changer de quartier. Me suis installé dans la maison au-dessus du bureau de poste, route de Bac-Saint-Maur : assez grande chambre au premier étage. Y ai couché dès ce soir.
   Terminé la journée avec Monin.
@@ -42,9 +42,9 @@ apparat:
   type: emprunt
   note: salle du mess, la table des officiers
 - ligne: 5
-  lemme: \inc{Enfin}
+  lemme: \inc{Suis}
   type: lecture
-  note: 'ajouté en marge, empâté ; autre lecture : Suis'
+  note: 'ajouté en marge, empâté ; autre lecture : Enfin'
 - ligne: 8
   lemme: \inc{Berning}
   type: lecture

@@ -265,3 +265,12 @@ relecture_2026_12_25:
     avant: bourgeons vernisses
     apres: bourgeon vernisses
     preuve: 'zoom HD brut : « b-o-u-r-g-e-o-n » sans « s » final'
+jugement_2026_12_26:
+  methode: lignes changées le 25 décembre rejugées à l'aveugle par trois lecteurs, sur l'image agrandie
+  changements:
+  - ligne: 6
+    avant: cimetière. Admiré sunset magnifiq \trait
+    apres: cimetière. Admiré sunset magnifique \trait
+  - ligne: 11
+    avant: et bourgeon vernisses luisent au soleil.
+    apres: et bourgeons vernisses luisent au soleil.

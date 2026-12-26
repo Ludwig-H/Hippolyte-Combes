@@ -235,3 +235,10 @@ relecture_2026_12_25:
     avant: chambre
     apres: chamb
     preuve: 'zoom HD 3× : abréviation « chamb »'
+relecture_aveugle_2026_12_26:
+  methode: lecture complète faite sans voir le texte établi ; désaccords jugés à l'aveugle sur l'image agrandie, tout changement confirmé par un second juge et revu
+  changements:
+  - ligne: 13
+    avant: \sl{24 Sam.} – Nuit froide. Gelé assz fort^{t}. Sol durci.
+    apres: \sl{24 Sam.} – Nuit froide. Gelé assez fort^{t}. Sol durci.
+    preuve: lecture à l'aveugle et trois juges

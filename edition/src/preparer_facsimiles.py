@@ -9,6 +9,9 @@ reflets et dégradés de la prise de vue, sont corrigées ; l'encre et les tache
 canal ramène le ton du papier (médiane des pixels clairs du centre de la page) à une valeur commune. L'écriture
 n'est pas retouchée ; la couverture (cliché 1) est laissée telle quelle.
 Sortie : edition/fac-similes/NNN.jpg (dossier régénérable, non versionné).
+
+Pour le fichier d'impression en haute définition (construire.sh --impression), le grand côté, la qualité et le dossier de
+sortie viennent des variables LJ_COTE, LJ_QUALITE et LJ_SORTIE : mêmes images, moins réduites et moins comprimées.
 """
 from __future__ import annotations
 
@@ -23,10 +26,10 @@ from PIL import Image, ImageFilter
 
 RACINE = Path(__file__).resolve().parents[2]
 SRC = RACINE / "scans_haute_qualite"
-DST = RACINE / "edition" / "fac-similes"
+DST = Path(os.environ.get("LJ_SORTIE") or RACINE / "edition" / "fac-similes")
 CODICO = RACINE / "edition" / "donnees" / "codicologie.yaml"
-COTE = 2000
-QUALITE = 60
+COTE = int(os.environ.get("LJ_COTE", 2000))
+QUALITE = int(os.environ.get("LJ_QUALITE", 60))
 PAPIER = np.array([222.0, 218.0, 206.0])  # ton commun du papier (R, V, B)
 MARQUE = b"fac-simile LJ : redresse, rogne sans toucher l'encre, eclairage et ton harmonises (v6)"
 MARQUE_COUV = b"fac-simile LJ : couverture reduite sans retouche (v6)"
@@ -146,7 +149,7 @@ def traiter(args):
     script_mtime = Path(__file__).stat().st_mtime
     if out.exists() and out.stat().st_mtime >= max(src.stat().st_mtime, script_mtime):
         with Image.open(out) as deja:
-            if max(deja.size) == COTE and deja.info.get("comment") == marque:
+            if max(deja.size) <= COTE and deja.info.get("comment") == marque:
                 return n, False
     with Image.open(src) as raw:
         im = raw.convert("RGB")
@@ -155,7 +158,7 @@ def traiter(args):
     im.thumbnail((COTE, COTE), Image.LANCZOS)
     if statut != "couverture":
         im = harmoniser(im)
-    im.save(out, "JPEG", quality=QUALITE, optimize=True, progressive=True, subsampling=2, comment=marque)
+    im.save(out, "JPEG", quality=QUALITE, optimize=True, progressive=True, subsampling=0 if QUALITE >= 80 else 2, comment=marque)
     return n, True
 
 

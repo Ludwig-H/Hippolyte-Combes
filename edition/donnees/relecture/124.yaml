@@ -290,3 +290,20 @@ relecture_2026_12_25:
     avant: 16 \sl{Mardi}
     apres: 16 Mardi
     preuve: 'zoom HD brut : aucun trait de soulignement sous « Mardi »'
+jugement_2026_12_26:
+  methode: lignes changées le 25 décembre rejugées à l'aveugle par trois lecteurs, sur l'image agrandie
+  changements:
+  - ligne: 1
+    avant: 16 Mardi \hfill — \sl{Janvier 1917}
+    apres: 16 \sl{Mardi} \hfill — \sl{Janvier 1917}
+relecture_aveugle_2026_12_26:
+  methode: lecture complète faite sans voir le texte établi ; désaccords jugés à l'aveugle sur l'image agrandie, tout changement confirmé par un second juge et revu
+  changements:
+  - ligne: 15
+    avant: Auxi-le-Château, chz Mr. Renard. Jsqà Doullens,
+    apres: Auxi-le-Château, chz Mr. Renard. Jsq'à Doullens,
+    preuve: lecture à l'aveugle et trois juges
+  - ligne: 20
+    avant: notament 1 chef d'œuvre de coffret en paille
+    apres: notamet 1 chef d'œuvre de coffret en paille
+    preuve: lecture à l'aveugle et trois juges

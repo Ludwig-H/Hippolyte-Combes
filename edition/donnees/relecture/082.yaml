@@ -143,3 +143,10 @@ lecture_a_l_aveugle_2026_12:
     avant: \ind Tout l'après-midi, ds ma chambre. achevé
     apres: \ind Tout l'après-midi, ds ma chambre. Achevé
     preuve: 'passe finale du 23 décembre : Après un point, l''initiale est un grand a à deux montants, nettement plus haut que le c voisin, du même type que l''A d''« Acheux » au cliché 106.'
+relecture_aveugle_2026_12_26:
+  methode: lecture complète faite sans voir le texte établi ; désaccords jugés à l'aveugle sur l'image agrandie, tout changement confirmé par un second juge et revu
+  changements:
+  - ligne: 1
+    avant: \sl{Samedi 21} \hfill \sl{Oct^{br}/16}
+    apres: \sl{Samedi 21} \hfill \sl{Oct^{bre} /16}
+    preuve: lecture à l'aveugle et trois juges

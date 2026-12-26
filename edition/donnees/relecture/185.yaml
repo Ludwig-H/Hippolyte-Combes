@@ -226,3 +226,9 @@ relecture_2026_12_25:
     avant: 5^{H} 1/4
     apres: 5^{H} \fr{1}{4}
     preuve: normalisation du balisage de fraction
+jugement_2026_12_26:
+  methode: lignes changées le 25 décembre rejugées à l'aveugle par trois lecteurs, sur l'image agrandie
+  changements:
+  - ligne: 4
+    avant: Vers 5^{H} \fr{1}{4}, sortis en auto, course à Pierregot
+    apres: Vers 5^{H} 1/4, sortis en auto, course à Pierregot

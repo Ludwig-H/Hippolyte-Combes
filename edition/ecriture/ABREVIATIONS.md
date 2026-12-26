@@ -172,7 +172,7 @@ Forme diplomatique (lettres suscrites en `^{…}`) → développement et nombre 
 | `Marg^{te}, Margte, Marg., M^{te}, Mte, Mt` | Marguerite (Calmels) | 43 |
 | `C^{tis}, Curt^{is} ; C^{zt} ; C^{h}, Cl ; B. Mm` | Curtis ; Crouzet ; Mme Calmels ; Bonne-Maman (?) | 10 |
 | `W, W., W^{m}, W^{–}` | Williams (capitaine) | 9 |
-| `Pant ; Cap. H.` | Panton (?), capitaine non identifié ; Huguet (?) | 5 |
+| `Pavit ; Cap. H.` | capitaine Pavitt ; Huguet (?) | 5 |
 | `Hippte ; Mad^{ne} ; Ls ; Cuis^{r}` | Hippolyte ; Madeleine ; Louis (XI) ; Cuisinier | 4 |
 | `B^{te} ; Guilh` | Baptiste (?) ; Guilhem (?) | 2 |
 | `B ; Tl^{s}, Toul ; St Ser.` | Bailleul ; Toulouse ; Saint-Sernin | 4 |

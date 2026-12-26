@@ -215,3 +215,9 @@ relecture_2026_12_25:
     avant: très sombre
     apres: très couvert
     preuve: 'zoom HD 1:1 : t final barré net et absence de boucle b (« couvert »)'
+jugement_2026_12_26:
+  methode: lignes changées le 25 décembre rejugées à l'aveugle par trois lecteurs, sur l'image agrandie
+  changements:
+  - ligne: 1
+    avant: 27 \sl{Ma}. Même temps, très couvert — \hfill \sl{Février 1917}
+    apres: 27 \sl{Ma}. Même temps, très sombre — \hfill \sl{Février 1917}

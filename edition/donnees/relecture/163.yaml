@@ -271,3 +271,20 @@ relecture_2026_12_25:
     avant: interpte
     apres: intpte
     preuve: 'zoom HD 1:1 : contraction « intpte » sans -er-'
+jugement_2026_12_26:
+  methode: lignes changées le 25 décembre rejugées à l'aveugle par trois lecteurs, sur l'image agrandie
+  changements:
+  - ligne: 13
+    avant: \ind Fini journée au mess, en c^{ie} nouvel intpte
+    apres: \ind Fini journée au mess, en c^{ie} nouvel interpte
+relecture_aveugle_2026_12_26:
+  methode: lecture complète faite sans voir le texte établi ; désaccords jugés à l'aveugle sur l'image agrandie, tout changement confirmé par un second juge et revu
+  changements:
+  - ligne: 8
+    avant: \ind Vers 6^{H} s., allé à pied Toutencourt, Mission f^{se}.
+    apres: \ind Vers 6^{H} s., allé à pied Toutencourt, Mission F^{se}.
+    preuve: lecture à l'aveugle et trois juges
+  - ligne: 10
+    avant: \inc{Renondeau}, l. a demandé divers renseig^{ts}.
+    apres: \inc{Renondeau}, l. a demandé divers renseign^{ts}.
+    preuve: lecture à l'aveugle et deux juges

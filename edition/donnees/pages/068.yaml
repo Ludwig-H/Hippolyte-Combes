@@ -17,18 +17,18 @@ transcription: |
   \ind Me plais bp ds mon billet. Ai très
   g^{de} chambre, haute de plafond. C'était le
   salon — vieille gd. mère, ext^{t} sympathique
-  Derrière maison, pâture av pommiers
+  Derrière maison, pâture où pommiers
   chargés de fruit. Au delà, gd bois. –
   \blanc{4}
   \filet
-  \ind Au Cap. Pant, payé ma part dépenses
+  \ind Au Cap. Pavit, payé ma part dépenses
   \ind mess en Sept^{bre}, pour – – jours : 29^{f} —
 lecture: |
   = Samedi 7 octobre 1916
   Bonne nuit de repos sur lit improvisé. Levé vers 6 heures et demie et commencé à m'installer. Brossé sacs. Durant la nuit, averses torrentielles et rafales. Les arbres et les arbustes, en face de la maison, tourmentés par le vent, bruissaient plaintivement. On se serait cru près de la mer.
   Tout le jour, pluie et bourrasques, ciel couvert de gros nuages.
-  Me plais beaucoup dans mon billet. Ai très grande chambre, haute de plafond. C'était le salon. Vieille grand-mère, extrêmement sympathique. Derrière la maison, pâture avec pommiers chargés de fruits. Au-delà, grand bois.
-  $ Au capitaine Pant, payé ma part des dépenses du mess en septembre, pour [nombre laissé en blanc] jours : 29 F.
+  Me plais beaucoup dans mon billet. Ai très grande chambre, haute de plafond. C'était le salon. Vieille grand-mère, extrêmement sympathique. Derrière la maison, pâture où [il y a des] pommiers chargés de fruits. Au-delà, grand bois.
+  $ Au capitaine Pavitt, payé ma part des dépenses du mess en septembre, pour [nombre laissé en blanc] jours : 29 F.
 apparat:
 - ligne: 6
   lemme: tourmentées
@@ -38,15 +38,11 @@ apparat:
   lemme: plaintiv^{t}
   type: abreviation
   note: plaintivement
-- ligne: 15
-  lemme: Pant,
-  type: lecture
-  note: 'lecture probable ; autre lecture : Panton'
 - ligne: 16
   lemme: – – jours
   type: disposition
   note: nombre de jours laissé en blanc
 historique: |
-  La « vieille gd. mère » est sans doute la veuve qui le loge (voir f.~34~r\textsuperscript{o}). Ce jour-là, sur la Somme, le vent est si fort que les avions doivent lui faire face pour observer (Jones 1928, p.~300--301). Le capitaine Pant, non identifié, tient sans doute les comptes du mess, la table des officiers. Admis à cette table le 12~septembre (voir f.~21~v\textsuperscript{o}), parti en permission le 25 (voir f.~25~v\textsuperscript{o}), Hippolyte y a mangé près de deux semaines : un peu plus de 2~F par jour. Pour octobre, il paiera 47,70~F (voir f.~46~r\textsuperscript{o}).
+  La « vieille gd. mère » est sans doute la veuve qui le loge (voir f.~34~r\textsuperscript{o}). Ce jour-là, sur la Somme, le vent est si fort que les avions doivent lui faire face pour observer (Jones 1928, p.~300--301). Le capitaine Pavitt (voir f.~24~r\textsuperscript{o}) tient sans doute les comptes du mess, la table des officiers. Admis à cette table le 12~septembre (voir f.~21~v\textsuperscript{o}), parti en permission le 25 (voir f.~25~v\textsuperscript{o}), Hippolyte y a mangé près de deux semaines : un peu plus de 2~F par jour. Pour octobre, il paiera 47,70~F (voir f.~46~r\textsuperscript{o}).
 sources:
 - Jones, H. A., The War in the Air, vol. II, Oxford, Clarendon Press, 1928, p. 300-301.

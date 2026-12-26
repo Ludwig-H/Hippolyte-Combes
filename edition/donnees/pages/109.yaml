@@ -5,16 +5,16 @@ mois: Décembre 1916
 lieux: Acheux-en-Amiénois, Belle-Église (Arquèves) et Authie (Somme) ; Orville, Saulty et L'Arbret (Bavincourt, Pas-de-Calais)
 titre: Pluie, d'Authie à Saulty-L'Arbret ; « ce gosse de Williams » ; malade le 11
 transcription: |
-  9 \sl{Samedi} \hfill Déc^{b} \sl{1916}
+  9 \sl{Samedi} \hfill Déc^{bre} \sl{1916}
   \ind Tout le jour, pluie, et
   parfois averse
   \ind Partis en auto, vers 9^{h} m. Venus à \add{Belle-Eglise,} Orville
   Déjeuné à Authie, au mess de no 3 Coy 81^{st} div
-  av s-L^{t} Crougton.
+  avec s-L^{t} Crompton.
   \ind Après déjeuner, \add{re}venus à Orville, puis
   continué route j-à Saulty-Larbret —
-  Rentrés nuit noire. Temps affreux
-  \ind Très fatigué et tout mouillé. Mangé de
+  Rentré nuit noire. Temps affreux
+  \ind Très fatigué et tout mouillé. Mangé en
   hâte et venu chambre. Petit incident av
   \ind ce gosse de Williams . – —
   \blanc{1}
@@ -32,8 +32,8 @@ transcription: |
 lecture: |
   = Samedi 9 décembre 1916
   Tout le jour, pluie, et parfois averse.
-  Partis en auto, vers 9 heures du matin. Venus à Belle-Église, Orville. Déjeuné à Authie, au mess de la 3e compagnie de la 81e [31e ?] division, avec le sous-lieutenant Croughton.
-  Après déjeuner, revenus à Orville, puis continué la route jusqu'à Saulty-L'Arbret. Rentrés nuit noire. Temps affreux.
+  Partis en auto, vers 9 heures du matin. Venus à Belle-Église, Orville. Déjeuné à Authie, au mess de la 3e compagnie de la 81e [31e ?] division, avec le sous-lieutenant Crompton.
+  Après déjeuner, revenus à Orville, puis continué la route jusqu'à Saulty-L'Arbret. Rentré nuit noire. Temps affreux.
   Très fatigué et tout mouillé. Mangé en hâte et venu dans ma chambre. Petit incident avec ce gosse de Williams.
   = Lundi 11 décembre 1916
   Hier et aujourd'hui, inoccupé, mais resté au bureau matin et soir. Toujours temps affreux. Pluie et boue.
@@ -42,7 +42,7 @@ lecture: |
   $ Boîte de graisse à chaussures Wren's Dubbin : 30 c.
 apparat:
 - ligne: 4
-  lemme: Belle-Eglise,
+  lemme: Belle-Eglise
   type: ajout
   note: ajouté au-dessus de la ligne ; mots noircis par l'encre, non rayés
 - ligne: 5
@@ -57,18 +57,10 @@ apparat:
   lemme: s-L^{t}
   type: abreviation
   note: sous-lieutenant
-- ligne: 6
-  lemme: Crougton
-  type: graphie
-  note: sans doute pour « Croughton », nom anglais
 - ligne: 8
   lemme: Saulty-Larbret
   type: graphie
   note: Saulty et L'Arbret (Pas-de-Calais)
-- ligne: 10
-  lemme: de
-  type: syntaxe
-  note: '« de hâte » : à la hâte'
 - ligne: 17
   lemme: Dyssenterie
   type: graphie
@@ -80,4 +72,4 @@ apparat:
 critique: |
   Le dimanche 10 n'a pas d'entrée propre : il est résumé le lundi 11.
 historique: |
-  La « Coy » est une compagnie du train, le service qui ravitaille une division. Aucune division britannique ne porte le numéro 81 : c'est sans doute la 31\textsuperscript{e}, qui tient alors le secteur d'Hébuterne, où Hippolyte est passé le 5 (voir f.~53~v\textsuperscript{o}). Croughton est sans doute l'officier qui emmène Hippolyte à Toutencourt le 9~février (voir f.~75~r\textsuperscript{o}). Saulty et L'Arbret sont voisins, sur la route de Doullens à Arras. Le « gosse », chef d'Hippolyte, a vingt ans (voir f.~53~v\textsuperscript{o}). Une première « dyssenterie » date du 22~novembre (voir f.~51~r\textsuperscript{o}).
+  La « Coy » est une compagnie du train, le service qui ravitaille une division. Aucune division britannique ne porte le numéro 81 : c'est sans doute la 31\textsuperscript{e}, qui tient alors le secteur d'Hébuterne, où Hippolyte est passé le 5 (voir f.~53~v\textsuperscript{o}). Crompton est sans doute l'officier qui emmène Hippolyte à Toutencourt le 9~février (voir f.~75~r\textsuperscript{o}). Saulty et L'Arbret sont voisins, sur la route de Doullens à Arras. Le « gosse », chef d'Hippolyte, a vingt ans (voir f.~53~v\textsuperscript{o}). Une première « dyssenterie » date du 22~novembre (voir f.~51~r\textsuperscript{o}).

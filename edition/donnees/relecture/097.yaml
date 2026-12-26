@@ -215,3 +215,10 @@ lecture_a_l_aveugle_2026_12:
     avant: '[– C^{tes} p^{les}. à Varennes : 75 c —'
     apres: '\crochet{1}– C^{tes} p^{les}. à Varennes : 75 c —'
     preuve: disposition vue sur la photographie (blanc, crochet ou équerre)
+relecture_aveugle_2026_12_26:
+  methode: lecture complète faite sans voir le texte établi ; désaccords jugés à l'aveugle sur l'image agrandie, tout changement confirmé par un second juge et revu
+  changements:
+  - ligne: 3
+    avant: soleil. Enfin!
+    apres: soleil. Enfin !
+    preuve: espace avant le point d'exclamation, comme partout dans la transcription

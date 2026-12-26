@@ -9,7 +9,7 @@ transcription: |
   \ind[2] Matinée, ds les champs – Herbes
   couvertes de rosée mouillant souliers et l'eau
   arrive j-à la peau. Terre friable s'accroche
-  aux semelles en fortes mottes.
+  ux semelles en fortes mottes.
   \ind ciel tout couvert de gros nuages – A
   l'horizon, pointent clochers villages voisins
   au sein futaies & boqueteaux — –
@@ -24,9 +24,9 @@ transcription: |
   – quand cheminé sur plateau d'où très
   belle vue circulaire ! –
   \ind A St-Pol, reposé lgs église – où vêpres \add{avant & après}
-  Parcouru plusis fois et lentement rues
+  Parcouru plusirs fois et lentement rues
   petite ville banale, — –
-  Au Retour, grosses nuées encre ciel – \add{annoncant} orage
+  Au Retour, grosses nuées encore ciel – \add{annoncant} orage
   Rentré avant pluie —
 lecture: |
   = Samedi 2 septembre 1916
@@ -36,8 +36,12 @@ lecture: |
   = Dimanche 3 septembre 1916
   Malgré ciel menaçant, allé à pied jusqu'à Saint-Pol. Sensations enivrantes de grand air et d'espace, quand cheminé sur plateau d'où très belle vue circulaire !
   À Saint-Pol, reposé longtemps à l'église, avant et après les vêpres. Parcouru plusieurs fois et lentement rues de cette petite ville banale.
-  Au retour, grosses nuées d'encre au ciel, annonçant orage. Rentré avant pluie.
+  Au retour, grosses nuées encore au ciel, annonçant orage. Rentré avant pluie.
 apparat:
+- ligne: 5
+  lemme: ux
+  type: graphie
+  note: pour « aux »
 - ligne: 11
   lemme: 1 shirt, 1 towel, 1 p. socks. 1 handk^{ch}
   type: emprunt
@@ -46,16 +50,11 @@ apparat:
   lemme: \add{avant & après}
   type: ajout
   note: écrit au-dessus de « où vêpres »
-- ligne: 18
-  lemme: plusis
-  type: abreviation
-  note: plusieurs
 - ligne: 20
-  lemme: encre
+  lemme: encore
   type: lecture
-  note: 'nuées couleur d''encre ; autre lecture, moins probable : « encore »'
+  note: 'autre lecture : « encre », couleur d''encre'
 critique: Le récit du dimanche 3 se poursuit au f.~18~r\textsuperscript{o}.
 historique: |
-  Hippolyte retourne à pied à Saint-Pol, à 6~km de Marquay à vol d'oiseau (OSM), comme trois jours plus tôt. L'église où il se repose, avant et après l'office des vêpres, est sans doute celle de la plaque de Benoît Labre (voir f.~16~v\textsuperscript{o}). Le \textit{washing} est le blanchissage : quatre articles pour 1~F, somme déjà payée le 26~juillet (voir f.~1~v\textsuperscript{o}).
+  Hippolyte retourne à pied à Saint-Pol, à 6~km de Marquay à vol d'oiseau, comme trois jours plus tôt. L'église où il se repose, avant et après l'office des vêpres, est sans doute celle de la plaque de Benoît Labre (voir f.~16~v\textsuperscript{o}). Le \textit{washing} est le blanchissage : quatre articles pour 1~F, somme déjà payée le 26~juillet (voir f.~1~v\textsuperscript{o}).
 sources:
-- OpenStreetMap, service Nominatim (distances à vol d'oiseau).

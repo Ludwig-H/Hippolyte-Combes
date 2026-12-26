@@ -12,7 +12,7 @@ transcription: |
   Fait réparer lorgnon par horloger de
   Léalvillers.
   Soir, Cap. allé diner à Beauquesne Rentré
-  \ind[2] + tôt billet..
+  \ind[2] tôt billet..
   \equerre{1}— Lorgnon : 20 c.
   Lettre de M^{te}, m'a bp déplu. Très affecté
   Regrets pour le passé & appréhensions pour l'avenir
@@ -33,7 +33,7 @@ transcription: |
 lecture: |
   = Vendredi 22 décembre 1916
   Dégel rapide. Routes très mauvaises. Pluie fine. Matinée, à Senlis. Après-midi, à Rubempré et au Quesnoy. Fait réparer mon lorgnon par l'horloger de Léalvillers.
-  Soir, le capitaine allé dîner à Beauquesne. Rentré plus tôt au billet.
+  Soir, le capitaine allé dîner à Beauquesne. Rentré tôt au billet.
   $ Lorgnon : 20 c.
   Lettre de Marguerite, m'a beaucoup déplu. Très affecté. Regrets pour le passé et appréhensions pour l'avenir.
   = Dimanche 24 décembre 1916
@@ -47,10 +47,6 @@ apparat:
   lemme: Cap.
   type: abreviation
   note: capitaine (Williams)
-- ligne: 8
-  lemme: + tôt
-  type: abreviation
-  note: plus tôt
 - ligne: 15
   lemme: St-Léger
   type: abreviation

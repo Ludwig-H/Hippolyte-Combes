@@ -9,8 +9,8 @@ transcription: |
   \ind[2] Tjours même temps : brouillard & pluie.
   Routes, état lamentable \hfill Matin, Vers 20 obus
   après-midi, course en auto à Martinsart
-  Chateau, reçu aimablt par M. & Mme Vasse ;
-  et pris thé av eux – \hfill Gros canon, tt
+  Chateau, reçu aimabt par M. & Mme Vasse ;
+  et pris thé avec eux – \hfill Gros canon, tt
   proche, en action.
   Traversé régions plates, terrains défoncés
   Convois de ttes sortes –
@@ -49,6 +49,10 @@ apparat:
   lemme: lamentable
   type: autre
   note: mot noirci par l'encre, non rayé
+- ligne: 5
+  lemme: aimabt
+  type: abreviation
+  note: aimablement
 - ligne: 15
   lemme: Septonville
   type: graphie

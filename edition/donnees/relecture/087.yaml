@@ -277,3 +277,16 @@ relecture_2026_12_25:
     avant: Averses intermittes.
     apres: Averses intermitt^{tes}.
     preuve: 'zoom HD brut : finale « tes » nettement suscrite au-dessus du point'
+jugement_2026_12_26:
+  methode: lignes changées le 25 décembre rejugées à l'aveugle par trois lecteurs, sur l'image agrandie
+  changements:
+  - ligne: 3
+    avant: nuages chargés de pluie. Averses intermitt^{tes}.
+    apres: nuages chargés de pluie. Averses intermittes.
+relecture_aveugle_2026_12_26:
+  methode: lecture complète faite sans voir le texte établi ; désaccords jugés à l'aveugle sur l'image agrandie, tout changement confirmé par un second juge et revu
+  changements:
+  - ligne: 11
+    avant: beau j. home, blond, énergique & simple,
+    apres: beau j. homme, blond, énergique & simple,
+    preuve: lecture à l'aveugle et trois juges

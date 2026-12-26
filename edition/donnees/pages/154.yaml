@@ -9,12 +9,12 @@ transcription: |
   \ind[2] Nuit un peu moins
   froide. Très peu gelé.
   \ind Tout le jour, ciel bas, nuageux \trait
-  Matinée, dégel commencé, assz rapide
+  Matinée, dégel commencé, assez rapide
   Course à Authie, par Puchevillers. Sur les
   hauteurs de P.^{rs}, bise glaciale, paupières,
   ruisselantes.
   \ind après-midi, liberté entière –
-  Nuit, ent^{t} noire. Moins froid.
+  Nuit, ext^{t} noire. Moins froid.
   \blanc{1}
   \sl{merc. 14.}
   \ind nuit, gelé encore. Au reveil, trouvé mes
@@ -34,7 +34,7 @@ lecture: |
   Nuit un peu moins froide. Très peu gelé. Tout le jour, ciel bas, nuageux. Matinée, dégel commencé, assez rapide.
   Course à Authie, par Puchevillers. Sur les hauteurs de Puchevillers, bise glaciale, paupières ruisselantes.
   Après-midi, liberté entière.
-  Nuit entièrement noire. Moins froid.
+  Nuit extrêmement noire. Moins froid.
   = Mercredi 14 février 1917
   Nuit, gelé encore. Au réveil, trouvé mes vitres embellies d'arabesques magnifiques. Journée, beau soleil fait en plusieurs endroits fondre glace et neige.
   Après le petit déjeuner, partis en auto. Authie, Couin et Acheux, où pris repas au café de l'Hôtel de ville (prix exorbitants).
@@ -46,9 +46,9 @@ apparat:
   type: abreviation
   note: Puchevillers
 - ligne: 10
-  lemme: ent^{t}
+  lemme: ext^{t}
   type: abreviation
-  note: entièrement
+  note: extrêmement
 - ligne: 14
   lemme: plusirs
   type: graphie

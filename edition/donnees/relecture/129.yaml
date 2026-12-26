@@ -161,3 +161,9 @@ relecture_2026_12_25:
     avant: \crochet{5}\crochet{3}— Voiturier,
     apres: \crochet{5}\crochet{3}Voiturier,
     preuve: 'zoom HD brut : le trait horizontal est la barre supérieure du crochet interne couvrant les l. 5–7, non un tiret distinct'
+jugement_2026_12_26:
+  methode: lignes changées le 25 décembre rejugées à l'aveugle par trois lecteurs, sur l'image agrandie
+  changements:
+  - ligne: 5
+    avant: '\crochet{5}\crochet{3}Voiturier, à Acheux : \hfill 1^{f}'
+    apres: '\crochet{5}\crochet{3}— Voiturier, à Acheux : \hfill 1^{f}'

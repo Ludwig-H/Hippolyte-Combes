@@ -260,3 +260,9 @@ relecture_2026_12_25:
     avant: \inc{Sevray}
     apres: \inc{Lersay}
     preuve: 'zoom HD 1:1 comparé au cl. 140 l. 2 et au L de « Labarthe » (l. 7) : initiale L nette'
+jugement_2026_12_26:
+  methode: lignes changées le 25 décembre rejugées à l'aveugle par trois lecteurs, sur l'image agrandie
+  changements:
+  - ligne: 4
+    avant: Matin & soir, venu chz dentiste, M. de \inc{Lersay},
+    apres: Matin & soir, venu chz dentiste, M. de \inc{Sevray},

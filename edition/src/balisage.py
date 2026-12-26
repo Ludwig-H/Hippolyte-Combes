@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import re
 from dataclasses import dataclass, field
+from functools import lru_cache
 
 # Commandes en ligne : nom -> nombre d'arguments obligatoires
 INLINE = {
@@ -15,7 +16,7 @@ INLINE = {
     "fr": 2,
 }
 SANS_ARGUMENT = {"hfill", "trait", "ill", "lac", "ind", "centre", "droite"}
-MULTILIGNES = {"crochet", "crochetd", "accolade", "accoladeg", "barre", "equerre", "equerreb", "equerred"}
+MULTILIGNES = {"crochet", "crochetd", "accolade", "accoladeg", "barre", "equerre", "equerreb", "equerred", "equerreg"}
 TECHNIQUES = {"filet", "blanc"}
 
 SPECIAUX = {
@@ -85,7 +86,7 @@ def _texte_brut(s: str) -> str:
     t = "".join(out)
     # tirets autographes : conserver la forme (— et –) ; espaces insécables avant : ; ? !
     t = re.sub(r" ([:;?!])", r"~\1", t)
-    return t
+    return re.sub(r'"(?=\w)', "“", t)  # guillemet anglais ouvrant ; le signe de répétition (") est suivi d'une espace
 
 
 def rendre(s: str, notes: list | None = None) -> str:
@@ -120,7 +121,10 @@ def rendre(s: str, notes: list | None = None) -> str:
             else:
                 raise ErreurBalisage(f"commande inconnue \\{nom} : {s!r}")
         elif c == "^":
+            apres_f = i > 0 and s[i - 1] == "f"
             a, i = _lire_groupe(s, i + 1)
+            if apres_f:  # la boucle du f ne touche pas la lettre suscrite
+                out.append(r"\kern%sem " % (".12" if a[:1] in "bhkl" else ".08"))
             out.append(r"\LJsup{%s}" % rendre(a, notes))
         elif c in "{}":
             raise ErreurBalisage(f"accolade isolée : {s!r}")
@@ -221,7 +225,7 @@ def _rendre_commande(nom: str, args: list[str], notes: list | None) -> str:
 
 
 _PREFIXES = re.compile(
-    r"^\\(ind|centre|droite|crochet|crochetd|accolade|accoladeg|barre|equerre|equerreb|equerred)\b"
+    r"^\\(ind|centre|droite|crochet|crochetd|accolade|accoladeg|barre|equerre|equerreb|equerred|equerreg)\b"
 )
 
 
@@ -282,10 +286,8 @@ def analyser(transcription: str) -> list[Rangee]:
     return rangees
 
 
-def texte_simple(transcription: str) -> list[str]:
-    """Lignes de texte sans balises (pour l'indexation et les recherches)."""
-    out = []
-    for r in analyser(transcription):
-        if r.type == "texte":
-            out.append(_brut(r.corps))
-    return out
+@lru_cache(maxsize=None)
+def texte_simple(transcription: str) -> tuple[str, ...]:
+    """Lignes de texte sans balises (pour l'indexation et les recherches). Gardées en mémoire : l'index relit chaque page
+    des centaines de fois."""
+    return tuple(_brut(r.corps) for r in analyser(transcription) if r.type == "texte")

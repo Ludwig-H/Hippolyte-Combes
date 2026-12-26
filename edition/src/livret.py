@@ -31,13 +31,13 @@ def main() -> None:
         n = doc.page_count
     pages = ",".join(ordre(n))
     tex = rf"""% Imposition en livret (générée par src/livret.py) : cahiers de {CAHIER} pages, deux pages de l'édition
-% (160 × 226 mm, réduites à 92,8 %) par face de feuille A4 paysage. Impression recto verso,
+% (rognées à 160 × 226 mm, puis réduites à 92,8 %) par face de feuille A4 paysage. Impression recto verso,
 % retournement sur le bord court ; plier chaque cahier en son milieu et les assembler dans l'ordre.
 \documentclass{{article}}
 \usepackage[a4paper,landscape,margin=0mm]{{geometry}}
 \usepackage{{pdfpages}}
 \begin{{document}}
-\includepdf[pages={{{pages}}},nup=2x1,frame=false,delta=0mm 0mm]{{livre_journal.pdf}}
+\includepdf[pages={{{pages}}},nup=2x1,frame=false,delta=0mm 0mm,trim=5mm 7mm 5mm 7mm,clip]{{livre_journal.pdf}}
 \end{{document}}
 """
     (EDITION / "livret_A4.tex").write_text(tex, encoding="utf-8")

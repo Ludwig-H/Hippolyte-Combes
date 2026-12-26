@@ -282,3 +282,23 @@ relecture_2026_12_25:
     avant: 2^{f} 85
     apres: 2 85
     preuve: 'zoom HD 6× : aucun « f » suscrit entre 2 et 85'
+jugement_2026_12_26:
+  methode: lignes changées le 25 décembre rejugées à l'aveugle par trois lecteurs, sur l'image agrandie
+  changements:
+  - ligne: 15
+    avant: allé ensuite prairie au bord de la Garon—
+    apres: allé ensuite prairie au bord de la Garonne
+  - ligne: 21
+    avant: 'Remboursé à mes voisines (oeufs, beurre etc.) : 2 85'
+    apres: 'Remboursé à mes voisines (oeufs, beurre etc.) : 2^{f} 85'
+relecture_aveugle_2026_12_26:
+  methode: lecture complète faite sans voir le texte établi ; désaccords jugés à l'aveugle sur l'image agrandie, tout changement confirmé par un second juge et revu
+  changements:
+  - ligne: 9
+    avant: \ind Après repas, course en tram. Esquirol – Purpan.
+    apres: \ind Après repas, courses en tram. Esquirol – Purpan.
+    preuve: lecture à l'aveugle et trois juges
+  - ligne: 12
+    avant: av ma Fiancée –
+    apres: avec ma Fiancée –
+    preuve: lecture à l'aveugle et deux juges sur trois

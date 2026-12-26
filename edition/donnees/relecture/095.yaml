@@ -280,3 +280,12 @@ relecture_2026_12_25:
     avant: de ma chambre,
     apres: de ma chamb,
     preuve: 'zoom HD brut : « ch-a-m-b » net, sans « re »'
+jugement_2026_12_26:
+  methode: lignes changées le 25 décembre rejugées à l'aveugle par trois lecteurs, sur l'image agrandie
+  changements:
+  - ligne: 14
+    avant: moyens de ne pas quitter 18^{me} div^{n} & ma Coy
+    apres: moyens de ne pas quitter 18^{ème} div^{n} & ma Coy
+  - ligne: 21
+    avant: \ind De la fenêtre de ma chamb, mouvements
+    apres: \ind De la fenêtre de ma chambre, mouvements

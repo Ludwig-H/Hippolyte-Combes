@@ -114,3 +114,12 @@ relecture_2026_12_25:
     avant: pluvieux
     apres: pluvx
     preuve: 'zoom HD 1:1 : abréviation « pluvx » sans -ieu-'
+jugement_2026_12_26:
+  methode: lignes changées le 25 décembre rejugées à l'aveugle par trois lecteurs, sur l'image agrandie
+  changements:
+  - ligne: 8
+    avant: \ind Tt le jour, ciel nuagx et temps
+    apres: \ind Tt le jour, ciel nuageux et temps
+  - ligne: 9
+    avant: pluvx. – –
+    apres: pluvieux. – –

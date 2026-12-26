@@ -64,7 +64,7 @@ cartes:
   - {n: 4, lieu: '62590', nom: Monts-en-Ternois, date: 9 septembre, ha: right}
   - {n: 5, lieu: oppy, nom: Oppy, date: 10 septembre, ha: left}
   - {n: 6, lieu: '80659', nom: Raincheval, date: 11–23 septembre, ha: right}
-  - {n: 7, lieu: '80329', nom: Forceville, date: 23–25 septembre, ha: left}
+  - {n: 7, lieu: '80329', nom: Forceville, date: 23–25 septembre, ha: center, dy: -4.3}
   lieux:
   - {lieu: '59043', nom: Bailleul, ha: left, dy: 1.0}
   - {lieu: '59295', nom: Hazebrouck, ha: center, dy: 2.0}
@@ -110,7 +110,7 @@ cartes:
   lieux:
   - {lieu: '80253', nom: Doullens, ha: left}
   - {lieu: '80086', nom: Bernaville, ha: right}
-  - {lieu: '80070', nom: Beauquesne, ha: right}
+  - {lieu: '80070', nom: Beauquesne, ha: left, dy: 1.5}
   - {lieu: '80659', nom: Raincheval, ha: left, dy: 0.9}
   - {lieu: '80202', nom: Coisy, ha: left}
   - {lieu: '80431', nom: Hérissart, ha: right}
@@ -231,7 +231,7 @@ cartes:
   - {points: ['31555', '75056'], courbure: 0.10, couleur: '#8a6a2f', trait: '--'}
   textes:
   - {pos: [3.0, 50.55], texte: le front, taille: 6.6, couleur: '#a2321f', ha: left}
-  - {pos: [2.25, 46.2], texte: "au retour,\n4–5 oct.", taille: 7.0, couleur: '#7a5c25', ha: left}
+  - {pos: [2.50, 46.12], texte: "au retour,\n4–5 oct.", taille: 7.0, couleur: '#7a5c25', ha: left}
 
 - id: III_toulouse
   type: plan
@@ -247,7 +247,7 @@ cartes:
   - {n: b, lieu: [1.4725, 43.5890], nom: Sainte-Marie, date: "Marguerite,\nchez les Crouzet", ha: right, dy: 0.6}
   - {n: c, lieu: [1.45035, 43.59978], nom: Saint-Étienne, date: la messe, ha: left, dy: 1.6}
   - {n: d, lieu: [1.4453, 43.59805], nom: Les Carmes, date: le bijoutier, ha: left, dy: -0.2}
-  - {n: e, lieu: [1.46318, 43.60797], nom: Terre-Cabade, date: les serments, ha: center, dy: -4.6}
+  - {n: e, lieu: [1.46318, 43.60797], nom: Terre-Cabade, date: les serments, ha: center, dy: -5.3}
   - {n: f, lieu: [1.45323, 43.61189], nom: Gare Matabiau, ha: left, dy: 0.4}
   - {n: g, lieu: [1.44206, 43.60851], nom: Saint-Sernin, date: janvier 1917, ha: left}
   - {n: h, lieu: [1.44215, 43.60013], nom: Assézat, date: janvier 1917, ha: center, dy: 4.9}
@@ -267,9 +267,9 @@ cartes:
   fronts:
   - {id: artois_somme_1916_11}
   etapes:
-  - {n: 1, lieu: '80003', nom: Acheux, date: 26 janv., ha: left}
+  - {n: 1, lieu: '80003', nom: Acheux, date: 26 janv., ha: right, dy: -0.9}
   - {n: 2, lieu: '75056', nom: Paris, date: 27 janv., ha: right}
-  - {n: 3, lieu: '31555', nom: Toulouse, date: 28 janv., ha: center, dy: -4.9}
+  - {n: 3, lieu: '31555', nom: Toulouse, date: 28 janv. – 3 févr., ha: center, dy: -4.9}
   - {n: 4, lieu: '12145', nom: Millau, date: 3–5 févr., ha: right, dy: 0.8}
   - {n: 5, lieu: '15187', nom: Saint-Flour, date: la nuit, ha: right}
   lieux:
@@ -282,7 +282,7 @@ cartes:
   - {points: ['12145', '15187', '45155', '75056'], courbures: [0.05, 0.03, 0.05], couleur: '#8a6a2f', trait: '--', retraits: [[2.3, 2.6], [2.3, 1.0], [1.0, 2.6]]}
   textes:
   - {pos: [3.0, 50.55], texte: le front, taille: 6.6, couleur: '#a2321f', ha: left}
-  - {pos: [2.95, 46.3], texte: "au retour,\n5–6 févr.", taille: 7.0, couleur: '#7a5c25', ha: left}
+  - {pos: [3.08, 46.3], texte: "au retour,\n5–6 févr.", taille: 7.0, couleur: '#7a5c25', ha: left}
 
 - id: VI_millau
   type: plan
@@ -325,7 +325,7 @@ cartes:
   lieux:
   - {lieu: '75056', nom: Paris, ha: left, taille: 7.6}
   - {lieu: [0.7211, 45.1848], nom: "Périgueux\n(Françoise)", ha: center, dy: 3.1}
-  - {lieu: [-0.6638, 45.1286], nom: "Blaye ?", ha: right, dy: -0.6}
+  - {lieu: [-0.6638, 45.1286], nom: Blaye, ha: right, dy: -0.6}
   - {lieu: [9.1494, 42.3061], nom: "Corte ?", ha: center, dy: 2.1}
   contexte:
   - {lieu: [2.5732, 44.3506], nom: Rodez, ha: center, dy: 1.8}

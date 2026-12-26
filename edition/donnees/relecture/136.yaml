@@ -290,3 +290,9 @@ relecture_2026_12_25:
     avant: 'gâteau des alliés : 1^{f}50.'
     apres: 'gâteau des alliés : 1 \inc{90}.'
     preuve: 'zoom HD brut : trois signes seulement (« 1 », « 9 » à boucle supérieure fermée et haste verticale, « 0 »), sans « f » ni « 5 »'
+jugement_2026_12_26:
+  methode: lignes changées le 25 décembre rejugées à l'aveugle par trois lecteurs, sur l'image agrandie
+  changements:
+  - ligne: 19
+    avant: 'gâteau des alliés : 1 \inc{90}. – chez Heinz Testex'
+    apres: 'gâteau des alliés : 1^{f}50. – chez Heinz Testex'

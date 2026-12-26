@@ -214,3 +214,16 @@ relecture_2026_12_25:
     avant: \inc{Mértreux}
     apres: \inc{Mertreux}
     preuve: 'zoom HD 1:1 : aucun accent aigu sur le premier e'
+jugement_2026_12_26:
+  methode: lignes changées le 25 décembre rejugées à l'aveugle par trois lecteurs, sur l'image agrandie
+  changements:
+  - ligne: 11
+    avant: où revu av plaisir famille \inc{Mertreux} –
+    apres: où revu av plaisir famille \inc{Mértreux} –
+relecture_aveugle_2026_12_26:
+  methode: lecture complète faite sans voir le texte établi ; désaccords jugés à l'aveugle sur l'image agrandie, tout changement confirmé par un second juge et revu
+  changements:
+  - ligne: 11
+    avant: où revu av plaisir famille \inc{Mértreux} –
+    apres: où revu avec plaisir famille \inc{Mértreux} –
+    preuve: même tracé que « avec » aux ff. 88 v°, 89 v° et 90 v° (contrôle final du 26 décembre)

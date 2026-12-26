@@ -11,7 +11,7 @@ transcription: |
   A 8^{H} \fr{1}{2}, chz Escribe, joaillier, puis chz dentiste
   A 10^{H}, quitté maison et rejoint Margte
   Partis de S^{te} Marie, vers 11^{H} 40
-  oncle ma accompagnés gare
+  oncle ns a accompagnés gare
   Pris express midi 39. 15 m. de retard.
   A Carcassonne, pu embrasser Jean
   A Béziers, à 4^{H} \fr{1}{2}. Montés à pied ville
@@ -26,8 +26,8 @@ transcription: |
   Impressions silence profond en débarquant
   ville natale
   A la maison de Mte, parents m'ont
-  \ind fait accuiel très affectueux
-  On m'a donné 1 des + belles chambres,
+  \ind fait accuiel très affectux
+  On m'a donné 1 des + belles chambre,
   au 1^{er} étage – —
 lecture: |
   = Samedi 3 février 1917
@@ -46,10 +46,6 @@ apparat:
   lemme: 11^{H} 40
   type: lecture
   note: 'chiffre empâté ; autre lecture : 11~h~20'
-- ligne: 7
-  lemme: ma
-  type: graphie
-  note: pour « m'a » (ou lapsus pour « nous a », le participe étant au pluriel)
 - ligne: 8
   lemme: 15 m.
   type: abreviation
@@ -65,7 +61,7 @@ apparat:
 - ligne: 21
   lemme: accuiel
   type: graphie
-  note: pour « accueil »
+  note: pour « accueil » ; plus loin, « affectux » pour « affectueux »
 critique: |
   Les comptes de la journée sont au f.~70~r\textsuperscript{o}.
 historique: |

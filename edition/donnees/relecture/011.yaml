@@ -120,3 +120,16 @@ relecture_2026_12_25:
     avant: Ciel nuageux.
     apres: Ciel nuagex.
     preuve: 'zoom HD brut : « n-u-a-g-e-x » sans « u » avant « x », graphie identique aux ff. 62 r° et 82 v°'
+jugement_2026_12_26:
+  methode: lignes changées le 25 décembre rejugées à l'aveugle par trois lecteurs, sur l'image agrandie
+  changements:
+  - ligne: 3
+    avant: Ciel nuagex. Vent bruissement à travers
+    apres: Ciel nuageux. Vent bruissement à travers
+relecture_aveugle_2026_12_26:
+  methode: lecture complète faite sans voir le texte établi ; désaccords jugés à l'aveugle sur l'image agrandie, tout changement confirmé par un second juge et revu
+  changements:
+  - ligne: 4
+    avant: \ind feuillages g^{ds} arbr^{es} – me plaisais à l'écouter
+    apres: \ind feuillages g^{ds} arbr^{es} & – me plaisais à l'écouter
+    preuve: lecture à l'aveugle et trois juges

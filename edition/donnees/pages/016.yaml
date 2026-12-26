@@ -5,15 +5,15 @@ mois: Août 1916
 lieux: La Croix-du-Bac (Steenwerck, Nord) ; Sailly-sur-la-Lys (Pas-de-Calais)
 titre: À pied à Sailly-sur-la-Lys, église incendiée ; causerie avec l'éclusier
 transcription: |
-  10 \sl{Jeudi.} \hfill Août /16 –
-  \ind Enfin, matinée \del{et partie} soirée,
+  10 \sl{Jeudi.} \hfill \sl{Août /16} –
+  \ind Enfin, matinée et partie soirée,
   pluie fine & intermittente — Très
   agréable de marcher le long routes
   légt arrosées –
   \ind Après-midi, venu promener à
   pied au village de \sur{Maur}{Sailly} s/ la Lys –
   à 3 ou 4 kilom^{t} – Ne pas dépassé pont
-  Remarqué église brûlée par les Boches
+  Remarqué église brûlée par les Boch
   Il ne reste que murs et haut clocher
   \ind Retour en longeant berges
   de la rivière.
@@ -28,7 +28,7 @@ transcription: |
   \ind[2] C^{tes} p^{les} : 15 c \hfill Lait : 50 c
 lecture: |
   = Jeudi 10 août 1916
-  Enfin, matinée et soirée, pluie fine et intermittente. Très agréable de marcher le long des routes légèrement arrosées.
+  Enfin, matinée et une partie de la soirée, pluie fine et intermittente. Très agréable de marcher le long des routes légèrement arrosées.
   Après-midi, venu me promener à pied au village de Sailly-sur-la-Lys, à 3 ou 4 kilomètres. Pas dépassé le pont. Remarqué l'église brûlée par les Boches. Il ne reste que les murs et le haut clocher.
   Retour en longeant les berges de la rivière. Arrêté à l'écluse et causé longtemps avec l'éclusier, de notre général en chef, Maxse, etc.
   Très beau coucher de soleil, contemplé de ma fenêtre, vers Estaires et Hazebrouck.
@@ -36,9 +36,9 @@ lecture: |
   $ Cartes postales : 15 c. Lait : 50 c.
 apparat:
 - ligne: 2
-  lemme: \del{et partie}
-  type: rature
-  note: rayé d'un long trait
+  lemme: et partie
+  type: autre
+  note: 'mots non rayés : le trait qui les touche souligne « Août /16 »'
 - ligne: 5
   lemme: légt
   type: abreviation
@@ -47,6 +47,10 @@ apparat:
   lemme: Sailly
   type: surcharge
   note: écrit au crayon sur « Maur », à l'encre et non biffé
+- ligne: 9
+  lemme: Boch
+  type: abreviation
+  note: Boches
 - ligne: 10
   lemme: haut
   type: autre

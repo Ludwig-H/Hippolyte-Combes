@@ -240,3 +240,16 @@ relecture_2026_12_25:
     avant: anglaise
     apres: angl^{se}
     preuve: 'zoom HD 1:1 : finale « se » nettement suscrite après « angl »'
+jugement_2026_12_26:
+  methode: lignes changées le 25 décembre rejugées à l'aveugle par trois lecteurs, sur l'image agrandie
+  changements:
+  - ligne: 13
+    avant: musique mil^{re} angl^{se} –
+    apres: musique mil^{re} anglaise –
+relecture_aveugle_2026_12_26:
+  methode: lecture complète faite sans voir le texte établi ; désaccords jugés à l'aveugle sur l'image agrandie, tout changement confirmé par un second juge et revu
+  changements:
+  - ligne: 6
+    avant: au refilling point, sur rive canal & près
+    apres: au refilling point, sur rive canal & près de
+    preuve: lecture à l'aveugle et trois juges

@@ -268,3 +268,16 @@ relecture_2026_12_25:
     avant: répar^{on}
     apres: répar à
     preuve: 'zoom HD 1:1 : préposition « à » sur la ligne avec accent grave net, non finale suscrite « on »'
+jugement_2026_12_26:
+  methode: lignes changées le 25 décembre rejugées à l'aveugle par trois lecteurs, sur l'image agrandie
+  changements:
+  - ligne: 12
+    avant: '\crochet{1} Blacksmith d''Hérissart : répar à ferrure sac : 30c'
+    apres: '\crochet{1} Blacksmith d''Hérissart : répar^{on} ferrure sac : 30c'
+relecture_aveugle_2026_12_26:
+  methode: lecture complète faite sans voir le texte établi ; désaccords jugés à l'aveugle sur l'image agrandie, tout changement confirmé par un second juge et revu
+  changements:
+  - ligne: 6
+    avant: Contay - Warloy - Senlis. Revu av intérêt ville
+    apres: Contay - Warloy - Senlis. Revu avec intérêt ville
+    preuve: lecture à l'aveugle et trois juges

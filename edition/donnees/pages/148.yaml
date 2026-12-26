@@ -8,14 +8,14 @@ transcription: |
   \sl{Merc– 7 (fin)} \hfill \sl{Février 1917}
   notre bureau & mess, au n^{o} 104, mauvaise
   installation
-  après diner, retourné chambre vers 9^{H} s
+  après dinner, retourné chambre vers 9^{H} s
   Vitres recouvertes très épaisse gelée glacee
   Froid extt rigoureux
   \blanc{1}
   \crochet{6} \ind Hier à Paris, métro : 15 c.
   Amiens, Y.M.C.A : 1^{f} 15 c
-  Touché solde Mission fr^{se}, \add{à} Acheux : 78^{f} 75
-  Gift aux \inc{Carlumont}, pour
+  Touché solde Mission fr, \add{à} Acheux : 78^{f} 75
+  Gift aux Coulmont, pour
   \ind[2] mon lunch : 5 fr.
   \ind[4] et varia
   \filet
@@ -32,7 +32,7 @@ lecture: |
   Après dîner, retourné à la chambre vers 9 heures du soir. Vitres recouvertes d'une très épaisse gelée glacée. Froid extrêmement rigoureux.
   $ Hier, à Paris, métro : 15 c. Amiens, Y.M.C.A. : 1,15 F.
   $ Touché ma solde à la Mission française, à Acheux : 78,75 F.
-  $ Cadeau aux Carlumont, pour mon déjeuner et divers : 5 F.
+  $ Cadeau aux Coulmont, pour mon déjeuner et divers : 5 F.
   = Jeudi 8 février 1917
   Très bonne nuit. Bien reposé. Lit très confortable. Levé vers 8 heures. Soleil sur mes fenêtres.
   Descendu au bureau et mess. Excellent petit déjeuner. Tout le jour, liberté entière.
@@ -45,15 +45,11 @@ apparat:
   lemme: Gift
   type: emprunt
   note: cadeau
-- ligne: 10
-  lemme: \inc{Carlumont}
-  type: lecture
-  note: 'autre lecture : Carlmont'
 - ligne: 12
   lemme: varia
   type: autre
   note: divers
 historique: |
-  Le n\textsuperscript{o}~104 est un numéro de logement donné par le \textit{Town Major} (voir f.~73~v\textsuperscript{o}). Le métro parisien coûte 15~c en seconde classe, de 1900 à 1919 (Hérodote). Les 1,15~F de la Y.M.C.A. paient sans doute ce qu'il a mangé la nuit au foyer d'Amiens (voir f.~73~r\textsuperscript{o}). La solde fait quinze jours à 5,25~F ; les sept jours de permission, 35~F, ne seront retenus que le 3~mars (voir f.~81~r\textsuperscript{o}). Les 5~F remercient les Carlumont du « déjeuner sommaire » offert à son arrivée.
+  Le n\textsuperscript{o}~104 est un numéro de logement donné par le \textit{Town Major} (voir f.~73~v\textsuperscript{o}). Le métro parisien coûte 15~c en seconde classe, de 1900 à 1919 (Hérodote). Les 1,15~F de la Y.M.C.A. paient sans doute ce qu'il a mangé la nuit au foyer d'Amiens (voir f.~73~r\textsuperscript{o}). La solde fait quinze jours à 5,25~F ; les sept jours de permission, 35~F, ne seront retenus que le 3~mars (voir f.~81~r\textsuperscript{o}). Les 5~F remercient les Coulmont du « déjeuner sommaire » offert à son arrivée.
 sources:
 - 'Hérodote.net, « 19 juillet 1900 : inauguration du métro de Paris » (herodote.net).'

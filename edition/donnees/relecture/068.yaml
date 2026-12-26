@@ -204,3 +204,14 @@ relecture_2026_12_25:
     avant: 6^{h}1/2
     apres: 6^{h}\fr{1}{2}
     preuve: normalisation du balisage de fraction
+relecture_aveugle_2026_12_26:
+  methode: lecture complète faite sans voir le texte établi ; désaccords jugés à l'aveugle sur l'image agrandie, tout changement confirmé par un second juge et revu
+  changements:
+  - ligne: 13
+    avant: Derrière maison, pâture av pommiers
+    apres: Derrière maison, pâture où pommiers
+    preuve: lecture à l'aveugle et trois juges
+  - ligne: 15
+    avant: \ind Au Cap. Pant, payé ma part dépenses
+    apres: \ind Au Cap. Pavit, payé ma part dépenses
+    preuve: trois lecteurs séparés ; le capitaine C. F. Pavitt, du train de la 18e division, est attesté (CWGC)

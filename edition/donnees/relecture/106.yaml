@@ -302,3 +302,22 @@ relecture_2026_12_25:
     avant: Matinée,, dégelé
     apres: Matinée, dégelé
     preuve: 'zoom HD brut : une seule virgule après « Matinée » (coquille « ,, » corrigée)'
+relecture_aveugle_2026_12_26:
+  methode: lecture complète faite sans voir le texte établi ; désaccords jugés à l'aveugle sur l'image agrandie, tout changement confirmé par un second juge et revu
+  changements:
+  - ligne: 8
+    avant: Après lunch, venus j-à Marcelcave Passé
+    apres: Après lunch, venus j-à Marcelcave Poussé
+    preuve: lecture à l'aveugle et trois juges
+  - ligne: 10
+    avant: Retour par Warfusée-Abbincourt.
+    apres: Retour par Warfusée-Ablincourt.
+    preuve: lecture à l'aveugle et deux juges sur trois
+  - ligne: 26
+    avant: Capt. Williams, Charmant et de + en + sympathique
+    apres: Capt. William, Charmant et de + en + sympathique
+    preuve: lecture à l'aveugle et deux juges
+  - ligne: 7
+    avant: Septenville et Hérissart. Déjeuné chz Lieut^{t} Walsh
+    apres: Septonville et Hérissart. Déjeuné chz Lieut^{t} Walsh
+    preuve: trois lecteurs séparés, toutes les occurrences du nom comparées

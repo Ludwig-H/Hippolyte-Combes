@@ -7,7 +7,7 @@ titre: Ondées ; promenade à Bailleul-aux-Cornailles ; logement sale et moisi
 transcription: |
   \sl{Sam. 26 –} \hfill \sl{Août/16}
   \ind Bien reposé, quoique dans chambrette étroite
-  ax murs moisis . . . Levé dès 7^{H}\fr{1}{2}
+  aux murs moisis . . . Levé dès 7^{H}\fr{1}{2}
   Matinée, de nouveau, très fortes ondées.
   Après-midi, enfin, pluie a
   cessé –
@@ -25,7 +25,7 @@ transcription: |
   l'horizon de l. très beau sunset \trait
   \ind[2] Mauvaise install^{on} où je suis,
   gosses, coqueluche — maison très mal
-  tenue, sale, moisie – quelle torture!
+  tenue, sale, moisie – quelle torture !
 lecture: |
   = Samedi 26 août 1916
   Bien reposé, quoique dans chambrette étroite aux murs moisis… Levé dès 7 heures et demie. Matinée, de nouveau, très fortes ondées. Après-midi, enfin, pluie a cessé.
@@ -33,10 +33,6 @@ lecture: |
   Avant dîner, que pris très tard, promené sur la route de [nom laissé en blanc], à l'horizon de laquelle très beau coucher de soleil.
   Mauvaise installation où je suis : gosses, coqueluche ; maison très mal tenue, sale, moisie. Quelle torture !
 apparat:
-- ligne: 3
-  lemme: ax
-  type: graphie
-  note: pour « aux »
 - ligne: 17
   lemme: de – – à
   type: signe

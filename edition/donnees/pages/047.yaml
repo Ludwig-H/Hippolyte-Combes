@@ -10,14 +10,14 @@ transcription: |
   Après-midi, promené j-à la station de
   Raincheval et me suis renseigné horaire trains
   Au retour, assisté match de football –
-  s/ prairie à côté horse-lines des Bedfs
+  s/ prairie à côté horse-lines des Bedfr
   maillots rouge vif, " blancs – à l'arrière
   -plan, très beaux arbres\trait
   \ind Come tournais en face château, cap
-  Pant m'a appris que ns are moving demain.
+  Pavit m'a appris que ns are moving demain.
   g^{de} déception — & mélancolie —
   Dernière nuit chambre, préoccupé
-  paquets à faire et voyage à Toul—
+  paquets à faire et voyage à Toulse
   départ le 25
   \blanc{4}
   Nuit très sombre qq stars au ciel noir.
@@ -28,16 +28,16 @@ transcription: |
 lecture: |
   = Vendredi 22 septembre 1916
   Enfin, temps splendide. Ciel d'un bleu intense. Soleil ardent la moitié du jour.
-  Après-midi, promené jusqu'à la station de Raincheval et me suis renseigné sur l'horaire des trains. Au retour, assisté à un match de football, sur une prairie à côté des parcs à chevaux des Bedfords : maillots rouge vif, maillots blancs ; à l'arrière-plan, très beaux arbres.
-  Comme je tournais en face du château, le capitaine Pant m'a appris que nous partons demain. Grande déception et mélancolie.
+  Après-midi, promené jusqu'à la station de Raincheval et me suis renseigné sur l'horaire des trains. Au retour, assisté à un match de football, sur une prairie à côté des parcs à chevaux du Bedfordshire : maillots rouge vif, maillots blancs ; à l'arrière-plan, très beaux arbres.
+  Comme je tournais en face du château, le capitaine Pavitt m'a appris que nous partons demain. Grande déception et mélancolie.
   Dernière nuit dans la chambre, préoccupé : paquets à faire et voyage à Toulouse, départ le 25.
   Nuit très sombre, quelques étoiles au ciel noir.
   $ 2 boîtes de café au lait, à la cantine : 3,50 F. Œufs et nourriture : 1,10 F.
 apparat:
 - ligne: 6
-  lemme: Bedfs
+  lemme: Bedfr
   type: abreviation
-  note: 'Bedfords : les soldats du Bedfordshire Regiment'
+  note: les soldats du Bedfordshire Regiment
 - ligne: 7
   lemme: '" blancs'
   type: signe
@@ -47,7 +47,7 @@ apparat:
   type: emprunt
   note: '« nous partons demain » : français et anglais mêlés'
 - ligne: 13
-  lemme: Toul—
+  lemme: Toulse
   type: abreviation
   note: Toulouse
 - ligne: 15
@@ -63,6 +63,7 @@ apparat:
   type: emprunt
   note: œufs
 historique: |
-  La « station de Raincheval » est la gare Raincheval-Arquèves (voir f.~22~r\textsuperscript{o}). Hippolyte s'y renseigne pour sa permission : il partira le 25 et retrouvera à Toulouse sa fiancée, Marguerite (voir f.~27~v\textsuperscript{o}). Le journal des Bedfords, que ravitaille la compagnie (voir f.~19~v\textsuperscript{o}), note le même jour l'ordre de partir le lendemain (JMO~7/Bedf, 22~sept. 1916). Le capitaine Pant n'est pas identifié ; c'est sans doute lui qui tient les comptes du mess (voir f.~34~v\textsuperscript{o}).
+  La « station de Raincheval » est la gare Raincheval-Arquèves (voir f.~22~r\textsuperscript{o}). Hippolyte s'y renseigne pour sa permission : il partira le 25 et retrouvera à Toulouse sa fiancée, Marguerite (voir f.~27~v\textsuperscript{o}). Le journal des Bedfords, que ravitaille la compagnie (voir f.~19~v\textsuperscript{o}), note le même jour l'ordre de partir le lendemain (JMO~7/Bedf, 22~sept. 1916). Le capitaine Pavitt, dont Hippolyte écrit le nom avec un seul \textit{t}, est très probablement Charles Frederick Pavitt, officier du train de la 18\textsuperscript{e}~division, décoré de la Military Cross, mort le 17~août 1918 à trente-cinq ans (CWGC) ; c'est sans doute lui qui tient les comptes du mess (voir f.~34~v\textsuperscript{o}).
 sources:
 - 'Bedfordshire Archives Service, X550/8/1/1609 : War Diary, 7th (Service) Battalion, Bedfordshire Regiment, septembre 1916.'
+- 'CWGC, registre des morts de la guerre : Captain Charles Frederick Pavitt, M.C., Army Service Corps, 18th Div. Train, 17 août 1918 (cwgc.org, n° 385448).'

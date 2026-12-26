@@ -213,3 +213,12 @@ relecture_2026_12_25:
     avant: zébrer l'air
     apres: zébrer l air
     preuve: 'zoom HD brut : aucune apostrophe entre « l » et « air » (comme l. 11)'
+jugement_2026_12_26:
+  methode: lignes changées le 25 décembre rejugées à l'aveugle par trois lecteurs, sur l'image agrandie
+  changements:
+  - ligne: 11
+    avant: rafraîchi l air – et mouillé, collé
+    apres: rafraîchi l'air – et mouillé, collé
+  - ligne: 14
+    avant: zébrer l air de raies obliques, à
+    apres: zébrer l'air de raies obliques, à

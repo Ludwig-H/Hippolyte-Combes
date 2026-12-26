@@ -195,3 +195,10 @@ lecture_a_l_aveugle_2026_12:
     avant: parfaite sante morale. – \hfill [A Toutencourt,
     apres: parfaite santé morale. – \hfill [A Toutencourt,
     preuve: 'passe finale du 23 décembre : Un trait oblique épais, placé juste après le e et au-dessus, se soude au premier jambage du m : c''est l''accent glissé à droite.'
+relecture_aveugle_2026_12_26:
+  methode: lecture complète faite sans voir le texte établi ; désaccords jugés à l'aveugle sur l'image agrandie, tout changement confirmé par un second juge et revu
+  changements:
+  - ligne: 18
+    avant: Matin, à Toutencourt, mission fr^{se} V^{e} armée.
+    apres: Matin, à Toutencourt, mission fr^{e} V^{e} armée.
+    preuve: lecture à l'aveugle et trois juges

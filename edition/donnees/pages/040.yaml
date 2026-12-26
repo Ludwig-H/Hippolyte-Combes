@@ -51,7 +51,6 @@ apparat:
   type: emprunt
   note: en service
 historique: |
-  Les deux bancs sont ceux de la laiterie de Monts-en-Ternois (voir f.~20~r\textsuperscript{o}). Oppy est un hameau de Beaudricourt, à 7~km de Monts (OSM), et non l'Oppy proche d'Arras, alors dans les lignes allemandes. Hippolyte va sans doute chez le maire pour le logement des troupes : le maire en est l'intermédiaire légal (loi du 3~juillet 1877). Chercher ces logements est l'une des tâches de l'interprète (voir f.~1~v\textsuperscript{o}).
+  Les deux bancs sont ceux de la laiterie de Monts-en-Ternois (voir f.~20~r\textsuperscript{o}). Oppy est un hameau de Beaudricourt, à 7~km de Monts, et non l'Oppy proche d'Arras, alors dans les lignes allemandes. Hippolyte va sans doute chez le maire pour le logement des troupes : le maire en est l'intermédiaire légal (loi du 3~juillet 1877). Chercher ces logements est l'une des tâches de l'interprète (voir f.~1~v\textsuperscript{o}).
 sources:
 - Loi du 3 juillet 1877 relative aux réquisitions militaires.
-- OpenStreetMap, service Nominatim (distances à vol d'oiseau).

@@ -188,3 +188,16 @@ relecture_2026_12_25:
     avant: gde chambre,
     apres: gde chamb,
     preuve: 'zoom HD brut : « ch-a-m-b » suivi d''un tiret court/virgule, sans « re »'
+jugement_2026_12_26:
+  methode: lignes changées le 25 décembre rejugées à l'aveugle par trois lecteurs, sur l'image agrandie
+  changements:
+  - ligne: 15
+    avant: gde chamb, haute fenêtre, belle
+    apres: gde chambre, haute fenêtre, belle
+relecture_aveugle_2026_12_26:
+  methode: lecture complète faite sans voir le texte établi ; désaccords jugés à l'aveugle sur l'image agrandie, tout changement confirmé par un second juge et revu
+  changements:
+  - ligne: 8
+    avant: Barbry bp de dégâts. Obus
+    apres: Barbier bp de dégâts. Obus
+    preuve: 'lecture à l''aveugle et deux juges sur trois : point d''i, pas d''y'

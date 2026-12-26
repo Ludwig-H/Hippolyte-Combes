@@ -239,3 +239,18 @@ lecture_a_l_aveugle_2026_12:
   - ligne: 20
     avant: '\ind C^{tes} p^{les} : 1 fr — Lait : 50 c \trait'
     apres: '\ind[2] C^{tes} p^{les} : 15 c \hfill Lait : 50 c'
+relecture_aveugle_2026_12_26:
+  methode: lecture complète faite sans voir le texte établi ; désaccords jugés à l'aveugle sur l'image agrandie, tout changement confirmé par un second juge et revu
+  changements:
+  - ligne: 1
+    avant: 10 \sl{Jeudi.} \hfill Août /16 –
+    apres: 10 \sl{Jeudi.} \hfill \sl{Août /16} –
+    preuve: le long trait sous la date, de même largeur qu'elle, est son soulignement
+  - ligne: 2
+    avant: \ind Enfin, matinée \del{et partie} soirée,
+    apres: \ind Enfin, matinée et partie soirée,
+    preuve: 'non rayé : le trait est le soulignement de « Août /16 », juste au-dessus ; « matinée soirée » n''aurait pas de sens'
+  - ligne: 9
+    avant: Remarqué église brûlée par les Boches
+    apres: Remarqué église brûlée par les Boch
+    preuve: lecture à l'aveugle et trois juges

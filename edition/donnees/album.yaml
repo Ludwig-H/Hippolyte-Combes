@@ -13,7 +13,7 @@ rangees:
   plafond: 56
   images:
   - {image: maison_millau, legende: "La maison Combes, rue Saint-Martin, aujourd'hui."}
-  - {image: armoire_combes, legende: "Armoire de François Combes."}
+  - {image: armoire_combes, legende: "Armoire attribuée à François Combes ou à son oncle."}
 - id: soeurs
   plafond: 43
   images:
@@ -75,7 +75,7 @@ rangees:
   plafond: 52
   images:
   - {image: hippolyte_angleterre, legende: "Dans les années 1930, photographié en Angleterre."}
-  - {image: caousou_1945, legende: "Les professeurs du Caousou, 1944--1945."}
+  - {image: caousou_1945, legende: "Les professeurs du Caousou, 1944--1945. Hippolyte est au deuxième rang, deuxième en partant de la droite."}
   - {image: saint_roch_1970, legende: "Saint-Roch, août 1970 : sans doute sa dernière photographie."}
 - id: guerre
   plafond: 50

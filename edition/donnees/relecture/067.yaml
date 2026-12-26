@@ -189,3 +189,27 @@ relecture_2026_12_25:
     avant: \inc{Reid}
     apres: \inc{Tait}
     preuve: 'zoom HD 3× : barre haute de T à l''initiale et t final barré'
+jugement_2026_12_26:
+  methode: lignes changées le 25 décembre rejugées à l'aveugle par trois lecteurs, sur l'image agrandie
+  changements:
+  - ligne: 14
+    avant: '\ind A Doullens, Cartes ples : 50 c'
+    apres: '\ind A Doullens, Cartes ples : 20 c'
+  - ligne: 18
+    avant: '\ind gift au q. m. S^{t} \inc{Tait} : 5 fr. —'
+    apres: '\ind gift au q. m. S^{t} \inc{Reid} : 5 fr. —'
+relecture_aveugle_2026_12_26:
+  methode: lecture complète faite sans voir le texte établi ; désaccords jugés à l'aveugle sur l'image agrandie, tout changement confirmé par un second juge et revu
+  changements:
+  - ligne: 1
+    avant: \sl{Ven. 6} \hfill \sl{oct^{bre} /16}
+    apres: \sl{Ven. 6} \hfill \sl{octre /16}
+    preuve: lecture à l'aveugle et trois juges
+  - ligne: 8
+    avant: permission au bureau de la Mission Fçse.
+    apres: permission au bureau de la Mission Frse.
+    preuve: lecture à l'aveugle et trois juges
+  - ligne: 17
+    avant: 'A Barlette : Tip au driver du lorry — 1^{fr} –'
+    apres: 'A Barlette : Tip au driver du lorry — 1^{f} –'
+    preuve: lecture à l'aveugle et trois juges

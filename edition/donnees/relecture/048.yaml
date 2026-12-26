@@ -231,3 +231,10 @@ lecture_a_l_aveugle_2026_12:
   - ligne: 22
     avant: \equerre{2}A M^{me} — \inc{propri} d'Acheux. 1 (Cooking
     apres: \equerre{2} A M^{me} — propri^{e} d'Acheux. 1^{f} (washing
+relecture_aveugle_2026_12_26:
+  methode: lecture complète faite sans voir le texte établi ; désaccords jugés à l'aveugle sur l'image agrandie, tout changement confirmé par un second juge et revu
+  changements:
+  - ligne: 8
+    avant: A peine arrivons-ns voies garage de Léalvillers
+    apres: A peine arrivions-ns voies garage de Léalvillers
+    preuve: lecture à l'aveugle et trois juges

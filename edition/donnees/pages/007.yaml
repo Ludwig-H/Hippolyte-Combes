@@ -11,7 +11,7 @@ transcription: |
   tête et m'ont tenu éveillé partie nuit
   \ind Après breakfast, venu à pied à travers les
   houblonnières au village de St-Jans Cappel.
-  église archi-comble. H^{oes} à dr., fem., à g.
+  église archi-comble. Hommes à dr., femmes, à g.
   Prêtre en chaire. Assis s/ un petit pont ruisseau
   presque en face et là, ruminé à mon aise.
   \ind Resté grenier, presque tt l'après.midi, dormi,
@@ -44,14 +44,6 @@ lecture: |
   Après-midi, en plein soleil caniculaire, dû conduire un chariot aux champs pour fourrage vert. Chaleur extrême.
   Fin du jour, promené et assis dans champs attenants à ma ferme. Sur crête boisée, moulins à vent tournent sans cesse.
 apparat:
-- ligne: 7
-  lemme: H^{oes}
-  type: abreviation
-  note: hommes
-- ligne: 7
-  lemme: fem.
-  type: abreviation
-  note: femmes
 - ligne: 14
   lemme: houblonnières
   type: autre

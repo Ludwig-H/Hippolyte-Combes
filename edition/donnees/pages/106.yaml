@@ -11,10 +11,10 @@ transcription: |
   \ind Journée bien remplie & fatigante. Partis vers
   8^{H} \fr{1}{2} m. et rentrés seulement à 6^{H} \fr{1}{2} s —
   Longues courses en auto, matin & soir
-  Septenville et Hérissart. Déjeuné chz Lieut^{t} Walsh
-  Après lunch, venus j-à Marcelcave Passé
+  Septonville et Hérissart. Déjeuné chz Lieut^{t} Walsh
+  Après lunch, venus j-à Marcelcave Poussé
   à Corbie et Villers-Bretonneux –
-  Retour par Warfusée-Abbincourt.
+  Retour par Warfusée-Ablincourt.
   Tt jour, brume glaciale enveloppé choses.
   Moulins squelettiques au \fr{1}{2} des champs . . .
   Heures mornes en auto : pu ruminer &
@@ -31,25 +31,29 @@ transcription: |
   ferme de Belle Eglise (Arquèves) et à Louvencourt
   \ind Rentré pour le thé et dès lors liberté
   Lt Walsh & son interprète, invités à diner
-  Capt. Williams, Charmant et de + en + sympathique
+  Capt. William, Charmant et de + en + sympathique
 lecture: |
   = Dimanche 3 décembre 1916
   Nuit très froide. Gelé un peu moins que la nuit précédente.
-  Journée bien remplie et fatigante. Partis vers 8 heures et demie du matin et rentrés seulement à 6 heures et demie du soir. Longues courses en auto, matin et soir : Septenville et Hérissart. Déjeuné chez le lieutenant Walsh. Après le déjeuner, venus jusqu'à Marcelcave. Passé à Corbie et Villers-Bretonneux. Retour par Warfusée-Abancourt.
-  Tout le jour, une brume glaciale a enveloppé les choses. Moulins squelettiques au milieu des champs… Heures mornes en auto : pu ruminer et observer à loisir…
+  Journée bien remplie et fatigante. Partis vers 8 heures et demie du matin et rentrés seulement à 6 heures et demie du soir. Longues courses en auto, matin et soir : Septenville et Hérissart. Déjeuné chez le lieutenant Walsh. Après le déjeuner, venus jusqu'à Marcelcave. Poussé à Corbie et Villers-Bretonneux. Retour par Warfusée-Abancourt.
+  Tout le jour, une brume glaciale [a] enveloppé les choses. Moulins squelettiques au milieu des champs… Heures mornes en auto : pu ruminer et observer à loisir…
   $ À Hérissart, 2 bocks : 30 c.
   $ Au bureau de la Mission du XIIIe corps, à Acheux, touché solde : 78,75 F (prochaine, le 17).
   = Lundi 4 décembre 1916
-  Matinée, dégelé rapidement, et routes redevenues boueuses. Tout le matin, dans les champs de Mme Guerley (?). Soleil a brillé un peu.
+  Matinée, dégelé rapidement, et routes redevenues boueuses. Tout le matin, dans les champs de Mme Guerley (?). Soleil brillé un peu.
   Après-midi, courses en auto à la ferme de Belle-Église (Arquèves) et à Louvencourt. Rentré pour le thé et, dès lors, liberté.
   Le lieutenant Walsh et son interprète, invités à dîner. Capitaine Williams, charmant et de plus en plus sympathique.
 apparat:
+- ligne: 7
+  lemme: Septonville
+  type: graphie
+  note: Septenville, hameau de Rubempré
 - ligne: 8
   lemme: Marcelcave
   type: autre
   note: fin du mot noircie par l'encre, non rayée
 - ligne: 10
-  lemme: Warfusée-Abbincourt
+  lemme: Warfusée-Ablincourt
   type: graphie
   note: pour Warfusée-Abancourt
 - ligne: 12
@@ -60,6 +64,10 @@ apparat:
   lemme: \inc{Guerley}
   type: lecture
   note: 'autre lecture : Guerle'
+- ligne: 26
+  lemme: William
+  type: graphie
+  note: pour « Williams »
 historique: |
   Au sud de Corbie, Villers-Bretonneux, Marcelcave et Warfusée-Abancourt sont à quelque 25~km d'Acheux. Ils sont encore hors de la zone britannique, qui ne s'étendra jusque-là qu'en février 1917 (OH~\mbox{1917-I}, p.~45, 62--63). La solde est celle d'une quinzaine, à 5,25~F par jour (voir f.~23~v\textsuperscript{o}) ; la suivante, annoncée pour le 17, sera versée le 19 (voir f.~56~r\textsuperscript{o}). Belle-Église est un hameau d'Arquèves : trois jours plus tard, Hippolyte s'y amuse avec les enfants de la fermière belge (voir f.~54~r\textsuperscript{o}). L'interprète de Walsh est nommé le 26~novembre (voir f.~51~v\textsuperscript{o}).
 sources:

@@ -342,3 +342,19 @@ relecture_2026_12_25:
     avant: Déjeuné
     apres: Déjeun
     preuve: 'zoom HD 3× : abréviation « Déjeun » sans finale -é'
+jugement_2026_12_26:
+  methode: lignes changées le 25 décembre rejugées à l'aveugle par trois lecteurs, sur l'image agrandie
+  changements:
+  - ligne: 2
+    avant: Déjeun B^{d} St-Germain
+    apres: Déjeuné B^{d} St-Germain
+  - ligne: 17
+    avant: 'Déjeun : 1^{f} 60. – Diner : 1^{f} 60. – C^{tes} p^{les} : 15 c'
+    apres: 'Déjeuné : 1^{f} 60. – Diner : 1^{f} 60. – C^{tes} p^{les} : 15 c'
+relecture_aveugle_2026_12_26:
+  methode: lecture complète faite sans voir le texte établi ; désaccords jugés à l'aveugle sur l'image agrandie, tout changement confirmé par un second juge et revu
+  changements:
+  - ligne: 18
+    avant: 'Fleurs artif^{lles}, Hotel de Ville : 8^{f} 50 & mousse'
+    apres: 'Fleurs artific^{lles}, Hotel de Ville : 8^{f} 50 & mousse'
+    preuve: lecture à l'aveugle et trois juges

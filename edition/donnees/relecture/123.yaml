@@ -265,3 +265,10 @@ lecture_a_l_aveugle_2026_12:
   - ligne: 23
     avant: '— 1 plaque chocolat : \inc{65} c'
     apres: '– 1 plaque chocolat : 65 c'
+relecture_aveugle_2026_12_26:
+  methode: lecture complète faite sans voir le texte établi ; désaccords jugés à l'aveugle sur l'image agrandie, tout changement confirmé par un second juge et revu
+  changements:
+  - ligne: 15
+    avant: \ind Course à Doullens. Paysages, asz pittor^{que}
+    apres: \ind Course à Doullens. Paysages, assez pittoresque
+    preuve: lecture à l'aveugle et deux juges sur trois

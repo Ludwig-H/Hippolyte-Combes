@@ -285,3 +285,16 @@ relecture_2026_12_25:
     avant: Enfin, très belle
     apres: Enfin, 1 très belle
     preuve: 'zoom HD 1:1 : chiffre 1 nettement tracé entre « Enfin, » et « très »'
+jugement_2026_12_26:
+  methode: lignes changées le 25 décembre rejugées à l'aveugle par trois lecteurs, sur l'image agrandie
+  changements:
+  - ligne: 16
+    avant: 23 \sl{Jeudi}. Enfin, 1 très belle journée.
+    apres: 23 \sl{Jeudi}. Enfin, très belle journée.
+relecture_aveugle_2026_12_26:
+  methode: lecture complète faite sans voir le texte établi ; désaccords jugés à l'aveugle sur l'image agrandie, tout changement confirmé par un second juge et revu
+  changements:
+  - ligne: 12
+    avant: '\crochet{2} A propr^{e} M. Carlumont, tailleur : 75 c'
+    apres: '\crochet{2} A proprié M. Coulmont, tailleur : 75 c'
+    preuve: trois lecteurs séparés, toutes les occurrences du nom comparées

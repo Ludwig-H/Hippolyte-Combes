@@ -287,3 +287,16 @@ relecture_2026_12_25:
     avant: 1^{f}70
     apres: 1 70
     preuve: 'zoom HD 1:1 : aucun signe « f » entre 1 et 70'
+jugement_2026_12_26:
+  methode: lignes changées le 25 décembre rejugées à l'aveugle par trois lecteurs, sur l'image agrandie
+  changements:
+  - ligne: 25
+    avant: '\crochet{2} A Albertine, à Hérissart : 1 70, blanchissage'
+    apres: '\crochet{2} A Albertine, à Hérissart : 1^{f}70, blanchissage'
+relecture_aveugle_2026_12_26:
+  methode: lecture complète faite sans voir le texte établi ; désaccords jugés à l'aveugle sur l'image agrandie, tout changement confirmé par un second juge et revu
+  changements:
+  - ligne: 26
+    avant: '\ind[2] et pour service chambre ; en tout : 2 fr'
+    apres: '\ind[2] et pour service chambre ; en tout : 2 frs'
+    preuve: lecture à l'aveugle et trois juges

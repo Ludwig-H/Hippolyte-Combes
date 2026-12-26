@@ -30,8 +30,10 @@ import matplotlib.pyplot as plt
 import numpy as np
 import yaml
 from matplotlib import font_manager, patheffects
+from matplotlib.font_manager import FontProperties
 from matplotlib.patches import Circle, FancyArrowPatch, PathPatch, Rectangle
 from matplotlib.path import Path as MPath
+from matplotlib.textpath import TextPath
 from pyproj import Transformer
 from shapely import affinity
 from shapely.geometry import LineString, Point, Polygon, box, shape
@@ -428,8 +430,14 @@ class Carte:
                 x, y = xd, yd
             r = e.get("rayon", 2.05) * self.u
             self.ax.add_patch(Circle((x, y), r, facecolor=e.get("couleur", C_BLEU), edgecolor="white", linewidth=0.8, zorder=7.6))
-            self.ax.text(x, y - 0.05 * self.u, str(e["n"]), fontsize=7.6, color="white", ha="center", va="center_baseline",
-                         fontweight="bold", zorder=7.8, clip_on=True)
+            n = str(e["n"])
+            if n.isalpha():  # lettre : centrée sur son dessin réel (la queue du g ne touche pas le bord de la pastille)
+                bb = TextPath((0, 0), n, size=7.6, prop=FontProperties(weight="bold")).get_extents()
+                self.ax.text(x, y - (bb.y0 + bb.y1) / 2 * 0.3528 * self.u, n, fontsize=7.6, color="white", ha="center", va="baseline",
+                             fontweight="bold", zorder=7.8, clip_on=True)
+            else:
+                self.ax.text(x, y - 0.05 * self.u, n, fontsize=7.6, color="white", ha="center", va="center_baseline",
+                             fontweight="bold", zorder=7.8, clip_on=True)
             self.etiquette(x, y, e, e.get("taille", 8.2), True, 2.7)
         for t in self.s.get("textes", []):
             x, y = l93(*t["pos"])

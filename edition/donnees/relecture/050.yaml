@@ -233,3 +233,14 @@ relecture_2026_12_25:
     avant: village déjeuner.
     apres: village déjeun
     preuve: 'zoom HD brut : abréviation « déjeun » terminée sur le « n », sans « er » ni point (comme ff. 28 v°, 29 v°)'
+relecture_aveugle_2026_12_26:
+  methode: lecture complète faite sans voir le texte établi ; désaccords jugés à l'aveugle sur l'image agrandie, tout changement confirmé par un second juge et revu
+  changements:
+  - ligne: 18
+    avant: '\equerre{2}Tip à mon groom : 2^{f} — \hfill Biscuits.'
+    apres: '\equerre{2}Tip à mon groom : 2^{f} — \hfill Biscuits. 0.50^{c}'
+    preuve: lecture à l'aveugle et trois juges
+  - ligne: 19
+    avant: 'Lunch à Acheux : 1^{f}50 \hfill 0.50^{c}'
+    apres: 'Lunch à Acheux : 1^{f}50'
+    preuve: lecture à l'aveugle et trois juges

@@ -261,3 +261,9 @@ relecture_2026_12_25:
     avant: \sl{15 Vendredi}
     apres: \sl{15 Vendr} –
     preuve: 'zoom HD 1:1 : forme abrégée « 15 Vendr – »'
+jugement_2026_12_26:
+  methode: lignes changées le 25 décembre rejugées à l'aveugle par trois lecteurs, sur l'image agrandie
+  changements:
+  - ligne: 1
+    avant: \sl{15 Vendr} – \hfill Déc.^{r} \sl{1916}
+    apres: \sl{15 Vendredi} \hfill Déc.^{r} \sl{1916}

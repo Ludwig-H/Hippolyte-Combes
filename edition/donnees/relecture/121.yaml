@@ -253,3 +253,16 @@ relecture_2026_12_25:
     avant: Programme
     apres: Programe
     preuve: 'zoom HD 3× : graphie avec un seul m'
+jugement_2026_12_26:
+  methode: lignes changées le 25 décembre rejugées à l'aveugle par trois lecteurs, sur l'image agrandie
+  changements:
+  - ligne: 7
+    avant: Soir, au concert Y.M.C.A. Programe
+    apres: Soir, au concert Y.M.C.A. Programme
+relecture_aveugle_2026_12_26:
+  methode: lecture complète faite sans voir le texte établi ; désaccords jugés à l'aveugle sur l'image agrandie, tout changement confirmé par un second juge et revu
+  changements:
+  - ligne: 16
+    avant: avec M. \inc{Guihet}, à Raincheval...
+    apres: avec M. \inc{Guibet}, à Raincheval...
+    preuve: trois lecteurs séparés, toutes les occurrences du nom comparées

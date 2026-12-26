@@ -154,3 +154,9 @@ relecture_2026_12_25:
     avant: vers 9 H s.,
     apres: vers 9^{H} s.,
     preuve: 'zoom HD brut : « H » nettement suscrit après « 9 »'
+jugement_2026_12_26:
+  methode: lignes changées le 25 décembre rejugées à l'aveugle par trois lecteurs, sur l'image agrandie
+  changements:
+  - ligne: 14
+    avant: Au retour du mess, vers 9^{H} s., lost my way
+    apres: Au retour du mess, vers 9 H s., lost my way

@@ -177,3 +177,16 @@ relecture_2026_12_25:
     avant: Canada
     apres: Cananda
     preuve: 'zoom HD 3× : graphie autographe « Cananda » avec un second n'
+jugement_2026_12_26:
+  methode: lignes changées le 25 décembre rejugées à l'aveugle par trois lecteurs, sur l'image agrandie
+  changements:
+  - ligne: 20
+    avant: \ind[2] Cananda In Flanders . – . 1^{f}25 –
+    apres: \ind[2] Canada In Flanders . – . 1^{f}25 –
+relecture_aveugle_2026_12_26:
+  methode: lecture complète faite sans voir le texte établi ; désaccords jugés à l'aveugle sur l'image agrandie, tout changement confirmé par un second juge et revu
+  changements:
+  - ligne: 5
+    avant: le parc du château – maisonnette toile
+    apres: la parc du château – maisonnette toile
+    preuve: lecture à l'aveugle et trois juges

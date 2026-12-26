@@ -246,3 +246,23 @@ relecture_2026_12_25:
     avant: 2^{f}10
     apres: 2^{f}90
     preuve: 'zoom HD 1:1 : panse ronde en tête suivie d''une haste descendante (90, non 10)'
+jugement_2026_12_26:
+  methode: lignes changées le 25 décembre rejugées à l'aveugle par trois lecteurs, sur l'image agrandie
+  changements:
+  - ligne: 7
+    avant: sans peine, panier fleurs Nice. Colis \inc{sans}
+    apres: sans peine, panier fleurs Nice. Colis \del{non}
+  - ligne: 22
+    avant: 'Mag. du Capitole : boîte de 3 savonnettes : 2^{f}90'
+    apres: 'Mag. du Capitole : boîte de 3 savonnettes : 2^{f}10'
+relecture_aveugle_2026_12_26:
+  methode: lecture complète faite sans voir le texte établi ; désaccords jugés à l'aveugle sur l'image agrandie, tout changement confirmé par un second juge et revu
+  changements:
+  - ligne: 15
+    avant: église romane \trait
+    apres: église romane
+    preuve: 'revue visuelle des doubles pages, vérifiée sur la photographie : simple queue du e final, pas de trait'
+  - ligne: 20
+    avant: \ind A 9^{H} s., quitté, hélas! S^{te} Marie
+    apres: \ind A 9^{H} s., quitté, hélas ! S^{te} Marie
+    preuve: espace avant le point d'exclamation, comme partout dans la transcription

@@ -230,3 +230,20 @@ relecture_2026_12_25:
     avant: journaux.
     apres: jornx.
     preuve: 'zoom HD 1:1 : abréviation « jornx. » en cinq lettres suivie d''un point'
+jugement_2026_12_26:
+  methode: lignes changées le 25 décembre rejugées à l'aveugle par trois lecteurs, sur l'image agrandie
+  changements:
+  - ligne: 11
+    avant: retirer pour lire revues & jornx.
+    apres: retirer pour lire revues & journx.
+relecture_aveugle_2026_12_26:
+  methode: lecture complète faite sans voir le texte établi ; désaccords jugés à l'aveugle sur l'image agrandie, tout changement confirmé par un second juge et revu
+  changements:
+  - ligne: 23
+    avant: Tout le jour, et 1^{ère} fois, mess des offs
+    apres: Tout le jour, et 1^{ère} fois, mess des offrs
+    preuve: lecture à l'aveugle et trois juges
+  - ligne: 10
+    avant: convers^{on} anglaise & sorte de Club où me
+    apres: convers^{n} anglaise & sorte de Club où me
+    preuve: lecture à l'aveugle et trois juges

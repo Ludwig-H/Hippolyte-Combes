@@ -366,3 +366,16 @@ relecture_2026_12_25:
     avant: Plusrs tués
     apres: plusis tués
     preuve: 'zoom HD brut : « p-l-u-s-i-s » à initiale minuscule et point net sur le « i »'
+jugement_2026_12_26:
+  methode: lignes changées le 25 décembre rejugées à l'aveugle par trois lecteurs, sur l'image agrandie
+  changements:
+  - ligne: 10
+    avant: du côté sucrerie et Forceville Road. plusis tués et blessés.
+    apres: du côté sucrerie et Forceville Road. plusirs tués et blessés.
+relecture_aveugle_2026_12_26:
+  methode: lecture complète faite sans voir le texte établi ; désaccords jugés à l'aveugle sur l'image agrandie, tout changement confirmé par un second juge et revu
+  changements:
+  - ligne: 2
+    avant: \ind Auj'hui, + encore que hier, pluie averse
+    apres: \ind Aujd'hui, + encore que hier, pluie averse
+    preuve: lecture à l'aveugle et trois juges

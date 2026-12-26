@@ -279,3 +279,19 @@ relecture_2026_12_25:
     avant: 3^{f}25
     apres: 3^{f}75
     preuve: 'zoom HD 1:1 : 7 net à barre haute et barre transversale médiane, sans aucune base courbe de 2'
+jugement_2026_12_26:
+  methode: lignes changées le 25 décembre rejugées à l'aveugle par trois lecteurs, sur l'image agrandie
+  changements:
+  - ligne: 10
+    avant: Vers 4^{H} \fr{1}{2}, à Nazareth, rendz-vs avec famille
+    apres: Vers 4^{H}25, à Nazareth, rendz-vs avec famille
+  - ligne: 20
+    avant: 'Remboursé à mes voisines : 3^{f}75'
+    apres: 'Remboursé à mes voisines : 3^{f}25'
+relecture_aveugle_2026_12_26:
+  methode: lecture complète faite sans voir le texte établi ; désaccords jugés à l'aveugle sur l'image agrandie, tout changement confirmé par un second juge et revu
+  changements:
+  - ligne: 13
+    avant: Rentré tram à S^{te} Marie –
+    apres: Rentrés tram à S^{te} Marie –
+    preuve: lecture à l'aveugle et deux juges sur trois

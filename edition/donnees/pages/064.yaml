@@ -13,7 +13,7 @@ transcription: |
   matin.
   \blanc{8}
   \filet
-  Hier, 2 images de S^{r} Thérèse. — : 40 c
+  Hier, 2 images pr S^{r} Thérèse. — : 40 c
   & Fleurs pour M^{te} : 1^{f} 10
   — Trams : 20, 10, 30 c
   \ind Billet 3^{e} cl. pr. Orsay : 11^{f} 15
@@ -23,7 +23,7 @@ transcription: |
 lecture: |
   + Marguerite et moi, très émus…
   Train démarré vers 8 heures du soir. Voyagé toute la nuit. N'ai pu m'assoupir un peu que sur le matin.
-  $ Hier, deux images de Sœur Thérèse : 40 c, et fleurs pour Marguerite : 1,10 F.
+  $ Hier, deux images pour Sœur Thérèse : 40 c, et fleurs pour Marguerite : 1,10 F.
   $ Trams : 20 c, 10 c, 30 c. Billet de 3e classe pour Orsay : 11,15 F. Bain, aux Thermes : 90 c + 10 c. Étrenne à Marie, bonne des Crouzet : 5 F.
 apparat:
 - ligne: 7
@@ -37,14 +37,13 @@ apparat:
 - ligne: 10
   lemme: 11^{f} 15
   type: lecture
-  note: 'autre lecture : 11~F~75 (la barre du f suscrit effleure le 1 ; cf. même billet à 11~F~15 au f.~66~r\textsuperscript{o})'
+  note: 'autre lecture : 11~F~75 ; mais le même billet coûte 11~F~15 au f.~66~r\textsuperscript{o}'
 - ligne: 12
   lemme: Marie
   type: lecture
   note: 'encre pâle, fin du mot repassée ; autre lecture : Maria'
 critique: 'Suite du f.~31~v\textsuperscript{o}. Dans les comptes, « Hier » peut désigner le 3~octobre plutôt que le 4 : des fleurs à 1,10~F figurent déjà dans ceux du 3 (voir f.~31~r\textsuperscript{o}).'
 historique: |
-  Orsay est la gare parisienne des trains de Toulouse. En 3\textsuperscript{e} classe, le billet coûte 11,15~F, contre 15,15~F en 2\textsuperscript{e} à l'aller (voir f.~27~r\textsuperscript{o}) ; c'est sans doute aussi le quart du prix, tarif des permissionnaires (Lafon 1922, p.~37). « S\textsuperscript{r}~Thérèse » est très probablement Thérèse de l'Enfant-Jésus, carmélite de Lisieux, béatifiée seulement en 1923 ; ses images circulent déjà parmi les soldats (Archives du Carmel de Lisieux). Françoise, sœur aînée d'Hippolyte, est aussi carmélite, à Périgueux (tradition familiale).
+  Orsay est la gare parisienne des trains de Toulouse. En 3\textsuperscript{e} classe, le billet coûte 11,15~F, contre 15,15~F en 2\textsuperscript{e} à l'aller (voir f.~27~r\textsuperscript{o}) ; c'est sans doute aussi le quart du prix, tarif des permissionnaires (Lafon 1922, p.~37). « S\textsuperscript{r}~Thérèse », à qui il offre deux images, pieuses sans doute, n'est pas identifiée. Ce n'est pas sa sœur aînée Françoise, carmélite à Périgueux sous le nom de Sœur Marie de la Croix (tradition familiale).
 sources:
 - Lafon, G., Les Chemins de fer français pendant la guerre, thèse de droit, Paris, A. Rousseau, 1922, p. 37.
-- Archives du Carmel de Lisieux, « Supplique des soldats envoyée au pape pour la béatification de Thérèse » (archives.carmeldelisieux.fr).

@@ -105,3 +105,10 @@ lecture_a_l_aveugle_2026_12:
     avant: 'A Bernaville, solde & indemnité : \inc{78^{75}}'
     apres: 'A Bernaville, solde & indemnité : 78^{f} 75'
     preuve: petit f suscrit entre 78 et 75 ; 15 jours à 5,25
+relecture_aveugle_2026_12_26:
+  methode: lecture complète faite sans voir le texte établi ; désaccords jugés à l'aveugle sur l'image agrandie, tout changement confirmé par un second juge et revu
+  changements:
+  - ligne: 5
+    avant: que le vent chassait av violence
+    apres: que le vent chassait avec violence
+    preuve: lecture à l'aveugle et deux juges sur trois

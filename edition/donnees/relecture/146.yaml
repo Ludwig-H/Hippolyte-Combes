@@ -204,3 +204,14 @@ lecture_a_l_aveugle_2026_12:
     avant: Après m'etre rasé, lavé, brossé, sorti,
     apres: Après m'être rasé, lavé, brossé, sorti,
     preuve: sondage du 23 décembre, confirmé par un second lecteur
+relecture_aveugle_2026_12_26:
+  methode: lecture complète faite sans voir le texte établi ; désaccords jugés à l'aveugle sur l'image agrandie, tout changement confirmé par un second juge et revu
+  changements:
+  - ligne: 12
+    avant: Peu à peu soleil se lève, très brillant
+    apres: Peu à peu soleil se lève, très frilleux
+    preuve: lecture à l'aveugle et trois juges
+  - ligne: 20
+    avant: M. & Mme Carlumont m'ont offert déjeuner
+    apres: M. & Mme Coulemont m'ont offert déjeuner
+    preuve: trois lecteurs séparés, toutes les occurrences du nom comparées

@@ -240,3 +240,9 @@ relecture_2026_12_25:
     avant: Hommes à dr., femmes, à g.
     apres: H^{oes} à dr., fem., à g.
     preuve: 'zoom HD 3× : abréviations nettes H^{oes} et fem., indûment développées lors de la passe précédente'
+jugement_2026_12_26:
+  methode: lignes changées le 25 décembre rejugées à l'aveugle par trois lecteurs, sur l'image agrandie
+  changements:
+  - ligne: 7
+    avant: église archi-comble. H^{oes} à dr., fem., à g.
+    apres: église archi-comble. Hommes à dr., femmes, à g.

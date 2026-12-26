@@ -12,13 +12,13 @@ transcription: |
   de boue glissante & épaisse.
   \ind Ts les jours, passe des heures à regarder rue –
   debout devant fenêtre chambre ou assis s/ lit à côté
-  Mouvement \inc{extraor^{re}}. Lorries, wagons, cars etc etc.
+  Mouvement \inc{militaire}. Lorries, wagons, cars etc etc.
   Et défilé incessant de troupes revenant de l'arrière
   ou des tranchées –
   \ind Souvent aussi, cortèges de prisonniers allemands
   \ind Après-midi, longue course en auto : Bavelincourt
   au retour, arrêt à Contay. Nuit noire. Cherché réfugié
-  d'Englebelmer. Dû tâtonner ds obscurité profonde ; le long
+  d'Englebelmer. Dû tâtonner Gd obscurité profonde ; le long
   hauts murs du château. Boue épaisse . – –
   \ind Au retour, ciel merv.^{t} étoilé ! . . Nuit noire
   \crochet{1} — Cartes ples d'Acheux : 45 c. – Timbres : \inc{4} \add{Carnet à 0 50}
@@ -34,9 +34,9 @@ transcription: |
 lecture: |
   = Lundi 20 novembre 1916
   Aujourd'hui, comme hier, ciel nuageux. Fines ondées, matin et soir. Rues et routes en état lamentable, couvertes de boue glissante et épaisse.
-  Tous les jours, passe des heures à regarder la rue, debout devant la fenêtre de la chambre, ou assis sur le lit à côté. Mouvement extraordinaire (?). Lorries, chariots, autos, etc., etc. Et défilé incessant de troupes revenant de l'arrière ou des tranchées.
+  Tous les jours, passe des heures à regarder la rue, debout devant la fenêtre de la chambre, ou assis sur le lit à côté. Mouvement militaire (?). Lorries, chariots, autos, etc., etc. Et défilé incessant de troupes revenant de l'arrière ou des tranchées.
   Souvent aussi, cortèges de prisonniers allemands.
-  Après-midi, longue course en auto : Bavelincourt. Au retour, arrêt à Contay. Nuit noire. Cherché un réfugié d'Englebelmer. Dû tâtonner dans une obscurité profonde, le long des hauts murs du château. Boue épaisse.
+  Après-midi, longue course en auto : Bavelincourt. Au retour, arrêt à Contay. Nuit noire. Cherché un réfugié d'Englebelmer. Dû tâtonner : grande obscurité profonde, le long des hauts murs du château. Boue épaisse.
   Au retour, ciel merveilleusement étoilé ! Nuit noire.
   $ Cartes postales d'Acheux : 45 c. Timbres : 4 (?), carnet à 50 c.
   = Mardi 21 novembre 1916
@@ -48,13 +48,17 @@ apparat:
   type: graphie
   note: pour « comme »
 - ligne: 8
-  lemme: \inc{extraor^{re}}
+  lemme: \inc{militaire}
   type: lecture
-  note: 'extraordinaire ; autre lecture : militaire'
+  note: 'autre lecture : extraordinaire, abrégé'
 - ligne: 8
   lemme: wagons, cars
   type: emprunt
   note: chariots, autos
+- ligne: 14
+  lemme: Gd
+  type: abreviation
+  note: grande
 - ligne: 16
   lemme: merv.^{t}
   type: abreviation

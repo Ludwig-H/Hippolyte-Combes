@@ -261,3 +261,14 @@ lecture_a_l_aveugle_2026_12:
   - ligne: 25
     avant: 'jusqu''à ce soir : \inc{18} f. —'
     apres: 'jusqu''à ce soir : 14^{f}. —'
+relecture_aveugle_2026_12_26:
+  methode: lecture complète faite sans voir le texte établi ; désaccords jugés à l'aveugle sur l'image agrandie, tout changement confirmé par un second juge et revu
+  changements:
+  - ligne: 2
+    avant: Nuit très froide. Gelé fort^{t} — \hfill \sl{Mars 1917} —
+    apres: Nuit très froide. Gelé fort^{t} \hfill – \sl{Mars 1917} –
+    preuve: 'revue visuelle des doubles pages, vérifiée sur la photographie : le tiret appartient à la date'
+  - ligne: 10
+    avant: \ind aussitôt thé pris, allé à pied Mission fr^{se},
+    apres: \ind aussitôt thé pris, allé à pied Mission F^{se},
+    preuve: lecture à l'aveugle et trois juges
