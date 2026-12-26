@@ -87,4 +87,3 @@ Les lectures écartées aujourd'hui, même si un rapport antérieur les donne po
 - Deux photographies du carnet sont coupées en bas depuis la prise de vue (ff. 15 v° et 24 v°).
 - Noms incertains, signalés dans le livre : M. Guibet, Molloy, Renondeau, Testex ; au f. 82 v°, « Cap. Monier. William » est peut-être un seul nom, Monier-Williams.
 - Points de famille : les cartes postales gardées par la famille n'ont pas été consultées ; la date exacte de mort d'Hippolyte n'est connue que par la tradition familiale.
-- Dépôt public : trois documents Word d'archives contiennent des courriels privés.
