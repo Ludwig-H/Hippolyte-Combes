@@ -1,4 +1,5 @@
 % Couverture à plat (engendrée par src/couverture.py d'après textes/couverture_modele.tex) : quatrième, dos, première.
+% Fond crème, un filet noir et deux filets rouges, dans l'esprit de la collection « Blanche » (sans nom ni sigle d'éditeur).
 % Le titre et les dates de la première sont l'écriture d'Hippolyte, en tracés vectoriels (src/autographes.py).
 \documentclass{article}
 \usepackage[paperwidth=@LARGEUR@mm,paperheight=@HAUTEUR@mm,margin=0mm]{geometry}
@@ -8,33 +9,38 @@
 \usepackage[french]{babel}
 \usepackage{microtype}
 \frenchspacing
-\definecolor{encre}{HTML}{2E2263}
-\definecolor{papier}{HTML}{F8F5EE}
+\newfontfamily\LJaffiche{LibertinusSerifDisplay-Regular.otf}[Ligatures={Common,TeX},LetterSpace=3]
+\definecolor{noir}{HTML}{1E1B1C}
+\definecolor{rouge}{HTML}{B3202B}
+\definecolor{papier}{HTML}{F5EDD9}
 \pagestyle{empty}\setlength{\parindent}{0pt}
 \newcommand{\LJdos}{@DOS@}
-\newcommand{\LJmain}[3][0]{\begin{scope}[shift={#2},rotate=#1]\fill[even odd rule] svg {#3};\end{scope}}
+% \LJmain[angle]{(position)}{couleur}{tracé}
+\newcommand{\LJmain}[4][0]{\begin{scope}[shift={#2},rotate=#1]\fill[#3,even odd rule] svg {#4};\end{scope}}
 \begin{document}%
 \special{pdf: put @thispage << /TrimBox [@ROGNE@] >>}%
-\begin{tikzpicture}[remember picture,overlay,x=1mm,y=1mm,shift={([shift={(3mm,3mm)}]current page.south west)},every node/.style={inner sep=0},color=encre]
+\begin{tikzpicture}[remember picture,overlay,x=1mm,y=1mm,shift={([shift={(3mm,3mm)}]current page.south west)},every node/.style={inner sep=0},color=noir]
   \fill[papier] (-3,-3) rectangle (343+\LJdos,243);
-  % --- quatrième : portrait et citation, présentation, note sur l'édition
+  % --- quatrième : portrait et citation, le carnet, le livre
   \node[anchor=north west] at (26,208.5) {\includegraphics[width=52mm]{illustrations/couverture_portrait.jpg}};
-  \node[anchor=south west,align=left,text width=59mm] at (86,147.4) {\fontsize{14}{20.5}\selectfont\itshape\raggedright
-    \leavevmode\llap{«~}Aucun confort.\\Jamais plus mal logé.\\Vie végétative, déprimante\\et abrutissante.~»\\[2.2mm]
-    \normalfont\fontsize{10.5}{12}\selectfont 28~août 1916};
+  \node[anchor=south west,align=left,text width=60mm] at (86,147.4) {\fontsize{14}{20.5}\selectfont\itshape\raggedright
+    \leavevmode\llap{«~}Fin de journée mélancolique :\\arpenté longtemps, seul,\\les petites allées des jardins\\potagers devant \textup{my cottage}.~»\\[2.2mm]
+    \normalfont\fontsize{10.5}{12}\selectfont 27~juillet 1916};
   \node[anchor=north,align=justify,text width=118mm] at (85,135) {\fontsize{11}{15.6}\selectfont\hyphenpenalty=2000\emergencystretch=6mm
-    Le 25~juillet 1916, en Flandre, Hippolyte Combes ouvre un carnet de poche. Professeur d'anglais, il a près de quarante ans. Interprète auprès de l'armée britannique depuis mai~1915, d'abord avec les Irish Guards, il vit alors avec une compagnie de ravitaillement de la 18\textsuperscript{e}~division, qu'il suit de la Lys à la Somme, en pleine bataille. À partir de novembre, autour d'Acheux puis d'Hérissart, il achète de la paille et du foin pour les chevaux.\par\vspace{2.6mm}
-    On le suit au quotidien, à l'arrière du front, parfois sous les obus : le temps, la route, les logements, les comptes, la boue, l'ennui, les officiers qu'il juge sans ménagement. Il y a aussi quelques bons moments : un repos au bord de la Lys, un concert, une marche sous la pleine lune, et deux permissions, à Toulouse et à Millau, auprès de Marguerite Calmels, sa fiancée. Le carnet s'achève le 30~avril 1917 ; ils se marieront en octobre.\par};
-  \node[anchor=base,align=justify,text width=118mm] at (85,35.5) {\fontsize{11}{15.6}\selectfont\emergencystretch=6mm
-    Chaque page du carnet est reproduite en regard de sa transcription, avec un commentaire, des cartes et des photographies de famille.\par};
+    On suit Hippolyte Combes dans son quotidien, du 25~juillet 1916 au 30~avril 1917. Quarante ans, professeur d'anglais, passé par les Irish Guards, il sert d'interprète au ravitaillement de l'armée britannique, de la Flandre à la Somme. Il cherche des lits pour les officiers et du fourrage pour les chevaux. Il patauge, il gèle, il compte ses sous, il entend le canon toute la nuit. Il rumine, s'emporte contre son lieutenant, «~cet idiot de Curtis~», puis se secoue : «~Me fous de tout.~» Une forêt, un concert, un ciel plein d'étoiles, et l'humeur revient. Il y a aussi Marguerite Calmels, sa fiancée. À Noël, une lettre d'elle le hante, il pense à rompre ; un mois plus tard, il traverse la France pour la rejoindre. Ils se marieront en octobre 1917.\par\vspace{3.2mm}
+    Ce livre donne le carnet en entier. Chacune de ses 184~pages est reproduite en regard de sa transcription, ligne à ligne, abréviations, ratures et comptes compris ; des notes et un commentaire expliquent les lieux, les gens et la guerre alentour. Chacun des sept chapitres s'ouvre sur une carte. Autour du carnet : l'histoire des Combes et des Calmels, leurs photographies, des lettres de guerre, le plan d'un livre de souvenirs resté en chantier, un glossaire et deux index, des personnes et des lieux.\par};
   % --- dos (se lit de bas en haut) : nom au pied, titre au milieu, années en tête
   \node[rotate=90,anchor=base west] at (171.7+\LJdos/2,22) {\fontsize{14}{14}\selectfont\addfontfeatures{LetterSpace=7}\scshape Hippolyte Combes};
-  \LJmain[90]{(170.9+\LJdos/2,128)}{@TITREDOS@}
+  \LJmain[90]{(170.9+\LJdos/2,128)}{rouge}{@TITREDOS@}
   \node[rotate=90,anchor=base east] at (171.7+\LJdos/2,218) {\fontsize{12.5}{12.5}\selectfont 1916--1917};
-  % --- première
-  \node at (255+\LJdos,206) {\fontsize{19}{19}\selectfont\addfontfeatures{LetterSpace=9}\scshape Hippolyte Combes};
-  \LJmain{(255+\LJdos,@YTITRE@)}{@TITRE@}
-  \LJmain{(255.5+\LJdos,@YDATES@)}{@DATES@}
-  \node[anchor=base] at (255+\LJdos,30) {\fontsize{13}{13}\selectfont\itshape Carnet d'un interprète auprès de l'armée britannique};
+  % --- première : cadre, nom, titre et dates, sous-titre
+  \begin{scope}[shift={(170+\LJdos,0)}]
+    \draw[noir,line width=0.9pt] (10,10) rectangle (160,230);
+    \draw[rouge,line width=0.7pt] (12,12) rectangle (158,228) (13.1,13.1) rectangle (156.9,226.9);
+    \node at (85,194) {\LJaffiche\fontsize{19}{19}\selectfont HIPPOLYTE COMBES};
+    \LJmain{(85,@YTITRE@)}{rouge}{@TITRE@}
+    \LJmain{(85.3,@YDATES@)}{noir}{@DATES@}
+    \node[anchor=base] at (85,33) {\fontsize{12.5}{13}\selectfont\itshape Carnet d'un interprète auprès de l'armée britannique};
+  \end{scope}
 \end{tikzpicture}
 \end{document}

@@ -2,7 +2,7 @@
 """Couverture : place l'écriture d'Hippolyte et écrit couverture.tex (quatrième, dos, première, à plat).
 
 Le titre et les dates sont des tracés vectoriels (illustrations/autographe_*.svg, voir autographes.py) ; le portrait de la
-quatrième est recadré et tiré dans l'encre du titre : la couverture ne compte que deux couleurs.
+quatrième est recadré et tiré en noir sur le ton du fond.
 Le dos se règle sur le papier choisi : largeur (mm) = nombre de feuillets × épaisseur d'une feuille + épaisseur du carton.
 Par défaut, papier d'environ 0,11 mm (90 g/m²). Usage : python3 src/couverture.py [--dos MM]
 Le fond est uni de part et d'autre du dos : un écart d'un ou deux millimètres ne se voit pas.
@@ -19,8 +19,8 @@ from PIL import Image
 
 EDITION = Path(__file__).resolve().parents[1]
 L, H, FOND_PERDU = 170, 240, 3  # format rogné et débord (mm)
-HAUT, TITRE, ECART, DATES = 182, 124, 7.5, 101  # première : haut du titre, largeur du titre, blanc, largeur des dates (mm)
-OMBRE, LUMIERE = (27, 19, 62), (229, 225, 229)  # noirs et blancs du portrait ; un peu plus sombre que le fond, pour que le bord se voie
+HAUT, TITRE, ECART, DATES = 172, 74, 5.5, 52  # première : haut du titre, largeur du titre, blanc, largeur des dates (mm)
+OMBRE, LUMIERE = (30, 27, 28), (231, 222, 201)  # noirs et blancs du portrait ; un peu plus sombre que le fond, pour que le bord se voie
 
 
 def portrait() -> None:
