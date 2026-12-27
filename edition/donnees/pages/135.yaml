@@ -48,6 +48,7 @@ apparat:
   lemme: qt
   type: ajout
   note: « quant [au] », ajouté après coup sous la ligne
+  marge: 'quant [au]'
 - ligne: 15
   lemme: cie
   type: abreviation

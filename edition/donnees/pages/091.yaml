@@ -41,6 +41,7 @@ apparat:
   lemme: D.O.S.T.
   type: abreviation
   note: sigle obscur ; peut-être la direction du ravitaillement et des transports
+  marge: 'peut-être la direction du ravitaillement et des transports'
 - ligne: 16
   lemme: 48^{f} 75
   type: compte

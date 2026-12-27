@@ -48,6 +48,7 @@ apparat:
   lemme: Septonville
   type: graphie
   note: Septenville, hameau de Rubempré
+  marge: true
 - ligne: 10
   lemme: Warfusée-Ablincourt
   type: graphie
@@ -64,6 +65,7 @@ apparat:
   lemme: William
   type: graphie
   note: pour « Williams »
+  marge: 'le capitaine Williams'
 historique: |
   Au sud de Corbie, Villers-Bretonneux, Marcelcave et Warfusée-Abancourt sont à quelque 25~km d'Acheux. Ils sont encore hors de la zone britannique, qui ne s'étendra jusque-là qu'en février 1917 (OH~\mbox{1917-I}, p.~45, 62--63). La solde est celle d'une quinzaine, à 5,25~F par jour (voir f.~23~v\textsuperscript{o}) ; la suivante, annoncée pour le 17, sera versée le 19 (voir f.~56~r\textsuperscript{o}). Belle-Église est un hameau d'Arquèves : trois jours plus tard, Hippolyte s'y amuse avec les enfants de la fermière belge (voir f.~54~r\textsuperscript{o}). L'interprète de Walsh est nommé le 26~novembre (voir f.~51~v\textsuperscript{o}).
 sources:

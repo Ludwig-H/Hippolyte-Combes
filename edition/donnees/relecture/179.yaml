@@ -243,3 +243,11 @@ relecture_aveugle_2026_12_26:
     avant: '2 Cahiers géog. (Somme) : 60.. — Cartes ples : 60 c. + 10^{c}'
     apres: '2 Cahiers géogr. (Somme) : 60.. — Cartes ples : 60 c. + 10^{c}'
     preuve: lecture à l'aveugle et deux juges
+relecture_2026_12_27:
+  methode: Deux lectures à l’œil, sur le fac-similé puis sur la photographie originale. Nouveau contrôle des corrections sur agrandissements.
+  changements:
+  - ligne: 21
+    champ: transcription
+    avant: et pluie menacante
+    apres: et pluie menaçante
+    preuve: Deux traits indépendants entre les lignes. Le trait fin, oblique, surmonte le è d’« entière ». Au-dessus et à droite, une virgule couchée, épaisse à gauche et effilée à droite, se place exactement sous le c, comme dans « Pluie menaçante » au 089, ligne 3. Le grossissement permet de distinguer l’encre de ce crochet et les taches de rousseur du papier.

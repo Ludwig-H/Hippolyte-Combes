@@ -58,10 +58,12 @@ apparat:
   lemme: b.
   type: abreviation
   note: 'belle, b mal formé ; autre lecture : f., pour « fraîche »'
+  marge: 'sans doute belle'
 - ligne: 22
   lemme: M^{me} —
   type: signe
   note: tiret à la place d'un nom laissé en blanc
+  marge: 'nom laissé en blanc'
 - ligne: 22
   lemme: propri^{e}
   type: abreviation

@@ -46,6 +46,7 @@ apparat:
   lemme: gde
   type: ajout
   note: « grande », ajouté après coup devant « Place »
+  marge: 'grande'
 - ligne: 10
   lemme: \del{\inc{délicat}}
   type: lecture

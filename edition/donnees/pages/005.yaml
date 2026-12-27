@@ -46,10 +46,12 @@ apparat:
   lemme: fin
   type: ajout
   note: écrit au-dessus de la ligne ; sans doute « cheval fin », cheval de selle
+  marge: 'sans doute « cheval fin », cheval de selle'
 - ligne: 20
   lemme: Lind
   type: graphie
   note: pour Lynde (Nord)
+  marge: 'Lynde (Nord)'
 historique: |
   La compagnie suit la brigade qu'elle ravitaille, en marche ce jour-là vers Bailleul par Hazebrouck. Un bataillon de cette brigade note une journée très chaude, qui a durement fatigué les hommes (JMO~7/Bedf, 28~juill. 1916). La ferme d'arrivée est vraisemblablement près de Saint-Jans-Cappel (voir f.~3~r\textsuperscript{o}), à 22~km de Lynde à vol d'oiseau. Hippolyte y loge au grenier jusqu'au 5~août. M\textsuperscript{me} Boucher est sans doute sa logeuse à Lynde. Le \textit{groom} est le soldat qui soigne son cheval (Fernand-Laurent 1917, p.~64) ; sans doute déjà Connelly (voir f.~6~r\textsuperscript{o}).
 sources:

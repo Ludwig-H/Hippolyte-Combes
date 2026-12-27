@@ -67,6 +67,7 @@ apparat:
   lemme: \inc{4}
   type: lecture
   note: 'chiffre seul, sans unité : 4 timbres, ou 4 francs'
+  marge: 'quatre timbres ou quatre francs~?'
 - ligne: 19
   lemme: \fr{1}{2} jour
   type: abreviation

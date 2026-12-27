@@ -17,7 +17,7 @@ transcription: |
   Par métro, venu au B^{d} St-Michel, chz Imbert.
   mobilisé. Vu son remplaçant
   Magasins de l'Hotel de Ville, plusirs achats
-  Rebroussé rue de Rivoli. Diné restaurant y
+  Remonté rue de Rivoli. Diné restaurant y
   A 7^{H} s., gare d'Orsay
   Descendu quais. Installé compartt bien
   chauffé
@@ -28,7 +28,7 @@ transcription: |
 lecture: |
   + Au 4e étage, à gauche, appartement de Mme Faure. Y arrivé vers midi 35. Accueil très affectueux.
   Déjeuné en famille. Mlle Germaine et Marcel présents. Les deux autres fils, Henri, aspirant, et André, préparant Polytechnique, absents. Causé longuement après le repas. Vers 4 heures du soir, pris congé.
-  Par le métro, venu au boulevard Saint-Michel, chez Imbert, mobilisé. Vu son remplaçant. Magasins de l'Hôtel de Ville : plusieurs achats. Rebroussé chemin rue de Rivoli. Y dîné au restaurant.
+  Par le métro, venu au boulevard Saint-Michel, chez Imbert, mobilisé. Vu son remplaçant. Magasins de l'Hôtel de Ville : plusieurs achats. Remonté la rue de Rivoli. Y dîné au restaurant.
   À 7 heures du soir, gare d'Orsay. Descendu sur les quais. Installé dans un compartiment bien chauffé. Départ du train vers 7 h 50 du soir. Quelques soldats. Air très chaud. Peu à peu, me suis assoupi.
 apparat:
 - ligne: 7
@@ -43,6 +43,7 @@ apparat:
   lemme: y
   type: syntaxe
   note: dans cette rue
+  marge: false
 critique: 'Les comptes de la journée sont portés en tête du f.~66~r\textsuperscript{o}.
 
   '

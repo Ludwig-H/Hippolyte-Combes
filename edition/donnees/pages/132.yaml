@@ -50,6 +50,7 @@ apparat:
   lemme: taxamètre
   type: graphie
   note: 'ancienne forme de « taximètre » : le compteur du fiacre'
+  marge: 'le compteur du fiacre'
 - ligne: 10
   lemme: ord^{re}
   type: abreviation

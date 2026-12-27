@@ -177,3 +177,15 @@ lecture_a_l_aveugle_2026_12:
     avant: pour pouvoir ecrire chambre
     apres: pour pouvoir écrire chambre
     preuve: 'passe finale du 23 décembre : La tête du c est double, en V : un trait supplémentaire épais est soudé à gauche de son sommet, comme l''accent sur le c d''« éclat » trois lignes plus haut ; le point du i est ailleurs.'
+relecture_2026_12_27:
+  methode: Deux lectures à l’œil, sur le fac-similé puis sur la photographie originale. Nouveau contrôle des corrections sur agrandissements.
+  changements:
+  - ligne: 2
+    champ: transcription
+    avant: merv^{t}
+    apres: merv.^{t}
+    preuve: Entre le délié montant du v et le bas du t surélevé, un point en légère oblique se détache du papier. Même forme et même position dans « ciel merv.^{t} étoilé » au cliché 101, ligne 16. Au 060, ligne 2, le v touche le t sans point. Le mot repris en marge suit la graphie du 149.
+  - ligne: 2
+    champ: apparat
+    avant: 'lemme: merv^{t}'
+    apres: 'lemme: merv.^{t}'

@@ -60,14 +60,17 @@ apparat:
   lemme: '='
   type: signe
   note: '« de même » : à pied, comme l''aller'
+  marge: 'à pied, comme à l''aller'
 - ligne: 18
   lemme: '- Auto, aux workshops'
   type: ajout
   note: 'ajouté entre les lignes ; workshops : ateliers'
+  marge: 'l''auto est aux ateliers'
 - ligne: 22
   lemme: et a soie)
   type: ajout
   note: 'ajouté sous la ligne : sans doute des cartes postales brodées de soie'
+  marge: 'sans doute des cartes postales brodées de soie'
 historique: |
   Hippolyte avait quitté son logement d'Albert le 2~novembre (voir f.~45~v\textsuperscript{o}). La basilique est celle de la Vierge penchée (voir f.~42~r\textsuperscript{o}). La division d'Hippolyte avait passé l'hiver 1915--1916 autour de Ribemont (voir f.~76~v\textsuperscript{o}) ; il y reverra les Colart en avril (voir f.~90~v\textsuperscript{o}). Le lieutenant Wentworth est peut-être l'officier australien arrivé le 6~mars (voir f.~81~v\textsuperscript{o}). La cavalerie « indigène » est indienne. Elle monte peut-être vers Albert : les Allemands se replient depuis la veille vers l'est, sur la ligne Hindenburg (OH~\mbox{1917-I}, p.~110--115, 138).
 sources:

@@ -278,3 +278,11 @@ lectures_incertaines_2026_12_26:
     avant: Mme \inc{Delitte}, qui me suivait, m'a appelé et
     apres: Mme \inc{Achille}, qui me suivait, m'a appelé et
     preuve: initiale identique à l'A d'« Amiens » (f. 64 v°)
+relecture_2026_12_27:
+  methode: Deux lectures à l’œil, sur le fac-similé puis sur la photographie originale. Nouveau contrôle des corrections sur agrandissements.
+  changements:
+  - ligne: 20
+    champ: transcription
+    avant: gds arbres..
+    apres: gds arbres.
+    preuve: Un seul point violet après la queue du s et avant le bord. Le long trait fin en dessous est la barre du t d’« habitudes ». Le relevé du 23 décembre signalait un point et en ajoutait un à celui qui figurait déjà dans le texte.

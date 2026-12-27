@@ -49,6 +49,7 @@ apparat:
   lemme: '1915'
   type: autre
   note: la date est bien écrite ainsi ; peut-être pour 1916
+  marge: false
 - ligne: 18
   lemme: \add{Ribemont}
   type: ajout

@@ -40,6 +40,7 @@ apparat:
   lemme: St-Locher
   type: graphie
   note: pour Ligny-Saint-Flochel
+  marge: 'Ligny-Saint-Flochel'
 - ligne: 7
   lemme: trench mortar
   type: emprunt

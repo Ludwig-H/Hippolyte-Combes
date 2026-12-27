@@ -29,7 +29,7 @@ transcription: |
   l'office. Après-midi, course en auto
   Amplier – Authieule et Authie – Rentré pour
   le thé –
-  \ind Nuit \inc{est} ext^{t} obscure – Difficile marcher rue
+  \ind Nuit ext^{t} obscure – Difficile marcher rue
   Tout à fait rétabli de légère indisposition
   \equerre{1} Washing : 1 25. –
 lecture: |
@@ -49,6 +49,7 @@ apparat:
   lemme: + selles
   type: signe
   note: + pour « plusieurs », comme au f.~13~r\textsuperscript{o}
+  marge: 'sans doute « plusieurs selles »'
 - ligne: 6
   lemme: dyssenterie
   type: graphie
@@ -69,10 +70,6 @@ apparat:
   lemme: clerk
   type: emprunt
   note: commis, secrétaire militaire
-- ligne: 24
-  lemme: \inc{est}
-  type: lecture
-  note: lecture incertaine ; peut-être un mot commencé, puis abandonné
 historique: |
   Le « propriétaire » est ici le logeur : le tailleur Coulmont loge Hippolyte à Acheux, sans doute depuis le 5~novembre, au n\textsuperscript{o}~1 de la route de Léalvillers (voir f.~47~r\textsuperscript{o}). La course du 23 mène au nord-ouest, vers la vallée de l'Authie : Amplier est à une douzaine de kilomètres d'Acheux, Authieule aux portes de Doullens. Il s'agit sans doute de chercher la paille et le fourrage des fermes, sa mission depuis le 2~novembre. La dysenterie reviendra en décembre (voir f.~54~v\textsuperscript{o}).
 sources: []

@@ -45,6 +45,7 @@ apparat:
   lemme: contreman
   type: lecture
   note: sans doute « contremandée » ; fin du mot écrite sous la ligne et perdue au bord du feuillet
+  marge: 'sans doute « contremandée »'
 - ligne: 8
   lemme: resté
   type: graphie

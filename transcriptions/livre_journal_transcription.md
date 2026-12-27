@@ -1,6 +1,8 @@
 # Hippolyte Combes, *Livre-Journal* (25 juillet 1916 – 30 avril 1917)
 
-Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés en tête ; voir l'introduction de l'édition). Conventions : <ins>souligné</ins>, <sup>suscrit</sup>, <del>biffé</del>, \ajout/, [?] lecture incertaine, [illis.] mot illisible ; les lignes du carnet sont conservées. L'apparat et les commentaires figurent dans l'édition imprimée (`edition/livre_journal.pdf`) et dans `livre_journal_donnees.json`.
+Cette transcription conserve les lignes du carnet dans l'ordre de lecture des feuillets reliés en tête. Le [livre](../edition/livre_journal.pdf) donne les aides à la lecture et le commentaire historique. Le détail des notes se trouve dans le [fichier de données](livre_journal_donnees.json).
+
+Le texte reproduit les mots <ins>soulignés</ins>, les lettres <sup>en exposant</sup> et les mots <del>biffés</del>. Les signes `\ajout/` encadrent une insertion. Dans `5 [sur 2]`, le 5 recouvre le 2. `[?]` signale une lecture incertaine, `[illis.]` un signe illisible et `[lacune]` une perte matérielle.
 
 ## couverture — Du 25 juillet 1916 au 30 avril 1917
 
@@ -139,7 +141,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
 *Saint-Jans-Cappel (Nord)*
 
 <pre>
-  1  <ins>Sam. 29</ins>      <ins>Juillet 16</ins>
+  1  <ins>Sam. 29</ins>      <ins>Juillet /16</ins>
   2      Sur pied à 7<sup>H</sup> 1/2 –
   3  Breakfast à peine terminé, que ce fou de
   4  Curtis venu me prendre – Sommes allé chercher fourrage
@@ -1592,7 +1594,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
  11  raide &amp; très étroit, presque 1 échelle Là-haut,
  12  très b. vue panoramique de la plaine du Lauraguais
  13  Paysage nullement banal. Verdure &amp; lignes d'arbres,
- 14  clochers de village, à l'horizon.. — Ciel tout
+ 14  clochers de village, à l'horizon. — Ciel tout
  15  couvert de nuages noirs –
  16  Fait vibrer chacune des 5 cloches d'airain – –
  17  sons différents &amp; très mélodieux – Revenu &amp;
@@ -2467,7 +2469,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
  13      Après lunch, sauté s/ 1 lorry et
  14  retourné à Albert à 152 Coy, puis au
  15  bureau mission fr. Vu Lt Pozzi.
- 16      Ciel noir. Pluie menacante. Bois
+ 16      Ciel noir. Pluie menaçante. Bois
  17  aux feuillages roussis et mordorés par 1<sup>ères</sup>
  18  gelées d'automnes. Routes, affr<sup>t</sup> boueuses
 </pre>
@@ -2582,7 +2584,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
  12  1 question de paille à acheter. Aller &amp; retour à pied –
  13  Venu \Pour/ voir \Trimmer/, lieut<sup>t</sup> F.A. –, B Battery, marché
  14  terrain mou, vrai cloaque où les pieds
- 15  enfoncaient et se collaient. Affreux
+ 15  enfonçaient et se collaient. Affreux
  16  Interprète de cette unité, M. Lorgues, prof<sup>r</sup>
  17  au lycée de Toulon
  18  Soir, 1/2 repas, sifflement obus. Acheux
@@ -2751,7 +2753,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
  21  l'office. Après-midi, course en auto
  22  Amplier – Authieule et Authie – Rentré pour
  23  le thé –
- 24      Nuit est [?] ext<sup>t</sup> obscure – Difficile marcher rue
+ 24      Nuit ext<sup>t</sup> obscure – Difficile marcher rue
  25  Tout à fait rétabli de légère indisposition
  26  Washing : 1 25. –
 </pre>
@@ -3089,7 +3091,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
   5  Fait réparer lorgnon par horloger de
   6  Léalvillers.
   7  Soir, Cap. allé diner à Beauquesne Rentré
-  8          tôt billet..
+  8          tôt billet.
   9  — Lorgnon : 20 c.
  10  Lettre de M<sup>te</sup>, m'a bp déplu. Très affecté
  11  Regrets pour le passé &amp; appréhensions pour l'avenir
@@ -3646,7 +3648,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
  10  Par métro, venu au B<sup>d</sup> St-Michel, chz Imbert.
  11  mobilisé. Vu son remplaçant
  12  Magasins de l'Hotel de Ville, plusirs achats
- 13  Rebroussé rue de Rivoli. Diné restaurant y
+ 13  Remonté rue de Rivoli. Diné restaurant y
  14  A 7<sup>H</sup> s., gare d'Orsay
  15  Descendu quais. Installé compartt bien
  16  chauffé
@@ -4094,7 +4096,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
  17  Town Major m'a donné petite chamb, n<sup>o</sup> 74,
  18  1<sup>er</sup> étage café Chatellain, angle rue. De ma
  19  fenêtre, assz belle vue sur la place et eglise
- 20      Pleine lune brillait entre gds arbres..
+ 20      Pleine lune brillait entre gds arbres.
  21  Changement plutôt pénible d'habitudes
 </pre>
 
@@ -4133,7 +4135,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
 
 <pre>
   1  <ins>Jeudi 8 (suite)</ins>      Février <ins>1917</ins>
-  2  Temps merv<sup>t</sup> beau. Ciel bleu, soleil ardent
+  2  Temps merv.<sup>t</sup> beau. Ciel bleu, soleil ardent
   3  gelé très fort. Terre durcie, j-à g<sup>de</sup> profondeur
   4  après-midi, promenade à pied à Rubempré.
   5  Rayons ardents faisaient étinceler neige durcie,
@@ -4189,7 +4191,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
 
 <pre>
   1  <ins>Sam. 10</ins> (suite)      <ins>Février 1917</ins>
-  2  Continué en auto route d'Aveluy mon ancienne
+  2  Continué en auto route d'Aveluy. mon ancienne
   3  Coy, campée champ dévasté, sous des tentes.
   4  Lunché au mess, où vu L<sup>t</sup> Bradfield (très aimable
   5  Puis visité cantonn<sup>t</sup> et causé avec qq N.C.O's &amp; men.
@@ -5094,7 +5096,7 @@ Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés 
  18  <ins>13 Ven.</ins> —
  19          matinée, très beau temps, mais un peu
  20  froid. Après-midi, ciel de nouveau nuageux
- 21  et pluie menacante
+ 21  et pluie menaçante
  22      Liberté entière tout le jour.
  23  après-midi, long talk avec Sec<sup>d</sup> Lt Gilbert,
  24  de Jersey, l. est très instruit et poète

@@ -47,6 +47,7 @@ apparat:
   lemme: Pigné
   type: autre
   note: ce nom ne paraît qu'ici
+  marge: false
 - ligne: 9
   lemme: Train Office
   type: emprunt
@@ -55,6 +56,7 @@ apparat:
   lemme: billet 5
   type: autre
   note: sans doute le numéro du logement, comme « billet (59) » au f.~47~r\textsuperscript{o}
+  marge: 'sans doute le numéro du logement'
 - ligne: 13
   lemme: Je s
   type: abreviation

@@ -53,6 +53,7 @@ apparat:
   lemme: '70.'
   type: compte
   note: 70~centimes, unité omise
+  marge: '70~centimes'
 - ligne: 14
   lemme: \inc{etc}
   type: lecture

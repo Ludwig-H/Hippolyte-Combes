@@ -69,6 +69,7 @@ apparat:
   lemme: 2 tourmente 1
   type: signe
   note: 'les chiffres 2 et 1, ajoutés dans l''interligne, inversent les mots : lire « tourmente de neige fine »'
+  marge: 'Les chiffres indiquent l''ordre des mots, « tourmente de neige fine ».'
 - ligne: 24
   lemme: considt
   type: abreviation

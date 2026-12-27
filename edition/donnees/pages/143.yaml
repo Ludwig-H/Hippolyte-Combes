@@ -42,6 +42,7 @@ apparat:
   lemme: \inc{s}
   type: lecture
   note: 'sans doute « soir », malgré « minuit » ; autre lecture : m (minutes)'
+  marge: 'sans doute « soir »'
 - ligne: 18
   lemme: Gift
   type: emprunt

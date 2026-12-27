@@ -51,10 +51,12 @@ apparat:
   lemme: Maxie
   type: graphie
   note: pour Maxse
+  marge: 'le général Ivor Maxse'
 - ligne: 18
   lemme: Estaire
   type: graphie
   note: Estaires (Nord)
+  marge: true
 historique: |
   Le général Ivor Maxse commande la 18\textsuperscript{e}~division, celle d'Hippolyte (Becke 1938, p.~79). Celui-ci le verra épingler des décorations, à Albert (voir f.~45~r\textsuperscript{o}). L'écluse est sans doute celle de Bac-Saint-Maur (voir f.~7~r\textsuperscript{o}). L'église de Sailly a brûlé pendant les combats d'octobre 1914 (CWGC). « Les Australiens » sont ceux de la 5\textsuperscript{e}~division australienne, très éprouvée à Fromelles les 19 et 20~juillet : 5~533 tués, blessés et disparus (Miles 1938, p.~133, n.~2). Une de ses brigades cantonne à Sailly (Ellis [1920], p.~75, 117, 120--121).
 sources:

@@ -284,3 +284,11 @@ lectures_incertaines_2026_12_26:
     avant: Army P. Board. Village \inc{abst} désert \add{très cahoté ds l'auto.}
     apres: Army P. Board. Village abst désert \add{très cahoté ds l'auto.}
     preuve: deux lectures à l'aveugle concordantes
+relecture_2026_12_27:
+  methode: Deux lectures à l’œil, sur le fac-similé puis sur la photographie originale. Nouveau contrôle des corrections sur agrandissements.
+  changements:
+  - ligne: 4
+    champ: lecture
+    avant: Village absolument (?) désert.
+    apres: Village absolument désert.
+    preuve: Le a, la hampe du b, le s réduit et le t barré occupent la ligne de « Village » sous l’ajout « très cahoté ». Même abréviation devant « boueuses » au 157, ligne 22. Le doute a déjà été levé dans la transcription et dans l’explication de « abst » le 26 décembre. Seule la lecture suivie portait encore la réserve.

@@ -21,7 +21,7 @@ transcription: |
   1 question de paille à acheter. Aller & retour à pied –
   Venu \add{Pour} voir \add{Trimmer}, lieut^{t} F.A. –, B Battery, marché
   terrain mou, vrai cloaque où les pieds
-  enfoncaient et se collaient. Affreux
+  enfonçaient et se collaient. Affreux
   Interprète de cette unité, M. Lorgues, prof^{r}
   au lycée de Toulon
   Soir, \fr{1}{2} repas, sifflement obus. Acheux
@@ -64,6 +64,7 @@ apparat:
   lemme: Lorgues
   type: lecture
   note: 'autre lecture : Sorgues'
+  marge: 'Les noms de Lorgues et de Trimmer (l.~13) sont incertains.'
 - ligne: 18
   lemme: \fr{1}{2} repas
   type: abreviation

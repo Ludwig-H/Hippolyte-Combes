@@ -50,6 +50,7 @@ apparat:
   lemme: corp^{l}
   type: lecture
   note: 'sans doute caporal ; autre lecture : cap^{e} (capitaine)'
+  marge: 'sans doute caporal'
 - ligne: 12
   lemme: floor
   type: emprunt
@@ -62,6 +63,7 @@ apparat:
   lemme: M. O ?
   type: abreviation
   note: 'sans doute \textit{Medical Officer} : médecin militaire ; le « ? » est d''Hippolyte'
+  marge: 'sans doute \textit{Medical Officer} (médecin militaire). Le «~?~» est d''Hippolyte.'
 - ligne: 15
   lemme: Hair cut
   type: emprunt

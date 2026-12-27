@@ -337,3 +337,15 @@ relecture_aveugle_2026_12_26:
     avant: av Marg^{te}...
     apres: avec Marg^{te}...
     preuve: lecture à l'aveugle et trois juges
+relecture_2026_12_27:
+  methode: Deux lectures à l’œil, sur le fac-similé puis sur la photographie originale. Nouveau contrôle des corrections sur agrandissements.
+  changements:
+  - ligne: 14
+    champ: transcription
+    avant: à l'horizon.. — Ciel
+    apres: à l'horizon. — Ciel
+    preuve: Entre le n et le C, on compte deux marques violettes, un point allongé et un tiret trois fois plus long. Le mince brin gris qui surmonte le premier ne se prolonge dans aucun dépôt violet. Les deux points des lignes 3 et 4 sont, eux, bien distincts et de même encre. En lecture suivie, « à l’horizon. Ciel » remplace « à l’horizon… Ciel ».
+  - ligne: 14
+    champ: lecture
+    avant: à l'horizon… Ciel
+    apres: à l'horizon. Ciel

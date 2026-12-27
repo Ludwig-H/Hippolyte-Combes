@@ -49,6 +49,7 @@ apparat:
   lemme: l'ordnance
   type: emprunt
   note: sans doute l'\textit{Ordnance}, service du matériel (voir f.~41~v\textsuperscript{o}) ; ou « l'ordonnance », le soldat du capitaine
+  marge: 'sans doute le service du matériel. Il peut aussi s''agir du soldat d''ordonnance du capitaine.'
 - ligne: 8
   lemme: Achx
   type: abreviation
@@ -69,5 +70,6 @@ apparat:
   lemme: = 88 fr. —
   type: compte
   note: 'total faux : 45~+~10~+~1~+~22~=~78~F'
+  marge: 'Les quatre dépenses font 78~F.'
 historique: |
   Hippolyte était déjà passé à Franvillers le 1\textsuperscript{er}~décembre (voir f.~52~v\textsuperscript{o}) ; il y avait peut-être connu les trois vieux. Léandre Méaulte est sans doute l'un d'eux ; il n'est nommé qu'ici. Martinsart, leur village, a longtemps été proche du front (voir f.~52~r\textsuperscript{o}). Six jours plus tôt, Williams avait déjà lancé un « Bloody France » (maudite France) à Louvencourt (voir f.~56~v\textsuperscript{o}). Le carnet ne répète pas le nouveau mot. La prière « de ne pas le quitter » laisse penser qu'Hippolyte a parlé de partir.

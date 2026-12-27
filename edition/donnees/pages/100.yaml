@@ -55,6 +55,7 @@ apparat:
   lemme: \inc{q}
   type: lecture
   note: sans doute « quelconques »
+  marge: true
 - ligne: 10
   lemme: hut
   type: emprunt

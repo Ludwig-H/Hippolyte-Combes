@@ -64,6 +64,7 @@ apparat:
   lemme: \inc{q}
   type: lecture
   note: sans doute « quelconques », comme au f.~50~r\textsuperscript{o}
+  marge: 'sans doute « quelconques »'
 - ligne: 13
   lemme: Hair cut
   type: emprunt

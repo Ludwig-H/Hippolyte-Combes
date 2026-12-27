@@ -37,6 +37,7 @@ apparat:
   lemme: de – – à
   type: signe
   note: tirets à la place d'un nom laissé en blanc
+  marge: 'nom laissé en blanc'
 - ligne: 18
   lemme: l.
   type: abreviation

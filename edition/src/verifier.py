@@ -14,6 +14,7 @@ ICI = Path(__file__).resolve().parent
 EDITION = ICI.parent
 sys.path.insert(0, str(ICI))
 import balisage  # noqa: E402
+import gabarit  # noqa: E402
 
 TYPES = {"abreviation", "emprunt", "lecture", "rature", "ajout", "surcharge", "disposition", "compte",
          "graphie", "correction", "signe", "syntaxe", "autre"}
@@ -71,6 +72,10 @@ def verifier_donnees(erreurs: list[str]) -> list[dict]:
                 balisage.rendre(str(e.get("lemme") or ""))
             except Exception as ex:  # noqa: BLE001
                 erreurs.append(f"{p.name} : lemme mal balisé ({ex})")
+            try:
+                gabarit.note_marge(e)
+            except (KeyError, ValueError) as ex:
+                erreurs.append(f"{p.name} : note de marge ligne {ln} ({ex})")
         for r in rangees:
             if r.type == "texte" and r"\inc{" in r.corps and r.numero not in lignes_avec_app:
                 erreurs.append(f"{p.name} : \\inc{{}} sans note d'apparat (ligne {r.numero})")

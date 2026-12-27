@@ -341,3 +341,11 @@ jugement_2026_12_26:
   - ligne: 8
     avant: \ind[2] + tôt billet..
     apres: \ind[2] tôt billet..
+relecture_2026_12_27:
+  methode: Deux lectures à l’œil, sur le fac-similé puis sur la photographie originale. Nouveau contrôle des corrections sur agrandissements.
+  changements:
+  - ligne: 8
+    champ: transcription
+    avant: tôt billet..
+    apres: tôt billet.
+    preuve: À droite du t barré, un seul point épais, en coin. Le grain gris à sa gauche est nettement plus petit et plus pâle que les points d’encre de « Cap. » et de « 20 c. » aux lignes voisines. Le relevé du 23 décembre décrivait un seul point et en ajoutait un à une transcription qui le portait déjà.

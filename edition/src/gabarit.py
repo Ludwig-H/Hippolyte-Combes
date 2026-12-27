@@ -108,7 +108,9 @@ def colonne_transcription(rangees: list[Rangee]) -> tuple[str, dict[int, float]]
     return "\n".join(lignes), positions
 
 
-TYPES_IMPRIMES = None  # tous les types d'entrées sont imprimés
+TYPES_IMPRIMES = frozenset({
+    "abreviation", "emprunt", "autre", "correction", "compte", "signe", "disposition",
+})
 
 
 def _langue(note: str) -> str:
@@ -140,14 +142,14 @@ def _note(e: dict) -> str:
         corps = r"\textit{%s} " % _langue(note) + _angl(editorial(_sans_langue(note, lemme))) if note else ""
     elif t == "abreviation":
         # le développement en italique ; un commentaire (après « ; », « : » ou parenthèse finale/avant ;/:) en romain
-        m = re.search(r" ; | : | \((?=[^)]*\)(?:\s*$| ; | : ))", note)
+        m = re.search(r" ; | : | \((?=[^)]*\)(?:\s*$| ; | : |\. ))", note)
         dev, sep, reste = (note[:m.start()], m.group(0), note[m.end():]) if m else (note, "", "")
         doute = re.match(r"(?:sans doute|peut-être) ", dev)  # la réserve de l'éditeur reste en romain
         tete = doute.group(0) if doute else ""
         corps = tete + r"\textit{%s}" % editorial(dev[len(tete):]) + (sep + _angl(editorial(reste)) if sep else "")
     else:
         corps = _angl(editorial(note))
-    # « [illis.] » des notes automatiques : « illis. » en italique, comme dans la transcription (\LJill)
+    # « illis. » en italique, comme dans la transcription (\LJill)
     lem, corps = (x.replace("[illis.]", r"[\textit{illis.}]") for x in (lem, corps))
     if lem:
         # lemme court : jamais coupé en fin de ligne
@@ -158,70 +160,43 @@ def _note(e: dict) -> str:
 
 
 def _angl(s: str) -> str:
-    """« angl. » écrit dans une remarque de l'éditeur : en italique, comme dans les notes d'emprunt ; l'autre
-    lecture proposée reste sur la ligne de « lecture : »."""
-    s = re.sub(r"(lectures? :) ", r"\1~", s)
+    """« angl. » en italique, comme dans les notes d'emprunt."""
     return re.sub(r"(?<![\\\w{])angl\.", r"\\textit{angl.}", s)
 
 
-# une note de l'éditeur qui dit déjà la rature, l'ajout ou la surcharge remplace la mention automatique
-REDITES = {"ajout": r"ajouté|écrit (?:au-des|sous|en marge)", "rature": r"rayé|biffé", "surcharge": r"écrit\b.* sur |récrit|surcharge"}
+def note_marge(entree: dict) -> dict | None:
+    """La version destinée au lecteur. L'entrée complète demeure dans les données."""
+    marge = entree.get("marge", entree["type"] in TYPES_IMPRIMES)
+    if marge is False:
+        return None
+    if marge is True:
+        return entree
+    if isinstance(marge, str) and marge.strip():
+        return {**entree, "note": marge}
+    raise ValueError(f"champ marge invalide à la ligne {entree['ligne']}")
 
 
-def colonne_apparat(apparat: list[dict], positions: dict[int, float], notes_auto: dict[int, list],
-                    textes: dict[int, str] | None = None) -> str:
-    """Regroupe les entrées par ligne, dans l'ordre où leurs lemmes figurent sur la ligne, et produit les
-    appels \\LJapp."""
-    textes = textes or {}
+def colonne_apparat(apparat: list[dict], positions: dict[int, float], textes: dict[int, str]) -> str:
+    """Rassemble les aides à la lecture par ligne, dans l'ordre des mots du carnet.
+
+    Les indications automatiques de rature, d'ajout ou de surcharge servent à la
+    vérification. La transcription porte déjà les signes destinés au lecteur.
+    """
     par_ligne: dict[int, list[tuple[int, int, str]]] = {}
-
-    def ajouter(n, lemme, e):
+    for entree in apparat:
+        e = note_marge(entree)
+        if e is None:
+            continue
+        n = int(e["ligne"])
         lig = textes.get(n, "")
-        brut = _brut(str(lemme or "")).strip()
+        brut = _brut(str(e.get("lemme") or "")).strip()
         pos = -1
         if brut and lig:
-            # priorité à une correspondance sur frontières de mot (évite ex. 'a' dans 'au' sur cl090 l.3)
+            # Priorité aux mots entiers (évite par exemple 'a' dans 'au').
             m = re.search(r"(?<!\w)" + re.escape(brut) + r"(?!\w)", lig)
             pos = m.start() if m else lig.find(brut)
         liste = par_ligne.setdefault(n, [])
         liste.append((pos if pos >= 0 else 10 ** 6, len(liste), _note(e)))
-
-    def cle(x) -> str:
-        return re.sub(r"[\s?.,;:«»()'’-]+", " ", _brut(str(x or ""))).strip().lower()
-
-    # une note automatique (rature, ajout, surcharge tirées du balisage) sur le même mot qu'une note de l'éditeur
-    # est fondue avec elle, ou omise si la note de l'éditeur la contient déjà
-    manuelles = {}
-    par_ligne_man = {}
-    for e in apparat:
-        ln = int(e.get("ligne", 0))
-        manuelles.setdefault((ln, cle(e.get("lemme", ""))), []).append(e)
-        par_ligne_man.setdefault(ln, []).append(e)
-    fusion: dict[int, dict] = {}
-    for n, liste in notes_auto.items():
-        for lemme, t, note in liste:
-            cible = manuelles.get((n, cle(lemme)))
-            if not cible:
-                # si une note manuelle de même type englobe le lemme automatique (ex. 0\sur{5}{8}0 pour auto '8'), fusionner
-                cl_auto = cle(lemme)
-                for cand in par_ligne_man.get(n, []):
-                    dit = re.search(REDITES.get(t, r"(?!)"), str(cand.get("note", "")))
-                    if (cand.get("type") == t or dit) and cl_auto and cl_auto in cle(cand.get("lemme", "")):
-                        cible = [cand]
-                        break
-            if cible:
-                e = fusion.setdefault(id(cible[0]), dict(cible[0]))
-                if re.search(REDITES.get(t, r"(?!)"), str(e.get("note", ""))):
-                    continue  # la note de l'éditeur dit déjà, plus précisément, la même chose
-                if cle(note) not in cle(e.get("note", "")):
-                    if e.get("type") in ("abreviation", "emprunt"):
-                        e["note"] = f'{e.get("note", "")} ; {note}'
-                    else:
-                        e["note"] = f'{note} ; {e.get("note", "")}'
-                continue
-            ajouter(n, lemme, {"lemme": lemme, "type": t, "note": note})
-    for e in apparat:
-        ajouter(int(e.get("ligne", 0)), e.get("lemme", ""), fusion.get(id(e), e))
     out = []
     for n in sorted(par_ligne):
         if n not in positions:
@@ -235,9 +210,8 @@ def double_page(page: dict, meta: dict) -> str:
     """LaTeX de la double page. ``meta`` : feuillet, cliché, mois, image, légende, label."""
     rangees = analyser(page["transcription"])
     trans, positions = colonne_transcription(rangees)
-    auto = {r.numero: r.notes_auto for r in rangees if r.type == "texte" and r.notes_auto}
     textes = {r.numero: _brut(r.corps) for r in rangees if r.type == "texte"}
-    app = colonne_apparat(page.get("apparat", []), positions, auto, textes)
+    app = colonne_apparat(page.get("apparat", []), positions, textes)
     blocs = []
     if page.get("critique"):
         blocs.append(r"\LJregcritique{%s}" % editorial(page["critique"]))

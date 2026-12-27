@@ -37,6 +37,7 @@ apparat:
   lemme: j'aux bureau milit^{res}
   type: graphie
   note: jusqu'aux bureaux militaires
+  marge: true
 - ligne: 5
   lemme: autoris^{n}
   type: abreviation
@@ -49,6 +50,7 @@ apparat:
   lemme: ext^{té}
   type: lecture
   note: 'extrémité ; autre lecture : sortie'
+  marge: 'extrémité'
 - ligne: 7
   lemme: rue de Flandre
   type: autre

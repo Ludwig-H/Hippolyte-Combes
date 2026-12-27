@@ -33,6 +33,7 @@ apparat:
   lemme: définitt
   type: abreviation
   note: définitivement ; écrit sous « maison », faute de place
+  marge: 'définitivement'
 - ligne: 9
   lemme: Au delà de . . ,
   type: disposition

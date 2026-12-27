@@ -199,3 +199,11 @@ lecture_a_l_aveugle_2026_12:
     avant: connu à Bethune.
     apres: connu à Béthune.
     preuve: 'passe finale du 23 décembre : Un trait courbe presque vertical descend à gauche du t, au-dessus de l''e, et se soude à l''extrémité de la barre commune à t et h : une simple barre n''aurait pas cette branche montante.'
+relecture_2026_12_27:
+  methode: Deux lectures à l’œil, sur le fac-similé puis sur la photographie originale. Nouveau contrôle des corrections sur agrandissements.
+  changements:
+  - ligne: 16
+    champ: transcription
+    avant: Pluie menacante.
+    apres: Pluie menaçante.
+    preuve: Un petit crochet violet est placé sous le c, comme aux clichés 087 et 089. La barre du t de « et », ligne 17, traverse le haut du crochet. Le trait sombre qui s’arrondit puis repart à droite sous cette barre est distinct. Aucune lettre de « mordorés » à cet endroit ne porte d’accent.

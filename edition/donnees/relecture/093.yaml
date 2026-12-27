@@ -1,0 +1,18 @@
+cliche: 93
+relecture_2026_12_27:
+  methode: Deux lectures à l’œil du second cliché du feuillet 46 recto. Comparaison des deux photographies et des deux fichiers de transcription. Seul le 091 paraît dans le livre et les exports.
+  changements:
+  - ligne: 1
+    champ: transcription
+    avant: \add{couru}
+    apres: \add{course}
+    preuve: Le s haut suivi d’un e très court qui descend sur le a d’« auto » se voit aussi au 091. La même fin de « course » précède « en auto » aux 087, 096, 098 et 104. Les deux jambages du u final de « Parcouru » au 153 sont de même hauteur.
+  - ligne: 1
+    champ: lecture
+    avant: couru en auto
+    apres: course en auto
+  - ligne: 3
+    champ: transcription
+    avant: Couché assz tard
+    apres: Couché assez tard
+    preuve: Entre le second s et le z, un petit sommet précède le trait horizontal, comme au 098, ligne 2. Au 147, ligne 19, le trait du z part directement du second s. Les deux lectures du 091 sont ainsi confirmées sur le 093.

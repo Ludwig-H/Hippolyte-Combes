@@ -44,6 +44,7 @@ apparat:
   lemme: 15 Ma
   type: correction
   note: 'lapsus pour mercredi : le 15~novembre 1916 est un mercredi'
+  marge: 'le 15~novembre 1916 est un mercredi'
 - ligne: 2
   lemme: principt
   type: abreviation

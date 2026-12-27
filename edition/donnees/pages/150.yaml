@@ -43,6 +43,7 @@ apparat:
   lemme: \inc{Q^{rs}}
   type: lecture
   note: 'sans doute \textit{Quarters}, le cantonnement ; autre lecture : L\textsuperscript{ns} (\textit{Lines})'
+  marge: 'sans doute \textit{Quarters}, le cantonnement'
 - ligne: 12
   lemme: M.T.
   type: abreviation

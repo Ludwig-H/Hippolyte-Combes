@@ -61,10 +61,12 @@ apparat:
   lemme: Moulins à
   type: disposition
   note: à lire avec « (vent) », à la ligne suivante
+  marge: '« moulins à vent »'
 - ligne: 26
   lemme: \inc{HQ} C
   type: lecture
   note: 'peut-être \textit{Headquarters}, l''état-major de la compagnie ; autre lecture : 49 C'
+  marge: 'peut-être \textit{Headquarters}, l''état-major de la compagnie'
 critique: |
   Le lundi 27~novembre n'a pas d'entrée.
 historique: |

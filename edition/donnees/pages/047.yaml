@@ -42,6 +42,7 @@ apparat:
   lemme: '" blancs'
   type: signe
   note: 'guillemets de répétition : « maillots blancs »'
+  marge: '« maillots blancs »'
 - ligne: 10
   lemme: ns are moving demain
   type: emprunt

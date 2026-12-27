@@ -251,3 +251,11 @@ relecture_aveugle_2026_12_26:
     avant: cap. Pant. Charmant
     apres: cap. Pavit. Charmant
     preuve: trois lecteurs séparés ; le capitaine C. F. Pavitt, du train de la 18e division, est attesté (CWGC)
+relecture_2026_12_27:
+  methode: Deux lectures à l’œil, sur le fac-similé puis sur la photographie originale. Nouveau contrôle des corrections sur agrandissements.
+  changements:
+  - ligne: 2
+    champ: transcription
+    avant: d'Aveluy mon ancienne
+    apres: d'Aveluy. mon ancienne
+    preuve: Un point violet rond, de même taille que ceux qui suivent « tentes » et « bleu », se détache entre le jambage du y et la hampe du d de « des » à la ligne suivante. Il est à droite du y. Le petit défaut brun du papier est à gauche. Aucun i à pointer dans « sous des ». La lecture suivie séparait déjà les phrases.

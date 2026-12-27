@@ -43,6 +43,7 @@ apparat:
   lemme: '90.'
   type: compte
   note: 90~centimes, unité omise
+  marge: '90~centimes'
 - ligne: 16
   lemme: \fr{1}{4} beurre
   type: abreviation
@@ -51,6 +52,7 @@ apparat:
   lemme: Heinz Testex
   type: lecture
   note: 'nom peu sûr ; autres lectures : Henry, Tester'
+  marge: 'nom incertain'
 historique: |
   Saint-Jérôme est une église proche du marché Victor-Hugo ; les fiancés avaient déjà fait ce marché en octobre (voir f.~30~v\textsuperscript{o}). La sœur de Marguerite est sans doute Madeleine (voir f.~66~v\textsuperscript{o}). L'hôtel d'Assézat est une demeure de 1555 ; la Daurade et la Dalbade sont deux églises (Baedeker 1912, p.~303--305). Cet hiver-là, Toulouse a onze jours de neige et vingt-cinq de gelée (Barbé 1917, p.~182). Le télégramme à M\textsuperscript{me} Spagnol concerne sans doute le panier de fleurs de Nice, retiré en gare le 29 (voir f.~67~r\textsuperscript{o}).
 sources:

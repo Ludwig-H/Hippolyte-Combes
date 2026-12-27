@@ -136,10 +136,12 @@ def main() -> None:
     lecture = sorted((c for c in codico if c["statut"] in ("page", "couverture")), key=lambda c: c["ordre"])
     SORTIE.mkdir(exist_ok=True)
     md = ["# Hippolyte Combes, *Livre-Journal* (25 juillet 1916 – 30 avril 1917)", "",
-          "Transcription diplomatique dans l'ordre de lecture restitué (feuillets reliés en tête ; voir l'introduction de l'édition). "
-          "Conventions : <ins>souligné</ins>, <sup>suscrit</sup>, <del>biffé</del>, \\ajout/, [?] lecture incertaine, [illis.] mot illisible ; "
-          "les lignes du carnet sont conservées. L'apparat et les commentaires figurent dans l'édition imprimée "
-          "(`edition/livre_journal.pdf`) et dans `livre_journal_donnees.json`.", ""]
+          "Cette transcription conserve les lignes du carnet dans l'ordre de lecture des feuillets reliés en tête. "
+          "Le [livre](../edition/livre_journal.pdf) donne les aides à la lecture et le commentaire historique. "
+          "Le détail des notes se trouve dans le [fichier de données](livre_journal_donnees.json).", "",
+          "Le texte reproduit les mots <ins>soulignés</ins>, les lettres <sup>en exposant</sup> et les mots <del>biffés</del>. "
+          "Les signes `\\ajout/` encadrent une insertion. Dans `5 [sur 2]`, le 5 recouvre le 2. "
+          "`[?]` signale une lecture incertaine, `[illis.]` un signe illisible et `[lacune]` une perte matérielle.", ""]
     donnees = []
     for c in lecture:
         n = c["cliche"]

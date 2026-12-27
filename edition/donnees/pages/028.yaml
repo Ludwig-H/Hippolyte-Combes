@@ -40,6 +40,7 @@ apparat:
   lemme: harmonique
   type: graphie
   note: sans doute pour « harmonica »
+  marge: 'sans doute un harmonica'
 - ligne: 6
   lemme: pt
   type: abreviation
@@ -57,6 +58,6 @@ apparat:
   type: abreviation
   note: nuageux
 historique: |
-  Les \textit{tommies} sont les soldats britanniques. Marquay est à 6~km à l'est de Saint-Pol ; la compagnie y reste jusqu'au 9~septembre (voir f.~20~r\textsuperscript{o}). Simple soldat, Hippolyte ne mange pas encore à la table des officiers : il souligne « Invité » et « mess », et n'en deviendra membre que le 12~septembre (voir f.~21~v\textsuperscript{o}). Ses réflexions rappellent la lettre du 16~juin 1916 à sa sœur, sans doute Françoise, carmélite : « Toutes ces abstractions gloire, honneur etc quel tas de blagues ! » (en annexe, p.~\pageref{annexe:doc3}). Le \textit{groom} est sans doute Connelly (voir f.~6~r\textsuperscript{o}).
+  Les \textit{tommies} sont les soldats britanniques. Marquay est à 6~km à l'est de Saint-Pol ; la compagnie y reste jusqu'au 9~septembre (voir f.~20~r\textsuperscript{o}). Simple soldat, Hippolyte ne mange pas encore à la table des officiers : il souligne « Invité » et « mess », et n'en deviendra membre que le 12~septembre (voir f.~21~v\textsuperscript{o}). Ses réflexions rappellent la lettre du 16~juin 1916 à sa sœur, sans doute Françoise, carmélite : « Toutes ces abstractions gloire, honneur etc quel tas de blagues ! » (en annexe, p.~\pageref{annexe:doc3-texte}). Le \textit{groom} est sans doute Connelly (voir f.~6~r\textsuperscript{o}).
 sources:
 - Lettre d'Hippolyte Combes à sa sœur [Françoise], « Du front, vendredi 16 juin 1916 », 4 p. (archives familiales ; en annexe).

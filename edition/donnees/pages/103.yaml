@@ -46,6 +46,7 @@ apparat:
   lemme: j-\inc{aux}
   type: lecture
   note: 'jusqu''aux ; autre lecture : j-au (jusqu''au)'
+  marge: 'jusqu''aux'
 - ligne: 5
   lemme: \fr{1}{2} jambe
   type: abreviation
@@ -58,6 +59,7 @@ apparat:
   lemme: Forceville Road
   type: disposition
   note: route de Forceville ; « Forceville » est écrit en descendant sous « Road »
+  marge: 'route de Forceville'
 - ligne: 16
   lemme: \fr{1}{2} des chaussées
   type: abreviation
@@ -66,6 +68,7 @@ apparat:
   lemme: Côtés
   type: signe
   note: suivi d'un petit signe, sans doute une flèche vers le bas
+  marge: false
 - ligne: 20
   lemme: \inc{Delovecque}
   type: lecture
@@ -74,6 +77,7 @@ apparat:
   lemme: av \inc{M} \inc{D}
   type: lecture
   note: 'sans doute « avec M. D. », l''interprète de Walsh ; autre lecture : « en fr. » (en français)'
+  marge: 'sans doute « avec M.~D. », l''interprète de Walsh'
 critique: 'Le vendredi 24~novembre n''a pas d''entrée.
 
   '

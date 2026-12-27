@@ -44,6 +44,7 @@ apparat:
   lemme: chambre rue
   type: syntaxe
   note: la chambre qui donne sur la rue
+  marge: true
 - ligne: 7
   lemme: \del{non}
   type: rature

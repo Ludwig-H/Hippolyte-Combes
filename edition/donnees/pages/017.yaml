@@ -40,6 +40,7 @@ apparat:
   lemme: Barbier
   type: graphie
   note: la blanchisserie Barbry (voir f.~11~v\textsuperscript{o})
+  marge: 'la blanchisserie Barbry'
 - ligne: 11
   lemme: bombard^{t}
   type: abreviation

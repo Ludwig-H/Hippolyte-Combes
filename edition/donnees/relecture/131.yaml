@@ -283,3 +283,15 @@ jugement_2026_12_26:
   - ligne: 12
     avant: Magasins de l'Hotel de Ville, plusis achats
     apres: Magasins de l'Hotel de Ville, plusirs achats
+relecture_2026_12_27:
+  methode: Deux lectures à l’œil, sur le fac-similé puis sur la photographie originale. Nouveau contrôle des corrections sur agrandissements.
+  changements:
+  - ligne: 13
+    champ: transcription
+    avant: Rebroussé rue de Rivoli.
+    apres: Remonté rue de Rivoli.
+    preuve: La longue oblique après « Re » appartient au g de « Magasins », juste au-dessus. Même rencontre des deux mots au 134, lignes 16–17. Le m à trois jambages, le o ouvert, le n et la haute hampe du t avant le é se retrouvent, dégagés, dans « Remontés » au 137, ligne 7, et dans « Remonté » aux 042 et 055. Le double s de « Passé » au 133, ligne 5, est tout différent. En lecture suivie, « Remonté la rue de Rivoli » remplace « Rebroussé chemin rue de Rivoli ».
+  - ligne: 13
+    champ: lecture
+    avant: Rebroussé chemin rue de Rivoli.
+    apres: Remonté la rue de Rivoli.

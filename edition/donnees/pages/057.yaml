@@ -18,7 +18,7 @@ transcription: |
   raide & très étroit, presque 1 échelle Là-haut,
   très b. vue panoramique de la plaine du Lauraguais
   Paysage nullement banal. Verdure & lignes d'arbres,
-  clochers de village, à l'horizon.. — Ciel tout
+  clochers de village, à l'horizon. — Ciel tout
   couvert de nuages noirs –
   Fait vibrer chacune des 5 cloches d'airain – –
   sons différents & très mélodieux – Revenu &
@@ -38,7 +38,7 @@ lecture: |
   Tout le jour, temps pluvieux. Fines ondées qui durent peu.
   Matin, venu voir Mme de Labarthe, au 12… Et pour cette amie, attachement profond…
   Monté à Sainte-Marie vers 11 heures et demie. Dans le petit salon, quelques minutes de tête-à-tête délicieux avec Marguerite…
-  Après-midi, promenade à pied au village de Montaudran. Reposé dans l'église. Monté à la tribune, puis au clocher, par un escalier très raide et très étroit, presque une échelle. Là-haut, très belle vue panoramique de la plaine du Lauragais. Paysage nullement banal. Verdure et lignes d'arbres, clochers de village à l'horizon… Ciel tout couvert de nuages noirs.
+  Après-midi, promenade à pied au village de Montaudran. Reposé dans l'église. Monté à la tribune, puis au clocher, par un escalier très raide et très étroit, presque une échelle. Là-haut, très belle vue panoramique de la plaine du Lauragais. Paysage nullement banal. Verdure et lignes d'arbres, clochers de village à l'horizon. Ciel tout couvert de nuages noirs.
   Fait vibrer chacune des cinq cloches d'airain : sons différents et très mélodieux.
   Revenu et continué promenade jusqu'au cimetière de Terre-Cabade. Admiré un tombeau imité d'un temple grec. Venus devant le caveau des Pères jésuites et celui du Père Marie-Antoine. Marguerite et moi, échangé serments, profondément émus au souvenir de notre grand ami et de Josèphe.
   Retour du cimetière à pied, par rues et chemins de traverse. Pluie [a] cessé bientôt, et soleil couché. Horizon nuageux.
@@ -60,6 +60,7 @@ apparat:
   lemme: Terre-Corbade
   type: graphie
   note: pour Terre-Cabade, cimetière de Toulouse
+  marge: 'Terre-Cabade, cimetière de Toulouse'
 - ligne: 21
   lemme: PP.
   type: abreviation

@@ -6,7 +6,7 @@ lieux: Hérissart et Rubempré (Somme)
 titre: Grand gel ; promenade à pied à Rubempré ; nuit glaciale, matinée libre
 transcription: |
   \sl{Jeudi 8 (suite)} \hfill Février \sl{1917}
-  Temps merv^{t} beau. Ciel bleu, soleil ardent
+  Temps merv.^{t} beau. Ciel bleu, soleil ardent
   gelé très fort. Terre durcie, j-à g^{de} profondeur
   après-midi, promenade à pied à Rubempré.
   Rayons ardents faisaient étinceler neige durcie,
@@ -35,7 +35,7 @@ lecture: |
   Matinée, liberté complète. Mais trop transi pour pouvoir écrire dans ma chambre.
 apparat:
 - ligne: 2
-  lemme: merv^{t}
+  lemme: merv.^{t}
   type: abreviation
   note: merveilleusement
 - ligne: 10

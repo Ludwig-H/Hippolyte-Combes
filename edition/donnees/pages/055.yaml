@@ -41,6 +41,7 @@ apparat:
   lemme: \inc{&} moi
   type: lecture
   note: on lit « & » ; sans doute un lapsus pour « en moi »
+  marge: 'sans doute « en moi »'
 - ligne: 10
   lemme: Mes C^{ls}
   type: abreviation

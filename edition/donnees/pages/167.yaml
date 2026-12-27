@@ -45,6 +45,7 @@ apparat:
   lemme: Wolsey
   type: graphie
   note: pour Wolseley, marque d'automobiles
+  marge: 'Wolseley, marque d''automobiles'
 - ligne: 17
   lemme: Exp. F. Canteen
   type: abreviation

@@ -298,3 +298,19 @@ relecture_aveugle_2026_12_26:
     avant: '\crochet{2} A propr^{e} M. Carlumont, tailleur : 75 c'
     apres: '\crochet{2} A proprié M. Coulmont, tailleur : 75 c'
     preuve: trois lecteurs séparés, toutes les occurrences du nom comparées
+relecture_2026_12_27:
+  methode: Deux lectures à l’œil, sur le fac-similé puis sur la photographie originale. Nouveau contrôle des corrections sur agrandissements.
+  changements:
+  - ligne: 24
+    champ: transcription
+    avant: Nuit \inc{est} ext^{t} obscure
+    apres: Nuit ext^{t} obscure
+    preuve: Le e bouclé, les deux petits jambages du x, puis le t dont la barre remonte au t supérieur forment le même groupe unique qu’aux clichés 097, 127, 154 et surtout 155. Le trait plus fin qui le longe par-dessous barre le t de « fait » à la ligne suivante. Il n’y a ni seconde initiale ni troisième t dans le groupe. La lecture suivie donnait déjà « Nuit extrêmement obscure ».
+  - ligne: 24
+    champ: apparat
+    avant:
+      ligne: 24
+      lemme: \inc{est}
+      type: lecture
+      note: lecture incertaine ; peut-être un mot commencé, puis abandonné
+    apres: null

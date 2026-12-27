@@ -63,6 +63,7 @@ apparat:
   lemme: Steenwercke
   type: graphie
   note: Steenwerck (Nord)
+  marge: true
 - ligne: 21
   lemme: for cooking
   type: emprunt

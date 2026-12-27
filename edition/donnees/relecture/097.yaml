@@ -222,3 +222,11 @@ relecture_aveugle_2026_12_26:
     avant: soleil. Enfin!
     apres: soleil. Enfin !
     preuve: espace avant le point d'exclamation, comme partout dans la transcription
+relecture_2026_12_27:
+  methode: Deux lectures à l’œil, sur le fac-similé puis sur la photographie originale. Nouveau contrôle des corrections sur agrandissements.
+  changements:
+  - ligne: 15
+    champ: transcription
+    avant: enfoncaient
+    apres: enfonçaient
+    preuve: Deux marques détachées occupent l’interligne. À gauche, juste sous le c, un crochet épais à l’attaque et fin à droite reprend la forme de la cédille du 089. La marque à droite, descendante, est l’accent grave d’« Interprète » (même mot aux 092 et 094). Les barres des deux t sont tracées plus bas.

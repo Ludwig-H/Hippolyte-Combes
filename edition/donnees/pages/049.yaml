@@ -48,6 +48,7 @@ apparat:
   lemme: lentemt
   type: lecture
   note: 'lentement ; autre lecture : lestement'
+  marge: 'lentement'
 - ligne: 15
   lemme: mil^{re}
   type: abreviation

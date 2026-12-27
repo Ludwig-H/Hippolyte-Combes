@@ -53,6 +53,7 @@ apparat:
   lemme: déjeuné
   type: autre
   note: 'sans doute le petit déjeuner : le repas de midi vient plus bas'
+  marge: 'sans doute le petit déjeuner'
 - ligne: 9
   lemme: arrang^{t}
   type: abreviation

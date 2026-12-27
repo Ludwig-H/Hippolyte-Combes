@@ -41,6 +41,7 @@ apparat:
   lemme: '2'
   type: ajout
   note: 'petits chiffres 2 et 1 ajoutés aux deux visites : il a sans doute vu d''abord les dames Delsol'
+  marge: 'Les chiffres 2 et 1 suggèrent qu''Hippolyte a d''abord vu les dames Delsol.'
 - ligne: 10
   lemme: 4^{H}25
   type: lecture

@@ -239,3 +239,11 @@ relecture_aveugle_2026_12_26:
     avant: paysage et pensé lg à Marg^{te}. —
     apres: paysage et pensé bp à Marg^{te}. —
     preuve: lecture à l'aveugle et trois juges ; même « bp » qu'aux ff. 9 et 57
+relecture_2026_12_27:
+  methode: Deux lectures à l’œil, sur le fac-similé puis sur la photographie originale. Nouveau contrôle des corrections sur agrandissements.
+  changements:
+  - ligne: 1
+    champ: transcription
+    avant: Juillet 16
+    apres: Juillet /16
+    preuve: Entre la barre du t final et la boucle du 6, deux obliques sont séparées par une bande continue de papier. La première, plus haute et plus fine, est le séparateur que l’on voit aussi les 26, 27 et 28 juillet (003–005).

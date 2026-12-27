@@ -27,7 +27,7 @@ transcription: |
   \sl{13 Ven.} —
   \ind[2] matinée, très beau temps, mais un peu
   froid. Après-midi, ciel de nouveau nuageux
-  et pluie menacante
+  et pluie menaçante
   \ind Liberté entière tout le jour.
   après-midi, long talk avec Sec^{d} Lt Gilbert,
   de Jersey, l. est très instruit et poète
@@ -48,6 +48,7 @@ apparat:
   type: ajout
   note: ajouté en biais au-dessus de la ligne ; l'addition est entourée d'un trait ; le carnet ne dit pas ce que paient les
     14~F
+  marge: 'Le carnet ne dit pas ce que paient les 14~F.'
 - ligne: 9
   lemme: Kiwi
   type: autre

@@ -42,6 +42,7 @@ apparat:
   lemme: Escribe
   type: lecture
   note: 'nom peu sûr ; autre lecture : Escrite'
+  marge: 'nom incertain'
 - ligne: 6
   lemme: 11^{H} 40
   type: lecture

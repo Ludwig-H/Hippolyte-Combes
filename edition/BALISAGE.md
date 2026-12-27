@@ -1,4 +1,4 @@
-# Balisage de la transcription diplomatique (spécification v1.1, décembre 2026)
+# Balisage de la transcription diplomatique (spécification v1.2, décembre 2026)
 
 But : restituer le plus fidèlement possible chaque page du *Livre-Journal* (lignes, soulignements, lettres suscrites,
 traits, crochets et accolades couvrant plusieurs lignes, ratures, ajouts, blancs), de façon à ce que LaTeX
@@ -25,7 +25,7 @@ ou absents), majuscules, ponctuation, abréviations NON développées (le dével
 | `\add{…}` | ajout interlinéaire (au-dessus de la ligne), placé à l'endroit où il s'insère | `ciel \add{très} bleu` |
 | `\addm{…}` | ajout en marge (à gauche ou à droite) rattaché à la ligne | |
 | `\inc{…}` | lecture incertaine (le mot est proposé) | `\inc{Sercus}` |
-| `\ill` | un mot illisible ; `\ill[3]` = environ trois mots | |
+| `\ill` | un signe ou un mot illisible. `\ill[3]` indique environ trois mots illisibles. | `\sur{\ill}{5}` |
 | `\lac` | lacune matérielle (papier manquant, tache masquant le texte) | |
 | `\hfill` | la suite de la ligne est rejetée à droite (date de mois, montant, 2e colonne) | `\sl{25 Ma.} \hfill \sl{Juillet 1916}` |
 | `\trait` | trait horizontal tiré jusqu'au bout de la ligne après un mot (remplissage) | `gde paix épandue \trait` |
@@ -89,15 +89,15 @@ Varia : 75 c
 - Abréviations : transcrire la forme abrégée exacte (lettres suscrites comprises) ; les formes récurrentes figurent dans l'annexe des abréviations, et seules les formes rares ou obscures sont développées dans l'apparat.
 - Mots anglais : tels qu'écrits ; le vocabulaire courant figure dans le glossaire en annexe, et seules les expressions rares ou contextuelles sont glosées dans l'apparat.
 - Chiffres et montants : exactement comme écrits (`1 f 75`, `0.50 c`, `2^{f}`).
-- Lorsqu'un mot reste douteux, `\inc{…}` + entrée d'apparat donnant l'analyse lettre à lettre et les autres lectures possibles.
+- Pour un mot douteux, utiliser `\inc{…}`. Conserver les arguments et les variantes dans les données de travail et le dossier de vérification.
 
-## 7. Les autres champs d'une page (`donnees/pages/NNN.yaml`)
+## 8. Les autres champs d'une page (`donnees/pages/NNN.yaml`)
 
 | Champ | Contenu |
 |---|---|
 | `date`, `mois`, `lieux`, `titre` | en-tête de la page de gauche ; le titre dit en quelques mots ce que la page raconte |
 | `lecture` | la page en français courant, exportée dans `transcriptions/livre_journal_lecture_suivie.md` |
-| `apparat` | notes de marge : `ligne`, `lemme` (les mots de la ligne, tels quels), `type`, `note` ; une note est obligatoire pour chaque `\inc{}` |
+| `apparat` | notes complètes avec `ligne`, `lemme` (les mots de la ligne, tels quels), `type`, `note` et, si nécessaire, `marge`. Chaque ligne comportant un `\inc{}` doit être documentée dans les données. |
 | `critique` | remarque, seulement quand la photographie ne suffit pas (verso blanc, journée qui continue) |
 | `historique` | commentaire, de 40 à 90 mots |
 | `sources` | références complètes de ce que le commentaire cite |
@@ -106,5 +106,21 @@ Dans `lecture`, le premier signe de la ligne dit ce qu'elle est, suivi d'une esp
 1916`) ; `+` continue la phrase ou la journée de la page précédente ; `$` donne les dépenses ; sans signe, un paragraphe. Un mot
 ajouté pour lier la phrase est entre crochets ; `(?)` suit un mot de lecture incertaine ; `[…]` remplace un mot illisible.
 
-Deux règles pour les ratures : `\del{}` seulement quand un trait a été tiré exprès sur le mot. Un mot noirci par une bavure, une
-plume trop chargée ou l'humidité se transcrit normalement ; une note le signale (« mot noirci par l'encre, non rayé »).
+Employer `\del{}` seulement quand un trait a été tiré exprès sur le mot. Un mot noirci par une bavure, une
+plume trop chargée ou l'humidité se transcrit normalement, sans note dans le livre.
+
+## 9. Notes destinées au lecteur
+
+Le champ `note` contient l'explication complète, conservée dans le YAML et dans l'export JSON.
+Le champ facultatif `marge` règle l'impression dans le livre et le livret A4.
+
+| Valeur de `marge` | Effet |
+|---|---|
+| champ absent | imprimer les types `abreviation`, `emprunt`, `autre`, `correction`, `compte`, `signe` et `disposition` |
+| `true` | imprimer la note intégrale, quel que soit le type |
+| `false` | réserver cette entrée au dossier et aux données |
+| texte | imprimer cette formulation courte avec le même mot et le même numéro de ligne |
+
+Donner en marge ce qui aide à comprendre un mot, une date ou une somme. Les signes de la transcription
+suffisent en général à signaler les ajouts, les ratures et les lectures incertaines. Les mentions automatiques
+tirées du balisage restent disponibles dans `Rangee.notes_auto` pour la vérification.

@@ -732,7 +732,7 @@ Matin, venu voir Mme de Labarthe, au 12… Et pour cette amie, attachement profo
 
 Monté à Sainte-Marie vers 11 heures et demie. Dans le petit salon, quelques minutes de tête-à-tête délicieux avec Marguerite…
 
-Après-midi, promenade à pied au village de Montaudran. Reposé dans l'église. Monté à la tribune, puis au clocher, par un escalier très raide et très étroit, presque une échelle. Là-haut, très belle vue panoramique de la plaine du Lauragais. Paysage nullement banal. Verdure et lignes d'arbres, clochers de village à l'horizon… Ciel tout couvert de nuages noirs.
+Après-midi, promenade à pied au village de Montaudran. Reposé dans l'église. Monté à la tribune, puis au clocher, par un escalier très raide et très étroit, presque une échelle. Là-haut, très belle vue panoramique de la plaine du Lauragais. Paysage nullement banal. Verdure et lignes d'arbres, clochers de village à l'horizon. Ciel tout couvert de nuages noirs.
 
 Fait vibrer chacune des cinq cloches d'airain : sons différents et très mélodieux.
 
@@ -1486,7 +1486,7 @@ Les jours se suivent, monotones et ternes. Occupations uniformes. Société de m
 
 ### Mardi 19 décembre 1916 <sub>(f. 56 r°)</sub>
 
-Matinée, course à Belle-Église et Raincheval, où dû attendre longtemps devant l'Army Purchase Board. Village absolument (?) désert. Très cahoté dans l'auto.
+Matinée, course à Belle-Église et Raincheval, où dû attendre longtemps devant l'Army Purchase Board. Village absolument désert. Très cahoté dans l'auto.
 
 Après-midi, resté à Acheux, au bureau et à mon billet. Neige tombée à gros flocons.
 
@@ -1868,7 +1868,7 @@ Me suis rendu par le métro à Neuilly : Tuileries – Porte Maillot. Après 5 m
 
 Déjeuné en famille. Mlle Germaine et Marcel présents. Les deux autres fils, Henri, aspirant, et André, préparant Polytechnique, absents. Causé longuement après le repas. Vers 4 heures du soir, pris congé.
 
-Par le métro, venu au boulevard Saint-Michel, chez Imbert, mobilisé. Vu son remplaçant. Magasins de l'Hôtel de Ville : plusieurs achats. Rebroussé chemin rue de Rivoli. Y dîné au restaurant.
+Par le métro, venu au boulevard Saint-Michel, chez Imbert, mobilisé. Vu son remplaçant. Magasins de l'Hôtel de Ville : plusieurs achats. Remonté la rue de Rivoli. Y dîné au restaurant.
 
 À 7 heures du soir, gare d'Orsay. Descendu sur les quais. Installé dans un compartiment bien chauffé. Départ du train vers 7 h 50 du soir. Quelques soldats. Air très chaud. Peu à peu, me suis assoupi.
 
